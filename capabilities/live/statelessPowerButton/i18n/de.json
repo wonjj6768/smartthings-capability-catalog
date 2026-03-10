@@ -1,0 +1,32 @@
+{
+    "tag": "de",
+    "label": "Ein-/Aus",
+    "description": "Allows for the control of a device with a stateless power button",
+    "attributes": {
+        "availablePowerButtons": {
+            "label": "konfigurierte Tasten",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{device.label}} hat den {{attribute}} {{value}} verwendet.",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "powerOn": {
+                            "label": "Ein"
+                        },
+                        "powerOff": {
+                            "label": "Aus"
+                        }
+                    },
+                    "description": "The button in availablePowerButtons to send to the device"
+                }
+            }
+        }
+    }
+}

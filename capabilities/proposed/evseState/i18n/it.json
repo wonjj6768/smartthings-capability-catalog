@@ -1,0 +1,122 @@
+{
+    "tag": "it",
+    "label": "Stato EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Stato di alimentazione EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Carica abilitata"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Scarica abilitata"
+                    },
+                    "disabledError": {
+                        "label": "Errore"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Errore di diagnostica"
+                    },
+                    "disabled": {
+                        "label": "Disabilitato"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Rilevatore guasti",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Surriscaldamento"
+                    },
+                    "emergencyStop": {
+                        "label": "Arresto di emergenza"
+                    },
+                    "other": {
+                        "label": "Altro"
+                    },
+                    "contactWetFailure": {
+                        "label": "Guasto del contatto bagnato"
+                    },
+                    "overCurrent": {
+                        "label": "Sovracorrente"
+                    },
+                    "powerQuality": {
+                        "label": "Qualità della corrente"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Scambio live/neutro"
+                    },
+                    "contactDryFailure": {
+                        "label": "Guasto del contatto asciutto"
+                    },
+                    "underVoltage": {
+                        "label": "Sottotensione"
+                    },
+                    "groundFault": {
+                        "label": "Guasto di terra"
+                    },
+                    "powerLoss": {
+                        "label": "Perdita di potenza"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV disconnesso"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Cortocircuito pilota"
+                    },
+                    "overVoltage": {
+                        "label": "Sovratensione"
+                    },
+                    "noError": {
+                        "label": "Aria pulita"
+                    },
+                    "meterFailure": {
+                        "label": "Guasto del contatore"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Alimentazione errata"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Stato del punto di carica",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Ricarica"
+                    },
+                    "notPluggedIn": {
+                        "label": "Disponibile"
+                    },
+                    "sessionEnding": {
+                        "label": "Terminato"
+                    },
+                    "fault": {
+                        "label": "Guasto"
+                    },
+                    "pluggedInDemand": {
+                        "label": "EVSE sospeso"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Scarica"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "EV sospeso"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,56 @@
+{
+    "tag": "bg",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Интервал на проверяване",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}} сек",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "Здравословно състояние",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Офлайн"
+                    },
+                    "online": {
+                        "label": "Онлайн"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Наблюдение на устройство – състояние на устройство",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Офлайн"
+                    },
+                    "online": {
+                        "label": "Онлайн"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "tag": "sq-AL",
+    "label": "Përziej",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Përziej",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Fikur"
+                    },
+                    "enabled": {
+                        "label": "Ndezur"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Fikur"
+                        },
+                        "enabled": {
+                            "label": "Ndezur"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

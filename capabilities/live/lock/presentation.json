@@ -1,0 +1,181 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{lock.value}}",
+                "alternatives": [
+                    {
+                        "key": "locked",
+                        "value": "{{i18n.attributes.lock.i18n.value.locked.label}}",
+                        "type": "inactive"
+                    },
+                    {
+                        "key": "unlocked",
+                        "value": "{{i18n.attributes.lock.i18n.value.unlocked.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "unknown",
+                        "value": "{{i18n.attributes.lock.i18n.value.unknown.label}}",
+                        "type": "inactive"
+                    },
+                    {
+                        "key": "unlocked with timeout",
+                        "value": "{{i18n.attributes.lock.i18n.value.unlocked with timeout.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "not fully locked",
+                        "value": "{{i18n.attributes.lock.i18n.value.not fully locked.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "unlatched",
+                        "value": "{{i18n.attributes.lock.i18n.value.unlatched.label}}",
+                        "type": "active"
+                    }
+                ]
+            }
+        ],
+        "actions": [
+            {
+                "displayType": "toggleSwitch",
+                "toggleSwitch": {
+                    "command": {
+                        "on": "lock",
+                        "off": "unlock"
+                    },
+                    "state": {
+                        "value": "lock.value",
+                        "on": "locked",
+                        "off": "unlocked",
+                        "valueType": "string"
+                    }
+                }
+            },
+            {
+                "displayType": "pushButton",
+                "pushButton": {
+                    "command": "unlock"
+                }
+            }
+        ],
+        "panelItems": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "toggleSwitch",
+            "toggleSwitch": {
+                "command": {
+                    "on": "lock",
+                    "off": "unlock"
+                },
+                "state": {
+                    "value": "lock.value",
+                    "valueType": "string",
+                    "on": "locked",
+                    "off": "unlocked",
+                    "label": "{{lock.value}}",
+                    "alternatives": [
+                        {
+                            "key": "locked",
+                            "value": "{{i18n.attributes.lock.i18n.value.locked.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "unlocked",
+                            "value": "{{i18n.attributes.lock.i18n.value.unlocked.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "unknown",
+                            "value": "{{i18n.attributes.lock.i18n.value.unknown.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "unlocked with timeout",
+                            "value": "{{i18n.attributes.lock.i18n.value.unlocked with timeout.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "not fully locked",
+                            "value": "{{i18n.attributes.lock.i18n.value.not fully locked.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "unlatched",
+                            "value": "{{i18n.attributes.lock.i18n.value.unlatched.label}}",
+                            "type": "active"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "locked",
+                            "value": "{{i18n.attributes.lock.i18n.value.locked.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "unlocked",
+                            "value": "{{i18n.attributes.lock.i18n.value.unlocked.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "unknown",
+                            "value": "{{i18n.attributes.lock.i18n.value.unknown.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "unlocked with timeout",
+                            "value": "{{i18n.attributes.lock.i18n.value.unlocked with timeout.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "not fully locked",
+                            "value": "{{i18n.attributes.lock.i18n.value.not fully locked.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedLockValues.value",
+                    "value": "lock.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "lock",
+                            "value": "{{i18n.commands.lock.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "unlock",
+                            "value": "{{i18n.commands.unlock.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedLockCommands.value"
+                },
+                "emphasis": true
+            }
+        ]
+    },
+    "id": "lock",
+    "version": 1
+}

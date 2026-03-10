@@ -1,0 +1,81 @@
+{
+    "tag": "it",
+    "label": "Raffreddamento rapido",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "Scongelamento",
+            "description": "Status of the defrost",
+            "displayTemplate": "{{attribute}} di {{device.label}} è: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "Raffreddamento rapido",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "{{attribute}} di {{device.label}} è: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "Congelamento rapido",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "{{attribute}} di {{device.label}} è: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "Raffreddamento rapido",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "Raffreddamento rapido",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Spento"
+                        },
+                        "on": {
+                            "label": "Acceso"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

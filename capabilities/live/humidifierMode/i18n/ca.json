@@ -1,0 +1,53 @@
+{
+    "tag": "ca",
+    "label": "Mode de l'humidificador",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Mode de l'humidificador",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automàtic"
+                    },
+                    "high": {
+                        "label": "Alt"
+                    },
+                    "low": {
+                        "label": "Baix"
+                    },
+                    "medium": {
+                        "label": "Mitjà"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automàtic"
+                        },
+                        "high": {
+                            "label": "Alt"
+                        },
+                        "low": {
+                            "label": "Baix"
+                        },
+                        "medium": {
+                            "label": "Mitjà"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "tag": "kn-IN",
+    "label": "ಫೀಡರ್ ಭಾಗ",
+    "description": "Allows for the portion control of a feeder device.",
+    "attributes": {
+        "feedPortion": {
+            "label": "ಫೀಡರ್ ಭಾಗ",
+            "description": "A number that represents the portion (in grams, pounds, ounces, or servings) that will dispense.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}} {{unit}}",
+            "i18n": {
+                "unit": {
+                    "servings": {
+                        "label": "ಸರ್ವಿಂಗ್(ಗಳು)"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPortion": {
+            "label": "setPortion",
+            "description": "Set the portion (in grams, pounds, ounces, or servings) that the feeder will dispense.",
+            "arguments": {
+                "portion": {
+                    "i18n": {},
+                    "description": "The portion (in grams, pounds, ounces, or servings) to dispense."
+                }
+            }
+        }
+    }
+}

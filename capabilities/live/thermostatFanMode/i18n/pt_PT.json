@@ -1,0 +1,74 @@
+{
+    "tag": "pt-PT",
+    "label": "Modo de ventilação do termóstato",
+    "description": "Set the current mode of the thermostat fan.",
+    "attributes": {
+        "thermostatFanMode": {
+            "label": "Modo de ventilação do termóstato",
+            "description": "The current mode of the fan controlled by the thermostat",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Programar"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "circulate": {
+                        "label": "Circular"
+                    },
+                    "on": {
+                        "label": "Ligado"
+                    }
+                }
+            }
+        },
+        "supportedThermostatFanModes": {
+            "label": "Modos de ventilação do termóstato suportados",
+            "description": "If set, determines which fan modes are user-selectable options.",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "setThermostatFanMode",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Programar"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "circulate": {
+                            "label": "Circular"
+                        },
+                        "on": {
+                            "label": "Ligado"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        }
+    }
+}

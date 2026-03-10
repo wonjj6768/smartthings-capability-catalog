@@ -1,0 +1,50 @@
+{
+    "tag": "es-US",
+    "label": "Tipo de alarma",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Tipo de alarma",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirena"
+                    },
+                    "strobe": {
+                        "label": "Luz estroboscópica"
+                    },
+                    "off": {
+                        "label": "Desactivado"
+                    },
+                    "both": {
+                        "label": "Sirena y luz estroboscópica"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirena",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Luz estroboscópica",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Desactivado",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirena y luz estroboscópica",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    35.0,
+                    285.0
+                ],
+                "unit": "ovenSetpoint.unit",
+                "supportedValues": "ovenSetpointRange.value",
+                "command": "setOvenSetpoint",
+                "argumentType": "integer",
+                "value": "ovenSetpoint.value",
+                "valueType": "integer"
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "command": "setOvenSetpoint",
+                    "argumentType": "integer",
+                    "unit": "ovenSetpoint.unit",
+                    "range": [
+                        35.0,
+                        285.0
+                    ],
+                    "supportedValues": "ovenSetpointRange.value"
+                }
+            }
+        ]
+    },
+    "id": "ovenSetpoint",
+    "version": 1
+}

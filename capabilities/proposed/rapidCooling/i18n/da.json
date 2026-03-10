@@ -1,0 +1,41 @@
+{
+    "tag": "da",
+    "label": "Hurtigkøling",
+    "description": "Allows for the control of rapid cooling.",
+    "attributes": {
+        "rapidCooling": {
+            "label": "Hurtigkøling",
+            "description": "Current status of the rapid cooling",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "Fra"
+                    },
+                    "on": {
+                        "label": "Til"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRapidCooling": {
+            "label": "setRapidCooling",
+            "description": "Set the rapid cooling",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Fra"
+                        },
+                        "on": {
+                            "label": "Til"
+                        }
+                    },
+                    "description": "Set the rapid cooling to \"off\" or \"on\" state"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,113 @@
+{
+    "tag": "sv",
+    "label": "Torktumlare",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Tid för slutförande",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Enhetsstatus",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stoppat"
+                    },
+                    "run": {
+                        "label": "Torkar"
+                    },
+                    "pause": {
+                        "label": "Pausad"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Maskinstatus som stöds",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Torktumlare",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Kontrollerar vikt"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Skrynkelskydd"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Skjut upp avslutning"
+                    },
+                    "finished": {
+                        "label": "Klar"
+                    },
+                    "none": {
+                        "label": "Inget"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Torkar"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Svalnar"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Stoppat"
+                        },
+                        "run": {
+                            "label": "Torkar"
+                        },
+                        "pause": {
+                            "label": "Pausad"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

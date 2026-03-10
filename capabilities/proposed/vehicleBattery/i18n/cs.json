@@ -1,0 +1,100 @@
+{
+    "tag": "cs",
+    "label": "Správa nabíjení",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Zbývající doba nabíjení",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Baterie",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Vybíjení přes V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Rezervované nabíjení"
+                    },
+                    "v2lCharging": {
+                        "label": "Nabíjení přes V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Vybíjení přes V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Nabíjení přes V2X"
+                    },
+                    "charging": {
+                        "label": "Nabíjení"
+                    },
+                    "v2lStop": {
+                        "label": "V2L zastaveno"
+                    },
+                    "noCharging": {
+                        "label": "Nenabíjí se"
+                    },
+                    "veryFastCharging": {
+                        "label": "Velmi rychlé nabíjení"
+                    },
+                    "fastCharging": {
+                        "label": "Rychlé nabíjení"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Stav dobíjecí stanice",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Připojeno"
+                    },
+                    "disconnected": {
+                        "label": "Odpojeno"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Baterie",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Zastavit"
+                    },
+                    "charging": {
+                        "label": "Nabíjení"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Zahájit nabíjení",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Zastavit nabíjení",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

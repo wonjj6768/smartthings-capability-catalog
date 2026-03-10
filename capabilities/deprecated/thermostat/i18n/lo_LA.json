@@ -1,0 +1,461 @@
+{
+    "tag": "lo-LA",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "ຕັ້ງອຸນຫະພູມ",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "ອຸນຫະພູມທີ່ຮ້ອນຂຶ້ນ",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "ອຸນຫະພູມທີ່ເຢັນລົງ",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "ສະ​ຖາ​ນະ",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "ຢູ່ຊື່ໆ"
+                    },
+                    "pending heat": {
+                        "label": "ລໍຖ້າໃຫ້ຮ້ອນ"
+                    },
+                    "vent economizer": {
+                        "label": "ຕົວປະຢັດປ່ອງລົມ"
+                    },
+                    "cooling": {
+                        "label": "ຄວາມເຢັນ"
+                    },
+                    "pending cool": {
+                        "label": "ລໍຖ້າໃຫ້ເຢັນ"
+                    },
+                    "fan only": {
+                        "label": "ພັດລົມເທົ່ານັ້ນ"
+                    },
+                    "heating": {
+                        "label": "ຄວາມຮ້ອນ"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "ໂໝດພັດລົມ",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "ກໍານົດເວລາ"
+                    },
+                    "auto": {
+                        "label": "ອັດຕະໂນມັດ"
+                    },
+                    "circulate": {
+                        "label": "ໝູນວຽນ"
+                    },
+                    "on": {
+                        "label": "ເປີດ"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "ໂໝດເຄື່ອງຄຸມຄວາມຮ້ອນ",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "ຄວາມຮ້ອນ"
+                    },
+                    "autowithreset": {
+                        "label": "ອັດຕະໂນມັດດ້ວຍການຕັ້ງຄືນໃໝ່"
+                    },
+                    "autochangeoveractive": {
+                        "label": "ປ່ຽນອັດຕະໂນມັດໃຊ້ງານຢູ່"
+                    },
+                    "auto": {
+                        "label": "ອັດຕະໂນມັດ"
+                    },
+                    "away": {
+                        "label": "ບໍ່ຢູ່"
+                    },
+                    "furnace": {
+                        "label": "ເຕົາເຜົາ"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "ອາກາດຊຸ່ມ"
+                    },
+                    "manual": {
+                        "label": "ຄົ້ນຫາເອງ"
+                    },
+                    "out": {
+                        "label": "ອອກ"
+                    },
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "energysavecool": {
+                        "label": "ພະລັງງານປະຢັດຄວາມເຢັນ"
+                    },
+                    "autoheat": {
+                        "label": "ຮ້ອນອັດຕະໂນມັດ"
+                    },
+                    "rush hour": {
+                        "label": "ຊົ່ວໂມງຮີບດ່ວນ"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "ຫຼັບຢູ່"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "ປິດການທຳຄວາມຮ້ອນ"
+                    },
+                    "dryair": {
+                        "label": "ອາກາດແຫ້ງ"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "ອັດຕະໂນມັດດ້ວຍລະບົບນິເວດ"
+                    },
+                    "resume": {
+                        "label": "ເລີ່ມ ໃໝ່ບໍ"
+                    },
+                    "emergency heat": {
+                        "label": "ຄວາມຮ້ອນສຸກເສີນ"
+                    },
+                    "in": {
+                        "label": "ຢູ່ໃນ"
+                    },
+                    "cool": {
+                        "label": "ດີຫຼາຍ"
+                    },
+                    "custom": {
+                        "label": "ປັບແຕ່ງເອງ"
+                    },
+                    "dayoff": {
+                        "label": "ວັນພັກ"
+                    },
+                    "energysaveheat": {
+                        "label": "ພະລັງງານປະຢັດຄວາມຮ້ອນ"
+                    },
+                    "off": {
+                        "label": "ປິດ"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "ເຢັນອັດຕະໂນມັດ"
+                    },
+                    "schedule": {
+                        "label": "ກໍານົດເວລາແລ້ວ"
+                    },
+                    "fanonly": {
+                        "label": "ພັດລົມເທົ່ານັ້ນ"
+                    },
+                    "autochangeover": {
+                        "label": "ປ່ຽນອັດຕະໂນມັດ"
+                    },
+                    "frostguard": {
+                        "label": "ກັນນ້ຳຄ້າງແຂງ"
+                    },
+                    "southernaway": {
+                        "label": "ຫ່າງອອກໄປທາງໃຕ້"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "ໂໝດຄວບຄຸມຄວາມຮ້ອນທີ່ຮອງຮັບ",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "ໂໝດພັດລົມ",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "ກໍານົດເວລາ"
+                        },
+                        "auto": {
+                            "label": "ອັດຕະໂນມັດ"
+                        },
+                        "circulate": {
+                            "label": "ໝູນວຽນ"
+                        },
+                        "on": {
+                            "label": "ເປີດ"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "ອຸນຫະພູມທີ່ເຢັນລົງ",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "ອຸນຫະພູມທີ່ຮ້ອນຂຶ້ນ",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "ໂໝດ",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "ຄວາມຮ້ອນ"
+                        },
+                        "autochangeoveractive": {
+                            "label": "ປ່ຽນອັດຕະໂນມັດໃຊ້ງານຢູ່"
+                        },
+                        "autowithreset": {
+                            "label": "ອັດຕະໂນມັດດ້ວຍການຕັ້ງຄືນໃໝ່"
+                        },
+                        "auto": {
+                            "label": "ອັດຕະໂນມັດ"
+                        },
+                        "away": {
+                            "label": "ບໍ່ຢູ່"
+                        },
+                        "furnace": {
+                            "label": "ເຕົາເຜົາ"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "ອາກາດຊຸ່ມ"
+                        },
+                        "manual": {
+                            "label": "ຄົ້ນຫາເອງ"
+                        },
+                        "out": {
+                            "label": "ອອກ"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "ພະລັງງານປະຢັດຄວາມເຢັນ"
+                        },
+                        "autoheat": {
+                            "label": "ຮ້ອນອັດຕະໂນມັດ"
+                        },
+                        "rush hour": {
+                            "label": "ຊົ່ວໂມງຮີບດ່ວນ"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "ຊົ່ວໂມງຮີບດ່ວນ"
+                        },
+                        "asleep": {
+                            "label": "ຫຼັບຢູ່"
+                        },
+                        "emergencyheat": {
+                            "label": "ຄວາມຮ້ອນສຸກເສີນ"
+                        },
+                        "heatingoff": {
+                            "label": "ປິດການທຳຄວາມຮ້ອນ"
+                        },
+                        "dryair": {
+                            "label": "ອາກາດແຫ້ງ"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "ອັດຕະໂນມັດດ້ວຍລະບົບນິເວດ"
+                        },
+                        "resume": {
+                            "label": "ເລີ່ມ ໃໝ່ບໍ"
+                        },
+                        "emergency heat": {
+                            "label": "ຄວາມຮ້ອນສຸກເສີນ"
+                        },
+                        "in": {
+                            "label": "ຢູ່ໃນ"
+                        },
+                        "cool": {
+                            "label": "ດີຫຼາຍ"
+                        },
+                        "dayoff": {
+                            "label": "ວັນພັກ"
+                        },
+                        "custom": {
+                            "label": "ປັບແຕ່ງເອງ"
+                        },
+                        "energysaveheat": {
+                            "label": "ພະລັງງານປະຢັດຄວາມຮ້ອນ"
+                        },
+                        "off": {
+                            "label": "ປິດ"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "ເຢັນອັດຕະໂນມັດ"
+                        },
+                        "schedule": {
+                            "label": "ກໍານົດເວລາແລ້ວ"
+                        },
+                        "hotwateronly": {
+                            "label": "ນ້ຳຮ້ອນເທົ່ານັ້ນ"
+                        },
+                        "antifreezing": {
+                            "label": "ປ້ອງກັນການແຂງຕົວ"
+                        },
+                        "fanonly": {
+                            "label": "ພັດລົມເທົ່ານັ້ນ"
+                        },
+                        "autochangeover": {
+                            "label": "ປ່ຽນອັດຕະໂນມັດ"
+                        },
+                        "frostguard": {
+                            "label": "ກັນນ້ຳຄ້າງແຂງ"
+                        },
+                        "southernaway": {
+                            "label": "ຫ່າງອອກໄປທາງໃຕ້"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

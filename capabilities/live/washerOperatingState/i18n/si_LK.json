@@ -1,0 +1,116 @@
+{
+    "tag": "si-LK",
+    "label": "ශෝධකය",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "උපාංග තත්ත්වය",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "නැවතිණි"
+                    },
+                    "run": {
+                        "label": "සෝදන්න"
+                    },
+                    "pause": {
+                        "label": "විරාමයි"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "ශෝධකය",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI සෝදා හැරීම"
+                    },
+                    "weightSensing": {
+                        "label": "බර පරීක්ෂා කරමින්"
+                    },
+                    "wash": {
+                        "label": "සෝදන්න"
+                    },
+                    "wrinklePrevent": {
+                        "label": "රැළි වැළැක්වීම"
+                    },
+                    "delayWash": {
+                        "label": "පමාව නිමාව"
+                    },
+                    "none": {
+                        "label": "කිසිත් නැත"
+                    },
+                    "airWash": {
+                        "label": "වායු සේදීම"
+                    },
+                    "aIWash": {
+                        "label": "AI සේදීම"
+                    },
+                    "drying": {
+                        "label": "වියළනය"
+                    },
+                    "spin": {
+                        "label": "කරකැවීම"
+                    },
+                    "aISpin": {
+                        "label": "AI කරකැවීම"
+                    },
+                    "cooling": {
+                        "label": "සිසිලනය වේ"
+                    },
+                    "preWash": {
+                        "label": "පෙර-සේදීම"
+                    },
+                    "finish": {
+                        "label": "අවසානයි"
+                    },
+                    "rinse": {
+                        "label": "දියෙහි සෝදන්න"
+                    },
+                    "freezeProtection": {
+                        "label": "ශීත වීමේ ආරක්ෂණය"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "නැවතිණි"
+                        },
+                        "run": {
+                            "label": "සෝදන්න"
+                        },
+                        "pause": {
+                            "label": "විරාමයි"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

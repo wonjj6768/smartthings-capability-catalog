@@ -1,0 +1,94 @@
+{
+    "tag": "eu",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Osatze ordua",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Makinaren egoera",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Gelditu"
+                    },
+                    "run": {
+                        "label": "Exekutatu"
+                    },
+                    "pause": {
+                        "label": "Pausatu"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Garbigailuaren lanaren egoera",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "Aire bidezko garbiketa"
+                    },
+                    "weightSensing": {
+                        "label": "Pisua neurtzea"
+                    },
+                    "drying": {
+                        "label": "Lehortzen"
+                    },
+                    "spin": {
+                        "label": "Zentrifugatu"
+                    },
+                    "cooling": {
+                        "label": "Hozten"
+                    },
+                    "preWash": {
+                        "label": "Aurregarbitu"
+                    },
+                    "wash": {
+                        "label": "Garbitu"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Galarazi zimurrak"
+                    },
+                    "delayWash": {
+                        "label": "Garbiketa atzeratua"
+                    },
+                    "finish": {
+                        "label": "Amaitu"
+                    },
+                    "none": {
+                        "label": "Bat ere ez"
+                    },
+                    "rinse": {
+                        "label": "Kendu xaboia"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Makina bateragarriaren egoera",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

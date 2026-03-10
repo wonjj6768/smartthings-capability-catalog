@@ -1,0 +1,44 @@
+{
+    "tag": "sq",
+    "label": "Audio Mute",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Heshtim",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} i {{device.label}} është: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Çheshtuar"
+                    },
+                    "muted": {
+                        "label": "Heshtuar"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Tingulli fikur",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Tingulli ndezur",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

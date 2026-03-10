@@ -1,0 +1,89 @@
+{
+    "tag": "or",
+    "label": "ଫ୍ୟାନ୍ ମୋଡ୍",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "ଫ୍ୟାନ୍ ମୋଡ୍",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ଅଟୋ"
+                    },
+                    "high": {
+                        "label": "ଅଧିକ"
+                    },
+                    "low": {
+                        "label": "କମ"
+                    },
+                    "turbo": {
+                        "label": "ଟର୍ବୋ"
+                    },
+                    "medium": {
+                        "label": "ମଧ୍ୟମ"
+                    },
+                    "off": {
+                        "label": "ଅଫ୍"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ଅଟୋ"
+                        },
+                        "high": {
+                            "label": "ଅଧିକ"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "କମ"
+                        },
+                        "turbo": {
+                            "label": "ଟର୍ବୋ"
+                        },
+                        "medium": {
+                            "label": "ମଧ୍ୟମ"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "ଅଫ୍"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "tag": "sk",
+    "label": "Náhodné poradie",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Náhodné poradie",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Vypnuté"
+                    },
+                    "enabled": {
+                        "label": "Zapnuté"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Vypnuté"
+                        },
+                        "enabled": {
+                            "label": "Zapnuté"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

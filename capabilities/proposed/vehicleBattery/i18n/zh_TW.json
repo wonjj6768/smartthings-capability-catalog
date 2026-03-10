@@ -1,0 +1,100 @@
+{
+    "tag": "zh-TW",
+    "label": "充電管理",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "剩餘充電時間",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "電池",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X 放電中"
+                    },
+                    "reseveredCharging": {
+                        "label": "已預約充電"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L 充電中"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L 放電中"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X 充電中"
+                    },
+                    "charging": {
+                        "label": "正在充電"
+                    },
+                    "v2lStop": {
+                        "label": "V2L 已停止"
+                    },
+                    "noCharging": {
+                        "label": "未在充電中"
+                    },
+                    "veryFastCharging": {
+                        "label": "超快速充電中"
+                    },
+                    "fastCharging": {
+                        "label": "快速充電中"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "充電樁狀態",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "已連接"
+                    },
+                    "disconnected": {
+                        "label": "已中斷連接"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "電池",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "充電狀態",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "停止"
+                    },
+                    "charging": {
+                        "label": "正在充電"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "開始充電",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "停止充電",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

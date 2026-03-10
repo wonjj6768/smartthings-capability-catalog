@@ -1,0 +1,100 @@
+{
+    "tag": "uk",
+    "label": "Керування заряджанням",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Час заряджання, що залишився",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Акумулятор",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X: розряджання"
+                    },
+                    "reseveredCharging": {
+                        "label": "Резервне заряджання"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L: заряджання"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L: розряджання"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X: заряджання"
+                    },
+                    "charging": {
+                        "label": "Заряджання"
+                    },
+                    "v2lStop": {
+                        "label": "V2L: призупинено"
+                    },
+                    "noCharging": {
+                        "label": "Не заряджається"
+                    },
+                    "veryFastCharging": {
+                        "label": "Надзвичайно швидке заряджання"
+                    },
+                    "fastCharging": {
+                        "label": "Швидке заряджання"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Стан станції заряджання",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Підключено"
+                    },
+                    "disconnected": {
+                        "label": "Відключено"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Акумулятор",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Стан заряджання",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Зупинити"
+                    },
+                    "charging": {
+                        "label": "Заряджання"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Почати заряджання",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Зупинити заряджання",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

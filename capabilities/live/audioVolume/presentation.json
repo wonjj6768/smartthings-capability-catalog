@@ -1,0 +1,144 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{volume.value}}{{volume.unit}}"
+            }
+        ],
+        "actions": [],
+        "panelItems": [
+            {
+                "label": "___PO_CODE_CAPABILITY.SMARTTHINGS.AUDIOVOLUME_DEFAULT_DC_VOL",
+                "displayType": "stepper",
+                "stepper": {
+                    "command": {
+                        "name": "setVolume",
+                        "argumentType": "integer"
+                    },
+                    "step": 1,
+                    "range": [
+                        0.0,
+                        100.0
+                    ],
+                    "state": {
+                        "value": "volume.value",
+                        "unit": "volume.unit"
+                    },
+                    "availableSizes": [
+                        "2x1",
+                        "3x1",
+                        "4x1",
+                        "1x2",
+                        "2x2"
+                    ]
+                }
+            },
+            {
+                "label": "___PO_CODE_CAPABILITY.SMARTTHINGS.AUDIOVOLUME_DEFAULT_DC_VOL",
+                "displayType": "stepper",
+                "stepper": {
+                    "command": {
+                        "increase": "volumeUp",
+                        "decrease": "volumeDown"
+                    },
+                    "step": 1,
+                    "range": [
+                        0.0,
+                        100.0
+                    ],
+                    "state": {
+                        "value": "volume.value",
+                        "unit": "volume.unit"
+                    },
+                    "availableSizes": [
+                        "2x1",
+                        "3x1",
+                        "4x1",
+                        "1x2",
+                        "2x2"
+                    ]
+                }
+            },
+            {
+                "label": "___PO_CODE_CAPABILITY.SMARTTHINGS.AUDIOVOLUME_DEFAULT_DC_VOL",
+                "displayType": "stepper",
+                "stepper": {
+                    "command": {
+                        "name": "setVolume",
+                        "argumentType": "integer"
+                    },
+                    "step": 1,
+                    "range": [
+                        0.0,
+                        100.0
+                    ],
+                    "state": {
+                        "value": "volume.value",
+                        "unit": "volume.unit",
+                        "valueType": "integer",
+                        "label": "{{volume.value}}{{volume.unit}}"
+                    },
+                    "availableSizes": [
+                        "2x1",
+                        "3x1",
+                        "4x1",
+                        "1x2",
+                        "2x2"
+                    ]
+                }
+            }
+        ]
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    0.0,
+                    100.0
+                ],
+                "step": 1,
+                "unit": "volume.unit",
+                "command": "setVolume",
+                "argumentType": "integer",
+                "value": "volume.value",
+                "valueType": "integer"
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "slider",
+                "slider": {
+                    "range": [
+                        0.0,
+                        100.0
+                    ],
+                    "unit": "volume.unit",
+                    "value": "volume.value",
+                    "valueType": "integer"
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "slider",
+                "slider": {
+                    "range": [
+                        0.0,
+                        100.0
+                    ],
+                    "unit": "volume.unit",
+                    "command": "setVolume",
+                    "argumentType": "integer"
+                }
+            }
+        ]
+    },
+    "id": "audioVolume",
+    "version": 1
+}

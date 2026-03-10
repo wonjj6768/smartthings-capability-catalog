@@ -1,0 +1,53 @@
+{
+    "tag": "ml-IN",
+    "label": "കാറ്റ് മോഡ്",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "കാറ്റ് മോഡ്",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "ഉറക്കത്തിനുള്ള കാറ്റ്"
+                    },
+                    "noWind": {
+                        "label": "ഓഫ്"
+                    },
+                    "naturalWind": {
+                        "label": "പ്രകൃതിദത്തമായ കാറ്റ്"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "ഉറക്കത്തിനുള്ള കാറ്റ്"
+                        },
+                        "noWind": {
+                            "label": "ഓഫ്"
+                        },
+                        "naturalWind": {
+                            "label": "പ്രകൃതിദത്തമായ കാറ്റ്"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

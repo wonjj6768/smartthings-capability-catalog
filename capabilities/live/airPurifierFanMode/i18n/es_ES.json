@@ -1,0 +1,83 @@
+{
+    "tag": "es-ES",
+    "label": "Modo del ventilador del purificador de aire",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Modo del ventilador del purificador de aire",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Inactivo"
+                    },
+                    "auto": {
+                        "label": "Automático"
+                    },
+                    "high": {
+                        "label": "Alto"
+                    },
+                    "low": {
+                        "label": "Bajo"
+                    },
+                    "windFree": {
+                        "label": "Sin flujo de aire directo"
+                    },
+                    "medium": {
+                        "label": "Medio"
+                    },
+                    "quiet": {
+                        "label": "Silencioso"
+                    },
+                    "off": {
+                        "label": "Desactivado"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Inactivo"
+                        },
+                        "high": {
+                            "label": "Alto"
+                        },
+                        "auto": {
+                            "label": "Automático"
+                        },
+                        "windFree": {
+                            "label": "Sin flujo de aire directo"
+                        },
+                        "low": {
+                            "label": "Bajo"
+                        },
+                        "medium": {
+                            "label": "Medio"
+                        },
+                        "quiet": {
+                            "label": "Silencioso"
+                        },
+                        "off": {
+                            "label": "Desactivado"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

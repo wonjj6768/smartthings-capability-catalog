@@ -1,0 +1,47 @@
+{
+    "tag": "pt-BR",
+    "label": "Modo",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Modo",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Alto"
+                    },
+                    "regular": {
+                        "label": "Médio"
+                    },
+                    "lowHeat": {
+                        "label": "Baixo"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Alto"
+                        },
+                        "lowHeat": {
+                            "label": "Baixo"
+                        },
+                        "regular": {
+                            "label": "Médio"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

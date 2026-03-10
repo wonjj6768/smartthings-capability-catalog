@@ -1,0 +1,100 @@
+{
+    "tag": "ro",
+    "label": "Gestionare încărcare",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Timp rămas de încărcare",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Baterie",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Descărcare V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Încărcare rezervată"
+                    },
+                    "v2lCharging": {
+                        "label": "Încărcare V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Descărcare V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Încărcare V2X"
+                    },
+                    "charging": {
+                        "label": "Încărcare"
+                    },
+                    "v2lStop": {
+                        "label": "V2L oprit"
+                    },
+                    "noCharging": {
+                        "label": "Nu se încarcă"
+                    },
+                    "veryFastCharging": {
+                        "label": "Încărcare foarte rapidă"
+                    },
+                    "fastCharging": {
+                        "label": "Încărcare rapidă"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Stare punct de încărcare",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Conectat"
+                    },
+                    "disconnected": {
+                        "label": "Deconectat"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Baterie",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Oprire"
+                    },
+                    "charging": {
+                        "label": "Încărcare"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Pornire încărcare",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Oprire încărcare",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "tag": "sq-AL",
+    "label": "Menaxhimi i karikimit",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Koha që mbetet për karikim",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Bateria",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Shkarikim V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Karikim i rezervuar"
+                    },
+                    "v2lCharging": {
+                        "label": "Karikim V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Shkarikim V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Karikim V2X"
+                    },
+                    "charging": {
+                        "label": "Karikimi"
+                    },
+                    "v2lStop": {
+                        "label": "V2L ka ndaluar"
+                    },
+                    "noCharging": {
+                        "label": "Nuk po karikohet"
+                    },
+                    "veryFastCharging": {
+                        "label": "Karikim shumë i shpejtë"
+                    },
+                    "fastCharging": {
+                        "label": "Karikim i shpejtë"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Statusi i pikës së karikimit",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Lidhur"
+                    },
+                    "disconnected": {
+                        "label": "Shkëputur"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Bateria",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Ndalo"
+                    },
+                    "charging": {
+                        "label": "Karikimi"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Fillo karikimin",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Ndalo karikimin",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

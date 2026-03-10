@@ -1,0 +1,102 @@
+{
+    "tag": "km-KH",
+    "label": "ស្ថានភាព",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "ស្ថានភាព",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "ធុង​ធូលី​ពេញ"
+                    },
+                    "stopped": {
+                        "label": "បាន​បញ្ឈប់"
+                    },
+                    "paused": {
+                        "label": "បាន​ផ្អាក"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "មិន​អាច​ចាប់ផ្ដើម"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "មិន​អាច​រកឃើញ​ទីកន្លែង"
+                    },
+                    "charging": {
+                        "label": "កំពុង​សាក​ថ្ម"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "បាត់​អំបោស"
+                    },
+                    "running": {
+                        "label": "សម្អាត"
+                    },
+                    "seekingCharger": {
+                        "label": "ត្រឡប់​មក​វិញ"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "មិន​អាច​បញ្ចប់"
+                    },
+                    "commandInvalidInState": {
+                        "label": "មិន​អាច​ធ្វើ​សកម្មភាព"
+                    },
+                    "stuck": {
+                        "label": "គាំង"
+                    },
+                    "waterTankEmpty": {
+                        "label": "ធុង​ទឹក​ទទេ"
+                    },
+                    "waterTankMissing": {
+                        "label": "បាត់​ធុង​ទឹក"
+                    },
+                    "docked": {
+                        "label": "បាន​សាក​ពេញ"
+                    },
+                    "dustBinMissing": {
+                        "label": "បាត់​ធុង​ធូលី"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "គម្រប​ធុង​ទឹក​បើក"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "ត្រឡប់",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ចាប់ផ្តើម",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "ផ្អាក",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

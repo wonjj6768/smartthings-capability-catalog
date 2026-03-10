@@ -1,0 +1,149 @@
+{
+    "tag": "sl",
+    "label": "Moč vetra",
+    "description": "Maintains and sets the state of an air conditioner's fan",
+    "attributes": {
+        "fanMode": {
+            "label": "Moč vetra",
+            "description": "The current mode of the fan",
+            "displayTemplate": "{{attribute}} v {{device.label}} ste nastavili na {{value}}.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Samodejno"
+                    },
+                    "max": {
+                        "label": "Najintenzivnejše"
+                    },
+                    "turbo": {
+                        "label": "Način Turbo"
+                    },
+                    "medium": {
+                        "label": "Srednje"
+                    },
+                    "off": {
+                        "label": "Izklopljeno"
+                    },
+                    "smart": {
+                        "label": "Pametno"
+                    },
+                    "sleep": {
+                        "label": "Spanje"
+                    },
+                    "1": {
+                        "label": "1"
+                    },
+                    "2": {
+                        "label": "2"
+                    },
+                    "high": {
+                        "label": "Visoka"
+                    },
+                    "3": {
+                        "label": "3"
+                    },
+                    "4": {
+                        "label": "4"
+                    },
+                    "windfree": {
+                        "label": "Brezvetrje"
+                    },
+                    "low": {
+                        "label": "Nizka"
+                    },
+                    "5": {
+                        "label": "5"
+                    },
+                    "quite": {
+                        "label": "quite"
+                    },
+                    "quiet": {
+                        "label": "Tiho"
+                    },
+                    "pet": {
+                        "label": "Domače živali"
+                    }
+                }
+            }
+        },
+        "supportedAcFanModes": {
+            "label": "supportedAcFanModes",
+            "description": "The complete list of air conditioner fan modes that are fully supported by a given device\n",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "availableAcFanModes": {
+            "label": "available ac fan modes",
+            "description": "The currently available air conditioner fan modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableAcFanModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "Moč vetra",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Samodejno"
+                        },
+                        "max": {
+                            "label": "Najintenzivnejše"
+                        },
+                        "turbo": {
+                            "label": "Način Turbo"
+                        },
+                        "medium": {
+                            "label": "Srednje"
+                        },
+                        "smart": {
+                            "label": "Pametno"
+                        },
+                        "off": {
+                            "label": "Izklopljeno"
+                        },
+                        "sleep": {
+                            "label": "Spanje"
+                        },
+                        "1": {
+                            "label": "1"
+                        },
+                        "2": {
+                            "label": "2"
+                        },
+                        "high": {
+                            "label": "Visoka"
+                        },
+                        "3": {
+                            "label": "3"
+                        },
+                        "windfree": {
+                            "label": "Brezvetrje"
+                        },
+                        "4": {
+                            "label": "4"
+                        },
+                        "low": {
+                            "label": "Nizka"
+                        },
+                        "5": {
+                            "label": "5"
+                        },
+                        "quite": {
+                            "label": "quite"
+                        },
+                        "quiet": {
+                            "label": "Tiho"
+                        },
+                        "pet": {
+                            "label": "Domače živali"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

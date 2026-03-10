@@ -1,0 +1,69 @@
+{
+    "tag": "zh-TW",
+    "label": "鎖定狀態",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "鎖定狀態",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "暫時解鎖"
+                    },
+                    "not fully locked": {
+                        "label": "未完全上鎖"
+                    },
+                    "unlatched": {
+                        "label": "已開鎖"
+                    },
+                    "locked": {
+                        "label": "已鎖定"
+                    },
+                    "unlocked": {
+                        "label": "已解鎖"
+                    },
+                    "unknown": {
+                        "label": "未知"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "解鎖",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "開鎖",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "鎖定",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

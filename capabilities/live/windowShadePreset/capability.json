@@ -1,0 +1,76 @@
+{
+    "id": "windowShadePreset",
+    "version": 1,
+    "status": "live",
+    "name": "Window Shade Preset",
+    "ephemeral": false,
+    "attributes": {
+        "position": {
+            "schema": {
+                "title": "IntegerPercent",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "%"
+                        ],
+                        "default": "%"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setPresetPosition"
+        },
+        "supportedCommands": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "WindowShadePresetCommand",
+                            "type": "string",
+                            "enum": [
+                                "presetPosition",
+                                "setPresetPosition"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "presetPosition": {
+            "arguments": [],
+            "name": "presetPosition"
+        },
+        "setPresetPosition": {
+            "arguments": [
+                {
+                    "name": "position",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setPresetPosition"
+        }
+    }
+}

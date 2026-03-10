@@ -1,0 +1,69 @@
+{
+    "id": "alarmSensor",
+    "version": 1,
+    "status": "proposed",
+    "name": "Alarm Sensor",
+    "ephemeral": false,
+    "attributes": {
+        "alarmSensorState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "AlarmSensorState",
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "enabled",
+                            "suppressed"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedAlarmSensorStates": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "AlarmSensorState",
+                            "type": "string",
+                            "enum": [
+                                "off",
+                                "enabled",
+                                "suppressed"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAlarmSensorState": {
+            "arguments": [
+                {
+                    "name": "alarmSensorState",
+                    "schema": {
+                        "title": "AlarmSensorState",
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "enabled",
+                            "suppressed"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setAlarmSensorState"
+        }
+    }
+}

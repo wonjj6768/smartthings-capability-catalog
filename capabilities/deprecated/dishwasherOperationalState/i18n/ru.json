@@ -1,0 +1,91 @@
+{
+    "tag": "ru",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Время окончания",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Состояние машины",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "остановка"
+                    },
+                    "run": {
+                        "label": "работает"
+                    },
+                    "pause": {
+                        "label": "пауза"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Поддерживаемые состояния машины",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Этап работы посудомоечной машины",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "этап перед спуском"
+                    },
+                    "drying": {
+                        "label": "просушка"
+                    },
+                    "spin": {
+                        "label": "вращение"
+                    },
+                    "cooling": {
+                        "label": "охлаждение"
+                    },
+                    "wash": {
+                        "label": "мытье"
+                    },
+                    "wrinklePrevent": {
+                        "label": "режим защиты от возникновения складок"
+                    },
+                    "finish": {
+                        "label": "завершение"
+                    },
+                    "prewash": {
+                        "label": "этап перед мытьем"
+                    },
+                    "airwash": {
+                        "label": "очистка воздухом"
+                    },
+                    "rinse": {
+                        "label": "промывка"
+                    },
+                    "unknown": {
+                        "label": "неизвестно"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

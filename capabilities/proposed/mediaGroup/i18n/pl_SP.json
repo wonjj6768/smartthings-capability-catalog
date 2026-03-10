@@ -1,0 +1,100 @@
+{
+    "tag": "pl-SP",
+    "label": "Grupa głośnikōw",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Dej grupa blank cicho",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Wyciszenie wyłączone"
+                    },
+                    "muted": {
+                        "label": "Zrobiōne blank cicho"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Identyfikacja kontrolera grupy",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Identyfikacja grupy",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Wielgoś grupy",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}} %",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Grupa głośnikōw",
+            "description": "Current role in the group",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Niyprzidzielōny do grupy"
+                    },
+                    "auxilary": {
+                        "label": "Pōmocny głośnik"
+                    },
+                    "primary": {
+                        "label": "Bazowy głośnik"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Zrobiōne blank cicho",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Wielgoś grupy",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Wyciszenie wyłączone",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

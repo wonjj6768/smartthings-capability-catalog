@@ -1,0 +1,40 @@
+{
+    "tag": "ko",
+    "label": "무선 모드",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "무선 모드",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "필요할 때만"
+                    },
+                    "alwaysOn": {
+                        "label": "항상 사용"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "필요할 때만"
+                        },
+                        "alwaysOn": {
+                            "label": "항상 사용"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

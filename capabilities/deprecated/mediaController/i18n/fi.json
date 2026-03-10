@@ -1,0 +1,31 @@
+{
+    "tag": "fi",
+    "label": "Media Controller",
+    "description": "Allows for the control of a media controller device",
+    "attributes": {
+        "currentActivity": {
+            "label": "Nykyinen aktiviteetti",
+            "description": "The currently active activity on the media controller",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "activities": {
+            "label": "Aktiviteetit",
+            "description": "A list of all of the configured activities on the media controller",
+            "displayTemplate": "{{device.label}}, {{attribute}} päivitettiin",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "startActivity": {
+            "label": "startActivity",
+            "description": "Start an activity",
+            "arguments": {
+                "activityId": {
+                    "i18n": {},
+                    "description": "The identification number of the activity to start"
+                }
+            }
+        }
+    }
+}

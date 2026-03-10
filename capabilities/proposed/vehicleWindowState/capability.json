@@ -1,0 +1,109 @@
+{
+    "id": "vehicleWindowState",
+    "version": 1,
+    "status": "proposed",
+    "name": "Vehicle Window State",
+    "ephemeral": false,
+    "attributes": {
+        "frontLeftWindow": {
+            "schema": {
+                "title": "VehicleWindowState",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "open",
+                            "closed"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "frontRightWindow": {
+            "schema": {
+                "title": "VehicleWindowState",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "open",
+                            "closed"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "rearLeftWindow": {
+            "schema": {
+                "title": "VehicleWindowState",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "open",
+                            "closed"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "rearRightWindow": {
+            "schema": {
+                "title": "VehicleWindowState",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "open",
+                            "closed"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedAttributes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "frontLeftWindow",
+                                "frontRightWindow",
+                                "rearLeftWindow",
+                                "rearRightWindow"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

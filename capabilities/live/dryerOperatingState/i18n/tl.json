@@ -1,0 +1,113 @@
+{
+    "tag": "tl",
+    "label": "Dryer",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Status ng device",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Inihinto"
+                    },
+                    "run": {
+                        "label": "Nagpapatuyo"
+                    },
+                    "pause": {
+                        "label": "Naka-pause"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Dryer",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Sinusuri ang timbang"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Iwas Gusot"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Delay end"
+                    },
+                    "finished": {
+                        "label": "Tapos na"
+                    },
+                    "none": {
+                        "label": "Wala"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Nagpapatuyo"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Pinapalamig"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Inihinto"
+                        },
+                        "run": {
+                            "label": "Nagpapatuyo"
+                        },
+                        "pause": {
+                            "label": "Naka-pause"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

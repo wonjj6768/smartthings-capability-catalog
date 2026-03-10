@@ -1,0 +1,60 @@
+{
+    "tag": "en",
+    "label": "Log Trigger",
+    "description": "Trigger uploading of log information",
+    "attributes": {
+        "logState": {
+            "label": "log state",
+            "description": "State of the log",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "inProgress": {
+                        "label": "In Progress"
+                    },
+                    "idle": {
+                        "label": "Idle"
+                    }
+                }
+            }
+        },
+        "logRequestState": {
+            "label": "log request state",
+            "description": "State of the log request",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Idle"
+                    },
+                    "triggerRequired": {
+                        "label": "Trigger Required"
+                    }
+                }
+            }
+        },
+        "logInfo": {
+            "label": "log info",
+            "description": "Log information",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "triggerLogWithUrl": {
+            "label": "triggerLogWithUrl",
+            "description": "Trigger upload of the log with URL",
+            "arguments": {}
+        },
+        "triggerLogWithLogInfo": {
+            "label": "triggerLogWithLogInfo",
+            "description": "Trigger upload of the log with log info",
+            "arguments": {}
+        },
+        "triggerLog": {
+            "label": "triggerLog",
+            "description": "Trigger upload of the log",
+            "arguments": {}
+        }
+    }
+}

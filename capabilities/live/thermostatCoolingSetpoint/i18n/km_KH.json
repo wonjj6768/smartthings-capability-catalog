@@ -1,0 +1,31 @@
+{
+    "tag": "km-KH",
+    "label": "សីតុណ្ហភាព​ធ្វើ​ឲ្យ​ត្រជាក់",
+    "description": "Allows for setting the cooling setpoint on a thermostat",
+    "attributes": {
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Constraints on the cooling setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "សីតុណ្ហភាព​ធ្វើ​ឲ្យ​ត្រជាក់",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setCoolingSetpoint": {
+            "label": "សីតុណ្ហភាព​ធ្វើ​ឲ្យ​ត្រជាក់",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        }
+    }
+}

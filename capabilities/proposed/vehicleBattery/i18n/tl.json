@@ -1,0 +1,100 @@
+{
+    "tag": "tl",
+    "label": "Pamamahala ng pag-charge",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Nalalabing oras ng pagcha-charge",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Baterya",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Pag-discharge ng V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Reserbadong pagcha-charge"
+                    },
+                    "v2lCharging": {
+                        "label": "Pagcha-charge ng V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Pag-discharge ng V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Pagcha-charge ng V2X"
+                    },
+                    "charging": {
+                        "label": "Nagcha-charge"
+                    },
+                    "v2lStop": {
+                        "label": "Itinigil ang V2L"
+                    },
+                    "noCharging": {
+                        "label": "Hindi nagcha-charge"
+                    },
+                    "veryFastCharging": {
+                        "label": "Napakabilis na pagcha-charge"
+                    },
+                    "fastCharging": {
+                        "label": "Mabilis na pagcha-charge"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Estado ng charging point",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Nakakonekta"
+                    },
+                    "disconnected": {
+                        "label": "Nadiskonekta"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Baterya",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Ihinto"
+                    },
+                    "charging": {
+                        "label": "Nagcha-charge"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Simulan ang pagcha-charge",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Ihinto ang pagcha-charge",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

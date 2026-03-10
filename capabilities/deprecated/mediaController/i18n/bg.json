@@ -1,0 +1,31 @@
+{
+    "tag": "bg",
+    "label": "Media Controller",
+    "description": "Allows for the control of a media controller device",
+    "attributes": {
+        "currentActivity": {
+            "label": "Текуща дейност",
+            "description": "The currently active activity on the media controller",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "activities": {
+            "label": "Дейности",
+            "description": "A list of all of the configured activities on the media controller",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било актуализирано",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "startActivity": {
+            "label": "startActivity",
+            "description": "Start an activity",
+            "arguments": {
+                "activityId": {
+                    "i18n": {},
+                    "description": "The identification number of the activity to start"
+                }
+            }
+        }
+    }
+}

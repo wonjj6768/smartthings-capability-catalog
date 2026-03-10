@@ -1,0 +1,50 @@
+{
+    "tag": "tl",
+    "label": "Uri ng alarm",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Uri ng alarm",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Siren"
+                    },
+                    "strobe": {
+                        "label": "Strobe"
+                    },
+                    "off": {
+                        "label": "Naka-off"
+                    },
+                    "both": {
+                        "label": "Siren at strobe"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Siren",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Strobe",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Naka-off",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Siren at strobe",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

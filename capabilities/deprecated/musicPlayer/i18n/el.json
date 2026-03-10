@@ -1,0 +1,157 @@
+{
+    "tag": "el",
+    "label": "Αναπαραγωγή μουσικής",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "Περιγραφή κομματιού",
+            "description": "Description of the current playing track",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "Ένταση",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "Σίγαση",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Κατάργηση σίγασης"
+                    },
+                    "muted": {
+                        "label": "Σίγαση"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "Έλεγχος κομματιών πολυμέσων",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν ενημερωμένο",
+            "i18n": {}
+        },
+        "status": {
+            "label": "Κατάσταση",
+            "description": "State of the music player as a string",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "Αναπαραγωγή"
+                    },
+                    "paused": {
+                        "label": "Σε παύση"
+                    },
+                    "stopped": {
+                        "label": "Διακόπηκε"
+                    },
+                    "standby": {
+                        "label": "Αναμονή"
+                    },
+                    "stop": {
+                        "label": "Διακοπή"
+                    },
+                    "playing": {
+                        "label": "Αναπαραγωγή"
+                    },
+                    "pause": {
+                        "label": "Παύση"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Αναπαραγωγή",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Διακοπή",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Προηγούμενο",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Επόμενο",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Σίγαση",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Κατάργηση σίγασης",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Παύση",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

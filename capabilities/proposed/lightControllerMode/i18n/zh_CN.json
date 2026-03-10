@@ -1,0 +1,59 @@
+{
+    "tag": "zh-CN",
+    "label": "灯光控制器模式",
+    "description": "Allows for the control of the light controller mode.",
+    "attributes": {
+        "lightControllerMode": {
+            "label": "灯光控制器模式",
+            "description": "The mode of operation that the light controller is set to",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "rgb": {
+                        "label": "RGB"
+                    },
+                    "dimmer": {
+                        "label": "调光器"
+                    },
+                    "rgbw": {
+                        "label": "RGBW"
+                    },
+                    "colorTemperature": {
+                        "label": "色温"
+                    }
+                }
+            }
+        },
+        "supportedLightControllerModes": {
+            "label": "supported light controller modes",
+            "description": "The modes supported by this light controller",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setLightControllerMode": {
+            "label": "setLightControllerMode",
+            "description": "Set the light controller mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "rgb": {
+                            "label": "RGB"
+                        },
+                        "dimmer": {
+                            "label": "调光器"
+                        },
+                        "rgbw": {
+                            "label": "RGBW"
+                        },
+                        "colorTemperature": {
+                            "label": "色温"
+                        }
+                    },
+                    "description": "The mode to which light controller operation should be set to"
+                }
+            }
+        }
+    }
+}

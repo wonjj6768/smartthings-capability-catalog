@@ -1,0 +1,50 @@
+{
+    "tag": "el",
+    "label": "Τύπος ξυπνητηριού",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Τύπος ξυπνητηριού",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} είναι: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Σειρήνα"
+                    },
+                    "strobe": {
+                        "label": "Στροβοσκοπικό φως"
+                    },
+                    "off": {
+                        "label": "Ανενεργό"
+                    },
+                    "both": {
+                        "label": "Σειρήνα και στροβοσκ. φως"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Σειρήνα",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Στροβοσκοπικό φως",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Ανενεργό",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Σειρήνα και στροβοσκ. φως",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

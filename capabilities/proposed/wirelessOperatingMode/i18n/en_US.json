@@ -1,0 +1,40 @@
+{
+    "tag": "en-US",
+    "label": "Wireless operating mode",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Wireless operating mode",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "When needed"
+                    },
+                    "alwaysOn": {
+                        "label": "Always on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "When needed"
+                        },
+                        "alwaysOn": {
+                            "label": "Always on"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

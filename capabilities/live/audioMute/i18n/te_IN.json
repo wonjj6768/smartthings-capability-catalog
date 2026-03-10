@@ -1,0 +1,44 @@
+{
+    "tag": "te-IN",
+    "label": "ఆడియో మ్యూట్ చేయబడింది",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "ఆడియో మ్యూట్ చేయబడింది",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "మ్యూట్‌ తీసివేయబడింది"
+                    },
+                    "muted": {
+                        "label": "మ్యూట్ చేయబడింది"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "ధ్వని ఆఫ్‌లో ఉంది",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "ధ్వని ఆన్‌లో ఉంది",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

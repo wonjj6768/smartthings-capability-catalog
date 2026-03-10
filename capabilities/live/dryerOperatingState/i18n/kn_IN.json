@@ -1,0 +1,113 @@
+{
+    "tag": "kn-IN",
+    "label": "ಡ್ರೈಯರ್",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ಸಾಧನ ಸ್ಥಿತಿ",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "ನಿಂತಿದೆ"
+                    },
+                    "run": {
+                        "label": "ಶುಷ್ಕ"
+                    },
+                    "pause": {
+                        "label": "ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "ಡ್ರೈಯರ್",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "ತೂಕ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತಿದೆ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ಸುಕ್ಕು ತಡೆಗಟ್ಟುವುದು"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "ವಿಳಂಬ ಅಂತ್ಯ"
+                    },
+                    "finished": {
+                        "label": "ಮುಕ್ತಾಯಗೊಂಡಿದೆ"
+                    },
+                    "none": {
+                        "label": "ಯಾವುದೂ ಇಲ್ಲ"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "ಶುಷ್ಕ"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "ತಣ್ಣಗಾಗುತ್ತಿದೆ"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ನಿಂತಿದೆ"
+                        },
+                        "run": {
+                            "label": "ಶುಷ್ಕ"
+                        },
+                        "pause": {
+                            "label": "ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

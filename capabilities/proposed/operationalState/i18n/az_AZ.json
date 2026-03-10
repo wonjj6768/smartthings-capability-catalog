@@ -1,0 +1,71 @@
+{
+    "tag": "az-AZ",
+    "label": "Durum",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Durum",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "İcra olunur"
+                    },
+                    "stopped": {
+                        "label": "Dayandı"
+                    },
+                    "paused": {
+                        "label": "Fasilə"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Tamamlamaq mümkün olmadı"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "İşə salmaq mümkün olmadı"
+                    },
+                    "standby": {
+                        "label": "Gözləmə"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Əməliyyatı yerinə yetirmək mümkün olmadı"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Bərpa et",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Dayan",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Başla",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pauza",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

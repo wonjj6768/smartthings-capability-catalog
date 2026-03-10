@@ -1,0 +1,81 @@
+{
+    "tag": "fr-CA",
+    "label": "Refroidissement rapide",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "Décongélation",
+            "description": "Status of the defrost",
+            "displayTemplate": "{{attribute}} de {{device.label}} est : {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "Refroidissement rapide",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "{{attribute}} de {{device.label}} est : {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "Congélation rapide",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "{{attribute}} de {{device.label}} est : {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "Refroidissement rapide",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "Refroidissement rapide",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Désactivé"
+                        },
+                        "on": {
+                            "label": "Activé"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

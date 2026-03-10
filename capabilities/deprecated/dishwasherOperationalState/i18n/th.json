@@ -1,0 +1,91 @@
+{
+    "tag": "th",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "ระยะเวลาที่เสร็จสิ้น",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "สถานะเครื่อง",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "หยุด"
+                    },
+                    "run": {
+                        "label": "ทำงาน"
+                    },
+                    "pause": {
+                        "label": "พัก"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "สถานะเครื่องที่รองรับ",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "สถานะการทำงานเครื่องล้างจาน",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}}{{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "preDrain"
+                    },
+                    "drying": {
+                        "label": "อบแห้ง"
+                    },
+                    "spin": {
+                        "label": "ปั่น"
+                    },
+                    "cooling": {
+                        "label": "ทำความเย็น"
+                    },
+                    "wash": {
+                        "label": "ล้าง"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ป้องกันรอยยับ"
+                    },
+                    "finish": {
+                        "label": "เสร็จสิ้น"
+                    },
+                    "prewash": {
+                        "label": "prewash"
+                    },
+                    "airwash": {
+                        "label": "Airwash"
+                    },
+                    "rinse": {
+                        "label": "ล้างออก"
+                    },
+                    "unknown": {
+                        "label": "ไม่รู้จัก"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

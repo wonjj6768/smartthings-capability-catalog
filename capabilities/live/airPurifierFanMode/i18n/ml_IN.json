@@ -1,0 +1,83 @@
+{
+    "tag": "ml-IN",
+    "label": "എയർ പ്യൂരിഫയർ ഫാൻ മോഡ്",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "എയർ പ്യൂരിഫയർ ഫാൻ മോഡ്",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "സുഷുപ്തി"
+                    },
+                    "auto": {
+                        "label": "ഓട്ടോ"
+                    },
+                    "high": {
+                        "label": "ഉയർന്നത്"
+                    },
+                    "low": {
+                        "label": "താഴ്ന്നത്"
+                    },
+                    "windFree": {
+                        "label": "കാറ്റില്ലാത്തത്"
+                    },
+                    "medium": {
+                        "label": "ഇടത്തരം"
+                    },
+                    "quiet": {
+                        "label": "ശാന്തം"
+                    },
+                    "off": {
+                        "label": "ഓഫ്"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "സുഷുപ്തി"
+                        },
+                        "high": {
+                            "label": "ഉയർന്നത്"
+                        },
+                        "auto": {
+                            "label": "ഓട്ടോ"
+                        },
+                        "windFree": {
+                            "label": "കാറ്റില്ലാത്തത്"
+                        },
+                        "low": {
+                            "label": "താഴ്ന്നത്"
+                        },
+                        "medium": {
+                            "label": "ഇടത്തരം"
+                        },
+                        "quiet": {
+                            "label": "ശാന്തം"
+                        },
+                        "off": {
+                            "label": "ഓഫ്"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

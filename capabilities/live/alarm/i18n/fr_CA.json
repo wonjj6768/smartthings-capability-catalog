@@ -1,0 +1,50 @@
+{
+    "tag": "fr-CA",
+    "label": "Type d'alarme",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Type d'alarme",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} de {{device.label}} est : {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirène"
+                    },
+                    "strobe": {
+                        "label": "Clignotement"
+                    },
+                    "off": {
+                        "label": "Désactivé"
+                    },
+                    "both": {
+                        "label": "Sirène et clignotement"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirène",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Clignotement",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Désactivé",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirène et clignotement",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

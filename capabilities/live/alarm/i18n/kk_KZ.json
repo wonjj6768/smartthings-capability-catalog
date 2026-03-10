@@ -1,0 +1,50 @@
+{
+    "tag": "kk-KZ",
+    "label": "Оятар түрі",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Оятар түрі",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Сирена"
+                    },
+                    "strobe": {
+                        "label": "Стробоскоп"
+                    },
+                    "off": {
+                        "label": "Өшірулі"
+                    },
+                    "both": {
+                        "label": "Сирена және стробоскоп"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Сирена",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Стробоскоп",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Өшірулі",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Сирена және стробоскоп",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

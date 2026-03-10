@@ -1,0 +1,53 @@
+{
+    "tag": "vi",
+    "label": "Chế độ tạo độ ẩm",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Chế độ tạo độ ẩm",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Tự động"
+                    },
+                    "high": {
+                        "label": "Cao"
+                    },
+                    "low": {
+                        "label": "Thấp"
+                    },
+                    "medium": {
+                        "label": "Trung bình"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Tự động"
+                        },
+                        "high": {
+                            "label": "Cao"
+                        },
+                        "low": {
+                            "label": "Thấp"
+                        },
+                        "medium": {
+                            "label": "Trung bình"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

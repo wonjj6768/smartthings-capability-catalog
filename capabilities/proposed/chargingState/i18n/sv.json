@@ -1,0 +1,41 @@
+{
+    "tag": "sv",
+    "label": "Laddningsstatus",
+    "description": "The current status of battery charging",
+    "attributes": {
+        "supportedChargingStates": {
+            "label": "Supported charging states",
+            "description": "The list of charging states that the device supports. Optional, defaults to all states if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Laddningsstatus",
+            "description": "The current charging state of the device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Inte klart"
+                    },
+                    "other": {
+                        "label": "Annat"
+                    },
+                    "discharging": {
+                        "label": "Urladdning"
+                    },
+                    "charging": {
+                        "label": "Laddning"
+                    },
+                    "fullyCharged": {
+                        "label": "Helt laddat"
+                    },
+                    "error": {
+                        "label": "Ej tillgänglig"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

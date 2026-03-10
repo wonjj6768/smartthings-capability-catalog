@@ -1,0 +1,71 @@
+{
+    "tag": "nb",
+    "label": "Status",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Status",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Kjører"
+                    },
+                    "stopped": {
+                        "label": "Stoppet"
+                    },
+                    "paused": {
+                        "label": "På pause"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Kunne ikke fullføre"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Kunne ikke starte"
+                    },
+                    "standby": {
+                        "label": "Standby"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Kunne ikke utføre handling"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Gjenoppta",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Stopp",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Start",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pause",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

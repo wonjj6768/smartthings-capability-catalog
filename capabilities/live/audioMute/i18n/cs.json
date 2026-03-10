@@ -1,0 +1,44 @@
+{
+    "tag": "cs",
+    "label": "Ztlumení zvuku",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Ztlumení zvuku",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} {{device.label}} je: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Nahlas"
+                    },
+                    "muted": {
+                        "label": "Ztlumeno"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Vypnout zvuk",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Zapnout zvuk",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

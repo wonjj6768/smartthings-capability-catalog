@@ -1,0 +1,169 @@
+{
+    "detailView": [
+        {
+            "label": "{{i18n.commands.on.arguments.hvacRemote.i18n.ignitionDuration.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    0.0,
+                    100.0
+                ],
+                "alternatives": [
+                    {
+                        "key": "{{ARGUMENT_NAME}}",
+                        "value": "hvacRemote.ignitionDuration",
+                        "type": "active"
+                    }
+                ],
+                "command": "on",
+                "argumentType": "object"
+            }
+        },
+        {
+            "label": "{{i18n.commands.on.arguments.hvacRemote.i18n.temperature.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    16.0,
+                    30.0
+                ],
+                "alternatives": [
+                    {
+                        "key": "{{ARGUMENT_NAME}}",
+                        "value": "hvacRemote.temperature",
+                        "type": "active"
+                    }
+                ],
+                "command": "on",
+                "argumentType": "object"
+            }
+        },
+        {
+            "label": "{{i18n.commands.on.arguments.hvacRemote.i18n.defog.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "name": "on",
+                    "alternatives": [
+                        {
+                            "key": "off",
+                            "value": "{{i18n.commands.on.arguments.hvacRemote.i18n.defogOff.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "on",
+                            "value": "{{i18n.commands.on.arguments.hvacRemote.i18n.defogOn.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "{{ARGUMENT_NAME}}",
+                            "value": "hvacRemote.defog",
+                            "type": "active"
+                        }
+                    ],
+                    "argumentType": "object"
+                }
+            }
+        },
+        {
+            "label": "{{i18n.commands.off.label}}",
+            "displayType": "pushButton",
+            "pushButton": {
+                "command": "off"
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [],
+        "actions": [
+            {
+                "label": "{{i18n.commands.on.label}}",
+                "displayType": "multiArgCommand",
+                "multiArgCommand": {
+                    "command": "on",
+                    "arguments": [
+                        {
+                            "label": "{{i18n.commands.on.arguments.hvacRemote.i18n.ignitionDuration.label}}",
+                            "displayType": "slider",
+                            "slider": {
+                                "range": [
+                                    2.0,
+                                    10.0
+                                ],
+                                "name": "hvacRemote.ignitionDuration",
+                                "argumentType": "integer"
+                            }
+                        },
+                        {
+                            "label": "{{i18n.commands.on.arguments.hvacRemote.i18n.temperature.label}}",
+                            "displayType": "slider",
+                            "slider": {
+                                "range": [
+                                    16.0,
+                                    30.0
+                                ],
+                                "name": "hvacRemote.temperature.value",
+                                "argumentType": "number"
+                            }
+                        },
+                        {
+                            "label": "{{i18n.commands.on.arguments.hvacRemote.i18n.temperatureUnit.label}}",
+                            "displayType": "list",
+                            "list": {
+                                "alternatives": [
+                                    {
+                                        "key": "C",
+                                        "value": "°C",
+                                        "type": "active"
+                                    },
+                                    {
+                                        "key": "F",
+                                        "value": "°F",
+                                        "type": "active"
+                                    }
+                                ],
+                                "name": "hvacRemote.temperature.unit",
+                                "argumentType": "string"
+                            }
+                        },
+                        {
+                            "label": "{{i18n.commands.on.arguments.hvacRemote.i18n.defog.label}}",
+                            "displayType": "list",
+                            "list": {
+                                "alternatives": [
+                                    {
+                                        "key": "off",
+                                        "value": "{{i18n.commands.on.arguments.hvacRemote.i18n.defogOff.label}}",
+                                        "type": "inactive"
+                                    },
+                                    {
+                                        "key": "on",
+                                        "value": "{{i18n.commands.on.arguments.hvacRemote.i18n.defogOn.label}}",
+                                        "type": "active"
+                                    }
+                                ],
+                                "name": "hvacRemote.defog",
+                                "argumentType": "string"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "label": "{{i18n.commands.off.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "off",
+                            "value": "{{i18n.commands.off.label}}",
+                            "type": "inactive"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "id": "vehicleHvacRemoteSwitch",
+    "version": 1
+}

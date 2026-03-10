@@ -1,0 +1,71 @@
+{
+    "tag": "zh-CN",
+    "label": "状态",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "状态",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "正在运行"
+                    },
+                    "stopped": {
+                        "label": "已停止"
+                    },
+                    "paused": {
+                        "label": "已暂停"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "无法完成"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "无法启动"
+                    },
+                    "standby": {
+                        "label": "待机"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "无法执行操作"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "继续",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "停止",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "开始",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "暂停",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

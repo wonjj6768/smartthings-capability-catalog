@@ -1,0 +1,44 @@
+{
+    "tag": "bg",
+    "label": "Състояние",
+    "description": "Gives the ability to see the current state that the thermostat is operating in",
+    "attributes": {
+        "supportedThermostatOperatingStates": {
+            "label": "Supported thermostat operating states",
+            "description": "The list of thermostat operating states that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Състояние",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} на {{device.label}} е: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Неактивно"
+                    },
+                    "pending heat": {
+                        "label": "Предстоящо загряване"
+                    },
+                    "vent economizer": {
+                        "label": "Икономайзер с клапа"
+                    },
+                    "cooling": {
+                        "label": "Охлаждане"
+                    },
+                    "pending cool": {
+                        "label": "Предстоящо охлаждане"
+                    },
+                    "fan only": {
+                        "label": "Само вентилатор"
+                    },
+                    "heating": {
+                        "label": "Загряване"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

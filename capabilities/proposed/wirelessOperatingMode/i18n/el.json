@@ -1,0 +1,40 @@
+{
+    "tag": "el",
+    "label": "Κατάσταση ασύρματης λειτουργίας",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Κατάσταση ασύρματης λειτουργίας",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "Το {{attribute}} στη συσκευή {{device.label}} ήταν {{value}}.",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "Όταν χρειάζεται"
+                    },
+                    "alwaysOn": {
+                        "label": "Πάντα ενεργό"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "Όταν χρειάζεται"
+                        },
+                        "alwaysOn": {
+                            "label": "Πάντα ενεργό"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

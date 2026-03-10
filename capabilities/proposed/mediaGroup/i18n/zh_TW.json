@@ -1,0 +1,100 @@
+{
+    "tag": "zh-TW",
+    "label": "揚聲器組",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "群組靜音",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "已取消靜音"
+                    },
+                    "muted": {
+                        "label": "已靜音"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "群组控制人员身份信息",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "群组d 身份信息",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "揚聲器組音量",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{device.label}} 的 {{attribute}}：{{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "揚聲器組",
+            "description": "Current role in the group",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "未分組"
+                    },
+                    "auxilary": {
+                        "label": "次要揚聲器"
+                    },
+                    "primary": {
+                        "label": "主要揚聲器"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "已靜音",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "揚聲器組音量",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "已取消靜音",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

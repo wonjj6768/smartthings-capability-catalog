@@ -1,0 +1,185 @@
+{
+    "tag": "nl",
+    "label": "Lock Codes",
+    "description": "Allows for the control of the lock codes from the Smart Lock Guest Access service in the SmartThings mobile app. Note that this capability does not appear in the device detail page.",
+    "attributes": {
+        "codeLength": {
+            "label": "Lengte code",
+            "description": "Length of the code, an integer",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "maxCodes": {
+            "label": "Max. codes",
+            "description": "Maximum number of codes, an integer",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "maxCodeLength": {
+            "label": "Maximale lengte code",
+            "description": "Maximum code length, an integer",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "codeChanged": {
+            "label": "Code gewijzigd",
+            "description": "Indicator if the code has changed",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Vergrendelen",
+            "description": "The state of the lock",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Ontgrendeld met timeout"
+                    },
+                    "not fully locked": {
+                        "label": "not fully locked"
+                    },
+                    "unlatched": {
+                        "label": "unlatched"
+                    },
+                    "locked": {
+                        "label": "Vergrendeld"
+                    },
+                    "unlocked": {
+                        "label": "Ontgrendeld"
+                    },
+                    "unknown": {
+                        "label": "Onbekend"
+                    }
+                }
+            }
+        },
+        "minCodeLength": {
+            "label": "Minimale lengte code",
+            "description": "Minimum code length, an integer",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "migrated": {
+            "label": "migrated",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "codeReport": {
+            "label": "Coderapport",
+            "description": "A report on the code",
+            "displayTemplate": "{{attribute}} van {{device.label}} is bijgewerkt",
+            "i18n": {}
+        },
+        "scanCodes": {
+            "label": "Scancodes",
+            "description": "Scan codes",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "lockCodes": {
+            "label": "Vergrendelcodes",
+            "description": "Lock codes",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setCodeLength": {
+            "label": "setCodeLength",
+            "description": "Set the code length for the code",
+            "arguments": {
+                "length": {
+                    "i18n": {},
+                    "description": "Length to which the code should be set"
+                }
+            }
+        },
+        "reloadAllCodes": {
+            "label": "reloadAllCodes",
+            "description": "Reload all the codes",
+            "arguments": {}
+        },
+        "unlock": {
+            "label": "unlock",
+            "description": "Unlock the lock",
+            "arguments": {}
+        },
+        "unlockWithTimeout": {
+            "label": "unlockWithTimeout",
+            "description": "Unlock the lock with a timeout",
+            "arguments": {}
+        },
+        "setCode": {
+            "label": "setCode",
+            "description": "Set a code",
+            "arguments": {
+                "codeName": {
+                    "i18n": {},
+                    "description": "Set the code name"
+                },
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Set the code in this code slot"
+                },
+                "codePIN": {
+                    "i18n": {},
+                    "description": "Set the code pin"
+                }
+            }
+        },
+        "updateCodes": {
+            "label": "updateCodes",
+            "description": "Update the codes",
+            "arguments": {
+                "codes": {
+                    "i18n": {},
+                    "description": "Update to these codes"
+                }
+            }
+        },
+        "lock": {
+            "label": "lock",
+            "description": "Lock the lock",
+            "arguments": {}
+        },
+        "requestCode": {
+            "label": "requestCode",
+            "description": "Request a code",
+            "arguments": {
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Request the code from this code slot"
+                }
+            }
+        },
+        "deleteCode": {
+            "label": "deleteCode",
+            "description": "Delete the code",
+            "arguments": {
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Delete the code in this code slot"
+                }
+            }
+        },
+        "nameSlot": {
+            "label": "nameSlot",
+            "description": "Set the name slot for the code",
+            "arguments": {
+                "codeName": {
+                    "i18n": {},
+                    "description": "Code name for the code"
+                },
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Code slot number for the code"
+                }
+            }
+        },
+        "migrate": {
+            "label": "migrate",
+            "arguments": {}
+        }
+    }
+}

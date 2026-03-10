@@ -1,0 +1,71 @@
+{
+    "tag": "pl",
+    "label": "Stan",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Stan",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Biegnie"
+                    },
+                    "stopped": {
+                        "label": "Zatrzymano"
+                    },
+                    "paused": {
+                        "label": "Wstrzymano"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Nie udało się ukończyć"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Błąd uruchamiania"
+                    },
+                    "standby": {
+                        "label": "Tryb czuwania"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Nie można wykonać akcji"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Wznów",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Zatrzymaj",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Rozpocznij",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Wstrzymaj",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

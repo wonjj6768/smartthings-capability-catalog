@@ -1,0 +1,31 @@
+{
+    "id": "pestControl",
+    "version": 1,
+    "status": "live",
+    "name": "Pest Control",
+    "ephemeral": false,
+    "attributes": {
+        "pestControl": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "idle",
+                            "trapArmed",
+                            "trapRearmRequired",
+                            "pestDetected",
+                            "pestExterminated"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

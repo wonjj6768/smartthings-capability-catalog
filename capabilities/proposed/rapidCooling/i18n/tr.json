@@ -1,0 +1,41 @@
+{
+    "tag": "tr",
+    "label": "Güçlü soğutma",
+    "description": "Allows for the control of rapid cooling.",
+    "attributes": {
+        "rapidCooling": {
+            "label": "Güçlü soğutma",
+            "description": "Current status of the rapid cooling",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "Kapalı"
+                    },
+                    "on": {
+                        "label": "Açık"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRapidCooling": {
+            "label": "setRapidCooling",
+            "description": "Set the rapid cooling",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Kapalı"
+                        },
+                        "on": {
+                            "label": "Açık"
+                        }
+                    },
+                    "description": "Set the rapid cooling to \"off\" or \"on\" state"
+                }
+            }
+        }
+    }
+}

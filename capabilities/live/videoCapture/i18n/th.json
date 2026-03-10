@@ -1,0 +1,39 @@
+{
+    "tag": "th",
+    "label": "บันทึก",
+    "description": "Allows for the control of the video capture.",
+    "attributes": {
+        "stream": {
+            "label": "การสตรีม",
+            "description": "Video stream details",
+            "displayTemplate": "{{attribute}} ของ {{device.label}} ได้รับการอัพเดทแล้ว",
+            "i18n": {}
+        },
+        "clip": {
+            "label": "คลิปวิดีโอ",
+            "description": "Video clip details",
+            "displayTemplate": "{{attribute}} ของ {{device.label}} ได้รับการอัพเดทแล้ว",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "capture": {
+            "label": "บันทึก",
+            "description": "Set the video capture schedule",
+            "arguments": {
+                "captureTime": {
+                    "i18n": {},
+                    "description": "Video capture time, in ISO 8601 format"
+                },
+                "startTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should start"
+                },
+                "endTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should end"
+                }
+            }
+        }
+    }
+}

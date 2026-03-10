@@ -1,0 +1,69 @@
+{
+    "tag": "kk-KZ",
+    "label": "Құлыптау күйі",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Құлыптау күйі",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Уақытша құлпы ашылған"
+                    },
+                    "not fully locked": {
+                        "label": "Толық құлыпталмаған"
+                    },
+                    "unlatched": {
+                        "label": "Ілмек шешілді"
+                    },
+                    "locked": {
+                        "label": "Құлыпталған"
+                    },
+                    "unlocked": {
+                        "label": "Құлпы ашылған"
+                    },
+                    "unknown": {
+                        "label": "Белгісіз"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Құлп ашу",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Ілмекті шешу",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Құлыптау",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "hu",
+    "label": "Állapot",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Állapot",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Fut"
+                    },
+                    "stopped": {
+                        "label": "Leállítva"
+                    },
+                    "paused": {
+                        "label": "Szünetel"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Nem sikerült befejezni"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Nem sikerült elindítani"
+                    },
+                    "standby": {
+                        "label": "Készenlét"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Nem hajtható végre művelet"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Folytatás",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Leállítás",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Indítás",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Szünet",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

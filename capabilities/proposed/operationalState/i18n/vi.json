@@ -1,0 +1,71 @@
+{
+    "tag": "vi",
+    "label": "Trạng thái",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Trạng thái",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Đang chạy"
+                    },
+                    "stopped": {
+                        "label": "Đã dừng"
+                    },
+                    "paused": {
+                        "label": "Đã t.dừng"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Không thể hoàn tất"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Không thể khởi động"
+                    },
+                    "standby": {
+                        "label": "Chờ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Không thể thực hiện hành động"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Tiếp tục",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Dừng",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Bắt đầu",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Tạm dừng",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,350 @@
+{
+    "tag": "ur-PK",
+    "label": "حالت",
+    "description": "Allows for the control of the coffee maker.",
+    "attributes": {
+        "temperatureRange": {
+            "label": "Temperature range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedArgument": {
+            "label": "Arguments",
+            "description": "Arguments supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {}
+            }
+        },
+        "errorState": {
+            "label": "غلطی",
+            "description": "Status supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "pipelineBlockage": {
+                        "label": "پائپ لائن بلاک ہو گیا"
+                    },
+                    "grindingSystemAbnormality": {
+                        "label": "گرائنڈنگ سسٹم چیک کریں"
+                    },
+                    "coffeeBeansRunOut": {
+                        "label": "کافی بینز کے باہر"
+                    },
+                    "wasteWaterTrayFull": {
+                        "label": "پانی کی ٹرے بھری ہوئی ہے"
+                    },
+                    "coffeeGroundsTankFull": {
+                        "label": "کافی گراؤنڈ ٹینک بھرا ہوا ہے"
+                    },
+                    "wasteWaterTrayError": {
+                        "label": "پانی کی ٹرے چیک کریں"
+                    },
+                    "ntcAbnormality": {
+                        "label": "درجہ حرارت کا سینسر چيک کریں"
+                    },
+                    "brewingBoilerError": {
+                        "label": "بریونگ بوائلر چیک کریں"
+                    },
+                    "abnormalCommunication": {
+                        "label": "کنکشن کا مسئلہ"
+                    },
+                    "transmissionSystemAbnormality": {
+                        "label": "سگنل کا مسئلہ"
+                    },
+                    "waterTankShortOfWater": {
+                        "label": "ٹینک میں خاطر خواہ پانی نہیں ہے"
+                    },
+                    "coffeeSpoutCoverError": {
+                        "label": "کافی کی ٹونٹی کا کوَر چیک کریں"
+                    },
+                    "coffeeGroundsTankError": {
+                        "label": "کافی گراؤنڈ ٹینک چیک کریں"
+                    },
+                    "valveFaulty": {
+                        "label": "والو چیک کریں"
+                    },
+                    "brewingUnitError": {
+                        "label": "بریونگ یونٹ چیک کریں"
+                    },
+                    "temperatureIsTooLow": {
+                        "label": "درجہ حرارت بہت کم ہے"
+                    },
+                    "noError": {
+                        "label": "No error"
+                    },
+                    "temperatureIsTooHigh": {
+                        "label": "درجہ حرارت بہت زیادہ ہے"
+                    },
+                    "brewingDoorOpen": {
+                        "label": "شراب بنانے کا دروازہ کھلا ہے"
+                    },
+                    "boilerDisconnection": {
+                        "label": "کافی بوائلر منقطع ہو گیا"
+                    }
+                }
+            }
+        },
+        "waterAmountRange": {
+            "label": "Water amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "coffeeMakerOperationStatus": {
+            "label": "حالت",
+            "description": "Current state of the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "making": {
+                        "label": "شراب بنانا"
+                    },
+                    "stopped": {
+                        "label": "رک گيا"
+                    },
+                    "ready": {
+                        "label": "تیا رہیں"
+                    },
+                    "initializing": {
+                        "label": "فہرست شروع ہو رہی ہے"
+                    },
+                    "complete": {
+                        "label": "مکمل"
+                    },
+                    "error": {
+                        "label": "غلطی"
+                    }
+                }
+            }
+        },
+        "coffeeAmountRange": {
+            "label": "Coffee amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported extra commands by the coffee maker",
+            "description": "Extra commands supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stop"
+                    },
+                    "makeCoffee": {
+                        "label": "Make Coffee"
+                    },
+                    "makeCustomizedCoffee": {
+                        "label": "Make Manual Coffee"
+                    }
+                }
+            }
+        },
+        "supportedCoffeeMakerOperationStatus": {
+            "label": "supported machine statuses",
+            "description": "Status supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Stopped"
+                    },
+                    "making": {
+                        "label": "Making"
+                    },
+                    "ready": {
+                        "label": "Ready"
+                    },
+                    "initializing": {
+                        "label": "Initializing"
+                    },
+                    "error": {
+                        "label": "Error"
+                    },
+                    "complete": {
+                        "label": "Complete"
+                    }
+                }
+            }
+        },
+        "coffeeStrengthRange": {
+            "label": "Coffee strength range",
+            "description": "``{\"minimum\":\"1..5\", \"maximum\":\"1..5\", \"step\":\"1..5\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedMenu": {
+            "label": "supported menu by the coffee maker",
+            "description": "Menu supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "hotMilkFoam": {
+                        "label": "Hot Milk Foam"
+                    },
+                    "espresso": {
+                        "label": "Espresso"
+                    },
+                    "cappuccino": {
+                        "label": "Cappuccino"
+                    },
+                    "aPotOfCoffee": {
+                        "label": "A Pot Of Coffee"
+                    },
+                    "ristretto": {
+                        "label": "Ristretto"
+                    },
+                    "demitasse": {
+                        "label": "Demitasse"
+                    },
+                    "americano": {
+                        "label": "Americano"
+                    },
+                    "latteMacchiato": {
+                        "label": "Latte Macchiato"
+                    },
+                    "hotMilk": {
+                        "label": "Hot Milk"
+                    },
+                    "cremaCoffee": {
+                        "label": "Crema Coffee"
+                    },
+                    "coffeeLatte": {
+                        "label": "Coffee Latte"
+                    },
+                    "doubleEspresso": {
+                        "label": "Double Espresso"
+                    },
+                    "cafeaulait": {
+                        "label": "Cafe au Lait"
+                    },
+                    "classicCoffee": {
+                        "label": "Classic Coffee"
+                    },
+                    "flatWhite": {
+                        "label": "Flat White"
+                    },
+                    "hotWater": {
+                        "label": "Hot Water"
+                    }
+                }
+            }
+        },
+        "milkAmountRange": {
+            "label": "Milk amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "روکیں",
+            "description": "Stop making coffee",
+            "arguments": {}
+        },
+        "makeCoffee": {
+            "label": "مینو",
+            "description": "Make coffee with menu",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "hotMilkFoam": {
+                            "label": "گرم دودھ کا جھاگ"
+                        },
+                        "espresso": {
+                            "label": "ایسپریسو"
+                        },
+                        "cappuccino": {
+                            "label": "کیپوچینو"
+                        },
+                        "aPotOfCoffee": {
+                            "label": "کافی کا برتن"
+                        },
+                        "americano": {
+                            "label": "امیریکانو"
+                        },
+                        "ristretto": {
+                            "label": "ریسٹریٹو"
+                        },
+                        "latteMacchiato": {
+                            "label": "لاتے میشیاٹو"
+                        },
+                        "demitasse": {
+                            "label": "ڈیمسٹاسے"
+                        },
+                        "hotMilk": {
+                            "label": "گرم دودھ"
+                        },
+                        "coffeeLatte": {
+                            "label": "کیفے لاتے"
+                        },
+                        "cremaCoffee": {
+                            "label": "کریما کافی"
+                        },
+                        "doubleEspresso": {
+                            "label": "ڈبل ایسپریسو"
+                        },
+                        "cafeaulait": {
+                            "label": "کیفے آ لیت"
+                        },
+                        "classicCoffee": {
+                            "label": "کلاسک کافی"
+                        },
+                        "flatWhite": {
+                            "label": "فلیٹ وہائٹ"
+                        },
+                        "hotWater": {
+                            "label": "گرم پانی"
+                        }
+                    },
+                    "description": "The menu to be made"
+                }
+            }
+        },
+        "makeCustomizedCoffee": {
+            "label": "Make manual coffee",
+            "description": "Make coffee with customizable settings including strength, amount, and temperature",
+            "arguments": {
+                "beverageSetting": {
+                    "i18n": {
+                        "wateramount description": {
+                            "label": "The amount of water"
+                        },
+                        "wateramount": {
+                            "label": "Water Amount"
+                        },
+                        "temperature description": {
+                            "label": "The temperature of the coffee"
+                        },
+                        "coffeestrength": {
+                            "label": "Coffee Strength"
+                        },
+                        "temperature": {
+                            "label": "Temperature"
+                        },
+                        "milkamount": {
+                            "label": "Milk Amount"
+                        },
+                        "milkamount description": {
+                            "label": "The amount of milk"
+                        },
+                        "coffeeamount description": {
+                            "label": "The amount of coffee"
+                        },
+                        "coffeeamount": {
+                            "label": "Coffee Amount"
+                        },
+                        "coffeestrength description": {
+                            "label": "The strength of the coffee"
+                        }
+                    },
+                    "description": "The settings to use when making coffee"
+                }
+            }
+        }
+    }
+}

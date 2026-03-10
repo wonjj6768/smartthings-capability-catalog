@@ -1,0 +1,41 @@
+{
+    "tag": "ko",
+    "label": "셔플",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "셔플",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "꺼짐"
+                    },
+                    "enabled": {
+                        "label": "켜짐"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "꺼짐"
+                        },
+                        "enabled": {
+                            "label": "켜짐"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

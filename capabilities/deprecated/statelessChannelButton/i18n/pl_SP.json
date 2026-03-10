@@ -1,0 +1,32 @@
+{
+    "tag": "pl-SP",
+    "label": "Channel Button",
+    "description": "Allows for the control of a device with stateless channel control buttons",
+    "attributes": {
+        "availableChannelButtons": {
+            "label": "Skonfigurowane przyciski",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "channelDown": {
+                            "label": "Channel Down"
+                        },
+                        "channelUp": {
+                            "label": "Channel Up"
+                        }
+                    },
+                    "description": "The button in availableChannelButtons to send to the device"
+                }
+            }
+        }
+    }
+}

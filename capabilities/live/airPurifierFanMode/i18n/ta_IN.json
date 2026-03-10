@@ -1,0 +1,83 @@
+{
+    "tag": "ta-IN",
+    "label": "காற்று சுத்திகரிப்பு விசிறி முறை",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "காற்று சுத்திகரிப்பு விசிறி முறை",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "உறக்கம்"
+                    },
+                    "auto": {
+                        "label": "தானியக்கம்"
+                    },
+                    "high": {
+                        "label": "அதிகம்"
+                    },
+                    "low": {
+                        "label": "குறைவு"
+                    },
+                    "windFree": {
+                        "label": "காற்று இல்லை"
+                    },
+                    "medium": {
+                        "label": "நடுத்தரம்"
+                    },
+                    "quiet": {
+                        "label": "அமைதி"
+                    },
+                    "off": {
+                        "label": "ஆஃப்"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "உறக்கம்"
+                        },
+                        "high": {
+                            "label": "அதிகம்"
+                        },
+                        "auto": {
+                            "label": "தானியக்கம்"
+                        },
+                        "windFree": {
+                            "label": "காற்று இல்லை"
+                        },
+                        "low": {
+                            "label": "குறைவு"
+                        },
+                        "medium": {
+                            "label": "நடுத்தரம்"
+                        },
+                        "quiet": {
+                            "label": "அமைதி"
+                        },
+                        "off": {
+                            "label": "ஆஃப்"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

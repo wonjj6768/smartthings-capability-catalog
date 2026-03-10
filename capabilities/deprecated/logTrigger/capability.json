@@ -1,0 +1,87 @@
+{
+    "id": "logTrigger",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Log Trigger",
+    "ephemeral": false,
+    "attributes": {
+        "logState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "idle",
+                            "inProgress"
+                        ]
+                    }
+                }
+            }
+        },
+        "logRequestState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "idle",
+                            "triggerRequired"
+                        ]
+                    }
+                }
+            }
+        },
+        "logInfo": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "triggerLog": {
+            "arguments": [],
+            "name": "triggerLog"
+        },
+        "triggerLogWithLogInfo": {
+            "arguments": [
+                {
+                    "name": "logInfo",
+                    "schema": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "triggerLogWithLogInfo"
+        },
+        "triggerLogWithUrl": {
+            "arguments": [
+                {
+                    "name": "url",
+                    "schema": {
+                        "title": "URL",
+                        "type": "string",
+                        "pattern": "^(https?):\\/\\/((?:[a-zA-Z0-9.-]|%[0-9A-F]{2}){3,})(?::(\\d+))?((?:\\/(?:[a-zA-Z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})*)*)(?:\\?((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?(?:#((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?$"
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "triggerLogWithUrl"
+        }
+    }
+}

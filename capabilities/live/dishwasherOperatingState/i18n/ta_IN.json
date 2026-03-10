@@ -1,0 +1,107 @@
+{
+    "tag": "ta-IN",
+    "label": "பாத்திரம் துலக்கி",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "சாதன நிலை",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "தயார்"
+                    },
+                    "run": {
+                        "label": "இயங்குதல்"
+                    },
+                    "pause": {
+                        "label": "இடைநிறுத்தப்பட்டது"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "பாத்திரம் துலக்கி",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "உலர்கிறது"
+                    },
+                    "spin": {
+                        "label": "சுழற்சி"
+                    },
+                    "cooling": {
+                        "label": "குளிர்விக்கிறது"
+                    },
+                    "wash": {
+                        "label": "வாஷ்"
+                    },
+                    "wrinklePrevent": {
+                        "label": "சுருக்கத் தடுப்பான்"
+                    },
+                    "finish": {
+                        "label": "முடிந்தது"
+                    },
+                    "prewash": {
+                        "label": "முன்னதாக துவைத்தல்"
+                    },
+                    "airwash": {
+                        "label": "ஏர் வாஷ்"
+                    },
+                    "rinse": {
+                        "label": "கழுவு"
+                    },
+                    "unknown": {
+                        "label": "தெரியாதது"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ரத்துசெய்."
+                        },
+                        "run": {
+                            "label": "துவக்குக"
+                        },
+                        "pause": {
+                            "label": "இடைநிறுத்தவும்"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

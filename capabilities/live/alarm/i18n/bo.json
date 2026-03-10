@@ -1,0 +1,50 @@
+{
+    "tag": "bo",
+    "label": "ཅོང་དྲིལ་རིགས་གྲས།",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "ཅོང་དྲིལ་རིགས་གྲས།",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "སྐད་སྒྲ།"
+                    },
+                    "strobe": {
+                        "label": "འཚེར་འོད།"
+                    },
+                    "off": {
+                        "label": "ཁ་རྒྱག"
+                    },
+                    "both": {
+                        "label": "སྐད་སྒྲ་དང་འོད།"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "སྐད་སྒྲ།",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "འཚེར་འོད།",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "ཁ་རྒྱག",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "སྐད་སྒྲ་དང་འོད།",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

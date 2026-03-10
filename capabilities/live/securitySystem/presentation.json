@@ -1,0 +1,136 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{securitySystemStatus.value}}",
+                "alternatives": [
+                    {
+                        "key": "armedAway",
+                        "value": "{{i18n.attributes.securitySystemStatus.i18n.value.armedAway.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "armedStay",
+                        "value": "{{i18n.attributes.securitySystemStatus.i18n.value.armedStay.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "disarmed",
+                        "value": "{{i18n.attributes.securitySystemStatus.i18n.value.disarmed.label}}",
+                        "type": "active"
+                    }
+                ]
+            }
+        ],
+        "actions": [],
+        "panelItems": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "alternatives": [
+                        {
+                            "key": "armAway",
+                            "value": "{{i18n.commands.armAway.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "armStay",
+                            "value": "{{i18n.commands.armStay.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disarm",
+                            "value": "{{i18n.commands.disarm.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedSecuritySystemCommands.value"
+                },
+                "state": {
+                    "value": "securitySystemStatus.value",
+                    "valueType": "string",
+                    "alternatives": [
+                        {
+                            "key": "armedAway",
+                            "value": "{{i18n.attributes.securitySystemStatus.i18n.value.armedAway.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "armedStay",
+                            "value": "{{i18n.attributes.securitySystemStatus.i18n.value.armedStay.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disarmed",
+                            "value": "{{i18n.attributes.securitySystemStatus.i18n.value.disarmed.label}}",
+                            "type": "active"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "armedAway",
+                            "value": "{{i18n.attributes.securitySystemStatus.i18n.value.armedAway.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "armedStay",
+                            "value": "{{i18n.attributes.securitySystemStatus.i18n.value.armedStay.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disarmed",
+                            "value": "{{i18n.attributes.securitySystemStatus.i18n.value.disarmed.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedSecuritySystemStatuses.value",
+                    "value": "securitySystemStatus.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "armAway",
+                            "value": "{{i18n.commands.armAway.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "armStay",
+                            "value": "{{i18n.commands.armStay.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disarm",
+                            "value": "{{i18n.commands.disarm.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedSecuritySystemCommands.value"
+                }
+            }
+        ]
+    },
+    "id": "securitySystem",
+    "version": 1
+}

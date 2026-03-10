@@ -1,0 +1,54 @@
+{
+    "tag": "ru",
+    "label": "Робот-доставщик",
+    "attributes": {
+        "robotState": {
+            "label": "Робот-доставщик",
+            "description": "The current status of the delivery robot",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "using": {
+                        "label": "Используется"
+                    },
+                    "called": {
+                        "label": "Вызван"
+                    },
+                    "available": {
+                        "label": "Ожидание доставки"
+                    },
+                    "callFailed": {
+                        "label": "Не удалось связаться с роботом"
+                    },
+                    "error": {
+                        "label": "Ошибка"
+                    }
+                }
+            }
+        },
+        "supportedRobotStates": {
+            "label": "Supported delivery robot states",
+            "description": "The list of supported delivery robot states",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedRobotCommands": {
+            "label": "Supported delivery robot commands",
+            "description": "The list of supported delivery robot commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Вызвать",
+            "description": "Call a delivery robot",
+            "arguments": {}
+        },
+        "cancel": {
+            "label": "Отменено",
+            "description": "Cancel a delivery robot call",
+            "arguments": {}
+        }
+    }
+}

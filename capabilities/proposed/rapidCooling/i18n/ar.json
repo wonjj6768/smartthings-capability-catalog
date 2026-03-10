@@ -1,0 +1,41 @@
+{
+    "tag": "ar",
+    "label": "قوة التبريد",
+    "description": "Allows for the control of rapid cooling.",
+    "attributes": {
+        "rapidCooling": {
+            "label": "قوة التبريد",
+            "description": "Current status of the rapid cooling",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "إيقاف التشغيل"
+                    },
+                    "on": {
+                        "label": "قيد التشغيل"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRapidCooling": {
+            "label": "setRapidCooling",
+            "description": "Set the rapid cooling",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "إيقاف التشغيل"
+                        },
+                        "on": {
+                            "label": "قيد التشغيل"
+                        }
+                    },
+                    "description": "Set the rapid cooling to \"off\" or \"on\" state"
+                }
+            }
+        }
+    }
+}

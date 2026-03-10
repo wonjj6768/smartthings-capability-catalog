@@ -1,0 +1,53 @@
+{
+    "tag": "tr",
+    "label": "Esinti modu",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "Esinti modu",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "Uyku esintisi"
+                    },
+                    "noWind": {
+                        "label": "Kapalı"
+                    },
+                    "naturalWind": {
+                        "label": "Doğal esinti"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "Uyku esintisi"
+                        },
+                        "noWind": {
+                            "label": "Kapalı"
+                        },
+                        "naturalWind": {
+                            "label": "Doğal esinti"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,122 @@
+{
+    "tag": "ja",
+    "label": "EVSEの状態",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "EV充電状況",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "充電が有効"
+                    },
+                    "dischargingEnabled": {
+                        "label": "放電が有効"
+                    },
+                    "disabledError": {
+                        "label": "エラー"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "診断エラー"
+                    },
+                    "disabled": {
+                        "label": "無効"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "故障を検出",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "過熱"
+                    },
+                    "emergencyStop": {
+                        "label": "緊急停止"
+                    },
+                    "other": {
+                        "label": "その他"
+                    },
+                    "contactWetFailure": {
+                        "label": "湿潤接触不良"
+                    },
+                    "overCurrent": {
+                        "label": "過電流"
+                    },
+                    "powerQuality": {
+                        "label": "電力品質"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "ライブ/ニュートラル交換"
+                    },
+                    "contactDryFailure": {
+                        "label": "乾燥接触不良"
+                    },
+                    "underVoltage": {
+                        "label": "低電圧"
+                    },
+                    "groundFault": {
+                        "label": "地絡"
+                    },
+                    "powerLoss": {
+                        "label": "電力損失"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV接続解除"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "パイロット短絡"
+                    },
+                    "overVoltage": {
+                        "label": "過電圧"
+                    },
+                    "noError": {
+                        "label": "検出なし"
+                    },
+                    "meterFailure": {
+                        "label": "メーター故障"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "正しくない電源装置"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "充電ポイントの状態",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "充電中"
+                    },
+                    "notPluggedIn": {
+                        "label": "利用可能"
+                    },
+                    "sessionEnding": {
+                        "label": "完了"
+                    },
+                    "fault": {
+                        "label": "エラー"
+                    },
+                    "pluggedInDemand": {
+                        "label": "EVSE停止中"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "放電中"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "EV停止中"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

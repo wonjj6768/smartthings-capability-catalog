@@ -1,0 +1,31 @@
+{
+    "tag": "ar",
+    "label": "حرارة التسجين",
+    "description": "Allows for setting the heating setpoint on a thermostat",
+    "attributes": {
+        "heatingSetpoint": {
+            "label": "حرارة التسجين",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} لـ {{device.label}} هو {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Constraints on the heating setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setHeatingSetpoint": {
+            "label": "حرارة التسجين",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        }
+    }
+}

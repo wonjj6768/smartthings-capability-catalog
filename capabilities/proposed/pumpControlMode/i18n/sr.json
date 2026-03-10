@@ -1,0 +1,119 @@
+{
+    "tag": "sr",
+    "label": "Kontrolni režim",
+    "description": "Allows to view the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "Kontrolni režim",
+            "description": "The current effective control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Ujednačena temperatura"
+                    },
+                    "constantFlow": {
+                        "label": "Ujednačen protok"
+                    },
+                    "automatic": {
+                        "label": "Automatski"
+                    },
+                    "constantSpeed": {
+                        "label": "Ujednačena brzina"
+                    },
+                    "constantPressure": {
+                        "label": "Ujednačen pritisak"
+                    },
+                    "proportionalPressure": {
+                        "label": "Automatski pritisak"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "Ujednačena temperatura"
+                        },
+                        "constantFlow": {
+                            "label": "Ujednačen protok"
+                        },
+                        "automatic": {
+                            "label": "Automatski"
+                        },
+                        "constantPressure": {
+                            "label": "Ujednačen pritisak"
+                        },
+                        "proportionalPressure": {
+                            "label": "Automatski pritisak"
+                        },
+                        "constantSpeed": {
+                            "label": "Ujednačena brzina"
+                        }
+                    },
+                    "description": "The control mode to set the device to"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "ar",
+    "label": "كتم الصوت",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "كتم الصوت",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} الخاص بـ {{device.label}} هو: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "تم إلغاء كتم الصوت"
+                    },
+                    "muted": {
+                        "label": "تم كتم الصوت"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "إيقاف صوت",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "تشغيل صوت",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

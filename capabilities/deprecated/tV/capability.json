@@ -1,0 +1,113 @@
+{
+    "id": "tV",
+    "version": 1,
+    "status": "deprecated",
+    "name": "TV",
+    "ephemeral": false,
+    "attributes": {
+        "channel": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                }
+            },
+            "actedOnBy": [
+                "channelDown",
+                "channelUp"
+            ]
+        },
+        "movieMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        },
+        "picture": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        },
+        "power": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        },
+        "sound": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        },
+        "volume": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                }
+            },
+            "actedOnBy": [
+                "volumeDown",
+                "volumeUp"
+            ]
+        }
+    },
+    "commands": {
+        "channelDown": {
+            "arguments": [],
+            "name": "channelDown"
+        },
+        "channelUp": {
+            "arguments": [],
+            "name": "channelUp"
+        },
+        "volumeDown": {
+            "arguments": [],
+            "name": "volumeDown"
+        },
+        "volumeUp": {
+            "arguments": [],
+            "name": "volumeUp"
+        }
+    }
+}

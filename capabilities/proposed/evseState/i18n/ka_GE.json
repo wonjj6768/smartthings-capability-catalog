@@ -1,0 +1,122 @@
+{
+    "tag": "ka-GE",
+    "label": "EVSE მდგომარეობა",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "ელექტრო სატრანსპორტო საშუალებისთვის კვების მიწოდების სტატუსი",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "დატენვა ჩართულია"
+                    },
+                    "dischargingEnabled": {
+                        "label": "დაცლა ჩართულია"
+                    },
+                    "disabledError": {
+                        "label": "შეცდომა"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "დიაგნოზის შეცდომა"
+                    },
+                    "disabled": {
+                        "label": "გამორთულია"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "დეტექტორი გაუმართავია",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "ტემპერატურა გადამეტებულია"
+                    },
+                    "emergencyStop": {
+                        "label": "გადაუდებელი გაჩერებაა"
+                    },
+                    "other": {
+                        "label": "სხვები"
+                    },
+                    "contactWetFailure": {
+                        "label": "სველი კონტაქტის გაუმართაობაა"
+                    },
+                    "overCurrent": {
+                        "label": "დენი გადამეტებულია"
+                    },
+                    "powerQuality": {
+                        "label": "დენის ხარისხი"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "პირდაპირი/ნეიტრალური გადასმა"
+                    },
+                    "contactDryFailure": {
+                        "label": "მშრალი კონტაქტის გაუმართაობაა"
+                    },
+                    "underVoltage": {
+                        "label": "ვოლტი არასაკმარისია"
+                    },
+                    "groundFault": {
+                        "label": "დამიწების გაუმართაობაა"
+                    },
+                    "powerLoss": {
+                        "label": "დენი დაკარგულია"
+                    },
+                    "eVDisconnected": {
+                        "label": "ელექტრო სატრანსპორტო საშუალებასთან კავშირი შეწყდა"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "პილოტის მოკლე ჩართვაა"
+                    },
+                    "overVoltage": {
+                        "label": "ვოლტი გადამეტებულია"
+                    },
+                    "noError": {
+                        "label": "სუფთა"
+                    },
+                    "meterFailure": {
+                        "label": "გაზომვა ვერ შესრულდა"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "არასწორი ელექტროენერგიაა მიწოდებული"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "დატენვის წერტილის მდგომარეობა",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "იტენება"
+                    },
+                    "notPluggedIn": {
+                        "label": "ხელმისაწვდომი"
+                    },
+                    "sessionEnding": {
+                        "label": "დასრულდა"
+                    },
+                    "fault": {
+                        "label": "ვერ მოხერხდა"
+                    },
+                    "pluggedInDemand": {
+                        "label": "ელექტრო სატრანსპორტო საშუალების დამტენი მოწყობილობა შეჩერებულია"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "იცლება"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "ელექტრო სატრანსპორტო საშუალება შეჩერებულია"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

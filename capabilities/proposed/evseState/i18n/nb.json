@@ -1,0 +1,122 @@
+{
+    "tag": "nb",
+    "label": "EVSE-tilstand",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Forsyningstilstand for elbil",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Lading aktivert"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Utlading aktivert"
+                    },
+                    "disabledError": {
+                        "label": "Feil"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Diagnostiseringsfeil"
+                    },
+                    "disabled": {
+                        "label": "Deaktivert"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Feilregistrering",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Overtemperatur"
+                    },
+                    "emergencyStop": {
+                        "label": "Nødstopp"
+                    },
+                    "other": {
+                        "label": "Andre"
+                    },
+                    "contactWetFailure": {
+                        "label": "Feil på våt kontakt"
+                    },
+                    "overCurrent": {
+                        "label": "Overstrøm"
+                    },
+                    "powerQuality": {
+                        "label": "Strømkvalitet"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Direkte/nøytralt bytte"
+                    },
+                    "contactDryFailure": {
+                        "label": "Feil på tørr kontakt"
+                    },
+                    "underVoltage": {
+                        "label": "Underspenning"
+                    },
+                    "groundFault": {
+                        "label": "Jordfeil"
+                    },
+                    "powerLoss": {
+                        "label": "Strømtap"
+                    },
+                    "eVDisconnected": {
+                        "label": "Elbil frakoblet"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Kortslutning av pilotsignal"
+                    },
+                    "overVoltage": {
+                        "label": "Overspenning"
+                    },
+                    "noError": {
+                        "label": "Klar"
+                    },
+                    "meterFailure": {
+                        "label": "Målerfeil"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Feil strømforsyning"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Ladepunktstatus",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Lader"
+                    },
+                    "notPluggedIn": {
+                        "label": "Tilgjengelig"
+                    },
+                    "sessionEnding": {
+                        "label": "Fullført"
+                    },
+                    "fault": {
+                        "label": "Mislyktes"
+                    },
+                    "pluggedInDemand": {
+                        "label": "EVSE sperret"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Lader ut"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Elbil sperret"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

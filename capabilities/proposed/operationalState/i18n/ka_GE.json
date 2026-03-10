@@ -1,0 +1,71 @@
+{
+    "tag": "ka-GE",
+    "label": "სტატუსი",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "სტატუსი",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "გაშვებული"
+                    },
+                    "stopped": {
+                        "label": "შეჩერდა"
+                    },
+                    "paused": {
+                        "label": "დაპაუზდა"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "ვერ დასრულდა"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ვერ დაიწყო"
+                    },
+                    "standby": {
+                        "label": "ლოდინი"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "მოქმედება ვერ შესრულდა"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "გაგრძელება",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "გაჩერება",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "დაწყება",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "პაუზა",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

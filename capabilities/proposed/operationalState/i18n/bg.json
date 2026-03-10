@@ -1,0 +1,71 @@
+{
+    "tag": "bg",
+    "label": "Състояние",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Състояние",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Работи"
+                    },
+                    "stopped": {
+                        "label": "Спряно"
+                    },
+                    "paused": {
+                        "label": "На пауза"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Неуспешно завършване"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Неуспешно стартиране"
+                    },
+                    "standby": {
+                        "label": "Готовност"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Неуспешно извършване на действие"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Възобнов.",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Спиране",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Стартиране",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Пауза",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "ru",
+    "label": "Отключение звука",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Отключение звука",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} ({{device.label}}): {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Звук включен"
+                    },
+                    "muted": {
+                        "label": "Без звука"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Звук выключен",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Звук включен",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

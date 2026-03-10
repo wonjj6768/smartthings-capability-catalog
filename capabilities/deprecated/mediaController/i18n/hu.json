@@ -1,0 +1,31 @@
+{
+    "tag": "hu",
+    "label": "Media Controller",
+    "description": "Allows for the control of a media controller device",
+    "attributes": {
+        "currentActivity": {
+            "label": "jelenlegi tevékenység",
+            "description": "The currently active activity on the media controller",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "activities": {
+            "label": "tevékenységek",
+            "description": "A list of all of the configured activities on the media controller",
+            "displayTemplate": "{{device.label}} – {{attribute}} frissült",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "startActivity": {
+            "label": "startActivity",
+            "description": "Start an activity",
+            "arguments": {
+                "activityId": {
+                    "i18n": {},
+                    "description": "The identification number of the activity to start"
+                }
+            }
+        }
+    }
+}

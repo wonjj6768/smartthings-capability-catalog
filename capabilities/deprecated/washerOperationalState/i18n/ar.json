@@ -1,0 +1,94 @@
+{
+    "tag": "ar",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "وقت الاكتمال",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "حالة الآلة",
+            "description": "Current status of the washer",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "متوقفة عن التشغيل"
+                    },
+                    "run": {
+                        "label": "قيد التشغيل"
+                    },
+                    "pause": {
+                        "label": "متوقفة عن التشغيل مؤقتاً"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "حالة عمل الغسالة",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "التنظيف بالبخار"
+                    },
+                    "weightSensing": {
+                        "label": "استشعار الوزن"
+                    },
+                    "drying": {
+                        "label": "التجفيف"
+                    },
+                    "spin": {
+                        "label": "التنشيف"
+                    },
+                    "cooling": {
+                        "label": "التبريد"
+                    },
+                    "preWash": {
+                        "label": "الغسيل المسبق"
+                    },
+                    "wash": {
+                        "label": "الغسيل"
+                    },
+                    "wrinklePrevent": {
+                        "label": "منع التجعد"
+                    },
+                    "delayWash": {
+                        "label": "تأخير الغسيل"
+                    },
+                    "finish": {
+                        "label": "إنهاء"
+                    },
+                    "none": {
+                        "label": "لا شيء"
+                    },
+                    "rinse": {
+                        "label": "التشطيف"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "حالات الآلة المدعومة",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

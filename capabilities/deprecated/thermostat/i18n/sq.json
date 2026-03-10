@@ -1,0 +1,461 @@
+{
+    "tag": "sq",
+    "label": "Thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Intervali i pikënisjes për termostatin",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Intervali i pikënisjes së ngrohjes",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Pikënisja për termostatin",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Regjimet e mbështetura për ventilatorin e termostatit",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Orari",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} u përditësua",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Intervali i pikënisjes së freskimit",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Temperatura e ngrohjes",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Temperatura e freskimit",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Gjendja e punës e termostatit",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Pasive"
+                    },
+                    "pending heat": {
+                        "label": "Ngrohje në pritje"
+                    },
+                    "vent economizer": {
+                        "label": "Ekonomizuesi i ajrimit"
+                    },
+                    "cooling": {
+                        "label": "Duke freskuar"
+                    },
+                    "pending cool": {
+                        "label": "Ftohje në pritje"
+                    },
+                    "fan only": {
+                        "label": "Vetëm ventilator"
+                    },
+                    "heating": {
+                        "label": "Duke nxehur"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Temperatura",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Regjimi i ventilatorit të termostatit",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Ndiq programimin"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "circulate": {
+                        "label": "Qarkullim"
+                    },
+                    "on": {
+                        "label": "Ndezur"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Regjimi i termostatit",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Nxehtësia"
+                    },
+                    "autowithreset": {
+                        "label": "autowithreset"
+                    },
+                    "autochangeoveractive": {
+                        "label": "autochangeoveractive"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "away": {
+                        "label": "away"
+                    },
+                    "furnace": {
+                        "label": "furnace"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "auxiliaryemergencyheat"
+                    },
+                    "moistair": {
+                        "label": "moistair"
+                    },
+                    "manual": {
+                        "label": "manual"
+                    },
+                    "out": {
+                        "label": "out"
+                    },
+                    "eco": {
+                        "label": "Ekologjik"
+                    },
+                    "energysavecool": {
+                        "label": "energysavecool"
+                    },
+                    "autoheat": {
+                        "label": "autoheat"
+                    },
+                    "rush hour": {
+                        "label": "rush hour"
+                    },
+                    "auxheatonly": {
+                        "label": "auxheatonly"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "asleep"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "heatingoff"
+                    },
+                    "dryair": {
+                        "label": "dryair"
+                    },
+                    "emergencyheatactive": {
+                        "label": "emergencyheatactive"
+                    },
+                    "autowitheco": {
+                        "label": "autowitheco"
+                    },
+                    "resume": {
+                        "label": "resume"
+                    },
+                    "emergency heat": {
+                        "label": "Urgjencë"
+                    },
+                    "in": {
+                        "label": "in"
+                    },
+                    "cool": {
+                        "label": "Freskët"
+                    },
+                    "custom": {
+                        "label": "custom"
+                    },
+                    "dayoff": {
+                        "label": "dayoff"
+                    },
+                    "energysaveheat": {
+                        "label": "energysaveheat"
+                    },
+                    "off": {
+                        "label": "Fikur"
+                    },
+                    "home": {
+                        "label": "home"
+                    },
+                    "autocool": {
+                        "label": "autocool"
+                    },
+                    "schedule": {
+                        "label": "schedule"
+                    },
+                    "fanonly": {
+                        "label": "fanonly"
+                    },
+                    "autochangeover": {
+                        "label": "autochangeover"
+                    },
+                    "frostguard": {
+                        "label": "frostguard"
+                    },
+                    "southernaway": {
+                        "label": "southernaway"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Regjimet e mbështetura për termostatin",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Regjimi i ventilatorit",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Orari"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "circulate": {
+                            "label": "Qarkullo"
+                        },
+                        "on": {
+                            "label": "Ndezur"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Temperatura e freskimit",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Temperatura e ngrohjes",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Regjimi",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Ngrohje"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Ndryshimi auto aktiv"
+                        },
+                        "autowithreset": {
+                            "label": "Auto me resetim"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "away": {
+                            "label": "Larguar"
+                        },
+                        "furnace": {
+                            "label": "Kaldajë"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Ajër i lagësht"
+                        },
+                        "manual": {
+                            "label": "Manual"
+                        },
+                        "out": {
+                            "label": "Jashtë"
+                        },
+                        "eco": {
+                            "label": "Ekologjik"
+                        },
+                        "energysavecool": {
+                            "label": "Fresk me kursim energjie"
+                        },
+                        "autoheat": {
+                            "label": "Ngrohje auto"
+                        },
+                        "rush hour": {
+                            "label": "Periudha e kërkesës së lartë"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Periudha e kërkesës së lartë"
+                        },
+                        "asleep": {
+                            "label": "Në gjumë"
+                        },
+                        "emergencyheat": {
+                            "label": "Ngrohje për urgjenca"
+                        },
+                        "heatingoff": {
+                            "label": "Ngrohja fikur"
+                        },
+                        "dryair": {
+                            "label": "Ajër i thatë"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Auto ekologjike"
+                        },
+                        "resume": {
+                            "label": "Vazhdo"
+                        },
+                        "emergency heat": {
+                            "label": "Ngrohje për urgjenca"
+                        },
+                        "in": {
+                            "label": "Brenda"
+                        },
+                        "cool": {
+                            "label": "Freskët"
+                        },
+                        "dayoff": {
+                            "label": "Ditë pushim"
+                        },
+                        "custom": {
+                            "label": "Personalizo"
+                        },
+                        "energysaveheat": {
+                            "label": "Ngrohtë me kursim energjie"
+                        },
+                        "off": {
+                            "label": "Fikur"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Fresk auto"
+                        },
+                        "schedule": {
+                            "label": "Planëzuar"
+                        },
+                        "hotwateronly": {
+                            "label": "Vetëm ujë i ngrohtë"
+                        },
+                        "antifreezing": {
+                            "label": "Anti-ngrirje"
+                        },
+                        "fanonly": {
+                            "label": "Vetëm ventilator"
+                        },
+                        "autochangeover": {
+                            "label": "Ndryshim auto"
+                        },
+                        "frostguard": {
+                            "label": "Mbrojtja ndaj akullit"
+                        },
+                        "southernaway": {
+                            "label": "Klimë jugore, larguar"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

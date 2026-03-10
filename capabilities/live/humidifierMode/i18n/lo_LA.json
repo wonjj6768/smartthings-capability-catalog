@@ -1,0 +1,53 @@
+{
+    "tag": "lo-LA",
+    "label": "ໂໝດຄວາມຊຸ່ມ",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "ໂໝດຄວາມຊຸ່ມ",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ອັດຕະໂນມັດ"
+                    },
+                    "high": {
+                        "label": "ສູງ"
+                    },
+                    "low": {
+                        "label": "ຕ່ຳ"
+                    },
+                    "medium": {
+                        "label": "ປານກາງ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ອັດຕະໂນມັດ"
+                        },
+                        "high": {
+                            "label": "ສູງ"
+                        },
+                        "low": {
+                            "label": "ຕ່ຳ"
+                        },
+                        "medium": {
+                            "label": "ປານກາງ"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

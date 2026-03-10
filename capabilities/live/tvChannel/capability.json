@@ -1,0 +1,79 @@
+{
+    "id": "tvChannel",
+    "version": 1,
+    "status": "live",
+    "name": "Tv Channel",
+    "ephemeral": false,
+    "attributes": {
+        "tvChannel": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            },
+            "setter": "setTvChannel",
+            "actedOnBy": [
+                "channelDown",
+                "channelUp"
+            ]
+        },
+        "tvChannelName": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            },
+            "setter": "setTvChannelName"
+        }
+    },
+    "commands": {
+        "setTvChannel": {
+            "arguments": [
+                {
+                    "name": "tvChannel",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setTvChannel"
+        },
+        "channelUp": {
+            "arguments": [],
+            "name": "channelUp"
+        },
+        "channelDown": {
+            "arguments": [],
+            "name": "channelDown"
+        },
+        "setTvChannelName": {
+            "arguments": [
+                {
+                    "name": "tvChannelName",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "setTvChannelName"
+        }
+    }
+}

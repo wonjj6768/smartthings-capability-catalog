@@ -1,0 +1,107 @@
+{
+    "tag": "tk",
+    "label": "Gap-gaç ýuwujy",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Enjam ýagdaýy",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Taýýar"
+                    },
+                    "run": {
+                        "label": "Işleýär"
+                    },
+                    "pause": {
+                        "label": "Sägindi"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Gap-gaç ýuwujy",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "Guratmak"
+                    },
+                    "spin": {
+                        "label": "Saramak"
+                    },
+                    "cooling": {
+                        "label": "Sowadylýar"
+                    },
+                    "wash": {
+                        "label": "Ýuwmak"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Ýygyrtyň öňüni alma"
+                    },
+                    "finish": {
+                        "label": "Gutardy"
+                    },
+                    "prewash": {
+                        "label": "Deslapky ýuwuş"
+                    },
+                    "airwash": {
+                        "label": "Howa duş"
+                    },
+                    "rinse": {
+                        "label": "Çaýkamak"
+                    },
+                    "unknown": {
+                        "label": "Näbelli"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Ýatyrmak"
+                        },
+                        "run": {
+                            "label": "Başla"
+                        },
+                        "pause": {
+                            "label": "Sägindir"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

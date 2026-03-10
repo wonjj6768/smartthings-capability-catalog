@@ -1,0 +1,53 @@
+{
+    "tag": "mk-MK",
+    "label": "Режим на навлажнување",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Режим на навлажнување",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Автоматски"
+                    },
+                    "high": {
+                        "label": "Високо"
+                    },
+                    "low": {
+                        "label": "Ниско"
+                    },
+                    "medium": {
+                        "label": "Средно"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Автоматски"
+                        },
+                        "high": {
+                            "label": "Високо"
+                        },
+                        "low": {
+                            "label": "Ниско"
+                        },
+                        "medium": {
+                            "label": "Средно"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

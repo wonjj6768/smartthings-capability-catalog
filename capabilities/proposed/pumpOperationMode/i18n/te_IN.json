@@ -1,0 +1,83 @@
+{
+    "tag": "te-IN",
+    "label": "ఆపరేషన్ మోడ్",
+    "description": "Allows for setting the operation mode on a pump.",
+    "attributes": {
+        "operationMode": {
+            "label": "Operation Mode",
+            "description": "The operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "Normal"
+                    },
+                    "localSetting": {
+                        "label": "localSetting"
+                    },
+                    "maximum": {
+                        "label": "Maximum"
+                    },
+                    "minimum": {
+                        "label": "Minimum"
+                    }
+                }
+            }
+        },
+        "supportedOperationModes": {
+            "label": "supported operation modes",
+            "description": "Supported operation modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "currentOperationMode": {
+            "label": "ఆపరేషన్ మోడ్",
+            "description": "The current effective operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "సాధారణ"
+                    },
+                    "localSetting": {
+                        "label": "స్థానికం"
+                    },
+                    "maximum": {
+                        "label": "గరిష్టం"
+                    },
+                    "minimum": {
+                        "label": "కనిష్టం"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setOperationMode": {
+            "label": "setOperationMode",
+            "description": "Set the operation mode",
+            "arguments": {
+                "operationMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "సాధారణ"
+                        },
+                        "localSetting": {
+                            "label": "స్థానికం"
+                        },
+                        "maximum": {
+                            "label": "గరిష్టం"
+                        },
+                        "minimum": {
+                            "label": "కనిష్టం"
+                        },
+                        "local": {
+                            "label": "స్థానికం"
+                        }
+                    },
+                    "description": "The operation mode to set the device to"
+                }
+            }
+        }
+    }
+}

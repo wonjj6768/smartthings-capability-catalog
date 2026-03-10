@@ -1,0 +1,94 @@
+{
+    "tag": "tr",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "tamamlanma zamanı",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "makine durumu",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "durdu"
+                    },
+                    "run": {
+                        "label": "çalışıyor"
+                    },
+                    "pause": {
+                        "label": "duraklatıldı"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "çamaşır makinesi işi durumu",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "havalı yıkama"
+                    },
+                    "weightSensing": {
+                        "label": "ağırlık algılama"
+                    },
+                    "drying": {
+                        "label": "kurutma"
+                    },
+                    "spin": {
+                        "label": "çevirme"
+                    },
+                    "cooling": {
+                        "label": "soğutma"
+                    },
+                    "preWash": {
+                        "label": "ön yıkama"
+                    },
+                    "wash": {
+                        "label": "yıkama"
+                    },
+                    "wrinklePrevent": {
+                        "label": "kırışıklıkları önleme"
+                    },
+                    "delayWash": {
+                        "label": "yıkama geciktirme"
+                    },
+                    "finish": {
+                        "label": "bitirme"
+                    },
+                    "none": {
+                        "label": "hiçbiri"
+                    },
+                    "rinse": {
+                        "label": "durulama"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "desteklenen makine durumları",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

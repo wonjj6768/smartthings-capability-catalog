@@ -1,0 +1,94 @@
+{
+    "tag": "fr-CA",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Heure d’achèvement",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "État de la machine",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Arrêter"
+                    },
+                    "run": {
+                        "label": "Exécuter"
+                    },
+                    "pause": {
+                        "label": "Pause"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "État des tâches de la laveuse",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "Lavage à l’air"
+                    },
+                    "weightSensing": {
+                        "label": "Détection de poids"
+                    },
+                    "drying": {
+                        "label": "Séchage"
+                    },
+                    "spin": {
+                        "label": "Essorage"
+                    },
+                    "cooling": {
+                        "label": "Refroidissement"
+                    },
+                    "preWash": {
+                        "label": "Prélavage"
+                    },
+                    "wash": {
+                        "label": "Lavage"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Prévention des faux plis"
+                    },
+                    "delayWash": {
+                        "label": "Lavage différé"
+                    },
+                    "finish": {
+                        "label": "Fin"
+                    },
+                    "none": {
+                        "label": "Aucun"
+                    },
+                    "rinse": {
+                        "label": "Rinçage"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "État de la machine prise en charge",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

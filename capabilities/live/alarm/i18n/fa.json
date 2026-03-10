@@ -1,0 +1,50 @@
+{
+    "tag": "fa",
+    "label": "نوع زنگ هشدار",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "نوع زنگ هشدار",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "آژیر"
+                    },
+                    "strobe": {
+                        "label": "نورافشانی"
+                    },
+                    "off": {
+                        "label": "خاموش"
+                    },
+                    "both": {
+                        "label": "آژیر و نورافشانی"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "آژیر",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "نورافشانی",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "خاموش",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "آژیر و نورافشانی",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

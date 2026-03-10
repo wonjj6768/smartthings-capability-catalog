@@ -1,0 +1,71 @@
+{
+    "tag": "bn-IN",
+    "label": "স্থিতি",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "স্থিতি",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "চলছে"
+                    },
+                    "stopped": {
+                        "label": "থামানো হয়েছে"
+                    },
+                    "paused": {
+                        "label": "বিরাম দেও. হয়ে."
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "সম্পূর্ণ করা যায়নি"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "শুরু করা যায়নি"
+                    },
+                    "standby": {
+                        "label": "স্ট্যান্ডবাই"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "ক্রিয়াকলাপ করা যায়নি"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "পুনরারম্ভ",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "থামান",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "শুরু",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "বিরাম দিন",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

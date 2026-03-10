@@ -1,0 +1,69 @@
+{
+    "tag": "nl",
+    "label": "Vergrendelstatus",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Vergrendelstatus",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Tijdelijk ontgrendeld"
+                    },
+                    "not fully locked": {
+                        "label": "Niet volledig vergrendeld"
+                    },
+                    "unlatched": {
+                        "label": "Ontgrendeld"
+                    },
+                    "locked": {
+                        "label": "Vergrendeld"
+                    },
+                    "unlocked": {
+                        "label": "Ontgrendeld"
+                    },
+                    "unknown": {
+                        "label": "Onbekend"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Ontgr.",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Ontgrendelen",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Vergr.",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

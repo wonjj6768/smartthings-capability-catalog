@@ -1,0 +1,71 @@
+{
+    "tag": "or",
+    "label": "ସ୍ଥିତି",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "ସ୍ଥିତି",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ରନିଂ"
+                    },
+                    "stopped": {
+                        "label": "ସ୍ଥଗିତ"
+                    },
+                    "paused": {
+                        "label": "ବିରତ ହୋଇଛି"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "ସମ୍ପୂର୍ଣ୍ଣ କରାଯାଇ ପାରିଲା ନାହିଁ"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ଆରମ୍ଭ କରାଯାଇ ପାରିଲା ନାହିଁ"
+                    },
+                    "standby": {
+                        "label": "ଷ୍ଟାଣ୍ଡବାଏ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "କ୍ରିୟା କରାଯାଇ ପାରିଲା ନାହିଁ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "ପୁନରାରମ୍ଭ",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ସ୍ଥଗିତ",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ଆରମ୍ଭ",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "ବିରତ",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

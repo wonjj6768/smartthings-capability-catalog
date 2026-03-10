@@ -1,0 +1,52 @@
+{
+    "tag": "nb",
+    "label": "Massasje",
+    "attributes": {
+        "completionTime": {
+            "label": "Tid",
+            "description": "The completion time of the massage.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "supportedSetTimes": {
+            "label": "Supported Set Times",
+            "description": "The list of supported set times that can be used to control the massage time in minutes.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setTime": {
+            "label": "Tid",
+            "description": "Set the massage time for motion bed.",
+            "arguments": {
+                "massageTime": {
+                    "i18n": {
+                        "0": {
+                            "label": "Av"
+                        },
+                        "60": {
+                            "label": "1 time"
+                        },
+                        "50": {
+                            "label": "50 minutter"
+                        },
+                        "40": {
+                            "label": "40 minutter"
+                        },
+                        "30": {
+                            "label": "30 minutter"
+                        },
+                        "20": {
+                            "label": "20 minutter"
+                        },
+                        "10": {
+                            "label": "10 minutter"
+                        }
+                    },
+                    "description": "The desired massage time in minutes."
+                }
+            }
+        }
+    }
+}

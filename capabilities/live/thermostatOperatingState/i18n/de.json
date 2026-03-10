@@ -1,0 +1,44 @@
+{
+    "tag": "de",
+    "label": "Status",
+    "description": "Gives the ability to see the current state that the thermostat is operating in",
+    "attributes": {
+        "supportedThermostatOperatingStates": {
+            "label": "Supported thermostat operating states",
+            "description": "The list of thermostat operating states that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Status",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} von {{device.label}} sind: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Standby"
+                    },
+                    "pending heat": {
+                        "label": "Ausstehende Heizung"
+                    },
+                    "vent economizer": {
+                        "label": "Abzugsvorwärmer"
+                    },
+                    "cooling": {
+                        "label": "Kühlung"
+                    },
+                    "pending cool": {
+                        "label": "Ausstehende Kühlung"
+                    },
+                    "fan only": {
+                        "label": "Nur Ventilator"
+                    },
+                    "heating": {
+                        "label": "Heizung"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

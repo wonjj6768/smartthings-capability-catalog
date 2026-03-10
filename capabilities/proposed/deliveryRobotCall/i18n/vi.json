@@ -1,0 +1,54 @@
+{
+    "tag": "vi",
+    "label": "Robot giao hàng",
+    "attributes": {
+        "robotState": {
+            "label": "Robot giao hàng",
+            "description": "The current status of the delivery robot",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "using": {
+                        "label": "Đang sử dụng"
+                    },
+                    "called": {
+                        "label": "Đã gọi"
+                    },
+                    "available": {
+                        "label": "Đang chờ giao hàng"
+                    },
+                    "callFailed": {
+                        "label": "Không thể liên lạc với robot"
+                    },
+                    "error": {
+                        "label": "Lỗi"
+                    }
+                }
+            }
+        },
+        "supportedRobotStates": {
+            "label": "Supported delivery robot states",
+            "description": "The list of supported delivery robot states",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedRobotCommands": {
+            "label": "Supported delivery robot commands",
+            "description": "The list of supported delivery robot commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Gọi",
+            "description": "Call a delivery robot",
+            "arguments": {}
+        },
+        "cancel": {
+            "label": "Đã hủy",
+            "description": "Cancel a delivery robot call",
+            "arguments": {}
+        }
+    }
+}

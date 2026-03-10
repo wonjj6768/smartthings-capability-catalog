@@ -1,0 +1,32 @@
+{
+    "tag": "lv",
+    "label": "Mājdzīvnieku barotava",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "Mājdzīvnieku barotava",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Ieslēgts"
+                    },
+                    "feeding": {
+                        "label": "Barošana"
+                    },
+                    "error": {
+                        "label": "Radās kļūda"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "Barošana",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

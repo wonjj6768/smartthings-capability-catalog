@@ -1,0 +1,152 @@
+{
+    "tag": "gu-IN",
+    "label": "પંખાનું કંપન",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "પંખાનું કંપન",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "બધું"
+                    },
+                    "individual": {
+                        "label": "વ્યક્તિગત"
+                    },
+                    "indirect": {
+                        "label": "પરોક્ષ"
+                    },
+                    "wide": {
+                        "label": "ખૂબ વ્યાપક"
+                    },
+                    "direct": {
+                        "label": "પ્રત્યક્ષ"
+                    },
+                    "mid": {
+                        "label": "મધ્યમ"
+                    },
+                    "vertical": {
+                        "label": "ઊભું"
+                    },
+                    "off": {
+                        "label": "બંધ"
+                    },
+                    "horizontal": {
+                        "label": "આડું"
+                    },
+                    "fixedLeft": {
+                        "label": "ડાબે"
+                    },
+                    "swing": {
+                        "label": "સ્વિંગ"
+                    },
+                    "rightZone": {
+                        "label": "Right zone"
+                    },
+                    "far": {
+                        "label": "લાંબુ"
+                    },
+                    "spot": {
+                        "label": "સ્પૉટ"
+                    },
+                    "fixedRight": {
+                        "label": "જમણે"
+                    },
+                    "fixedCenter": {
+                        "label": "કેન્દ્ર"
+                    },
+                    "fixed": {
+                        "label": "સ્થિર"
+                    },
+                    "leftZone": {
+                        "label": "Left zone"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "બધું"
+                        },
+                        "wide": {
+                            "label": "ખૂબ વ્યાપક"
+                        },
+                        "individual": {
+                            "label": "વ્યક્તિગત"
+                        },
+                        "indirect": {
+                            "label": "પરોક્ષ"
+                        },
+                        "direct": {
+                            "label": "પ્રત્યક્ષ"
+                        },
+                        "vertcal": {
+                            "label": "ઊભું"
+                        },
+                        "mid": {
+                            "label": "મધ્યમ"
+                        },
+                        "vertical": {
+                            "label": "ઊભું"
+                        },
+                        "off": {
+                            "label": "બંધ"
+                        },
+                        "fixedLeft": {
+                            "label": "ડાબે"
+                        },
+                        "horizontal": {
+                            "label": "આડું"
+                        },
+                        "swing": {
+                            "label": "સ્વિંગ"
+                        },
+                        "rightZone": {
+                            "label": "Right zone"
+                        },
+                        "far": {
+                            "label": "લાંબુ"
+                        },
+                        "spot": {
+                            "label": "સ્પૉટ"
+                        },
+                        "fixedRight": {
+                            "label": "જમણે"
+                        },
+                        "fixedCenter": {
+                            "label": "કેન્દ્ર"
+                        },
+                        "fixed": {
+                            "label": "સ્થિર"
+                        },
+                        "leftZone": {
+                            "label": "Left zone"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

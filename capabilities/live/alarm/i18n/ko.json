@@ -1,0 +1,50 @@
+{
+    "tag": "ko",
+    "label": "알람 방식",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "알람 방식",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{device.label}}의 {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "사이렌"
+                    },
+                    "strobe": {
+                        "label": "스트로브"
+                    },
+                    "off": {
+                        "label": "꺼짐"
+                    },
+                    "both": {
+                        "label": "사이렌 및 스트로브"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "사이렌",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "스트로브",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "꺼짐",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "사이렌 및 스트로브",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

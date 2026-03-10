@@ -1,0 +1,100 @@
+{
+    "tag": "uz-UZ",
+    "label": "Zaryadlashni boshqarish",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Qolgan quvvatlash vaqti",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Batareya",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X quvvatsizlantirish"
+                    },
+                    "reseveredCharging": {
+                        "label": "Zaxiralangan zaryadlash"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L zaryadlash"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L quvvatsizlantirish"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X zaryadlash"
+                    },
+                    "charging": {
+                        "label": "Zaryadlash"
+                    },
+                    "v2lStop": {
+                        "label": "V2L to‘xtatildi"
+                    },
+                    "noCharging": {
+                        "label": "Zaryadlanmayapti"
+                    },
+                    "veryFastCharging": {
+                        "label": "Juda tez zaryadlash"
+                    },
+                    "fastCharging": {
+                        "label": "Tez zaryadlash"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Zaryadlash nuqtasi holati",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Ulangan"
+                    },
+                    "disconnected": {
+                        "label": "Uzildi"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Batareya",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Zaryadlash holati",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "To‘xtatish"
+                    },
+                    "charging": {
+                        "label": "Zaryadlash"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Zaryadlashni boshlash",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Zaryadlashni to‘xtat.",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

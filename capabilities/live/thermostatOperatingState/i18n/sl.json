@@ -1,0 +1,44 @@
+{
+    "tag": "sl",
+    "label": "Stanje",
+    "description": "Gives the ability to see the current state that the thermostat is operating in",
+    "attributes": {
+        "supportedThermostatOperatingStates": {
+            "label": "Supported thermostat operating states",
+            "description": "The list of thermostat operating states that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Stanje",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Mirovanje"
+                    },
+                    "pending heat": {
+                        "label": "Delovanje do ogretja"
+                    },
+                    "vent economizer": {
+                        "label": "Ekonomizer ventilatorja"
+                    },
+                    "cooling": {
+                        "label": "Hlajenje"
+                    },
+                    "pending cool": {
+                        "label": "Delovanje do ohladitve"
+                    },
+                    "fan only": {
+                        "label": "Samo ventilator"
+                    },
+                    "heating": {
+                        "label": "Ogrevanje"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

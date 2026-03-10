@@ -1,0 +1,100 @@
+{
+    "tag": "sl",
+    "label": "Upravljanje polnjenja",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Preostali čas polnjenja",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Baterija",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Praznjenje V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Rezervirano polnjenje"
+                    },
+                    "v2lCharging": {
+                        "label": "Polnjenje V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Praznjenje V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Polnjenje V2X"
+                    },
+                    "charging": {
+                        "label": "Polnjenje"
+                    },
+                    "v2lStop": {
+                        "label": "V2L je ustavljeno"
+                    },
+                    "noCharging": {
+                        "label": "Se ne polni"
+                    },
+                    "veryFastCharging": {
+                        "label": "Zelo hitro polnjenje"
+                    },
+                    "fastCharging": {
+                        "label": "Hitro polnjenje"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Stanje polnilne točke",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Povezano"
+                    },
+                    "disconnected": {
+                        "label": "Brez povezave"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Baterija",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Ustavi"
+                    },
+                    "charging": {
+                        "label": "Polnjenje"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Začni polnjenje",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Ustavi polnjenje",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

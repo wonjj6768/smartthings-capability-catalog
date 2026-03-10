@@ -1,0 +1,73 @@
+{
+    "id": "zwMultichannel",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Zw Multichannel",
+    "ephemeral": false,
+    "attributes": {
+        "epEvent": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        },
+        "epInfo": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "enableEpEvents": {
+            "arguments": [
+                {
+                    "name": "enabledEndpoints",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "enableEpEvents"
+        },
+        "epCmd": {
+            "arguments": [
+                {
+                    "name": "endpoint",
+                    "schema": {
+                        "title": "Number",
+                        "type": "number"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "commands",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "epCmd"
+        }
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "id": "serviceArea",
+    "version": 1,
+    "status": "proposed",
+    "name": "Service Area",
+    "ephemeral": false,
+    "attributes": {
+        "supportedAreas": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "areaId": {
+                                    "type": "integer",
+                                    "minimum": 0
+                                },
+                                "areaName": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "areaId",
+                                "areaName"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "selectedAreas": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "minimum": 0
+                        }
+                    }
+                }
+            },
+            "setter": "selectAreas"
+        }
+    },
+    "commands": {
+        "selectAreas": {
+            "name": "selectAreas",
+            "arguments": [
+                {
+                    "name": "areas",
+                    "schema": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "minimum": 0
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}

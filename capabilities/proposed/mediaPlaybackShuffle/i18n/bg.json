@@ -1,0 +1,41 @@
+{
+    "tag": "bg",
+    "label": "Разбъркано",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Разбъркано",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Изключено"
+                    },
+                    "enabled": {
+                        "label": "Включено"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Изключено"
+                        },
+                        "enabled": {
+                            "label": "Включено"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

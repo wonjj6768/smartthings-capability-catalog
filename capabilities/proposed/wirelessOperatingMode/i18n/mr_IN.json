@@ -1,0 +1,40 @@
+{
+    "tag": "mr-IN",
+    "label": "बिनतारी ऑपरेटिंग मोड",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "बिनतारी ऑपरेटिंग मोड",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "आवश्यक असेल तेव्हा"
+                    },
+                    "alwaysOn": {
+                        "label": "नेहमी चालू"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "आवश्यक असेल तेव्हा"
+                        },
+                        "alwaysOn": {
+                            "label": "नेहमी चालू"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

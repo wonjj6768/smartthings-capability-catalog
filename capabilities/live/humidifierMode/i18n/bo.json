@@ -1,0 +1,53 @@
+{
+    "tag": "bo",
+    "label": "གཞའ་སྣོན་ཆས་ཀྱི་རྣམ་པ།",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "གཞའ་སྣོན་ཆས་ཀྱི་རྣམ་པ།",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "རང་འགུལ།"
+                    },
+                    "high": {
+                        "label": "མཐོ།"
+                    },
+                    "low": {
+                        "label": "དམའ།"
+                    },
+                    "medium": {
+                        "label": "འབྲིང་བ།"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "རང་འགུལ།"
+                        },
+                        "high": {
+                            "label": "མཐོ།"
+                        },
+                        "low": {
+                            "label": "དམའ།"
+                        },
+                        "medium": {
+                            "label": "འབྲིང་བ།"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

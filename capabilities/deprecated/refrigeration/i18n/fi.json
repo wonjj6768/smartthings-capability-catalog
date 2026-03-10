@@ -1,0 +1,81 @@
+{
+    "tag": "fi",
+    "label": "Tehojäähdytys",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "Sulatus",
+            "description": "Status of the defrost",
+            "displayTemplate": "{{device.label}}, {{attribute}} on: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "Nopea jäähdytys",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "{{device.label}}, {{attribute}} on: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "Nopea pakastus",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "{{device.label}}, {{attribute}} on: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "Tehojäähdytys",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "Tehojäähdytys",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Ei käytössä"
+                        },
+                        "on": {
+                            "label": "Käytössä"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

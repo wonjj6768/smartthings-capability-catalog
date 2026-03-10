@@ -1,0 +1,43 @@
+{
+    "id": "statelessPowerToggleButton",
+    "version": 1,
+    "status": "live",
+    "name": "Stateless Power Toggle Button",
+    "ephemeral": false,
+    "attributes": {
+        "availablePowerToggleButtons": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "powerToggle"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setButton": {
+            "arguments": [
+                {
+                    "name": "button",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "powerToggle"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setButton"
+        }
+    }
+}

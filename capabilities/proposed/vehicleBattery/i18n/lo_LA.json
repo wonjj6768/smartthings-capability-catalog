@@ -1,0 +1,100 @@
+{
+    "tag": "lo-LA",
+    "label": "ການຈັດການການສາກ",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "ເວລາສາກທີ່ເຫຼືອຢູ່",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "ແບັດເຕີຣີ",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "ການຖອດສາກ V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "ການສາກສຳຮອງ"
+                    },
+                    "v2lCharging": {
+                        "label": "ການສາກ V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "ການຖອດສາກ V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "ການສາກ V2X"
+                    },
+                    "charging": {
+                        "label": "ກໍາລັງສາກ"
+                    },
+                    "v2lStop": {
+                        "label": "ຢຸດ V2L ແລ້ວ"
+                    },
+                    "noCharging": {
+                        "label": "ບໍ່ໄດ້ສາກຢູ່"
+                    },
+                    "veryFastCharging": {
+                        "label": "ການສາກເຂົ້າໄວຫຼາຍ"
+                    },
+                    "fastCharging": {
+                        "label": "ການສາກເຂົ້າໄວ"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "ສະຖານະຈຸດສາກ",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "ເຊື່ອມຕໍ່ແລ້ວ"
+                    },
+                    "disconnected": {
+                        "label": "ຕັດເຊື່ອມຕໍ່ແລ້ວ"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "ແບັດເຕີຣີ",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "ຢຸດ"
+                    },
+                    "charging": {
+                        "label": "ກໍາລັງສາກ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "ເລີ່ມຕົ້ນການສາກ",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ຢຸດການສາກ",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

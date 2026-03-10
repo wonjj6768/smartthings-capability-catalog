@@ -1,0 +1,75 @@
+{
+    "tag": "es-ES",
+    "label": "Modo de seguridad",
+    "description": "Allows for the control of a security system",
+    "attributes": {
+        "sensorStatus": {
+            "label": "Sensor Status",
+            "description": "Array of sensors that are open or otherwise not functional, requiring a bypass to arm the system",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "ready": {
+                        "label": "Ready"
+                    },
+                    "bypassedNotReady": {
+                        "label": "Bypassed / Not Ready"
+                    }
+                }
+            }
+        },
+        "alarm": {
+            "label": "Alarma",
+            "description": "[DEPRECATED] The reference to the device that most recently generated an event to trigger an alarm",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "supportedSecuritySystemCommands": {
+            "label": "supported security system commands",
+            "description": "The complete list of security system commands that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "securitySystemStatus": {
+            "label": "Modo de seguridad",
+            "description": "The current arming status of the security system",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "disarmed": {
+                        "label": "Desactivado"
+                    },
+                    "armedStay": {
+                        "label": "Activado (en casa)"
+                    },
+                    "armedAway": {
+                        "label": "Activado (fuera)"
+                    }
+                }
+            }
+        },
+        "supportedSecuritySystemStatuses": {
+            "label": "supported security system statuses",
+            "description": "The complete list of security system statuses that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "armStay": {
+            "label": "Activado (en casa)",
+            "description": "Set the security system to ``armedStay``",
+            "arguments": {}
+        },
+        "disarm": {
+            "label": "Desactivado",
+            "description": "Set the security system to ``disarmed``",
+            "arguments": {}
+        },
+        "armAway": {
+            "label": "Activado (fuera)",
+            "description": "Set the security system to ``armedAway``",
+            "arguments": {}
+        }
+    }
+}

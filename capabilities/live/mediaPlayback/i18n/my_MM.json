@@ -1,0 +1,77 @@
+{
+    "tag": "my-MM",
+    "label": "မီဒီယာ ပြန်ဖွင့်ခြင်း",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "supported playback commands",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "မီဒီယာ ပြန်ဖွင့်ခြင်း",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "ရပ်ထားပါ"
+                    },
+                    "stopped": {
+                        "label": "ရပ်တန့်ပါ"
+                    },
+                    "rewinding": {
+                        "label": "ပြန်ရစ်ပါ"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "ဖွင့်"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "ဖွင့်",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ရပ်တန့်ပါ",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "ပြန်ရစ်ပါ",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "ရှေ့သို့ အမြန်ရစ်ပါ",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "ရပ်ထားပါ",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

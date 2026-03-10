@@ -1,0 +1,66 @@
+{
+    "id": "alarm",
+    "version": 1,
+    "status": "live",
+    "name": "Alarm",
+    "ephemeral": false,
+    "attributes": {
+        "alarm": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "AlertState",
+                        "type": "string",
+                        "enum": [
+                            "both",
+                            "off",
+                            "siren",
+                            "strobe"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "both",
+                    "value": "both"
+                },
+                {
+                    "command": "off",
+                    "value": "off"
+                },
+                {
+                    "command": "siren",
+                    "value": "siren"
+                },
+                {
+                    "command": "strobe",
+                    "value": "strobe"
+                }
+            ]
+        }
+    },
+    "commands": {
+        "both": {
+            "arguments": [],
+            "name": "both"
+        },
+        "off": {
+            "arguments": [],
+            "name": "off"
+        },
+        "siren": {
+            "arguments": [],
+            "name": "siren"
+        },
+        "strobe": {
+            "arguments": [],
+            "name": "strobe"
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "tag": "de",
+    "label": "Zufallswiedergabe",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Zufallswiedergabe",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} von {{device.label}} war: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Aus"
+                    },
+                    "enabled": {
+                        "label": "Ein"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Aus"
+                        },
+                        "enabled": {
+                            "label": "Ein"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

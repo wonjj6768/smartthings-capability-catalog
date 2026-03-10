@@ -1,0 +1,69 @@
+{
+    "tag": "fa",
+    "label": "وضعیت قفل",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "وضعیت قفل",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "قفل موقتاً باز شد"
+                    },
+                    "not fully locked": {
+                        "label": "کاملاً قفل نیست"
+                    },
+                    "unlatched": {
+                        "label": "بدون زبانه قفل"
+                    },
+                    "locked": {
+                        "label": "قفل شد"
+                    },
+                    "unlocked": {
+                        "label": "قفل بازگشایی شد"
+                    },
+                    "unknown": {
+                        "label": "نامشخص"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "قفل‌گشایی",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "باز کردن زبانه قفل",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "قفل",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

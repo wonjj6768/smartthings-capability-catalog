@@ -1,0 +1,83 @@
+{
+    "tag": "tg",
+    "label": "Реҷаи бодкаши тозакунаки ҳаво",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Реҷаи бодкаши тозакунаки ҳаво",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Хоб"
+                    },
+                    "auto": {
+                        "label": "Худкор"
+                    },
+                    "high": {
+                        "label": "Баланд"
+                    },
+                    "low": {
+                        "label": "Паст"
+                    },
+                    "windFree": {
+                        "label": "Бе бод"
+                    },
+                    "medium": {
+                        "label": "Миёна"
+                    },
+                    "quiet": {
+                        "label": "Хомӯш"
+                    },
+                    "off": {
+                        "label": "Хомӯш"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Хоб"
+                        },
+                        "high": {
+                            "label": "Баланд"
+                        },
+                        "auto": {
+                            "label": "Худкор"
+                        },
+                        "windFree": {
+                            "label": "Бе бод"
+                        },
+                        "low": {
+                            "label": "Паст"
+                        },
+                        "medium": {
+                            "label": "Миёна"
+                        },
+                        "quiet": {
+                            "label": "Хомӯш"
+                        },
+                        "off": {
+                            "label": "Хомӯш"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

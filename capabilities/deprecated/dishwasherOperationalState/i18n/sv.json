@@ -1,0 +1,91 @@
+{
+    "tag": "sv",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Tid för slutförande",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Maskinstatus",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stopp"
+                    },
+                    "run": {
+                        "label": "Kör"
+                    },
+                    "pause": {
+                        "label": "Pausa"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Maskinstatus som stöds",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Status för diskjobb",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Tidig tömning"
+                    },
+                    "drying": {
+                        "label": "Torkar"
+                    },
+                    "spin": {
+                        "label": "Centrifugering"
+                    },
+                    "cooling": {
+                        "label": "Kyls av"
+                    },
+                    "wash": {
+                        "label": "Tvättning"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Skrynkelskydd"
+                    },
+                    "finish": {
+                        "label": "Slutför"
+                    },
+                    "prewash": {
+                        "label": "Förtvätt"
+                    },
+                    "airwash": {
+                        "label": "Varmluftstvätt"
+                    },
+                    "rinse": {
+                        "label": "Sköljning"
+                    },
+                    "unknown": {
+                        "label": "Okänt"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

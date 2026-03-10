@@ -1,0 +1,122 @@
+{
+    "tag": "lv",
+    "label": "EVSE stāvoklis",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "EV uzlādes stāvoklis",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Uzlāde ir iespējota"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Izlāde ir iespējota"
+                    },
+                    "disabledError": {
+                        "label": "Kļūda"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Diagnostikas kļūda"
+                    },
+                    "disabled": {
+                        "label": "Deaktivizēts"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Bojājuma detektors",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Pārmērīga temperatūra"
+                    },
+                    "emergencyStop": {
+                        "label": "Avārijas apstāšanās"
+                    },
+                    "other": {
+                        "label": "Citas"
+                    },
+                    "contactWetFailure": {
+                        "label": "Slapja kontakta atteice"
+                    },
+                    "overCurrent": {
+                        "label": "Strāvas pārslodze"
+                    },
+                    "powerQuality": {
+                        "label": "Elektroenerģijas kvalitāte"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Nepareizi savienots spriegumaktīvais vads/nullvads"
+                    },
+                    "contactDryFailure": {
+                        "label": "Sausa kontakta atteice"
+                    },
+                    "underVoltage": {
+                        "label": "Pazemināts spriegums"
+                    },
+                    "groundFault": {
+                        "label": "Zemesslēgums"
+                    },
+                    "powerLoss": {
+                        "label": "Jaudas zudums"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV ir atvienots"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Vadības sistēmas īsslēgums"
+                    },
+                    "overVoltage": {
+                        "label": "Pārspriegums"
+                    },
+                    "noError": {
+                        "label": "Tīrs"
+                    },
+                    "meterFailure": {
+                        "label": "Skaitītāja atteice"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Nepareizs barošanas avots"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Uzlādes stacijas stāvoklis",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Uzlāde"
+                    },
+                    "notPluggedIn": {
+                        "label": "Pieejamie"
+                    },
+                    "sessionEnding": {
+                        "label": "Pabeigts"
+                    },
+                    "fault": {
+                        "label": "Kļūda"
+                    },
+                    "pluggedInDemand": {
+                        "label": "EVSE darbība apturēta"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Notiek izlāde"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "EV darbība apturēta"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

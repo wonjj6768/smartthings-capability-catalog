@@ -1,0 +1,89 @@
+{
+    "tag": "bo",
+    "label": "风扇模式",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "风扇模式",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "རང་འགུལ་ཐོག"
+                    },
+                    "high": {
+                        "label": "高"
+                    },
+                    "low": {
+                        "label": "低"
+                    },
+                    "turbo": {
+                        "label": "Turbo"
+                    },
+                    "medium": {
+                        "label": "中等"
+                    },
+                    "off": {
+                        "label": "ཁ་རྒྱག"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "རང་འགུལ་ཐོག"
+                        },
+                        "high": {
+                            "label": "高"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "低"
+                        },
+                        "turbo": {
+                            "label": "Turbo"
+                        },
+                        "medium": {
+                            "label": "中等"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "ཁ་རྒྱག"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

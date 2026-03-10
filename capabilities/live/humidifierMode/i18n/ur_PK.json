@@ -1,0 +1,53 @@
+{
+    "tag": "ur-PK",
+    "label": "ہومڈیفائر موڈ",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "ہومڈیفائر موڈ",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "خودکار"
+                    },
+                    "high": {
+                        "label": "زیادہ"
+                    },
+                    "low": {
+                        "label": "کم"
+                    },
+                    "medium": {
+                        "label": "درمیانہ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "خودکار"
+                        },
+                        "high": {
+                            "label": "زیادہ"
+                        },
+                        "low": {
+                            "label": "کم"
+                        },
+                        "medium": {
+                            "label": "درمیانہ"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

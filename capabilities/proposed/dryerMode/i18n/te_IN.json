@@ -1,0 +1,47 @@
+{
+    "tag": "te-IN",
+    "label": "మోడ్",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "మోడ్",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "ఎక్కువ"
+                    },
+                    "regular": {
+                        "label": "మధ్యస్థం"
+                    },
+                    "lowHeat": {
+                        "label": "తక్కువ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "ఎక్కువ"
+                        },
+                        "lowHeat": {
+                            "label": "తక్కువ"
+                        },
+                        "regular": {
+                            "label": "మధ్యస్థం"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

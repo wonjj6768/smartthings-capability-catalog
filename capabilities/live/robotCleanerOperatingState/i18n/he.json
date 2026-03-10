@@ -1,0 +1,102 @@
+{
+    "tag": "iw",
+    "label": "סטאטוס",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "סטאטוס",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "מיכל האבק מלא"
+                    },
+                    "stopped": {
+                        "label": "מופסק"
+                    },
+                    "paused": {
+                        "label": "מושהה"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "לא ניתן להפעיל את"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "לא ניתן לאתר מיקום"
+                    },
+                    "charging": {
+                        "label": "טעינה"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "מגב חסר"
+                    },
+                    "running": {
+                        "label": "ניקוי"
+                    },
+                    "seekingCharger": {
+                        "label": "חוזר"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "לא ניתן להשלים"
+                    },
+                    "commandInvalidInState": {
+                        "label": "לא ניתן לבצע פעולה"
+                    },
+                    "stuck": {
+                        "label": "תקוע"
+                    },
+                    "waterTankEmpty": {
+                        "label": "מיכל המים ריק"
+                    },
+                    "waterTankMissing": {
+                        "label": "מיכל המים חסר"
+                    },
+                    "docked": {
+                        "label": "הטעינה מלאה"
+                    },
+                    "dustBinMissing": {
+                        "label": "מיכל האבק חסר"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "מכסה מיכל המים פתוח"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "חזרה",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "התחל",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "השהה",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

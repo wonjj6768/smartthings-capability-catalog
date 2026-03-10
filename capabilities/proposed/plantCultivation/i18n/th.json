@@ -1,0 +1,321 @@
+{
+    "tag": "th",
+    "label": "ประเภทต้นไม้",
+    "attributes": {
+        "supportedPlantType": {
+            "label": "Supported plant types",
+            "description": "The list of plant types this device can support",
+            "displayTemplate": "{{device.label}} supports {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported commands",
+            "description": "List of commands this device supports",
+            "displayTemplate": "{{device.label}} supports the following commands: {{value}}",
+            "i18n": {}
+        },
+        "startTime": {
+            "label": "วันที่ปลูก",
+            "description": "The date cultivation began",
+            "displayTemplate": "{{device.label}} started growing at {{value}}",
+            "i18n": {}
+        },
+        "plantType": {
+            "label": "ประเภทต้นไม้",
+            "description": "The currently selected plant type for cultivation",
+            "displayTemplate": "{{device.label}} is growing {{value}}",
+            "i18n": {
+                "value": {
+                    "pepper": {
+                        "label": "พริกไทย"
+                    },
+                    "philodendron": {
+                        "label": "ฟิโลเดนดรอน"
+                    },
+                    "catnip": {
+                        "label": "แคตนิป"
+                    },
+                    "rucola": {
+                        "label": "ผักร็อคเก็ต"
+                    },
+                    "cilantro": {
+                        "label": "ผักชี"
+                    },
+                    "newGreen": {
+                        "label": "ผักใบเขียวใหม่"
+                    },
+                    "lemonBalm": {
+                        "label": "สะระแหน่"
+                    },
+                    "burningBushSpindletree": {
+                        "label": "ต้นเบิร์นนิ่งบุช"
+                    },
+                    "redVeinedSorrel": {
+                        "label": "ซอเรลเส้นใบแดง"
+                    },
+                    "none": {
+                        "label": "ไม่มี"
+                    },
+                    "pakchoi": {
+                        "label": "ผักกวางตุ้ง"
+                    },
+                    "endive": {
+                        "label": "อ็องดิฟ"
+                    },
+                    "tatsoi_vitamin": {
+                        "label": "กวางตุ้งญี่ปุ่น"
+                    },
+                    "thyme": {
+                        "label": "ไทม์"
+                    },
+                    "thaiBasil": {
+                        "label": "โหระพาไทย"
+                    },
+                    "cherryTomato": {
+                        "label": "มะเขือเทศเชอร์รี่"
+                    },
+                    "lettuce_multiGreen": {
+                        "label": "ผักกาดหอมใบเขียว"
+                    },
+                    "mint": {
+                        "label": "ต้นมินต์"
+                    },
+                    "lettuce_caesarsGreen": {
+                        "label": "ผักกาดหอมซีซาร์"
+                    },
+                    "parsley": {
+                        "label": "พาร์สลีย์"
+                    },
+                    "lettuce_miniRomaine": {
+                        "label": "ผักกาดหวานมินิ"
+                    },
+                    "garlicChives": {
+                        "label": "กุยช่าย"
+                    },
+                    "leafRedChicory": {
+                        "label": "ชิโครีใบแดง"
+                    },
+                    "sage": {
+                        "label": "เสจ"
+                    },
+                    "parsley_italian": {
+                        "label": "Italian parsley"
+                    },
+                    "lolloBionda_Bartimer": {
+                        "label": "ผักกาดบาร์ติเมอร์"
+                    },
+                    "collardLeafKale": {
+                        "label": "ผักคะน้าฝรั่ง"
+                    },
+                    "eggplant": {
+                        "label": "มะเขือม่วง"
+                    },
+                    "leafMustard": {
+                        "label": "ผักกาดเขียวปลี"
+                    },
+                    "basil": {
+                        "label": "โหระพา"
+                    },
+                    "lettuce_jeokOak": {
+                        "label": "ผักกาดหอมเกาหลี"
+                    },
+                    "napaCabbage": {
+                        "label": "ผักกาดขาว"
+                    },
+                    "strawberry": {
+                        "label": "สตรอเบอร์รี่"
+                    },
+                    "dill": {
+                        "label": "ผักชีลาว"
+                    },
+                    "peperomia": {
+                        "label": "เปเปอโรเมีย"
+                    },
+                    "sansevieria": {
+                        "label": "ลิ้นมังกร"
+                    },
+                    "lettuce": {
+                        "label": "ผักกาดหอม"
+                    },
+                    "rosemary": {
+                        "label": "โรสแมรี่"
+                    },
+                    "paprika": {
+                        "label": "พริกปาปริก้า"
+                    },
+                    "monstera": {
+                        "label": "มอนสเตอร่า"
+                    },
+                    "peppermint": {
+                        "label": "สะระแหน่"
+                    },
+                    "appleMint": {
+                        "label": "แอปเปิลมิ้นต์"
+                    },
+                    "UNKNOWN": {
+                        "label": "ไม่ทราบ"
+                    },
+                    "garlandChrysanthemum": {
+                        "label": "ตั้งโอ๋"
+                    },
+                    "peaceLily": {
+                        "label": "เดหลี"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resetStartTime": {
+            "label": "เพิ่มวันที่ปลูก",
+            "description": "Reset the cultivation start date",
+            "arguments": {}
+        },
+        "setPlantType": {
+            "label": "Set plant type",
+            "description": "Select a plant type to grow",
+            "arguments": {
+                "plantType": {
+                    "i18n": {
+                        "pepper": {
+                            "label": "พริกไทย"
+                        },
+                        "philodendron": {
+                            "label": "ฟิโลเดนดรอน"
+                        },
+                        "catnip": {
+                            "label": "แคตนิป"
+                        },
+                        "rucola": {
+                            "label": "ผักร็อคเก็ต"
+                        },
+                        "lettuce miniromaine": {
+                            "label": "ผักกาดหวานมินิ"
+                        },
+                        "parsley italian": {
+                            "label": "Italian parsley"
+                        },
+                        "newGreen": {
+                            "label": "ผักใบเขียวใหม่"
+                        },
+                        "cilantro": {
+                            "label": "ผักชี"
+                        },
+                        "lemonBalm": {
+                            "label": "สะระแหน่"
+                        },
+                        "redVeinedSorrel": {
+                            "label": "ซอเรลเส้นใบแดง"
+                        },
+                        "burningBushSpindletree": {
+                            "label": "ต้นเบิร์นนิ่งบุช"
+                        },
+                        "pakchoi": {
+                            "label": "ผักกวางตุ้ง"
+                        },
+                        "none": {
+                            "label": "ไม่มี"
+                        },
+                        "endive": {
+                            "label": "อ็องดิฟ"
+                        },
+                        "thyme": {
+                            "label": "ไทม์"
+                        },
+                        "thaiBasil": {
+                            "label": "โหระพาไทย"
+                        },
+                        "cherryTomato": {
+                            "label": "มะเขือเทศเชอร์รี่"
+                        },
+                        "lettuce caesarsgreen": {
+                            "label": "ผักกาดหอมซีซาร์"
+                        },
+                        "mint": {
+                            "label": "ต้นมินต์"
+                        },
+                        "parsley": {
+                            "label": "พาร์สลีย์"
+                        },
+                        "tatsoi vitamin": {
+                            "label": "กวางตุ้งญี่ปุ่น"
+                        },
+                        "garlicChives": {
+                            "label": "กุยช่าย"
+                        },
+                        "leafRedChicory": {
+                            "label": "ชิโครีใบแดง"
+                        },
+                        "lollobionda bartimer": {
+                            "label": "ผักกาดบาร์ติเมอร์"
+                        },
+                        "sage": {
+                            "label": "เสจ"
+                        },
+                        "eggplant": {
+                            "label": "มะเขือม่วง"
+                        },
+                        "collardLeafKale": {
+                            "label": "ผักคะน้าฝรั่ง"
+                        },
+                        "leafMustard": {
+                            "label": "ผักกาดเขียวปลี"
+                        },
+                        "basil": {
+                            "label": "โหระพา"
+                        },
+                        "napaCabbage": {
+                            "label": "ผักกาดขาว"
+                        },
+                        "strawberry": {
+                            "label": "สตรอเบอร์รี่"
+                        },
+                        "dill": {
+                            "label": "ผักชีลาว"
+                        },
+                        "peperomia": {
+                            "label": "เปเปอโรเมีย"
+                        },
+                        "sansevieria": {
+                            "label": "ลิ้นมังกร"
+                        },
+                        "lettuce": {
+                            "label": "ผักกาดหอม"
+                        },
+                        "paprika": {
+                            "label": "พริกปาปริก้า"
+                        },
+                        "rosemary": {
+                            "label": "โรสแมรี่"
+                        },
+                        "monstera": {
+                            "label": "มอนสเตอร่า"
+                        },
+                        "peppermint": {
+                            "label": "สะระแหน่"
+                        },
+                        "appleMint": {
+                            "label": "แอปเปิลมิ้นต์"
+                        },
+                        "lettuce multigreen": {
+                            "label": "ผักกาดหอมใบเขียว"
+                        },
+                        "UNKNOWN": {
+                            "label": "ไม่ทราบ"
+                        },
+                        "garlandChrysanthemum": {
+                            "label": "ตั้งโอ๋"
+                        },
+                        "lettuce jeokoak": {
+                            "label": "ผักกาดหอมเกาหลี"
+                        },
+                        "peaceLily": {
+                            "label": "เดหลี"
+                        }
+                    },
+                    "description": "A plant type"
+                }
+            }
+        }
+    }
+}

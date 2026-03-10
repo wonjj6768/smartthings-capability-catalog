@@ -1,0 +1,53 @@
+{
+    "tag": "hy-AM",
+    "label": "Խոնավարարի ռեժիմ",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Խոնավարարի ռեժիմ",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Ինքնաբար"
+                    },
+                    "high": {
+                        "label": "Բարձր"
+                    },
+                    "low": {
+                        "label": "Ցածր"
+                    },
+                    "medium": {
+                        "label": "Միջին"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Ինքնաբար"
+                        },
+                        "high": {
+                            "label": "Բարձր"
+                        },
+                        "low": {
+                            "label": "Ցածր"
+                        },
+                        "medium": {
+                            "label": "Միջին"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

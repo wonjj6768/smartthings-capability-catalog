@@ -1,0 +1,107 @@
+{
+    "tag": "hu",
+    "label": "Mosogatógép",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "befejezési idő",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Eszköz állapota",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Kész"
+                    },
+                    "run": {
+                        "label": "Fut"
+                    },
+                    "pause": {
+                        "label": "Szünetel"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "támogatott gépállapot",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Mosogatógép",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "előszivattyúzás"
+                    },
+                    "drying": {
+                        "label": "Szárítás"
+                    },
+                    "spin": {
+                        "label": "Forgatás"
+                    },
+                    "cooling": {
+                        "label": "Hűlés"
+                    },
+                    "wash": {
+                        "label": "Mosás"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Gyűrődésmegelőzés"
+                    },
+                    "finish": {
+                        "label": "Befejeződött a program"
+                    },
+                    "prewash": {
+                        "label": "Előmosás"
+                    },
+                    "airwash": {
+                        "label": "Air Wash"
+                    },
+                    "rinse": {
+                        "label": "Öblítés"
+                    },
+                    "unknown": {
+                        "label": "Ismeretlen"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Mégse"
+                        },
+                        "run": {
+                            "label": "Indít"
+                        },
+                        "pause": {
+                            "label": "Szüneteltetés"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

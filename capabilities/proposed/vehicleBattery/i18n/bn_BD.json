@@ -1,0 +1,100 @@
+{
+    "tag": "bn-BD",
+    "label": "চার্জ ব্যবস্থাপনা",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "চার্জ হওয়ার অবশিষ্ট সময়",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "ব্যাটারি",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X ডিসচার্জ হচ্ছে"
+                    },
+                    "reseveredCharging": {
+                        "label": "সংরক্ষিত চার্জিং চলছে"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L চার্জ হচ্ছে"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L ডিসচার্জ হচ্ছে"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X চার্জ হচ্ছে"
+                    },
+                    "charging": {
+                        "label": "চার্জিং"
+                    },
+                    "v2lStop": {
+                        "label": "V2L বন্ধ হয়ে গেছে"
+                    },
+                    "noCharging": {
+                        "label": "চার্জ হচ্ছে না"
+                    },
+                    "veryFastCharging": {
+                        "label": "অত্যন্ত দ্রুত চার্জ হচ্ছে"
+                    },
+                    "fastCharging": {
+                        "label": "দ্রুত চার্জ হচ্ছে"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "চার্জিং পয়েন্টের অবস্থা",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "সংযুক্ত হয়েছে"
+                    },
+                    "disconnected": {
+                        "label": "বিচ্ছিন্ন হয়েছে"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "ব্যাটারি",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "বন্ধ"
+                    },
+                    "charging": {
+                        "label": "চার্জিং"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "চার্জ করা শুরু করুন",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "চার্জ করা বন্ধ করুন",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

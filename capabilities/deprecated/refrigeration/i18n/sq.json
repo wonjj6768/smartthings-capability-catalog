@@ -1,0 +1,81 @@
+{
+    "tag": "sq",
+    "label": "Refrigeration",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "Çngrirja",
+            "description": "Status of the defrost",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} është: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "Ftohja e shpejtë",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} është: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "Ngrirja e shpejtë",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} është: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "Ftohje e shpejtë",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "Ftohje e shpejtë",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Fikur"
+                        },
+                        "on": {
+                            "label": "Ndezur"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

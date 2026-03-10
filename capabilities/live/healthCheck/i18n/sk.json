@@ -1,0 +1,56 @@
+{
+    "tag": "sk",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Interval kontroly",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}} s",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "Zdravotný stav",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Sledovanie zariadenia – stav zariadenia",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

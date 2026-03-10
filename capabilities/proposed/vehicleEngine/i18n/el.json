@@ -1,0 +1,40 @@
+{
+    "tag": "el",
+    "label": "Κινητήρας",
+    "description": "Allows for the control of a vehicle engine",
+    "attributes": {
+        "engineState": {
+            "label": "Κινητήρας",
+            "description": "A string representation of the state of the engine",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Σε λειτουργία"
+                    },
+                    "starting": {
+                        "label": "Έναρξη"
+                    },
+                    "off": {
+                        "label": "Σβηστή"
+                    },
+                    "unknown": {
+                        "label": "Άγνωστο"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startEngine": {
+            "label": "Έναρξη λειτουργίας",
+            "description": "Turn the engine on",
+            "arguments": {}
+        },
+        "stopEngine": {
+            "label": "Διακοπή λειτουργίας",
+            "description": "Turn the engine off",
+            "arguments": {}
+        }
+    }
+}

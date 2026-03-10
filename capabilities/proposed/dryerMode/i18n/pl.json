@@ -1,0 +1,47 @@
+{
+    "tag": "pl",
+    "label": "Tryb",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Tryb",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Mocno"
+                    },
+                    "regular": {
+                        "label": "Średnio"
+                    },
+                    "lowHeat": {
+                        "label": "Słabo"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Mocno"
+                        },
+                        "lowHeat": {
+                            "label": "Słabo"
+                        },
+                        "regular": {
+                            "label": "Średnio"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

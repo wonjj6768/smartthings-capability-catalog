@@ -1,0 +1,53 @@
+{
+    "tag": "th",
+    "label": "โหมดเครื่องทำความชื้น",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "โหมดเครื่องทำความชื้น",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} คือ {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "อัตโนมัติ"
+                    },
+                    "high": {
+                        "label": "สูง"
+                    },
+                    "low": {
+                        "label": "ต่ำ"
+                    },
+                    "medium": {
+                        "label": "ปานกลาง"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "อัตโนมัติ"
+                        },
+                        "high": {
+                            "label": "สูง"
+                        },
+                        "low": {
+                            "label": "ต่ำ"
+                        },
+                        "medium": {
+                            "label": "ปานกลาง"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

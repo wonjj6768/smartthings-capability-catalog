@@ -1,0 +1,69 @@
+{
+    "tag": "az-AZ",
+    "label": "Kilidin vəziyyəti",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Kilidin vəziyyəti",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Müvəqqəti kiliddən açıldı"
+                    },
+                    "not fully locked": {
+                        "label": "Tam kilidli deyil"
+                    },
+                    "unlatched": {
+                        "label": "Açılıb"
+                    },
+                    "locked": {
+                        "label": "Kilidli"
+                    },
+                    "unlocked": {
+                        "label": "Kiliddən açılmış"
+                    },
+                    "unknown": {
+                        "label": "Naməlum"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Kil. aç",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Aç",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Kilid",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

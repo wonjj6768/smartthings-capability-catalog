@@ -1,0 +1,166 @@
+{
+    "tag": "ro",
+    "label": "Cuptor",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Timp de gătire",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stare dispozitiv",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "În funcțiune"
+                    },
+                    "paused": {
+                        "label": "Întreruptă"
+                    },
+                    "ready": {
+                        "label": "Pregătit"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "Progresul",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Starea mașinii acceptate",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "În funcțiune"
+                    },
+                    "paused": {
+                        "label": "Întrerupt"
+                    },
+                    "ready": {
+                        "label": "Pregătit"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "Cuptor",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "Curățare"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "Preîncălzire"
+                    },
+                    "rinsing": {
+                        "label": "Clătire"
+                    },
+                    "ready": {
+                        "label": "Pregătit"
+                    },
+                    "draining": {
+                        "label": "Scurgere"
+                    },
+                    "cooling": {
+                        "label": "Răcire"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "Preparare"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "Timpul de funcționare",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "Pornire"
+                        },
+                        "ready": {
+                            "label": "Anulare"
+                        },
+                        "pause": {
+                            "label": "Întrerupere"
+                        }
+                    },
+                    "description": "Set the oven to this state"
+                }
+            }
+        },
+        "start": {
+            "label": "start",
+            "description": "Start the oven operation",
+            "arguments": {
+                "mode": {
+                    "i18n": {},
+                    "description": "the mode for oven-mode"
+                },
+                "setpoint": {
+                    "i18n": {},
+                    "description": "the setpoint for oven-setpoint"
+                },
+                "time": {
+                    "i18n": {},
+                    "description": "operationTime for oven-operaitng-state"
+                }
+            }
+        }
+    }
+}

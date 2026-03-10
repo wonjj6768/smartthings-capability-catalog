@@ -1,0 +1,31 @@
+{
+    "tag": "ko-KR",
+    "label": "난방 온도 설정",
+    "description": "Allows for setting the heating setpoint on a thermostat",
+    "attributes": {
+        "heatingSetpoint": {
+            "label": "난방 온도 설정",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}}의 {{attribute}}: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Constraints on the heating setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setHeatingSetpoint": {
+            "label": "난방 온도 설정",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        }
+    }
+}

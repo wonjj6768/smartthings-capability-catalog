@@ -1,0 +1,74 @@
+{
+    "tag": "or",
+    "label": "ଥର୍ମୋଷ୍ଟାଟ୍ ଫ୍ୟାନ୍ ମୋଡ୍",
+    "description": "Set the current mode of the thermostat fan.",
+    "attributes": {
+        "thermostatFanMode": {
+            "label": "ଥର୍ମୋଷ୍ଟାଟ୍ ଫ୍ୟାନ୍ ମୋଡ୍",
+            "description": "The current mode of the fan controlled by the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "ସିଡ୍ୟୁଲ୍"
+                    },
+                    "auto": {
+                        "label": "ଅଟୋ"
+                    },
+                    "circulate": {
+                        "label": "ପରିଚାଳିତ"
+                    },
+                    "on": {
+                        "label": "ଅନ୍"
+                    }
+                }
+            }
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "If set, determines which fan modes are user-selectable options.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "setThermostatFanMode",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "ସିଡ୍ୟୁଲ୍"
+                        },
+                        "auto": {
+                            "label": "ଅଟୋ"
+                        },
+                        "circulate": {
+                            "label": "ପରିଚାଳିତ"
+                        },
+                        "on": {
+                            "label": "ଅନ୍"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        }
+    }
+}

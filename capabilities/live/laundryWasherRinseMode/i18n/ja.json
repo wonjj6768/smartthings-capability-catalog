@@ -1,0 +1,60 @@
+{
+    "tag": "ja",
+    "label": "すすぎモード",
+    "description": "Allows for the control of the laundry washer rinse mode.",
+    "attributes": {
+        "rinseMode": {
+            "label": "すすぎモード",
+            "description": "Mode representing the number of rinse cycles performed by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "標準"
+                    },
+                    "max": {
+                        "label": "最大"
+                    },
+                    "extra": {
+                        "label": "その他"
+                    },
+                    "none": {
+                        "label": "なし"
+                    }
+                }
+            }
+        },
+        "supportedRinseModes": {
+            "label": "supported rinse modes",
+            "description": "Rinse modes supported by the laundry washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRinseMode": {
+            "label": "setRinseMode",
+            "description": "Set the laundry washer rinse mode",
+            "arguments": {
+                "rinseMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "標準"
+                        },
+                        "max": {
+                            "label": "最大"
+                        },
+                        "extra": {
+                            "label": "その他"
+                        },
+                        "none": {
+                            "label": "なし"
+                        }
+                    },
+                    "label": "Rinse Mode",
+                    "description": "Set the laundry washer rinse mode to rinse, none, normal, extra or max"
+                }
+            }
+        }
+    }
+}

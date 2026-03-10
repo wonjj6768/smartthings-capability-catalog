@@ -1,0 +1,32 @@
+{
+    "tag": "bg",
+    "label": "Захранване",
+    "description": "Allows for the control of a device with a stateless power button",
+    "attributes": {
+        "availablePowerButtons": {
+            "label": "конфигурирани бутони",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{attribute}} на {{device.label}} е бил {{value}}.",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "powerOn": {
+                            "label": "Включено"
+                        },
+                        "powerOff": {
+                            "label": "Изключено"
+                        }
+                    },
+                    "description": "The button in availablePowerButtons to send to the device"
+                }
+            }
+        }
+    }
+}

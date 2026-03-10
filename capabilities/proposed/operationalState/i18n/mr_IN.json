@@ -1,0 +1,71 @@
+{
+    "tag": "mr-IN",
+    "label": "स्थिती",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "स्थिती",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "धावणे"
+                    },
+                    "stopped": {
+                        "label": "थांबवले"
+                    },
+                    "paused": {
+                        "label": "विराम दिला"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "पूर्ण करू शकलो नाही"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "सुरू करू शकलो नाही"
+                    },
+                    "standby": {
+                        "label": "स्टँडबाय"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "क्रिया करू शकलो नाही"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "पुन्हा सुरु करा",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "थांबा",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "सुरू करा",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "विराम द्या",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "tag": "ru",
+    "label": "Случайный порядок",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Случайный порядок",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Выкл"
+                    },
+                    "enabled": {
+                        "label": "Вкл"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Выкл"
+                        },
+                        "enabled": {
+                            "label": "Вкл"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

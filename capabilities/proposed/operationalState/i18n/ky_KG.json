@@ -1,0 +1,71 @@
+{
+    "tag": "ky-KG",
+    "label": "Абал",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Абал",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Аткарылууда"
+                    },
+                    "stopped": {
+                        "label": "Токтотулду"
+                    },
+                    "paused": {
+                        "label": "Тындырылды"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Аяктаган жок"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Башталган жок"
+                    },
+                    "standby": {
+                        "label": "Күтүүдө"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Аракет кыла алган жок"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Улантуу",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Токтоо",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Баштоо",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Тынытуу",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

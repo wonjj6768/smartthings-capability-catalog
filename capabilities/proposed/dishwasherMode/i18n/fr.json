@@ -1,0 +1,101 @@
+{
+    "tag": "fr",
+    "label": "Mode",
+    "description": "Allows for the control of the dishwasher.",
+    "attributes": {
+        "dishwasherMode": {
+            "label": "Mode",
+            "description": "Current mode of the dishwasher",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "eco": {
+                        "label": "Éco"
+                    },
+                    "auto": {
+                        "label": "Automatique"
+                    },
+                    "quick": {
+                        "label": "Rapide"
+                    },
+                    "superClean": {
+                        "label": "SuperClean"
+                    },
+                    "daily": {
+                        "label": "Daily"
+                    },
+                    "brightening": {
+                        "label": "Brightening"
+                    },
+                    "dry": {
+                        "label": "Sec"
+                    },
+                    "prewash": {
+                        "label": "Prewash"
+                    },
+                    "rinse": {
+                        "label": "Rinçage"
+                    },
+                    "smart": {
+                        "label": "Smart"
+                    },
+                    "intense": {
+                        "label": "Intense"
+                    }
+                }
+            }
+        },
+        "supportedDishwasherModes": {
+            "label": "supported dishwasher modes",
+            "description": "The modes supported by this dishwasher",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setDishwasherMode": {
+            "label": "setDishwasherMode",
+            "description": "Set the dishwasher mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "eco": {
+                            "label": "Éco"
+                        },
+                        "auto": {
+                            "label": "Automatique"
+                        },
+                        "quick": {
+                            "label": "Rapide"
+                        },
+                        "superClean": {
+                            "label": "SuperClean"
+                        },
+                        "brightening": {
+                            "label": "Brightening"
+                        },
+                        "daily": {
+                            "label": "Daily"
+                        },
+                        "dry": {
+                            "label": "Sec"
+                        },
+                        "prewash": {
+                            "label": "Prewash"
+                        },
+                        "rinse": {
+                            "label": "Rinçage"
+                        },
+                        "smart": {
+                            "label": "Smart"
+                        },
+                        "intense": {
+                            "label": "Intense"
+                        }
+                    },
+                    "description": "Set the dishwasher mode to \"eco\", \"intense\", \"auto\", \"quick\", \"rinse\", \"dry\", \"smart\", \"daily\", \"superClean\", \"brightening\" or \"prewash\" mode"
+                }
+            }
+        }
+    }
+}

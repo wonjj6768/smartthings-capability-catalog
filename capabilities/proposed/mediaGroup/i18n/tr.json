@@ -1,0 +1,100 @@
+{
+    "tag": "tr",
+    "label": "Hoparlör grubu",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Grubu sessize al",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Ses açıldı"
+                    },
+                    "muted": {
+                        "label": "Sessize alındı"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "grup kontrol cihazı kimliği",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "gruplama kimliği",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Grup ses seviyesi",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{device.label}} için {{attribute}}: %{{value}}",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Hoparlör grubu",
+            "description": "Current role in the group",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Gruplanmamış"
+                    },
+                    "auxilary": {
+                        "label": "İkincil hoparlör"
+                    },
+                    "primary": {
+                        "label": "Ana hoparlör"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Sessize alındı",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Grup ses seviyesi",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Ses açıldı",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

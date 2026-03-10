@@ -1,0 +1,71 @@
+{
+    "tag": "te-IN",
+    "label": "స్థితి",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "స్థితి",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "పరిగెత్తడం"
+                    },
+                    "stopped": {
+                        "label": "ఆపివేయబడింది"
+                    },
+                    "paused": {
+                        "label": "పాజ్ చేయబడింది"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "పూర్తి చేయడం సాధ్యం కాలేదు"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ప్రారంభించడం సాధ్యం కాలేదు"
+                    },
+                    "standby": {
+                        "label": "స్టాండ్‌బై"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "చర్యను చేయడం సాధ్యం కాలేదు"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "పునఃప్రారంభించు",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ఆపివేయి",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ప్రారంభించండి",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "పాజ్ చేయి",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

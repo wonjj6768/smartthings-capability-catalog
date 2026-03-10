@@ -1,0 +1,69 @@
+{
+    "tag": "ta-IN",
+    "label": "பூட்டு நிலை",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "பூட்டு நிலை",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "தற்காலிகமாகப் பூட்டுநீக்கப்பட்டுள்ளது"
+                    },
+                    "not fully locked": {
+                        "label": "முழுமையாக பூட்டப்படவில்லை"
+                    },
+                    "unlatched": {
+                        "label": "பூட்டு திறக்கப்பட்டது"
+                    },
+                    "locked": {
+                        "label": "பூட்டப்பட்டது"
+                    },
+                    "unlocked": {
+                        "label": "பூட்டு நீக்கப்பட்டது"
+                    },
+                    "unknown": {
+                        "label": "தெரியாதது"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "பூட்டுநீக்குதல்",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "பூட்டை திறக்கவும்",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "பூட்டுதல்",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

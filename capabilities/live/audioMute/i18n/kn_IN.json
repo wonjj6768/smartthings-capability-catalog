@@ -1,0 +1,44 @@
+{
+    "tag": "kn-IN",
+    "label": "ಆಡಿಯೋ ಮ್ಯೂಟ್",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "ಆಡಿಯೋ ಮ್ಯೂಟ್",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "ಅನ್‌ಮ್ಯೂಟ್ ಆಗಿದೆ"
+                    },
+                    "muted": {
+                        "label": "ಮ್ಯೂಟ್ ಮಾಡಲಾಗಿದೆ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "ಶಬ್ದ ಆಫ್",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "ಶಬ್ದ ಆನ್",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

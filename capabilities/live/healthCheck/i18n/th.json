@@ -1,0 +1,56 @@
+{
+    "tag": "th",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "ระยะเวลาตรวจสอบ",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{attribute}} {{device.label}} คือ {{value}} วินาที",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "สถานะสุขภาพ",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "ออฟไลน์"
+                    },
+                    "online": {
+                        "label": "ออนไลน์"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "การตรวจดูอุปกรณ์- สถานะอุปกรณ์",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "ออฟไลน์"
+                    },
+                    "online": {
+                        "label": "ออนไลน์"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

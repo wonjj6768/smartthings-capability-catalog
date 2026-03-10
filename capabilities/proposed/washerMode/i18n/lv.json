@@ -1,0 +1,53 @@
+{
+    "tag": "lv",
+    "label": "Režīms",
+    "description": "Allows for the control of the washer mode.",
+    "attributes": {
+        "washerMode": {
+            "label": "Režīms",
+            "description": "The current mode of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "regular": {
+                        "label": "Parasts"
+                    },
+                    "rinse": {
+                        "label": "Skalot"
+                    },
+                    "heavy": {
+                        "label": "Spēcīgs"
+                    },
+                    "spinDry": {
+                        "label": "Spin Dry"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWasherMode": {
+            "label": "setWasherMode",
+            "description": "Set the washer mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "regular": {
+                            "label": "Parasts"
+                        },
+                        "rinse": {
+                            "label": "Skalot"
+                        },
+                        "heavy": {
+                            "label": "Spēcīgs"
+                        },
+                        "spinDry": {
+                            "label": "Spin Dry"
+                        }
+                    },
+                    "description": "The mode to which washer should be set, either \"regular\" or \"heavy\" or \"rinse\" or \"spinDry\""
+                }
+            }
+        }
+    }
+}

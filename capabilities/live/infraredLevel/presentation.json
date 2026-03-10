@@ -1,0 +1,62 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{infraredLevel.value}}{{infraredLevel.unit}}"
+            }
+        ],
+        "actions": [],
+        "panelItems": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    0.0,
+                    100.0
+                ],
+                "unit": "infraredLevel.unit",
+                "command": "setInfraredLevel",
+                "argumentType": "number",
+                "value": "infraredLevel.value",
+                "valueType": "number"
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "value": "infraredLevel.value",
+                    "valueType": "number",
+                    "unit": "infraredLevel.unit",
+                    "range": [
+                        0.0,
+                        100.0
+                    ]
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "command": "setInfraredLevel",
+                    "argumentType": "number",
+                    "unit": "infraredLevel.unit",
+                    "range": [
+                        0.0,
+                        100.0
+                    ]
+                }
+            }
+        ]
+    },
+    "id": "infraredLevel",
+    "version": 1
+}

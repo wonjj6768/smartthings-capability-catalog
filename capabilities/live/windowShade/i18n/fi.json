@@ -1,0 +1,71 @@
+{
+    "tag": "fi",
+    "label": "Kaihdin",
+    "description": "Allows for the control of the window shade.",
+    "attributes": {
+        "supportedWindowShadeCommands": {
+            "label": "supportedWindowShadeCommands",
+            "description": "Window shade commands supported by this instance of Window Shade",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {
+                "value": {
+                    "close": {
+                        "label": "close"
+                    },
+                    "open": {
+                        "label": "open"
+                    },
+                    "pause": {
+                        "label": "pause"
+                    }
+                }
+            }
+        },
+        "windowShade": {
+            "label": "Kaihdin",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "closing": {
+                        "label": "Suljetaan…"
+                    },
+                    "partially open": {
+                        "label": "Osittain auki"
+                    },
+                    "closed": {
+                        "label": "Suljettu"
+                    },
+                    "opening": {
+                        "label": "Avataan…"
+                    },
+                    "open": {
+                        "label": "Avaa"
+                    },
+                    "unknown": {
+                        "label": "Tuntematon"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "close": {
+            "label": "Sulje",
+            "description": "Close the window shade",
+            "arguments": {}
+        },
+        "open": {
+            "label": "Avaa",
+            "description": "Open the window shade",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Tauko",
+            "description": "Pause opening or closing the window shade",
+            "arguments": {}
+        }
+    }
+}

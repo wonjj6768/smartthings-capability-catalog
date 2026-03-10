@@ -1,0 +1,89 @@
+{
+    "tag": "ko-KR",
+    "label": "팬 모드",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "팬 모드",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "자동"
+                    },
+                    "high": {
+                        "label": "강풍"
+                    },
+                    "low": {
+                        "label": "약풍"
+                    },
+                    "turbo": {
+                        "label": "터보"
+                    },
+                    "medium": {
+                        "label": "중풍"
+                    },
+                    "off": {
+                        "label": "꺼짐"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "자동"
+                        },
+                        "high": {
+                            "label": "강풍"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "약풍"
+                        },
+                        "turbo": {
+                            "label": "터보"
+                        },
+                        "medium": {
+                            "label": "중풍"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "꺼짐"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "tag": "el",
+    "label": "Διαχείριση φόρτισης",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Χρόνος φόρτισης που απομένει",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Μπαταρία",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Αποφόρτιση μέσω V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Χρήση δεσμευμένης φόρτισης σε εξέλιξη"
+                    },
+                    "v2lCharging": {
+                        "label": "Φόρτιση μέσω V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Αποφόρτιση μέσω V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Φόρτιση μέσω V2X"
+                    },
+                    "charging": {
+                        "label": "Φόρτιση σε εξέλιξη"
+                    },
+                    "v2lStop": {
+                        "label": "Το V2L διακόπηκε"
+                    },
+                    "noCharging": {
+                        "label": "Δεν φορτίζει"
+                    },
+                    "veryFastCharging": {
+                        "label": "Πολύ γρήγορη φόρτιση"
+                    },
+                    "fastCharging": {
+                        "label": "Γρήγορη φόρτιση"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Κατάσταση σημείου φόρτισης",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Συνδέθηκε"
+                    },
+                    "disconnected": {
+                        "label": "Αποσυνδέθηκε"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Μπαταρία",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Διακοπή"
+                    },
+                    "charging": {
+                        "label": "Φόρτιση σε εξέλιξη"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Έναρξη φόρτισης",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Διακοπή φόρτισης",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

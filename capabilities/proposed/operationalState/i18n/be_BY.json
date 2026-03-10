@@ -1,0 +1,71 @@
+{
+    "tag": "be-BY",
+    "label": "Стан",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Стан",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Бяжыць"
+                    },
+                    "stopped": {
+                        "label": "Спынена"
+                    },
+                    "paused": {
+                        "label": "Прыпынена"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Не атрымалася завяршыць"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Не атрымалася запусціць"
+                    },
+                    "standby": {
+                        "label": "Чаканне"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Не атрымалася выканаць дзеянне"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Узнавіць",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Спыніць",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Запусціць",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Прыпыніць",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

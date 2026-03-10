@@ -1,0 +1,113 @@
+{
+    "tag": "ru",
+    "label": "Сушильная машина",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Время окончания",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Состояние устройства",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Остановлено"
+                    },
+                    "run": {
+                        "label": "Сушка"
+                    },
+                    "pause": {
+                        "label": "Пауза"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Поддерживаемые состояния машины",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Сушильная машина",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Проверка веса"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Защита от сминания"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Отложенное завершение"
+                    },
+                    "finished": {
+                        "label": "Завершено"
+                    },
+                    "none": {
+                        "label": "Нет"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Сушка"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Остывание"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Остановлено"
+                        },
+                        "run": {
+                            "label": "Сушка"
+                        },
+                        "pause": {
+                            "label": "Пауза"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

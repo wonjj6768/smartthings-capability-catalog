@@ -1,0 +1,157 @@
+{
+    "tag": "gu-IN",
+    "label": "સંગીત પ્લેયર",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "track description",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "અવાજ",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "મ્યૂટ કરો",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "અવાજ ચાલુ કરો"
+                    },
+                    "muted": {
+                        "label": "મ્યૂટ કરો"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "મીડિયા ટ્રૅક નિયંત્રણ",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "status": {
+            "label": "status",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "વગાડો"
+                    },
+                    "paused": {
+                        "label": "થોભાવેલું"
+                    },
+                    "stopped": {
+                        "label": "રોકયું"
+                    },
+                    "standby": {
+                        "label": "સ્ટેન્ડબાય"
+                    },
+                    "stop": {
+                        "label": "રોકો"
+                    },
+                    "playing": {
+                        "label": "પ્લે કરે છે"
+                    },
+                    "pause": {
+                        "label": "પોઝ કરો"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "વગાડો",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "રોકો",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "પહેલાનું",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "પછીનું",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "મ્યૂટ કરો",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "અવાજ ચાલુ કરો",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "પોઝ કરો",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

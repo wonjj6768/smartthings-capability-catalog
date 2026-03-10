@@ -1,0 +1,31 @@
+{
+    "tag": "eu-ES",
+    "label": "Berotzeko tenperatura",
+    "description": "Allows for setting the heating setpoint on a thermostat",
+    "attributes": {
+        "heatingSetpoint": {
+            "label": "Berotzeko tenperatura",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}}{{unit}} da",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Constraints on the heating setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setHeatingSetpoint": {
+            "label": "Berotzeko tenperatura",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        }
+    }
+}

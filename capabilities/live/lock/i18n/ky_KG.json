@@ -1,0 +1,69 @@
+{
+    "tag": "ky-KG",
+    "label": "Кулпулоо абалы",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Кулпулоо абалы",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Убактылуу кулпудан ачылган"
+                    },
+                    "not fully locked": {
+                        "label": "Толугу менен кулпуланган эмес"
+                    },
+                    "unlatched": {
+                        "label": "Кулпусу ачылды"
+                    },
+                    "locked": {
+                        "label": "Кулпуланды"
+                    },
+                    "unlocked": {
+                        "label": "Кулпу ачылды"
+                    },
+                    "unknown": {
+                        "label": "Белгисиз"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Кул ачуу",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Кулпусун ачуу",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Кулпулоо",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

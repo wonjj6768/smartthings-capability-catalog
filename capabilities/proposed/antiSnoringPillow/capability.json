@@ -1,0 +1,159 @@
+{
+    "id": "antiSnoringPillow",
+    "version": 1,
+    "status": "proposed",
+    "name": "Anti Snoring Pillow",
+    "ephemeral": false,
+    "attributes": {
+        "state": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "preparing",
+                            "running",
+                            "stopped"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "snoringTime": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "mins"
+                        ],
+                        "default": "mins"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportSnoringTimeGraph": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "boolean"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "snoringTimeDelta": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 60
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "mins"
+                        ],
+                        "default": "mins"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "pillowOperationTime": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "mins"
+                        ],
+                        "default": "mins"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportPillowOperationTimeGraph": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "boolean"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "pillowOperationTimeDelta": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 60
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "mins"
+                        ],
+                        "default": "mins"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "off": {
+            "arguments": [],
+            "name": "off"
+        },
+        "on": {
+            "arguments": [],
+            "name": "on"
+        }
+    }
+}

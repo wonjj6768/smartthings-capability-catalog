@@ -1,0 +1,47 @@
+{
+    "tag": "bn",
+    "label": "Media Playback Repeat",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "প্লেব্যাক পুনরাবৃত্তি মোড",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "all"
+                    },
+                    "one": {
+                        "label": "one"
+                    },
+                    "off": {
+                        "label": "off"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "সমস্ত"
+                        },
+                        "one": {
+                            "label": "এক"
+                        },
+                        "off": {
+                            "label": "বন্ধ"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

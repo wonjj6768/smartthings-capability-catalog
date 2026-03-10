@@ -1,0 +1,71 @@
+{
+    "tag": "hi",
+    "label": "स्थिति",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "स्थिति",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "चल रहा है"
+                    },
+                    "stopped": {
+                        "label": "रोका गया"
+                    },
+                    "paused": {
+                        "label": "विराम दिया गया"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "पूरा नहीं हो सका"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "शुरू नहीं हो सका"
+                    },
+                    "standby": {
+                        "label": "स्टैंडबाय"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "कार्रवाई नहीं की जा सकी"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "फिर शुरू करें",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "रोकें",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "शुरू",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "विराम दें",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

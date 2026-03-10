@@ -1,0 +1,69 @@
+{
+    "tag": "pt-PT",
+    "label": "Estado de bloqueio",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Estado de bloqueio",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Desbloqueado temporariamente"
+                    },
+                    "not fully locked": {
+                        "label": "Não totalmente trancada"
+                    },
+                    "unlatched": {
+                        "label": "Destrancada"
+                    },
+                    "locked": {
+                        "label": "Bloqueado"
+                    },
+                    "unlocked": {
+                        "label": "Desbloqueado"
+                    },
+                    "unknown": {
+                        "label": "Desconhecido"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Destrancar",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Destrancar",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Trancar",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

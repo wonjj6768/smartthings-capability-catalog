@@ -1,0 +1,58 @@
+{
+    "id": "carbonMonoxideHealthConcern",
+    "version": 1,
+    "status": "proposed",
+    "name": "Carbon Monoxide Health Concern",
+    "ephemeral": false,
+    "attributes": {
+        "carbonMonoxideHealthConcern": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "AirQualityHealthConcern",
+                        "type": "string",
+                        "enum": [
+                            "unknown",
+                            "good",
+                            "moderate",
+                            "slightlyUnhealthy",
+                            "unhealthy",
+                            "veryUnhealthy",
+                            "hazardous"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedCarbonMonoxideValues": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "AirQualityHealthConcern",
+                            "type": "string",
+                            "enum": [
+                                "unknown",
+                                "good",
+                                "moderate",
+                                "slightlyUnhealthy",
+                                "unhealthy",
+                                "veryUnhealthy",
+                                "hazardous"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

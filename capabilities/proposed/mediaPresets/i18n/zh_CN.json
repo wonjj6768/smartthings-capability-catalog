@@ -1,0 +1,25 @@
+{
+    "tag": "zh-CN",
+    "label": "播放收藏",
+    "description": "Allows setting a preset from a know list of presets for the media player",
+    "attributes": {
+        "presets": {
+            "label": "预设",
+            "description": "A Json representation of all the presets for the player. It will be a JSON array of objects containing 'id' and 'name' as mandatory fields. Format, '``[{\"id\":\"<id>\",\"name\":\"<name>\"},{}..]``'",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "playPreset": {
+            "label": "playPreset",
+            "description": "Play a preset",
+            "arguments": {
+                "presetId": {
+                    "i18n": {},
+                    "description": "Id of the preset to be played"
+                }
+            }
+        }
+    }
+}

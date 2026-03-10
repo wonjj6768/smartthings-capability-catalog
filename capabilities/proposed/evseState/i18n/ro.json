@@ -1,0 +1,122 @@
+{
+    "tag": "ro",
+    "label": "Stare EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Stare alimentare EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Încărcare activată"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Descărcare activată"
+                    },
+                    "disabledError": {
+                        "label": "Eroare"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Eroare la diagnoză"
+                    },
+                    "disabled": {
+                        "label": "Dezactivată"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Detector de erori",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Temperatură prea mare"
+                    },
+                    "emergencyStop": {
+                        "label": "Oprire de urgență"
+                    },
+                    "other": {
+                        "label": "Altele"
+                    },
+                    "contactWetFailure": {
+                        "label": "Eroare contact umed"
+                    },
+                    "overCurrent": {
+                        "label": "Supracurent"
+                    },
+                    "powerQuality": {
+                        "label": "Calitate energie"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Inversare conductor fază/nul"
+                    },
+                    "contactDryFailure": {
+                        "label": "Eroare contact uscat"
+                    },
+                    "underVoltage": {
+                        "label": "Subtensiune"
+                    },
+                    "groundFault": {
+                        "label": "Eroare împământare"
+                    },
+                    "powerLoss": {
+                        "label": "Pierdere de energie"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV deconectat"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Scurtcircuit pilot"
+                    },
+                    "overVoltage": {
+                        "label": "Supratensiune"
+                    },
+                    "noError": {
+                        "label": "Niciun pericol"
+                    },
+                    "meterFailure": {
+                        "label": "Eroare contor"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Alimentare cu energie greșită"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Stare punct de încărcare",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Încărcare"
+                    },
+                    "notPluggedIn": {
+                        "label": "Disponibil"
+                    },
+                    "sessionEnding": {
+                        "label": "Finalizat"
+                    },
+                    "fault": {
+                        "label": "Cu erori"
+                    },
+                    "pluggedInDemand": {
+                        "label": "EVSE suspendat"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Se descarcă"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "EV suspendat"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

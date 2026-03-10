@@ -1,0 +1,32 @@
+{
+    "id": "precipitationSensor",
+    "version": 1,
+    "status": "live",
+    "name": "Precipitation Sensor",
+    "ephemeral": false,
+    "attributes": {
+        "precipitationIntensity": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "none",
+                            "possiblePrecipitation",
+                            "light",
+                            "moderate",
+                            "heavy",
+                            "violent"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,116 @@
+{
+    "tag": "ka-GE",
+    "label": "სარეცხი მანქანა",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "მოწყობილობის სტატუსი",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "შეჩერდა"
+                    },
+                    "run": {
+                        "label": "რეცხვა"
+                    },
+                    "pause": {
+                        "label": "დაპაუზდა"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "სარეცხი მანქანა",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "ხელოვნური ინტელექტით გავლება"
+                    },
+                    "weightSensing": {
+                        "label": "წონის შემოწმება"
+                    },
+                    "wash": {
+                        "label": "რეცხვა"
+                    },
+                    "wrinklePrevent": {
+                        "label": "დაჭმუჭვნის აცილება"
+                    },
+                    "delayWash": {
+                        "label": "დაყოვნების დასასრული"
+                    },
+                    "none": {
+                        "label": "არცერთი"
+                    },
+                    "airWash": {
+                        "label": "ჰაერით რეცხვა"
+                    },
+                    "aIWash": {
+                        "label": "ხელოვნური ინტელექტით რეცხვა"
+                    },
+                    "drying": {
+                        "label": "გაშრობა"
+                    },
+                    "spin": {
+                        "label": "ტრიალი"
+                    },
+                    "aISpin": {
+                        "label": "ხელოვნური ინტელექტით წურვა"
+                    },
+                    "cooling": {
+                        "label": "გაგრილება"
+                    },
+                    "preWash": {
+                        "label": "წინასწარი რეცხვა"
+                    },
+                    "finish": {
+                        "label": "დასრულდა"
+                    },
+                    "rinse": {
+                        "label": "გავლება"
+                    },
+                    "freezeProtection": {
+                        "label": "გაყინვისგან დაცვა"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "შეჩერდა"
+                        },
+                        "run": {
+                            "label": "რეცხვა"
+                        },
+                        "pause": {
+                            "label": "დაპაუზდა"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "tag": "zh-CN",
+    "label": "洗碗机",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "完成时间",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "设备状态",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "就绪"
+                    },
+                    "run": {
+                        "label": "正在运行"
+                    },
+                    "pause": {
+                        "label": "已暂停"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "支持的机器状态",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "洗碗机",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "预排水"
+                    },
+                    "drying": {
+                        "label": "烘干"
+                    },
+                    "spin": {
+                        "label": "旋转"
+                    },
+                    "cooling": {
+                        "label": "冷却"
+                    },
+                    "wash": {
+                        "label": "洗涤"
+                    },
+                    "wrinklePrevent": {
+                        "label": "防皱"
+                    },
+                    "finish": {
+                        "label": "已完成"
+                    },
+                    "prewash": {
+                        "label": "预洗"
+                    },
+                    "airwash": {
+                        "label": "空气洗衣"
+                    },
+                    "rinse": {
+                        "label": "漂洗"
+                    },
+                    "unknown": {
+                        "label": "未知"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "取消"
+                        },
+                        "run": {
+                            "label": "开始"
+                        },
+                        "pause": {
+                            "label": "暂停"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

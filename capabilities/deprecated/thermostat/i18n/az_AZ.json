@@ -1,0 +1,461 @@
+{
+    "tag": "az-AZ",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Temperaturu qur",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "İsitmə temperaturu",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Soyuma temperaturu",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Vəziyyət",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Boş"
+                    },
+                    "pending heat": {
+                        "label": "Gözləyən isinmə"
+                    },
+                    "vent economizer": {
+                        "label": "Ventilyasiya qənaətçisi"
+                    },
+                    "cooling": {
+                        "label": "Soyuma"
+                    },
+                    "pending cool": {
+                        "label": "Gözləyən soyuma"
+                    },
+                    "fan only": {
+                        "label": "Yalnız fen"
+                    },
+                    "heating": {
+                        "label": "İsitmə"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Fen rejimi",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Qrafik"
+                    },
+                    "auto": {
+                        "label": "Avto"
+                    },
+                    "circulate": {
+                        "label": "Dövriyyə"
+                    },
+                    "on": {
+                        "label": "Yanılı"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Termostat rejimi",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "İsti"
+                    },
+                    "autowithreset": {
+                        "label": "Sıfırlama ilə avtomatik"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Avtomatik dəyişmə aktivdir"
+                    },
+                    "auto": {
+                        "label": "Avto"
+                    },
+                    "away": {
+                        "label": "Uzaq"
+                    },
+                    "furnace": {
+                        "label": "Qızdırıcı"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Nəm hava"
+                    },
+                    "manual": {
+                        "label": "Ələ işlət"
+                    },
+                    "out": {
+                        "label": "Bayır"
+                    },
+                    "eco": {
+                        "label": "Eko"
+                    },
+                    "energysavecool": {
+                        "label": "Enerjiyə qənaətlə soyutma"
+                    },
+                    "autoheat": {
+                        "label": "Avtomatik isitmə"
+                    },
+                    "rush hour": {
+                        "label": "Pik Saat"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Yuxulu"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "İsitmə sönülüdür"
+                    },
+                    "dryair": {
+                        "label": "Quru hava"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Eko ilə avtomatik"
+                    },
+                    "resume": {
+                        "label": "Davam et"
+                    },
+                    "emergency heat": {
+                        "label": "Fövqəladə istilik"
+                    },
+                    "in": {
+                        "label": "İçəri"
+                    },
+                    "cool": {
+                        "label": "Soyuq"
+                    },
+                    "custom": {
+                        "label": "Adi"
+                    },
+                    "dayoff": {
+                        "label": "İstirahət günü"
+                    },
+                    "energysaveheat": {
+                        "label": "Enerjiyə qənaətlə isitmə"
+                    },
+                    "off": {
+                        "label": "Sön"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Avtomatik soyutma"
+                    },
+                    "schedule": {
+                        "label": "Planlaşdırılmış"
+                    },
+                    "fanonly": {
+                        "label": "Yalnız ventilyator"
+                    },
+                    "autochangeover": {
+                        "label": "Avtomatik dəyişmə"
+                    },
+                    "frostguard": {
+                        "label": "Donmadan qorunma"
+                    },
+                    "southernaway": {
+                        "label": "İsti və rütubət"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Dəstəklənən termostat rejimləri",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Fen rejimi",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Qrafik"
+                        },
+                        "auto": {
+                            "label": "Avto"
+                        },
+                        "circulate": {
+                            "label": "Dövriyyə"
+                        },
+                        "on": {
+                            "label": "Yanılı"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Soyuma temperaturu",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "İsitmə temperaturu",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Rejim",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "İsti"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Avtomatik dəyişmə aktivdir"
+                        },
+                        "autowithreset": {
+                            "label": "Sıfırlama ilə avtomatik"
+                        },
+                        "auto": {
+                            "label": "Avto"
+                        },
+                        "away": {
+                            "label": "Uzaq"
+                        },
+                        "furnace": {
+                            "label": "Qızdırıcı"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Nəm hava"
+                        },
+                        "manual": {
+                            "label": "Ələ işlət"
+                        },
+                        "out": {
+                            "label": "Bayır"
+                        },
+                        "eco": {
+                            "label": "Eko"
+                        },
+                        "energysavecool": {
+                            "label": "Enerjiyə qənaətlə soyutma"
+                        },
+                        "autoheat": {
+                            "label": "Avtomatik isitmə"
+                        },
+                        "rush hour": {
+                            "label": "Pik Saat"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Pik Saat"
+                        },
+                        "asleep": {
+                            "label": "Yuxulu"
+                        },
+                        "emergencyheat": {
+                            "label": "Fövqəladə istilik"
+                        },
+                        "heatingoff": {
+                            "label": "İsitmə sönülüdür"
+                        },
+                        "dryair": {
+                            "label": "Quru hava"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Eko ilə avtomatik"
+                        },
+                        "resume": {
+                            "label": "Davam et"
+                        },
+                        "emergency heat": {
+                            "label": "Fövqəladə istilik"
+                        },
+                        "in": {
+                            "label": "İçəri"
+                        },
+                        "cool": {
+                            "label": "Soyuq"
+                        },
+                        "dayoff": {
+                            "label": "İstirahət günü"
+                        },
+                        "custom": {
+                            "label": "Adi"
+                        },
+                        "energysaveheat": {
+                            "label": "Enerjiyə qənaətlə isitmə"
+                        },
+                        "off": {
+                            "label": "Sön"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Avtomatik soyutma"
+                        },
+                        "schedule": {
+                            "label": "Planlaşdırılmış"
+                        },
+                        "hotwateronly": {
+                            "label": "Yalnız isti su"
+                        },
+                        "antifreezing": {
+                            "label": "Donmaya qarşı"
+                        },
+                        "fanonly": {
+                            "label": "Yalnız ventilyator"
+                        },
+                        "autochangeover": {
+                            "label": "Avtomatik dəyişmə"
+                        },
+                        "frostguard": {
+                            "label": "Donmadan qorunma"
+                        },
+                        "southernaway": {
+                            "label": "İsti və rütubət"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "tag": "fa",
+    "label": "مدیریت شارژ",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "مدت‌زمان شارژ باقیمانده",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "باتری",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "تخلیه شارژ V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "شارژ رزروشده در حال انجام است"
+                    },
+                    "v2lCharging": {
+                        "label": "شارژ V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "تخلیه شارژ V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "شارژ V2X"
+                    },
+                    "charging": {
+                        "label": "در حال شارژ"
+                    },
+                    "v2lStop": {
+                        "label": "توقف V2L"
+                    },
+                    "noCharging": {
+                        "label": "شارژ نمی‌شود"
+                    },
+                    "veryFastCharging": {
+                        "label": "شارژ خیلی سریع"
+                    },
+                    "fastCharging": {
+                        "label": "شارژ سریع"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "وضعیت نقطه شارژ",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "متصل"
+                    },
+                    "disconnected": {
+                        "label": "قطع شد"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "باتری",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "وضعیت شارژ",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "توقف"
+                    },
+                    "charging": {
+                        "label": "در حال شارژ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "شروع شارژ",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "توقف شارژ",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "tag": "ca",
+    "label": "Massatge",
+    "attributes": {
+        "completionTime": {
+            "label": "Hora",
+            "description": "The completion time of the massage.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "supportedSetTimes": {
+            "label": "Supported Set Times",
+            "description": "The list of supported set times that can be used to control the massage time in minutes.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setTime": {
+            "label": "Hora",
+            "description": "Set the massage time for motion bed.",
+            "arguments": {
+                "massageTime": {
+                    "i18n": {
+                        "0": {
+                            "label": "Desactivat"
+                        },
+                        "60": {
+                            "label": "1 hora"
+                        },
+                        "50": {
+                            "label": "50 minuts"
+                        },
+                        "40": {
+                            "label": "40 minuts"
+                        },
+                        "30": {
+                            "label": "30 minuts"
+                        },
+                        "20": {
+                            "label": "20 minuts"
+                        },
+                        "10": {
+                            "label": "10 minuts"
+                        }
+                    },
+                    "description": "The desired massage time in minutes."
+                }
+            }
+        }
+    }
+}

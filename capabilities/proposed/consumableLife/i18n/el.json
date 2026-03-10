@@ -1,0 +1,44 @@
+{
+    "tag": "el",
+    "label": "Αντικατάσταση αναλώσιμου",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Αντικατάσταση αναλώσιμου",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Φίλτρο"
+                    },
+                    "diffuser": {
+                        "label": "Διαχύτης"
+                    },
+                    "desiccant": {
+                        "label": "Ξηραντικό"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Τελευταία ημερομηνία αντικατάστασης",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Επαναφορά",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

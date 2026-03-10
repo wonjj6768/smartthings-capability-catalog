@@ -1,0 +1,100 @@
+{
+    "tag": "de",
+    "label": "Sprechergruppe",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Gruppe stummschalten",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Lautgeschaltet"
+                    },
+                    "muted": {
+                        "label": "Stummgeschaltet"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Gruppen-Controller-Identifikation",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{attribute}} von {{device.label}} war: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Gruppierte Identifikation",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{attribute}} von {{device.label}} war: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Gruppenlautstärke",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} von {{device.label}}: {{value}} %",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Sprechergruppe",
+            "description": "Current role in the group",
+            "displayTemplate": "{{attribute}} von {{device.label}} war: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Nicht gruppiert"
+                    },
+                    "auxilary": {
+                        "label": "Sekundärlautsprecher"
+                    },
+                    "primary": {
+                        "label": "Hauptlautsprecher"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Stummgeschaltet",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Gruppenlautstärke",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Lautgeschaltet",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

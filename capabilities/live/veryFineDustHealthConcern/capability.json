@@ -1,0 +1,58 @@
+{
+    "id": "veryFineDustHealthConcern",
+    "version": 1,
+    "status": "live",
+    "name": "Very Fine Dust Health Concern",
+    "ephemeral": false,
+    "attributes": {
+        "veryFineDustHealthConcern": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "AirQualityHealthConcern",
+                        "type": "string",
+                        "enum": [
+                            "unknown",
+                            "good",
+                            "moderate",
+                            "slightlyUnhealthy",
+                            "unhealthy",
+                            "veryUnhealthy",
+                            "hazardous"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedVeryFineDustValues": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "AirQualityHealthConcern",
+                            "type": "string",
+                            "enum": [
+                                "unknown",
+                                "good",
+                                "moderate",
+                                "slightlyUnhealthy",
+                                "unhealthy",
+                                "veryUnhealthy",
+                                "hazardous"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

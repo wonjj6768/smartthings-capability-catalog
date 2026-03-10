@@ -1,0 +1,44 @@
+{
+    "tag": "uk",
+    "label": "Вимкнення звуку",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Вимкнення звуку",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Звук увімкнено"
+                    },
+                    "muted": {
+                        "label": "Без звуку"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Звук вимкнено",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Звук увімкнено",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,102 @@
+{
+    "tag": "zh-CN",
+    "label": "状态",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "状态",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "集尘箱已满"
+                    },
+                    "stopped": {
+                        "label": "已停止"
+                    },
+                    "paused": {
+                        "label": "已暂停"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "无法启动"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "无法定位"
+                    },
+                    "charging": {
+                        "label": "正在充电"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "拖把缺失"
+                    },
+                    "running": {
+                        "label": "清洁"
+                    },
+                    "seekingCharger": {
+                        "label": "正在返回"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "无法完成"
+                    },
+                    "commandInvalidInState": {
+                        "label": "无法执行操作"
+                    },
+                    "stuck": {
+                        "label": "卡住"
+                    },
+                    "waterTankEmpty": {
+                        "label": "水箱是空的"
+                    },
+                    "waterTankMissing": {
+                        "label": "水箱缺失"
+                    },
+                    "docked": {
+                        "label": "充电完成"
+                    },
+                    "dustBinMissing": {
+                        "label": "集尘箱缺失"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "水箱盖处于打开状态"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "返回",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "开始",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "暂停",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

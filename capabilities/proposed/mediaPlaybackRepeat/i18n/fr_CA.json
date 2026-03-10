@@ -1,0 +1,47 @@
+{
+    "tag": "fr-CA",
+    "label": "Répéter",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "Répéter",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Tous"
+                    },
+                    "one": {
+                        "label": "Un"
+                    },
+                    "off": {
+                        "label": "Désactivé"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Tous"
+                        },
+                        "one": {
+                            "label": "Un"
+                        },
+                        "off": {
+                            "label": "Désactivé"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

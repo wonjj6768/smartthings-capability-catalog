@@ -1,0 +1,41 @@
+{
+    "tag": "mr-IN",
+    "label": "शफल",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "शफल",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "बंद"
+                    },
+                    "enabled": {
+                        "label": "चालू"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "बंद"
+                        },
+                        "enabled": {
+                            "label": "चालू"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

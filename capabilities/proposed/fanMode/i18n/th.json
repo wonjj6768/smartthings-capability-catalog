@@ -1,0 +1,89 @@
+{
+    "tag": "th",
+    "label": "โหมดพัดลม",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "โหมดพัดลม",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "อัตโนมัติ"
+                    },
+                    "high": {
+                        "label": "สูง"
+                    },
+                    "low": {
+                        "label": "ต่ำ"
+                    },
+                    "turbo": {
+                        "label": "เทอร์โบ"
+                    },
+                    "medium": {
+                        "label": "กลาง"
+                    },
+                    "off": {
+                        "label": "ปิด"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "อัตโนมัติ"
+                        },
+                        "high": {
+                            "label": "สูง"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "ต่ำ"
+                        },
+                        "turbo": {
+                            "label": "เทอร์โบ"
+                        },
+                        "medium": {
+                            "label": "กลาง"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "ปิด"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

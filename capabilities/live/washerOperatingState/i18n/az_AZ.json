@@ -1,0 +1,116 @@
+{
+    "tag": "az-AZ",
+    "label": "Yuyucu",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Cihazın vəziyyəti",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Dayandı"
+                    },
+                    "run": {
+                        "label": "Yu"
+                    },
+                    "pause": {
+                        "label": "Pauza verildi"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Yuyucu",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI yaxalama"
+                    },
+                    "weightSensing": {
+                        "label": "Çəki yoxlanır"
+                    },
+                    "wash": {
+                        "label": "Yu"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Qırışıqlıqdan Qoruma"
+                    },
+                    "delayWash": {
+                        "label": "Gecikmə bitdi"
+                    },
+                    "none": {
+                        "label": "Heç biri"
+                    },
+                    "airWash": {
+                        "label": "Havadan yuyulma"
+                    },
+                    "aIWash": {
+                        "label": "AI yuma"
+                    },
+                    "drying": {
+                        "label": "Qurudulur"
+                    },
+                    "spin": {
+                        "label": "Fırlanma"
+                    },
+                    "aISpin": {
+                        "label": "AI fırlatma"
+                    },
+                    "cooling": {
+                        "label": "Soyudulur"
+                    },
+                    "preWash": {
+                        "label": "Ön yuma"
+                    },
+                    "finish": {
+                        "label": "Bitdi"
+                    },
+                    "rinse": {
+                        "label": "Yaxala"
+                    },
+                    "freezeProtection": {
+                        "label": "Donmadan qoruma"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Dayandı"
+                        },
+                        "run": {
+                            "label": "Yu"
+                        },
+                        "pause": {
+                            "label": "Pauza verildi"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

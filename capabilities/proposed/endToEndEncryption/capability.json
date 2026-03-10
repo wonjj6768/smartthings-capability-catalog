@@ -1,0 +1,166 @@
+{
+    "id": "endToEndEncryption",
+    "version": 1,
+    "status": "proposed",
+    "name": "End to End Encryption",
+    "ephemeral": true,
+    "attributes": {
+        "encryptedKek": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "schema": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "key": {
+                                    "type": "string"
+                                },
+                                "clientId": {
+                                    "title": "String",
+                                    "type": "string",
+                                    "maxLength": 255
+                                }
+                            },
+                            "required": [
+                                "key",
+                                "clientId"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "actedOnBy": [
+                "encryptKek"
+            ]
+        },
+        "nonce": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "schema": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "nonce": {
+                                    "type": "string"
+                                },
+                                "clientId": {
+                                    "title": "String",
+                                    "type": "string",
+                                    "maxLength": 255
+                                }
+                            },
+                            "required": [
+                                "nonce",
+                                "clientId"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "actedOnBy": [
+                "generateNonce"
+            ]
+        },
+        "error": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "schema": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "code": {
+                                    "type": "integer"
+                                },
+                                "reason": {
+                                    "type": "string"
+                                },
+                                "clientId": {
+                                    "title": "String",
+                                    "type": "string",
+                                    "maxLength": 255
+                                }
+                            },
+                            "required": [
+                                "code",
+                                "reason",
+                                "clientId"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "encryptKek": {
+            "name": "encryptKek",
+            "arguments": [
+                {
+                    "name": "nonce",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "signature",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "certificate",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "clientId",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ]
+        },
+        "generateNonce": {
+            "name": "generateNonce",
+            "arguments": [
+                {
+                    "name": "clientId",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ]
+        }
+    }
+}

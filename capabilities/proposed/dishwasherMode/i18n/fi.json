@@ -1,0 +1,101 @@
+{
+    "tag": "fi",
+    "label": "Tila",
+    "description": "Allows for the control of the dishwasher.",
+    "attributes": {
+        "dishwasherMode": {
+            "label": "Tila",
+            "description": "Current mode of the dishwasher",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "auto": {
+                        "label": "Automaattinen"
+                    },
+                    "quick": {
+                        "label": "Pika"
+                    },
+                    "superClean": {
+                        "label": "SuperClean"
+                    },
+                    "daily": {
+                        "label": "Daily"
+                    },
+                    "brightening": {
+                        "label": "Brightening"
+                    },
+                    "dry": {
+                        "label": "Kuiva"
+                    },
+                    "prewash": {
+                        "label": "Prewash"
+                    },
+                    "rinse": {
+                        "label": "Huuhtelu"
+                    },
+                    "smart": {
+                        "label": "Smart"
+                    },
+                    "intense": {
+                        "label": "Voimakas"
+                    }
+                }
+            }
+        },
+        "supportedDishwasherModes": {
+            "label": "supported dishwasher modes",
+            "description": "The modes supported by this dishwasher",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setDishwasherMode": {
+            "label": "setDishwasherMode",
+            "description": "Set the dishwasher mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "auto": {
+                            "label": "Automaattinen"
+                        },
+                        "quick": {
+                            "label": "Pika"
+                        },
+                        "superClean": {
+                            "label": "SuperClean"
+                        },
+                        "brightening": {
+                            "label": "Brightening"
+                        },
+                        "daily": {
+                            "label": "Daily"
+                        },
+                        "dry": {
+                            "label": "Kuiva"
+                        },
+                        "prewash": {
+                            "label": "Prewash"
+                        },
+                        "rinse": {
+                            "label": "Huuhtelu"
+                        },
+                        "smart": {
+                            "label": "Smart"
+                        },
+                        "intense": {
+                            "label": "Voimakas"
+                        }
+                    },
+                    "description": "Set the dishwasher mode to \"eco\", \"intense\", \"auto\", \"quick\", \"rinse\", \"dry\", \"smart\", \"daily\", \"superClean\", \"brightening\" or \"prewash\" mode"
+                }
+            }
+        }
+    }
+}

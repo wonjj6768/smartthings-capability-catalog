@@ -1,0 +1,29 @@
+{
+    "tag": "cs",
+    "label": "Ztlumit",
+    "description": "Allows for the control of a device with a stateless audio mute toggle button",
+    "attributes": {
+        "availableAudioMuteButtons": {
+            "label": "Nakonfigurovaná tlačítka",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{attribute}} zařízení {{device.label}} je: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "muteToggle": {
+                            "label": "Ztlumit"
+                        }
+                    },
+                    "description": "The button in availableAudioMuteButtons to send to the device"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "id": "radonMeasurement",
+    "version": 1,
+    "status": "live",
+    "name": "Radon Measurement",
+    "ephemeral": false,
+    "attributes": {
+        "radonLevel": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "number"
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "pCi/L"
+                        ],
+                        "default": "pCi/L"
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

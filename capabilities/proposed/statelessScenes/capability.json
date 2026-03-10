@@ -1,0 +1,40 @@
+{
+    "id": "statelessScenes",
+    "version": 1,
+    "status": "proposed",
+    "name": "Stateless Scenes",
+    "ephemeral": false,
+    "attributes": {
+        "supportedScenes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "setScene": {
+            "name": "setScene",
+            "arguments": [
+                {
+                    "name": "scene",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": false
+                }
+            ]
+        }
+    }
+}

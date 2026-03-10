@@ -1,0 +1,116 @@
+{
+    "tag": "ug-CN",
+    "label": "كىرئالغۇ",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ئۈسكۈنە ھالىتى",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "已停止"
+                    },
+                    "run": {
+                        "label": "يۇيۇش"
+                    },
+                    "pause": {
+                        "label": "تورمۇزلاندى"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "كىرئالغۇ",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI rinse"
+                    },
+                    "weightSensing": {
+                        "label": "ئېغىرلىق تەكشۈرۈۋاتىدۇ"
+                    },
+                    "wash": {
+                        "label": "يۇيۇش"
+                    },
+                    "wrinklePrevent": {
+                        "label": "قاتلىشىشتىن ساقلىنىش"
+                    },
+                    "delayWash": {
+                        "label": "كېچىكىش تامام"
+                    },
+                    "none": {
+                        "label": "يوق"
+                    },
+                    "airWash": {
+                        "label": "ھاۋادا يۇيۇش"
+                    },
+                    "aIWash": {
+                        "label": "AI wash"
+                    },
+                    "drying": {
+                        "label": "قۇرۇتۇۋاتىدۇ"
+                    },
+                    "spin": {
+                        "label": "ئايلاندۇرۇش"
+                    },
+                    "aISpin": {
+                        "label": "AI spin"
+                    },
+                    "cooling": {
+                        "label": "سوۋۇتۇۋاتىدۇ"
+                    },
+                    "preWash": {
+                        "label": "Pre-washing"
+                    },
+                    "finish": {
+                        "label": "تامام"
+                    },
+                    "rinse": {
+                        "label": "چايقاش"
+                    },
+                    "freezeProtection": {
+                        "label": "Freeze protection"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "已停止"
+                        },
+                        "run": {
+                            "label": "يۇيۇش"
+                        },
+                        "pause": {
+                            "label": "تورمۇزلاندى"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

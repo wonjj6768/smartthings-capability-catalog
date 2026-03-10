@@ -1,0 +1,41 @@
+{
+    "tag": "my-MM",
+    "label": "အမြန်အအေးခံခြင်း",
+    "description": "Allows for the control of rapid cooling.",
+    "attributes": {
+        "rapidCooling": {
+            "label": "အမြန်အအေးခံခြင်း",
+            "description": "Current status of the rapid cooling",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "ပိတ်"
+                    },
+                    "on": {
+                        "label": "ဖွင့်"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRapidCooling": {
+            "label": "setRapidCooling",
+            "description": "Set the rapid cooling",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "ပိတ်"
+                        },
+                        "on": {
+                            "label": "ဖွင့်"
+                        }
+                    },
+                    "description": "Set the rapid cooling to \"off\" or \"on\" state"
+                }
+            }
+        }
+    }
+}

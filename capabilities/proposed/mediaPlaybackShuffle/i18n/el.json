@@ -1,0 +1,41 @@
+{
+    "tag": "el",
+    "label": "Τυχαία σειρά",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Τυχαία σειρά",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Ανενεργό"
+                    },
+                    "enabled": {
+                        "label": "Ενεργό"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Ανενεργό"
+                        },
+                        "enabled": {
+                            "label": "Ενεργό"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

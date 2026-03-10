@@ -1,0 +1,44 @@
+{
+    "tag": "hu",
+    "label": "Hang némítása",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Hang némítása",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Némítás kikapcsolva"
+                    },
+                    "muted": {
+                        "label": "Némítva"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Hang ki",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Hang be",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

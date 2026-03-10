@@ -1,0 +1,89 @@
+{
+    "tag": "bs",
+    "label": "Režim ventilatora",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "Režim ventilatora",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automatski"
+                    },
+                    "high": {
+                        "label": "Visoko"
+                    },
+                    "low": {
+                        "label": "Nisko"
+                    },
+                    "turbo": {
+                        "label": "Turbo"
+                    },
+                    "medium": {
+                        "label": "Srednje"
+                    },
+                    "off": {
+                        "label": "Isključeno"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatski"
+                        },
+                        "high": {
+                            "label": "Visoko"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "Nisko"
+                        },
+                        "turbo": {
+                            "label": "Turbo"
+                        },
+                        "medium": {
+                            "label": "Srednje"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "Isključeno"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,157 @@
+{
+    "tag": "da",
+    "label": "Musikafspiller",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "Nummerbeskrivelse",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "Lydstyrke",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "Lydløs",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Lyd til"
+                    },
+                    "muted": {
+                        "label": "Lydløs"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "Medienummerkontrol",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{attribute}} for {{device.label}} blev opdateret",
+            "i18n": {}
+        },
+        "status": {
+            "label": "status",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "Afspil"
+                    },
+                    "paused": {
+                        "label": "Stoppet midlertidigt"
+                    },
+                    "stopped": {
+                        "label": "Stoppet"
+                    },
+                    "standby": {
+                        "label": "Standby"
+                    },
+                    "stop": {
+                        "label": "Stop"
+                    },
+                    "playing": {
+                        "label": "Afspiller"
+                    },
+                    "pause": {
+                        "label": "Pause"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Afspil",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Stop",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Forrige",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Næste",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Lydløs",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Lyd til",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Pause",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

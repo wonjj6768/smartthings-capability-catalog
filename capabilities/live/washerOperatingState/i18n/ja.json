@@ -1,0 +1,116 @@
+{
+    "tag": "ja",
+    "label": "洗濯機",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "デバイスのステータス",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "停止中"
+                    },
+                    "run": {
+                        "label": "洗濯"
+                    },
+                    "pause": {
+                        "label": "一時停止中"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "洗濯機",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AIすすぎ"
+                    },
+                    "weightSensing": {
+                        "label": "重さを確認"
+                    },
+                    "wash": {
+                        "label": "洗濯"
+                    },
+                    "wrinklePrevent": {
+                        "label": "しわ防止"
+                    },
+                    "delayWash": {
+                        "label": "終了予約"
+                    },
+                    "none": {
+                        "label": "なし"
+                    },
+                    "airWash": {
+                        "label": "エアウォッシュ"
+                    },
+                    "aIWash": {
+                        "label": "AI洗浄"
+                    },
+                    "drying": {
+                        "label": "乾燥"
+                    },
+                    "spin": {
+                        "label": "脱水"
+                    },
+                    "aISpin": {
+                        "label": "AI脱水"
+                    },
+                    "cooling": {
+                        "label": "冷却"
+                    },
+                    "preWash": {
+                        "label": "下洗い"
+                    },
+                    "finish": {
+                        "label": "完了"
+                    },
+                    "rinse": {
+                        "label": "すすぎ"
+                    },
+                    "freezeProtection": {
+                        "label": "凍結防止"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "停止中"
+                        },
+                        "run": {
+                            "label": "洗濯"
+                        },
+                        "pause": {
+                            "label": "一時停止中"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

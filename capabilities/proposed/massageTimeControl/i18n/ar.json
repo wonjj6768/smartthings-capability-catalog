@@ -1,0 +1,52 @@
+{
+    "tag": "ar",
+    "label": "التدليك",
+    "attributes": {
+        "completionTime": {
+            "label": "الوقت",
+            "description": "The completion time of the massage.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "supportedSetTimes": {
+            "label": "Supported Set Times",
+            "description": "The list of supported set times that can be used to control the massage time in minutes.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setTime": {
+            "label": "الوقت",
+            "description": "Set the massage time for motion bed.",
+            "arguments": {
+                "massageTime": {
+                    "i18n": {
+                        "0": {
+                            "label": "إيقاف التشغيل"
+                        },
+                        "60": {
+                            "label": "ساعة واحدة"
+                        },
+                        "50": {
+                            "label": "٥٠ دقيقة"
+                        },
+                        "40": {
+                            "label": "40 دقيقة"
+                        },
+                        "30": {
+                            "label": "٣٠ دقيقة"
+                        },
+                        "20": {
+                            "label": "٢٠ دقيقة"
+                        },
+                        "10": {
+                            "label": "١٠ دقائق"
+                        }
+                    },
+                    "description": "The desired massage time in minutes."
+                }
+            }
+        }
+    }
+}

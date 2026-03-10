@@ -1,0 +1,152 @@
+{
+    "tag": "th",
+    "label": "การส่ายของพัดลม",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "การส่ายของพัดลม",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "ทั้งหมด"
+                    },
+                    "individual": {
+                        "label": "แบบบุคคล"
+                    },
+                    "indirect": {
+                        "label": "อ้อม"
+                    },
+                    "wide": {
+                        "label": "กว้าง"
+                    },
+                    "direct": {
+                        "label": "โดยตรง"
+                    },
+                    "mid": {
+                        "label": "กลาง"
+                    },
+                    "vertical": {
+                        "label": "แนวตั้ง"
+                    },
+                    "off": {
+                        "label": "ปิด"
+                    },
+                    "horizontal": {
+                        "label": "แนวนอน"
+                    },
+                    "fixedLeft": {
+                        "label": "ซ้าย"
+                    },
+                    "swing": {
+                        "label": "สวิง"
+                    },
+                    "rightZone": {
+                        "label": "โซนขวา"
+                    },
+                    "far": {
+                        "label": "ไกล"
+                    },
+                    "spot": {
+                        "label": "จุด"
+                    },
+                    "fixedRight": {
+                        "label": "ขวา"
+                    },
+                    "fixedCenter": {
+                        "label": "กลาง"
+                    },
+                    "fixed": {
+                        "label": "กำหนดไว้"
+                    },
+                    "leftZone": {
+                        "label": "โซนซ้าย"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "ทั้งหมด"
+                        },
+                        "wide": {
+                            "label": "กว้าง"
+                        },
+                        "individual": {
+                            "label": "แบบบุคคล"
+                        },
+                        "indirect": {
+                            "label": "อ้อม"
+                        },
+                        "direct": {
+                            "label": "โดยตรง"
+                        },
+                        "vertcal": {
+                            "label": "แนวตั้ง"
+                        },
+                        "mid": {
+                            "label": "กลาง"
+                        },
+                        "vertical": {
+                            "label": "แนวตั้ง"
+                        },
+                        "off": {
+                            "label": "ปิด"
+                        },
+                        "fixedLeft": {
+                            "label": "ซ้าย"
+                        },
+                        "horizontal": {
+                            "label": "แนวนอน"
+                        },
+                        "swing": {
+                            "label": "สวิง"
+                        },
+                        "rightZone": {
+                            "label": "โซนขวา"
+                        },
+                        "far": {
+                            "label": "ไกล"
+                        },
+                        "spot": {
+                            "label": "จุด"
+                        },
+                        "fixedRight": {
+                            "label": "ขวา"
+                        },
+                        "fixedCenter": {
+                            "label": "กลาง"
+                        },
+                        "fixed": {
+                            "label": "กำหนดไว้"
+                        },
+                        "leftZone": {
+                            "label": "โซนซ้าย"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

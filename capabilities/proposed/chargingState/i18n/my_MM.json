@@ -1,0 +1,41 @@
+{
+    "tag": "my-MM",
+    "label": "Charging status",
+    "description": "The current status of battery charging",
+    "attributes": {
+        "supportedChargingStates": {
+            "label": "Supported charging states",
+            "description": "The list of charging states that the device supports. Optional, defaults to all states if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "အဆင်သင့် မဖြစ်သေးပါ"
+                    },
+                    "other": {
+                        "label": "အခြား"
+                    },
+                    "discharging": {
+                        "label": "အားသွင်းမှုဖြုတ်ခြင်း"
+                    },
+                    "charging": {
+                        "label": "အားသွင်းနေ"
+                    },
+                    "fullyCharged": {
+                        "label": "အားအပြည့် သွင်းပြီးပါပြီ"
+                    },
+                    "error": {
+                        "label": "မရနိုင်ပါ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,41 @@
+{
+    "tag": "uk",
+    "label": "Випадковий порядок",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Випадковий порядок",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Вимкнено"
+                    },
+                    "enabled": {
+                        "label": "Увімкнено"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Вимкнено"
+                        },
+                        "enabled": {
+                            "label": "Увімкнено"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

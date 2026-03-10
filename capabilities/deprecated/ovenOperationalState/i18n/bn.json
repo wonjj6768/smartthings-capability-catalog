@@ -1,0 +1,138 @@
+{
+    "tag": "bn",
+    "label": "Oven Operational State",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "সম্পন্ন করার সময়",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "মেশিনের স্ট্যাটাস",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "চলমান"
+                    },
+                    "paused": {
+                        "label": "পজ হয়েছে"
+                    },
+                    "ready": {
+                        "label": "প্রস্তুত"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "অগ্রগতি",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}} %",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "মেশিনের সমর্থিত স্ট্যাটাস",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "চলমান"
+                    },
+                    "paused": {
+                        "label": "পজ হয়েছে"
+                    },
+                    "ready": {
+                        "label": "প্রস্তুত"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "ওভেনের কাজের অবস্থা",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "পরিষ্কারকরণ"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "প্রিহিট"
+                    },
+                    "rinsing": {
+                        "label": "ধোয়া হচ্ছে"
+                    },
+                    "ready": {
+                        "label": "প্রস্তুত"
+                    },
+                    "draining": {
+                        "label": "পানি নিষ্কাশন"
+                    },
+                    "cooling": {
+                        "label": "ঠাণ্ডা হচ্ছে"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "রান্না"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "কার্যপ্রণালীর সময়",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the oven to this state"
+                }
+            }
+        }
+    }
+}

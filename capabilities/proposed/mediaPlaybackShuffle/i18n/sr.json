@@ -1,0 +1,41 @@
+{
+    "tag": "sr",
+    "label": "Nasumično",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Nasumično",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Isključen"
+                    },
+                    "enabled": {
+                        "label": "Uključen"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Isključen"
+                        },
+                        "enabled": {
+                            "label": "Uključen"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

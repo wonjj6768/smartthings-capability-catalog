@@ -1,0 +1,32 @@
+{
+    "tag": "vi",
+    "label": "Máy phát thức ăn cho thú cưng",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "Máy phát thức ăn cho thú cưng",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Bật"
+                    },
+                    "feeding": {
+                        "label": "Đang cho ăn"
+                    },
+                    "error": {
+                        "label": "Đã xảy ra sự cố"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "Đang cho ăn",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

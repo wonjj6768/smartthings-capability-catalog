@@ -1,0 +1,77 @@
+{
+    "tag": "ne",
+    "label": "मिडिया प्लेब्याक",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "supported playback commands",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "मिडिया प्लेब्याक",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "पज गर्नुहोस्"
+                    },
+                    "stopped": {
+                        "label": "रोक्नुहोस्"
+                    },
+                    "rewinding": {
+                        "label": "रिवाइन्ड"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "प्ले गर्नुहोस्"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "प्ले गर्नुहोस्",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "रोक्नुहोस्",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "रिवाइन्ड",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "फास्ट फरवार्ड गर्नुहोस्",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "पज गर्नुहोस्",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

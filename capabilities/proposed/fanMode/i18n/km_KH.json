@@ -1,0 +1,89 @@
+{
+    "tag": "km-KH",
+    "label": "ទម្រង់​កង្ហារ",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "ទម្រង់​កង្ហារ",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ស្វ័យប្រវត្តិ"
+                    },
+                    "high": {
+                        "label": "ខ្ពស់"
+                    },
+                    "low": {
+                        "label": "ទាប"
+                    },
+                    "turbo": {
+                        "label": "ធើបូ"
+                    },
+                    "medium": {
+                        "label": "មធ្យម"
+                    },
+                    "off": {
+                        "label": "បិទ"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ស្វ័យប្រវត្តិ"
+                        },
+                        "high": {
+                            "label": "ខ្ពស់"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "ទាប"
+                        },
+                        "turbo": {
+                            "label": "ធើបូ"
+                        },
+                        "medium": {
+                            "label": "មធ្យម"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "បិទ"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

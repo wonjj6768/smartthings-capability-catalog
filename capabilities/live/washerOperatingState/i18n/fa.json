@@ -1,0 +1,116 @@
+{
+    "tag": "fa",
+    "label": "لباس‌شویی",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "وضعیت دستگاه",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "متوقف شد"
+                    },
+                    "run": {
+                        "label": "شستشو"
+                    },
+                    "pause": {
+                        "label": "مکث کرد"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "لباس‌شویی",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "آبکشی با هوش مصنوعی"
+                    },
+                    "weightSensing": {
+                        "label": "در حال بررسی وزن"
+                    },
+                    "wash": {
+                        "label": "شستشو"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ضد چروک"
+                    },
+                    "delayWash": {
+                        "label": "زمان اتمام برنامه شستشو"
+                    },
+                    "none": {
+                        "label": "هيچکدام"
+                    },
+                    "airWash": {
+                        "label": "بوزدایی و پاکسازی"
+                    },
+                    "aIWash": {
+                        "label": "شستشو با هوش مصنوعی"
+                    },
+                    "drying": {
+                        "label": "در حال خشک کردن"
+                    },
+                    "spin": {
+                        "label": "خشک کردن"
+                    },
+                    "aISpin": {
+                        "label": "چرخش با هوش مصنوعی"
+                    },
+                    "cooling": {
+                        "label": "در حال خنک شدن"
+                    },
+                    "preWash": {
+                        "label": "پیش‌شستشو"
+                    },
+                    "finish": {
+                        "label": "تمام شد"
+                    },
+                    "rinse": {
+                        "label": "آبکشی"
+                    },
+                    "freezeProtection": {
+                        "label": "محافظت در برابر یخ‌زدگی"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "متوقف شد"
+                        },
+                        "run": {
+                            "label": "شستشو"
+                        },
+                        "pause": {
+                            "label": "مکث کرد"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,113 @@
+{
+    "tag": "bn-IN",
+    "label": "ড্রায়ার",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "সম্পন্ন করার সময়",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ডিভাইস স্থিতি",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "থামানো হয়েছে"
+                    },
+                    "run": {
+                        "label": "শুষ্ক হচ্ছে"
+                    },
+                    "pause": {
+                        "label": "বিরাম দেওয়া হয়েছে"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "মেশিনের সমর্থিত স্ট্যাটাস",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "ড্রায়ার",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "ওজন পরীক্ষা করা হচ্ছে"
+                    },
+                    "wrinklePrevent": {
+                        "label": "বলিরেখা প্রতিরোধ করুন"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "দেরী সমাপ্ত"
+                    },
+                    "finished": {
+                        "label": "শেষ হয়েছে"
+                    },
+                    "none": {
+                        "label": "কিছু না"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "শুষ্ক হচ্ছে"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "ঠান্ডা করা হচ্ছে"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "থামানো হয়েছে"
+                        },
+                        "run": {
+                            "label": "শুষ্ক হচ্ছে"
+                        },
+                        "pause": {
+                            "label": "বিরাম দেওয়া হয়েছে"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

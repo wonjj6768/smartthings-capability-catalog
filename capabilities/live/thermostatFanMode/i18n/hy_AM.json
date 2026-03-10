@@ -1,0 +1,74 @@
+{
+    "tag": "hy-AM",
+    "label": "Ջերմապահպանիչի օդափոխիչի ռեժիմ",
+    "description": "Set the current mode of the thermostat fan.",
+    "attributes": {
+        "thermostatFanMode": {
+            "label": "Ջերմապահպանիչի օդափոխիչի ռեժիմ",
+            "description": "The current mode of the fan controlled by the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Ժամանակացույց"
+                    },
+                    "auto": {
+                        "label": "Ինքնաբար"
+                    },
+                    "circulate": {
+                        "label": "Շրջանառել"
+                    },
+                    "on": {
+                        "label": "Միացնել"
+                    }
+                }
+            }
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "If set, determines which fan modes are user-selectable options.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "setThermostatFanMode",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Ժամանակացույց"
+                        },
+                        "auto": {
+                            "label": "Ինքնաբար"
+                        },
+                        "circulate": {
+                            "label": "Շրջանառել"
+                        },
+                        "on": {
+                            "label": "Միացնել"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        }
+    }
+}

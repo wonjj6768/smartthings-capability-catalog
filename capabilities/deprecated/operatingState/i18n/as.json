@@ -1,0 +1,65 @@
+{
+    "tag": "as",
+    "label": "ডিভাইচৰ স্থিতি",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "machineState": {
+            "label": "ডিভাইচৰ স্থিতি",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "চলি আছে"
+                    },
+                    "paused": {
+                        "label": "বিৰতি দিছে"
+                    },
+                    "ready": {
+                        "label": "সাজু"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "States supported by the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "running"
+                    },
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "ready": {
+                        "label": "ready"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "চলি আছে"
+                        },
+                        "paused": {
+                            "label": "বিৰতি দিছে"
+                        },
+                        "ready": {
+                            "label": "সাজু"
+                        }
+                    },
+                    "description": "Set the machine to this state"
+                }
+            }
+        }
+    }
+}

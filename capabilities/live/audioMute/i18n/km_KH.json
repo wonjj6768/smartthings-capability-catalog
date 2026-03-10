@@ -1,0 +1,44 @@
+{
+    "tag": "km-KH",
+    "label": "បិទ​សំឡេង​អូឌីយ៉ូ",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "បិទ​សំឡេង​អូឌីយ៉ូ",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "បាន​បើក​សំឡេង"
+                    },
+                    "muted": {
+                        "label": "បាន​បិទ​សំឡេង"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "បាន​បិទ​សំឡេង",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "បាន​បើក​សំឡេង",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

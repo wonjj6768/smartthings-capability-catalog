@@ -1,0 +1,31 @@
+{
+    "tag": "hr",
+    "label": "Mirisi",
+    "description": "Allows for the control of the intensity attribute of a scent",
+    "attributes": {
+        "scentName": {
+            "label": "naziv",
+            "description": "A string that represents the name of the scent",
+            "displayTemplate": "Za prostor {{device.label}} {{attribute}} bio je {{value}}.",
+            "i18n": {}
+        },
+        "scentIntensity": {
+            "label": "intenzitet",
+            "description": "A number that represents the current scent intensity, usually ``0-100`` in percent",
+            "displayTemplate": "Stavka {{attribute}} na uređaju {{device.label}} iznosi: {{value}} %",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setScentIntensity": {
+            "label": "setScentIntensity",
+            "description": "Set the intensity to the given value",
+            "arguments": {
+                "intensity": {
+                    "i18n": {},
+                    "description": "The intensity value, usually ``0-100`` in percent"
+                }
+            }
+        }
+    }
+}

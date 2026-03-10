@@ -1,0 +1,77 @@
+{
+    "tag": "et-EE",
+    "label": "Meediumi taasesitamine",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "toetatud taasesitamiskäsklused",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} seadmes {{device.label}} on: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "Meediumi taasesitamine",
+            "description": "Status of the media playback",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "Peata"
+                    },
+                    "stopped": {
+                        "label": "Peata"
+                    },
+                    "rewinding": {
+                        "label": "Tagasikerimine"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "Esita"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Esita",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Peata",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "Tagasikerimine",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "Edasikerimine",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "Peata",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

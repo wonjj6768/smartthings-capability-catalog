@@ -1,0 +1,89 @@
+{
+    "tag": "et-EE",
+    "label": "Ventilaatori režiim",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "Ventilaatori režiim",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automaatne"
+                    },
+                    "high": {
+                        "label": "Suur"
+                    },
+                    "low": {
+                        "label": "Madal"
+                    },
+                    "turbo": {
+                        "label": "Turbo"
+                    },
+                    "medium": {
+                        "label": "Keskmine"
+                    },
+                    "off": {
+                        "label": "Väljas"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automaatne"
+                        },
+                        "high": {
+                            "label": "Suur"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "Madal"
+                        },
+                        "turbo": {
+                            "label": "Turbo"
+                        },
+                        "medium": {
+                            "label": "Keskmine"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "Väljas"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

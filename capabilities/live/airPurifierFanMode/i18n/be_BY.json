@@ -1,0 +1,83 @@
+{
+    "tag": "be-BY",
+    "label": "Рэжым вентылятара для ачышчэння паветра",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Рэжым вентылятара для ачышчэння паветра",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Сон"
+                    },
+                    "auto": {
+                        "label": "Аўта"
+                    },
+                    "high": {
+                        "label": "Высокі"
+                    },
+                    "low": {
+                        "label": "Нізкі"
+                    },
+                    "windFree": {
+                        "label": "Без ветру"
+                    },
+                    "medium": {
+                        "label": "Сярэдні"
+                    },
+                    "quiet": {
+                        "label": "Ціха"
+                    },
+                    "off": {
+                        "label": "Выкл."
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Сон"
+                        },
+                        "high": {
+                            "label": "Высокі"
+                        },
+                        "auto": {
+                            "label": "Аўта"
+                        },
+                        "windFree": {
+                            "label": "Без ветру"
+                        },
+                        "low": {
+                            "label": "Нізкі"
+                        },
+                        "medium": {
+                            "label": "Сярэдні"
+                        },
+                        "quiet": {
+                            "label": "Ціха"
+                        },
+                        "off": {
+                            "label": "Выкл."
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

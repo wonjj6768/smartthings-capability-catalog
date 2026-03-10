@@ -1,0 +1,116 @@
+{
+    "tag": "sl",
+    "label": "Pralni stroj",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Čas zaključka",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stanje naprave",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Ustavljeno"
+                    },
+                    "run": {
+                        "label": "Pranje"
+                    },
+                    "pause": {
+                        "label": "Začasno ustavljeno"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Pralni stroj",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Spiranje z umetno inteligenco"
+                    },
+                    "weightSensing": {
+                        "label": "Preverjanje teže"
+                    },
+                    "wash": {
+                        "label": "Pranje"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Preprečevanje gubanja"
+                    },
+                    "delayWash": {
+                        "label": "Konec zakasnitve"
+                    },
+                    "none": {
+                        "label": "Brez"
+                    },
+                    "airWash": {
+                        "label": "Zračno pranje"
+                    },
+                    "aIWash": {
+                        "label": "Pranje z umetno inteligenco"
+                    },
+                    "drying": {
+                        "label": "Sušenje"
+                    },
+                    "spin": {
+                        "label": "Vrtenje"
+                    },
+                    "aISpin": {
+                        "label": "Ožemanje z umetno inteligenco"
+                    },
+                    "cooling": {
+                        "label": "Ohlajanje"
+                    },
+                    "preWash": {
+                        "label": "Predpranje"
+                    },
+                    "finish": {
+                        "label": "Končano"
+                    },
+                    "rinse": {
+                        "label": "Spiranje"
+                    },
+                    "freezeProtection": {
+                        "label": "Zaščita proti zmrzovanju"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Podprto stanje naprave",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Ustavljeno"
+                        },
+                        "run": {
+                            "label": "Pranje"
+                        },
+                        "pause": {
+                            "label": "Začasno ustavljeno"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

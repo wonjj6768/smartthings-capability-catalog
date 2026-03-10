@@ -1,0 +1,113 @@
+{
+    "tag": "hu",
+    "label": "Szárítógép",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "befejezési idő",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Eszköz állapota",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Áll"
+                    },
+                    "run": {
+                        "label": "Szárítás"
+                    },
+                    "pause": {
+                        "label": "Szüneteltetve"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "támogatott gépállapot",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Szárítógép",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Súlyellenőrzés"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Gyűrődésmegelőzés"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Késleltetés vége"
+                    },
+                    "finished": {
+                        "label": "Befejeződött a program"
+                    },
+                    "none": {
+                        "label": "Egyik sem"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Szárítás"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Hűlés"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Áll"
+                        },
+                        "run": {
+                            "label": "Szárítás"
+                        },
+                        "pause": {
+                            "label": "Szüneteltetve"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

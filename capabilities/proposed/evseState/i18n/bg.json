@@ -1,0 +1,122 @@
+{
+    "tag": "bg",
+    "label": "Състояние на EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Състояние на захранване на EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Активирано зареждане"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Активирано разреждане"
+                    },
+                    "disabledError": {
+                        "label": "Грешка"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Грешка при диагностика"
+                    },
+                    "disabled": {
+                        "label": "Деактивирано"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Открита е грешка",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Свърхтемпература"
+                    },
+                    "emergencyStop": {
+                        "label": "Авариен стоп"
+                    },
+                    "other": {
+                        "label": "Други"
+                    },
+                    "contactWetFailure": {
+                        "label": "Грешка при влажен контакт"
+                    },
+                    "overCurrent": {
+                        "label": "Свръхток"
+                    },
+                    "powerQuality": {
+                        "label": "Качество на мощността"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Размяна на живо/неутрално"
+                    },
+                    "contactDryFailure": {
+                        "label": "Грешка при сух контакт"
+                    },
+                    "underVoltage": {
+                        "label": "Поднапрежение"
+                    },
+                    "groundFault": {
+                        "label": "Грешка при заземяване"
+                    },
+                    "powerLoss": {
+                        "label": "Загуба на мощност"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV е изключен"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Пилотно късо съединение"
+                    },
+                    "overVoltage": {
+                        "label": "Пренапрежение"
+                    },
+                    "noError": {
+                        "label": "Чисто"
+                    },
+                    "meterFailure": {
+                        "label": "Грешка в измервателните прибори"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Грешно захранване"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Състояние на зарядна точка",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Зареждане"
+                    },
+                    "notPluggedIn": {
+                        "label": "Налични"
+                    },
+                    "sessionEnding": {
+                        "label": "Завършено"
+                    },
+                    "fault": {
+                        "label": "Има повреда"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Спряно EVSE"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Разреждане"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Спрян EV"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

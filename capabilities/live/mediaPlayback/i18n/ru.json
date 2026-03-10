@@ -1,0 +1,77 @@
+{
+    "tag": "ru",
+    "label": "Просмотр медиа",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "Поддерживаемые команды воспроизведения",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "Просмотр медиа",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "Пауза"
+                    },
+                    "stopped": {
+                        "label": "Стоп"
+                    },
+                    "rewinding": {
+                        "label": "Перемотать назад"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "Воспроизвести"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Воспроизвести",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Стоп",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "Перемотать назад",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "Перемотать вперед",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "Пауза",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "tag": "kk-KZ",
+    "label": "Жел режимі",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "Жел режимі",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "Ұйқы желі"
+                    },
+                    "noWind": {
+                        "label": "Өшірулі"
+                    },
+                    "naturalWind": {
+                        "label": "Табиғи жел"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "Ұйқы желі"
+                        },
+                        "noWind": {
+                            "label": "Өшірулі"
+                        },
+                        "naturalWind": {
+                            "label": "Табиғи жел"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

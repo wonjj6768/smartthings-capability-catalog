@@ -1,0 +1,100 @@
+{
+    "tag": "kk-KZ",
+    "label": "Зарядты басқару",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Зарядтаудың қалған уақыты",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Батарея",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X зарядсыздану"
+                    },
+                    "reseveredCharging": {
+                        "label": "Сақталған зарядтау"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L зарядтау"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L заряды"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X зарядтау"
+                    },
+                    "charging": {
+                        "label": "Зарядталуда"
+                    },
+                    "v2lStop": {
+                        "label": "V2L тоқтады"
+                    },
+                    "noCharging": {
+                        "label": "Зарядтамау"
+                    },
+                    "veryFastCharging": {
+                        "label": "Өте жылдам зарядтау"
+                    },
+                    "fastCharging": {
+                        "label": "Жылдам зарядтау"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Зарядтау нүктесінің күйі",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Қосылған"
+                    },
+                    "disconnected": {
+                        "label": "Ажыратылған"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Батарея",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Зарядтау күйі",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Тоқтату"
+                    },
+                    "charging": {
+                        "label": "Зарядталуда"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Зарядтауды бастау",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Зарядтауды тоқтату",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

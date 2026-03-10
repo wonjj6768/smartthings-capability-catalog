@@ -1,0 +1,100 @@
+{
+    "tag": "ta-IN",
+    "label": "ஸ்பீக்கர் குழு",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "குழுவை ஒலித்தடுக்கவும்",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "ஒலி இயக்கப்பட்டது"
+                    },
+                    "muted": {
+                        "label": "ஒலிதடுக்கப்பட்டது"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "group controller identifier",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "group identifier",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "குழு ஒலியளவு",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} of {{device.label}}: {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "ஸ்பீக்கர் குழு",
+            "description": "Current role in the group",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "குழு சேர்க்கப்படாதது"
+                    },
+                    "auxilary": {
+                        "label": "இரண்டாம் நிலை ஸ்பீக்கர்"
+                    },
+                    "primary": {
+                        "label": "முதன்மை ஸ்பீக்கர்"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "ஒலிதடுக்கப்பட்டது",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "குழு ஒலியளவு",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "ஒலி இயக்கப்பட்டது",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

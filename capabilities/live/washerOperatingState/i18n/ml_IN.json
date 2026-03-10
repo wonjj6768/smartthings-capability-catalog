@@ -1,0 +1,116 @@
+{
+    "tag": "ml-IN",
+    "label": "വാഷര്‍",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ഉപകരണ നില",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "നിർത്തി"
+                    },
+                    "run": {
+                        "label": "വാഷ്"
+                    },
+                    "pause": {
+                        "label": "തൽ‍ക്കാലം നിർ‍ത്തി"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "വാഷര്‍",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI റിൻസ്"
+                    },
+                    "weightSensing": {
+                        "label": "ഭാരം പരിശോധിക്കൽ"
+                    },
+                    "wash": {
+                        "label": "വാഷ്"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ചുളിവ് തടയൽ"
+                    },
+                    "delayWash": {
+                        "label": "ഡിലേ എൻഡ്"
+                    },
+                    "none": {
+                        "label": "ഒന്നുമല്ല"
+                    },
+                    "airWash": {
+                        "label": "എയർ വാഷ്"
+                    },
+                    "aIWash": {
+                        "label": "AI വാഷ്"
+                    },
+                    "drying": {
+                        "label": "ഉണക്കൽ"
+                    },
+                    "spin": {
+                        "label": "തിരിക്കുക"
+                    },
+                    "aISpin": {
+                        "label": "AI സ്പിൻ"
+                    },
+                    "cooling": {
+                        "label": "തണുപ്പിക്കൽ"
+                    },
+                    "preWash": {
+                        "label": "പ്രീ-വാഷിംഗ്"
+                    },
+                    "finish": {
+                        "label": "പൂർത്തിയായി"
+                    },
+                    "rinse": {
+                        "label": "കഴുകൽ"
+                    },
+                    "freezeProtection": {
+                        "label": "ഫ്രീസ് സംരക്ഷണം"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "നിർത്തി"
+                        },
+                        "run": {
+                            "label": "വാഷ്"
+                        },
+                        "pause": {
+                            "label": "തൽ‍ക്കാലം നിർ‍ത്തി"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

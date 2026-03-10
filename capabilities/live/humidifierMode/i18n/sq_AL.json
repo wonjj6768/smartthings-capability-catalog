@@ -1,0 +1,53 @@
+{
+    "tag": "sq-AL",
+    "label": "Regjimi i lagështuesit",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Regjimi i lagështuesit",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{attribute}} i {{device.label}} ishte {{value}}.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "high": {
+                        "label": "E lartë"
+                    },
+                    "low": {
+                        "label": "E ulët"
+                    },
+                    "medium": {
+                        "label": "Mesatare"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "high": {
+                            "label": "E lartë"
+                        },
+                        "low": {
+                            "label": "E ulët"
+                        },
+                        "medium": {
+                            "label": "Mesatare"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

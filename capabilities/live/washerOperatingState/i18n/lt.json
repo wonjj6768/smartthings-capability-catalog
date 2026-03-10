@@ -1,0 +1,116 @@
+{
+    "tag": "lt",
+    "label": "Skalbyklė",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Įrenginio būsena",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Sustabdyta"
+                    },
+                    "run": {
+                        "label": "Skalbimas"
+                    },
+                    "pause": {
+                        "label": "Pristabdyta"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Skalbyklė",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "DI skalavimas"
+                    },
+                    "weightSensing": {
+                        "label": "Svorio tikrinimas"
+                    },
+                    "wash": {
+                        "label": "Skalbimas"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Apsauga nuo glamžymosi"
+                    },
+                    "delayWash": {
+                        "label": "Pauzė pabaiga"
+                    },
+                    "none": {
+                        "label": "Nėra"
+                    },
+                    "airWash": {
+                        "label": "Air Wash"
+                    },
+                    "aIWash": {
+                        "label": "DI skalbimas"
+                    },
+                    "drying": {
+                        "label": "Džiovinimas"
+                    },
+                    "spin": {
+                        "label": "Sukti"
+                    },
+                    "aISpin": {
+                        "label": "DI gręžimas"
+                    },
+                    "cooling": {
+                        "label": "Vėsta"
+                    },
+                    "preWash": {
+                        "label": "Mirkymas"
+                    },
+                    "finish": {
+                        "label": "Baigta"
+                    },
+                    "rinse": {
+                        "label": "Skalauti"
+                    },
+                    "freezeProtection": {
+                        "label": "Apsauga nuo sustabdymo"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Sustabdyta"
+                        },
+                        "run": {
+                            "label": "Skalbimas"
+                        },
+                        "pause": {
+                            "label": "Pristabdyta"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

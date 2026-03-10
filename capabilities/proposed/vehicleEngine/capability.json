@@ -1,0 +1,49 @@
+{
+    "id": "vehicleEngine",
+    "version": 1,
+    "status": "proposed",
+    "name": "Vehicle Engine",
+    "ephemeral": false,
+    "attributes": {
+        "engineState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "starting",
+                            "running",
+                            "unknown",
+                            "off"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "startEngine",
+                    "value": "running"
+                },
+                {
+                    "command": "stopEngine",
+                    "value": "off"
+                }
+            ]
+        }
+    },
+    "commands": {
+        "startEngine": {
+            "arguments": [],
+            "name": "startEngine"
+        },
+        "stopEngine": {
+            "arguments": [],
+            "name": "stopEngine"
+        }
+    }
+}

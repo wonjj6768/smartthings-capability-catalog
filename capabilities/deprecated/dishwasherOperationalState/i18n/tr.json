@@ -1,0 +1,91 @@
+{
+    "tag": "tr",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "tamamlanma zamanı",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "makine durumu",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "durdu"
+                    },
+                    "run": {
+                        "label": "çalışıyor"
+                    },
+                    "pause": {
+                        "label": "duraklatıldı"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "desteklenen makine durumları",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "bulaşık makinesi işi durumu",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "ön su süzme"
+                    },
+                    "drying": {
+                        "label": "kurutma"
+                    },
+                    "spin": {
+                        "label": "çevirme"
+                    },
+                    "cooling": {
+                        "label": "soğutma"
+                    },
+                    "wash": {
+                        "label": "yıkama"
+                    },
+                    "wrinklePrevent": {
+                        "label": "kırışıklıkları önleme"
+                    },
+                    "finish": {
+                        "label": "bitirme"
+                    },
+                    "prewash": {
+                        "label": "ön yıkama"
+                    },
+                    "airwash": {
+                        "label": "havalı yıkama"
+                    },
+                    "rinse": {
+                        "label": "durulama"
+                    },
+                    "unknown": {
+                        "label": "bilinmiyor"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

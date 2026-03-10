@@ -1,0 +1,41 @@
+{
+    "tag": "zh-TW",
+    "label": "Media Playback Button",
+    "description": "Allows for the control of a media playback device with stateless action buttons",
+    "attributes": {
+        "availableMediaPlaybackButtons": {
+            "label": "configured buttons",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "play": {
+                            "label": "播放"
+                        },
+                        "rewind": {
+                            "label": "倒轉"
+                        },
+                        "stop": {
+                            "label": "停止"
+                        },
+                        "fastForward": {
+                            "label": "快轉"
+                        },
+                        "pause": {
+                            "label": "暫停"
+                        }
+                    },
+                    "description": "The button in availableMediaPlaybackButtons to send to the device"
+                }
+            }
+        }
+    }
+}

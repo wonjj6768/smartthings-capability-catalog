@@ -1,0 +1,113 @@
+{
+    "tag": "gl",
+    "label": "Dryer Operating State",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Hora de finalización",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Estado da máquina",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Parar"
+                    },
+                    "run": {
+                        "label": "Executar"
+                    },
+                    "pause": {
+                        "label": "Deter"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Estado da máquina admitido",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Estado de traballo da secadora",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Detección de peso"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Prevención de engurras"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Lavado con retardo"
+                    },
+                    "finished": {
+                        "label": "Finalizado"
+                    },
+                    "none": {
+                        "label": "Ningún"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Secando"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Arrefriar"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Detido"
+                        },
+                        "run": {
+                            "label": "Secando"
+                        },
+                        "pause": {
+                            "label": "En pausa"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

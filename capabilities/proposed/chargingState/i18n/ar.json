@@ -1,0 +1,41 @@
+{
+    "tag": "ar",
+    "label": "حالة الشحن",
+    "description": "The current status of battery charging",
+    "attributes": {
+        "supportedChargingStates": {
+            "label": "Supported charging states",
+            "description": "The list of charging states that the device supports. Optional, defaults to all states if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "حالة الشحن",
+            "description": "The current charging state of the device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "غير جاهز"
+                    },
+                    "other": {
+                        "label": "غير ذلك"
+                    },
+                    "discharging": {
+                        "label": "تفريغ الشحن"
+                    },
+                    "charging": {
+                        "label": "الشحن"
+                    },
+                    "fullyCharged": {
+                        "label": "تم الشحن بالكامل"
+                    },
+                    "error": {
+                        "label": "غير متوفر"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

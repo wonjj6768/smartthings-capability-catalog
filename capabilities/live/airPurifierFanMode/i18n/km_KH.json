@@ -1,0 +1,83 @@
+{
+    "tag": "km-KH",
+    "label": "ទម្រង់​កង្ហារ​នៃ​ប្រដាប់​បន្សុទ្ធ​ខ្យល់",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "ទម្រង់​កង្ហារ​នៃ​ប្រដាប់​បន្សុទ្ធ​ខ្យល់",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "គេង"
+                    },
+                    "auto": {
+                        "label": "ស្វ័យប្រវត្តិ"
+                    },
+                    "high": {
+                        "label": "ខ្ពស់"
+                    },
+                    "low": {
+                        "label": "ទាប"
+                    },
+                    "windFree": {
+                        "label": "គ្មាន​ខ្យល់"
+                    },
+                    "medium": {
+                        "label": "មធ្យម"
+                    },
+                    "quiet": {
+                        "label": "ស្ងាត់"
+                    },
+                    "off": {
+                        "label": "បិទ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "គេង"
+                        },
+                        "high": {
+                            "label": "ខ្ពស់"
+                        },
+                        "auto": {
+                            "label": "ស្វ័យប្រវត្តិ"
+                        },
+                        "windFree": {
+                            "label": "គ្មាន​ខ្យល់"
+                        },
+                        "low": {
+                            "label": "ទាប"
+                        },
+                        "medium": {
+                            "label": "មធ្យម"
+                        },
+                        "quiet": {
+                            "label": "ស្ងាត់"
+                        },
+                        "off": {
+                            "label": "បិទ"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

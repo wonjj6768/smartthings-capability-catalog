@@ -1,0 +1,41 @@
+{
+    "tag": "zh-TW",
+    "label": "隨機播放",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "隨機播放",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "關"
+                    },
+                    "enabled": {
+                        "label": "開"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "關"
+                        },
+                        "enabled": {
+                            "label": "開"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "id": "sounds",
+    "version": 1,
+    "status": "proposed",
+    "name": "Sounds",
+    "ephemeral": false,
+    "attributes": {
+        "selectedSound": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setSelectedSound"
+        },
+        "supportedSounds": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "id": {
+                                    "type": "integer"
+                                },
+                                "label": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setSelectedSound": {
+            "name": "setSelectedSound",
+            "arguments": [
+                {
+                    "name": "id",
+                    "schema": {
+                        "type": "integer"
+                    },
+                    "optional": false
+                }
+            ]
+        },
+        "playSound": {
+            "name": "playSound",
+            "arguments": []
+        }
+    }
+}

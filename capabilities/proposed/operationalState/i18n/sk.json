@@ -1,0 +1,71 @@
+{
+    "tag": "sk",
+    "label": "Stav",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Stav",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Beží"
+                    },
+                    "stopped": {
+                        "label": "Zastavené"
+                    },
+                    "paused": {
+                        "label": "Pozastav."
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Nepodarilo sa dokončiť"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Nepodarilo sa spustiť"
+                    },
+                    "standby": {
+                        "label": "Pohotovostný režim"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Nepodarilo sa vykonať akciu"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Pokračovať",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Zastaviť",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Štart",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pozastaviť",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

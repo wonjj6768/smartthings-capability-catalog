@@ -1,0 +1,32 @@
+{
+    "tag": "hi",
+    "label": "पालतू जानवर के खाने का बर्तन",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "पालतू जानवर के खाने का बर्तन",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "चालू"
+                    },
+                    "feeding": {
+                        "label": "खिलाना"
+                    },
+                    "error": {
+                        "label": "कुछ समस्या है"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "खिलाना",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

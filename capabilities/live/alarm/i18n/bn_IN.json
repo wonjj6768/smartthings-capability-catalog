@@ -1,0 +1,50 @@
+{
+    "tag": "bn-IN",
+    "label": "অ্যালার্মের ধরণ",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "অ্যালার্মের ধরণ",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{device.label}} এর {{attribute}} হলো: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "সাইরেন"
+                    },
+                    "strobe": {
+                        "label": "স্ট্রোব"
+                    },
+                    "off": {
+                        "label": "বন্ধ করুন"
+                    },
+                    "both": {
+                        "label": "সাইরেন ও স্ট্রোব"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "সাইরেন",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "স্ট্রোব",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "বন্ধ করুন",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "সাইরেন ও স্ট্রোব",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

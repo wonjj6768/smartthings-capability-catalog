@@ -1,0 +1,149 @@
+{
+    "id": "fanOscillationMode",
+    "version": 1,
+    "status": "live",
+    "name": "Fan Oscillation Mode",
+    "ephemeral": false,
+    "attributes": {
+        "fanOscillationMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "FanOscillationMode",
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "individual",
+                            "fixed",
+                            "vertical",
+                            "horizontal",
+                            "all",
+                            "indirect",
+                            "direct",
+                            "fixedCenter",
+                            "fixedLeft",
+                            "fixedRight",
+                            "far",
+                            "wide",
+                            "mid",
+                            "spot",
+                            "swing",
+                            "leftZone",
+                            "rightZone"
+                        ]
+                    }
+                }
+            }
+        },
+        "supportedFanOscillationModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "items": {
+                            "title": "FanOscillationMode",
+                            "type": "string",
+                            "enum": [
+                                "off",
+                                "individual",
+                                "fixed",
+                                "vertical",
+                                "horizontal",
+                                "all",
+                                "indirect",
+                                "direct",
+                                "fixedCenter",
+                                "fixedLeft",
+                                "fixedRight",
+                                "far",
+                                "wide",
+                                "mid",
+                                "spot",
+                                "swing",
+                                "leftZone",
+                                "rightZone"
+                            ]
+                        },
+                        "type": "array"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "availableFanOscillationModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "items": {
+                            "title": "FanOscillationMode",
+                            "type": "string",
+                            "enum": [
+                                "off",
+                                "individual",
+                                "fixed",
+                                "vertical",
+                                "horizontal",
+                                "all",
+                                "indirect",
+                                "direct",
+                                "fixedCenter",
+                                "fixedLeft",
+                                "fixedRight",
+                                "far",
+                                "wide",
+                                "mid",
+                                "spot",
+                                "swing",
+                                "leftZone",
+                                "rightZone"
+                            ]
+                        },
+                        "type": "array"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "arguments": [
+                {
+                    "name": "fanOscillationMode",
+                    "schema": {
+                        "title": "FanOscillationMode",
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "individual",
+                            "fixed",
+                            "vertical",
+                            "horizontal",
+                            "all",
+                            "indirect",
+                            "direct",
+                            "fixedCenter",
+                            "fixedLeft",
+                            "fixedRight",
+                            "far",
+                            "wide",
+                            "mid",
+                            "spot",
+                            "swing",
+                            "leftZone",
+                            "rightZone"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setFanOscillationMode"
+        }
+    }
+}

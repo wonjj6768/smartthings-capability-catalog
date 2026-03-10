@@ -1,0 +1,100 @@
+{
+    "tag": "el",
+    "label": "Ομάδα ηχείων",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Σίγαση ομάδας",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Η σίγαση καταργήθηκε"
+                    },
+                    "muted": {
+                        "label": "Σε σίγαση"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Αναγνώριση ελεγκτή ομάδας",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Ομαδοποιημένη ταυτότητα",
+            "description": "An identifier for the group",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Ένταση ομάδας",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "Στοιχείο «{{attribute}}» στη συσκευή {{device.label}}: {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Ομάδα ηχείων",
+            "description": "Current role in the group",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Μη ομαδοποιημένο"
+                    },
+                    "auxilary": {
+                        "label": "Δευτερεύον ηχείο"
+                    },
+                    "primary": {
+                        "label": "Κύριο ηχείο"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Σε σίγαση",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Ένταση ομάδας",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Η σίγαση καταργήθηκε",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

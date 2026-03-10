@@ -1,0 +1,152 @@
+{
+    "tag": "ka-GE",
+    "label": "ვენტილატორის ოსცილატორი",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "ვენტილატორის ოსცილატორი",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "ყველა"
+                    },
+                    "individual": {
+                        "label": "ინდივიდუალური"
+                    },
+                    "indirect": {
+                        "label": "არაპირდაპირი"
+                    },
+                    "wide": {
+                        "label": "ფართო"
+                    },
+                    "direct": {
+                        "label": "პირდაპირი"
+                    },
+                    "mid": {
+                        "label": "საშუალო"
+                    },
+                    "vertical": {
+                        "label": "ვერტიკალ."
+                    },
+                    "off": {
+                        "label": "გამორთვა"
+                    },
+                    "horizontal": {
+                        "label": "ჰორიზონტ."
+                    },
+                    "fixedLeft": {
+                        "label": "მარცხნივ"
+                    },
+                    "swing": {
+                        "label": "რყევა"
+                    },
+                    "rightZone": {
+                        "label": "მარჯვენა ზონა"
+                    },
+                    "far": {
+                        "label": "გრძელი"
+                    },
+                    "spot": {
+                        "label": "ადგილი"
+                    },
+                    "fixedRight": {
+                        "label": "მარჯვნივ"
+                    },
+                    "fixedCenter": {
+                        "label": "ცენტრი"
+                    },
+                    "fixed": {
+                        "label": "ფიქსირებული"
+                    },
+                    "leftZone": {
+                        "label": "მარცხენა ზონა"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "ყველა"
+                        },
+                        "wide": {
+                            "label": "ფართო"
+                        },
+                        "individual": {
+                            "label": "ინდივიდუალური"
+                        },
+                        "indirect": {
+                            "label": "არაპირდაპირი"
+                        },
+                        "direct": {
+                            "label": "პირდაპირი"
+                        },
+                        "vertcal": {
+                            "label": "ვერტიკალ."
+                        },
+                        "mid": {
+                            "label": "საშუალო"
+                        },
+                        "vertical": {
+                            "label": "ვერტიკალ."
+                        },
+                        "off": {
+                            "label": "გამორთვა"
+                        },
+                        "fixedLeft": {
+                            "label": "მარცხნივ"
+                        },
+                        "horizontal": {
+                            "label": "ჰორიზონტ."
+                        },
+                        "swing": {
+                            "label": "რყევა"
+                        },
+                        "rightZone": {
+                            "label": "მარჯვენა ზონა"
+                        },
+                        "far": {
+                            "label": "გრძელი"
+                        },
+                        "spot": {
+                            "label": "ადგილი"
+                        },
+                        "fixedRight": {
+                            "label": "მარჯვნივ"
+                        },
+                        "fixedCenter": {
+                            "label": "ცენტრი"
+                        },
+                        "fixed": {
+                            "label": "ფიქსირებული"
+                        },
+                        "leftZone": {
+                            "label": "მარცხენა ზონა"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

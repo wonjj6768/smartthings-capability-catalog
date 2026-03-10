@@ -1,0 +1,47 @@
+{
+    "tag": "tl",
+    "label": "Mode",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Mode",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Mataas"
+                    },
+                    "regular": {
+                        "label": "Katamtaman"
+                    },
+                    "lowHeat": {
+                        "label": "Mababa"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Mataas"
+                        },
+                        "lowHeat": {
+                            "label": "Mababa"
+                        },
+                        "regular": {
+                            "label": "Katamtaman"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

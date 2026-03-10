@@ -1,0 +1,91 @@
+{
+    "tag": "el",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Χρόνος ολοκλήρωσης",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Κατάσταση μηχανήματος",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Διακοπή"
+                    },
+                    "run": {
+                        "label": "Εκτέλεση"
+                    },
+                    "pause": {
+                        "label": "Παύση"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Υποστηριζόμενη κατάσταση μηχανήματος",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Κατάσταση εργασίας πλυντηρίου πιάτων",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Προκαταρκτική αποστράγγιση"
+                    },
+                    "drying": {
+                        "label": "Στέγνωμα"
+                    },
+                    "spin": {
+                        "label": "Περιστροφή"
+                    },
+                    "cooling": {
+                        "label": "Ψύξη"
+                    },
+                    "wash": {
+                        "label": "Πλύση"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Αποφυγή τσαλακώματος"
+                    },
+                    "finish": {
+                        "label": "Τέλος"
+                    },
+                    "prewash": {
+                        "label": "Πρόπλυση"
+                    },
+                    "airwash": {
+                        "label": "Πλύση με αέρα"
+                    },
+                    "rinse": {
+                        "label": "Ξέβγαλμα"
+                    },
+                    "unknown": {
+                        "label": "Άγνωστο"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,116 @@
+{
+    "tag": "et",
+    "label": "Washer Operating State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "lõpetamise aeg",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "masina olek",
+            "description": "Current status of the washer",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "seiskunud"
+                    },
+                    "run": {
+                        "label": "aktiivne"
+                    },
+                    "pause": {
+                        "label": "pausil"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "pesumasina tööolek",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "aIRinse"
+                    },
+                    "weightSensing": {
+                        "label": "massituvastus"
+                    },
+                    "wash": {
+                        "label": "pesemine"
+                    },
+                    "wrinklePrevent": {
+                        "label": "kortsude vältimine"
+                    },
+                    "delayWash": {
+                        "label": "viivitusega pesu"
+                    },
+                    "none": {
+                        "label": "puudub"
+                    },
+                    "airWash": {
+                        "label": "õhkpesu"
+                    },
+                    "aIWash": {
+                        "label": "aIWash"
+                    },
+                    "drying": {
+                        "label": "kuivatamine"
+                    },
+                    "spin": {
+                        "label": "tsentrifuug"
+                    },
+                    "aISpin": {
+                        "label": "aISpin"
+                    },
+                    "cooling": {
+                        "label": "jahutamine"
+                    },
+                    "preWash": {
+                        "label": "eelpesu"
+                    },
+                    "finish": {
+                        "label": "lõpetamine"
+                    },
+                    "rinse": {
+                        "label": "loputus"
+                    },
+                    "freezeProtection": {
+                        "label": "Külmumiskaitse"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "toetatud masinaolekud",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Lõpetatud"
+                        },
+                        "run": {
+                            "label": "Pesemine"
+                        },
+                        "pause": {
+                            "label": "Peatatud"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

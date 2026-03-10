@@ -1,0 +1,83 @@
+{
+    "tag": "mn-MN",
+    "label": "Агаар цэвэршүүлэгч сэнсний горим",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Агаар цэвэршүүлэгч сэнсний горим",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Нойр"
+                    },
+                    "auto": {
+                        "label": "Автомат"
+                    },
+                    "high": {
+                        "label": "Өндөр"
+                    },
+                    "low": {
+                        "label": "Бага"
+                    },
+                    "windFree": {
+                        "label": "Салхигүй"
+                    },
+                    "medium": {
+                        "label": "Дунд зэргийн"
+                    },
+                    "quiet": {
+                        "label": "Чимээгүй"
+                    },
+                    "off": {
+                        "label": "Унтраах"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Нойр"
+                        },
+                        "high": {
+                            "label": "Өндөр"
+                        },
+                        "auto": {
+                            "label": "Автомат"
+                        },
+                        "windFree": {
+                            "label": "Салхигүй"
+                        },
+                        "low": {
+                            "label": "Бага"
+                        },
+                        "medium": {
+                            "label": "Дунд зэргийн"
+                        },
+                        "quiet": {
+                            "label": "Чимээгүй"
+                        },
+                        "off": {
+                            "label": "Унтраах"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

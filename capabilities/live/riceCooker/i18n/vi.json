@@ -1,0 +1,1171 @@
+{
+    "tag": "vi",
+    "label": "Rice Cooker",
+    "description": "Control and monitor the cooking functions and status of a rice cooker.",
+    "attributes": {
+        "completionTime": {
+            "label": "Thời gian còn lại",
+            "description": "The running completion time for the rice cooker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedulingEnabled": {
+            "label": "Lịch biểu",
+            "description": "Whether the rice cooker supports scheduled cooking",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "scheduledTime": {
+            "label": "Thời gian kết thúc theo lịch",
+            "description": "Scheduled start time for rice cooker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "cookerState": {
+            "label": "Trạng thái của nồi",
+            "description": "Current state of the rice cooker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Đang chạy"
+                    },
+                    "ready": {
+                        "label": "Sẵn sàng"
+                    },
+                    "scheduled": {
+                        "label": "Nấu theo lịch trình"
+                    },
+                    "error": {
+                        "label": "Đã xảy ra sự cố"
+                    }
+                }
+            }
+        },
+        "supportedCookerModes": {
+            "label": "supported rice cooker modes",
+            "description": "Modes supported by the rice cooker running state",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "reheating": {
+                        "label": "reheating"
+                    },
+                    "soakInnerPot": {
+                        "label": "soak inner pot"
+                    },
+                    "keepWarm": {
+                        "label": "keep warm"
+                    },
+                    "cooking": {
+                        "label": "cooking"
+                    },
+                    "autoClean": {
+                        "label": "auto clean"
+                    }
+                }
+            }
+        },
+        "schedulableMenus": {
+            "label": "Schedulable Menus",
+            "description": "Menus for this rice cooker that can be scheduled",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "mixedGrainForSaladWithAdlay": {
+                        "label": "Mixed Grain for Salad with Adlay"
+                    },
+                    "scorchedRiceTea": {
+                        "label": "Scorched Rice Tea"
+                    },
+                    "odaemi": {
+                        "label": "Odaemi"
+                    },
+                    "riceWithRipeKimchiAndAbaloneInHotPot": {
+                        "label": "Rice with Ripe Kimchi and Abalone in Hot Pot"
+                    },
+                    "mixedGrainsQuick": {
+                        "label": "Mixed Grains Quick"
+                    },
+                    "alchanmi": {
+                        "label": "Alchanmi"
+                    },
+                    "riceForGimbap": {
+                        "label": "Rice for Gimbap"
+                    },
+                    "beef,ShiitakeMushroom,EggPorridge": {
+                        "label": "Beef, Shiitake Mushroom, Egg Porridge"
+                    },
+                    "frozenMixedGrain": {
+                        "label": "Frozen Mixed Grain"
+                    },
+                    "stickyPlainRice": {
+                        "label": "Sticky Plain Rice"
+                    },
+                    "beef,Cabbage,WhiteMushroom,Jujube,SoftBoiledRice": {
+                        "label": "Beef,Cabbage,White Mushroom,Jujube,Soft Boiled Rice"
+                    },
+                    "broccoliPorridge": {
+                        "label": "Broccoli Porridge"
+                    },
+                    "riceWithBeans": {
+                        "label": "Rice with Beans"
+                    },
+                    "babyFood": {
+                        "label": "Baby Food"
+                    },
+                    "barleyMixedGrainRice": {
+                        "label": "Barley Mixed Grain Rice"
+                    },
+                    "codFlesh,SweetPumpkin,Mung-BeanSprouts,BlackSesame,SoftBoiledRice": {
+                        "label": "Cod Flesh, Sweet Pumpkin, Mung-Bean Sprouts, Black Sesame, Soft Boiled Rice"
+                    },
+                    "riceWithTruffledBulgogiInHotPot": {
+                        "label": "Rice with Truffled Bulgogi in Hot Pot"
+                    },
+                    "riceWithAbaloneInHotPot": {
+                        "label": "Rice with Abalone in Hot Pot"
+                    },
+                    "chicken,SweetPumpkin,Cabbage,StickyRicePorridge": {
+                        "label": "Chicken, Sweet Pumpkin, Cabbage, Sticky Rice Porridge"
+                    },
+                    "mixedGrainForSaladWithQuinoa(2Cup)": {
+                        "label": "Mixed Grain for Salad with Quinoa (2Cup)"
+                    },
+                    "mixedGrainForSalad": {
+                        "label": "Mixed Grain for Salad"
+                    },
+                    "steamedSweetPotato": {
+                        "label": "Steamed Sweet Potato"
+                    },
+                    "mixedGrainForSaladWithLentilBean": {
+                        "label": "Mixed Grain for Salad with Lentil Bean"
+                    },
+                    "mixedGrainForSaladWithLentilBean(2Cup)": {
+                        "label": "Mixed Grain For Salad with Lentil Bean (2 Cup)"
+                    },
+                    "mixedGrainForSaladWithBrownRice": {
+                        "label": "Mixed Grain for Salad with Brown Rice"
+                    },
+                    "oatRice": {
+                        "label": "Oat Rice"
+                    },
+                    "riceWithBrackenAndSteakInHotPot": {
+                        "label": "Rice with Bracken and Steak in Hot Pot"
+                    },
+                    "cauldronRice": {
+                        "label": "Cauldron Rice"
+                    },
+                    "mixedGrainForSaladWithChickpea": {
+                        "label": "Mixed Grain for Salad with Chickpea"
+                    },
+                    "highHeatMixedGrains": {
+                        "label": "High Heat Mixed Grains"
+                    },
+                    "riceWithSteakInHotPot": {
+                        "label": "rice with Steak in Hot Pot"
+                    },
+                    "germinatedBrownRice": {
+                        "label": "Germinated Brown Rice"
+                    },
+                    "mixedGrainForSaladWithBarley": {
+                        "label": "Mixed Grain for Salad with Barley"
+                    },
+                    "galbijjim": {
+                        "label": "Galbijjim"
+                    },
+                    "riceWithSeasonedVegetablesInHotPot": {
+                        "label": "Rice with Seasoned Vegetables in Hot Pot"
+                    },
+                    "riceWithWebfootOctopusAndSaussureaInHotPot": {
+                        "label": "Rice with Webfoot Octopus and Saussurea in Hot Pot"
+                    },
+                    "mixedGrainForSaladWithQuinoa": {
+                        "label": "Mixed Grain for Salad with Quinoa"
+                    },
+                    "mixedGrainForSaladWithBrownRice(2Cup)": {
+                        "label": "Mixed Grain for Salad with Brown Rice (2 Cup)"
+                    },
+                    "mixedGrainForVitality": {
+                        "label": "Mixed Grain for Vitality"
+                    },
+                    "plainQuick": {
+                        "label": "Plain Quick"
+                    },
+                    "mixedGrainForSaladWithChickpea(2Cup)": {
+                        "label": "Mixed Grain for Salad with Chickpea (2 Cup)"
+                    },
+                    "wellCookedPlainRice": {
+                        "label": "Well Cooked Plain Rice"
+                    },
+                    "beef,Beet,EnokiMushroom,PerillaSeeds,SoftBoiledRice": {
+                        "label": "Beef, Beet, Enoki Mushroom, Perilla Seeds, Soft Boiled Rice"
+                    },
+                    "vegetableRice": {
+                        "label": "Vegetable Rice"
+                    },
+                    "grains": {
+                        "label": "Grains"
+                    },
+                    "frozenPlainRice": {
+                        "label": "Frozen Plain Rice"
+                    },
+                    "mixedGrainForSlim": {
+                        "label": "Mixed Grain for Slim"
+                    },
+                    "steamedDish": {
+                        "label": "Steamed Dish"
+                    },
+                    "superGrains": {
+                        "label": "Super Grains"
+                    },
+                    "plainPorridge": {
+                        "label": "Plain Porridge"
+                    },
+                    "kamutRice": {
+                        "label": "Kamut Rice"
+                    },
+                    "mixedGrainForSaladWithKamut": {
+                        "label": "Mixed Grain for Salad with Kamut"
+                    },
+                    "sousVide": {
+                        "label": "Sous Vide"
+                    },
+                    "riceWithAssortedMushrommsInHotPot": {
+                        "label": "Rice with Assorted Mushromms in Hot Pot"
+                    },
+                    "bakedEgg": {
+                        "label": "Baked Egg"
+                    },
+                    "chickpeaRice": {
+                        "label": "Chickpea Rice"
+                    },
+                    "pineNutPorridge": {
+                        "label": "Pine Nut Porridge"
+                    },
+                    "mixedGrainForSaladWithQuinoa(1Cup)": {
+                        "label": "Mixed Grain for Salad with Quinoa (1Cup)"
+                    },
+                    "babyFoodStep1": {
+                        "label": "Baby Food Step 1"
+                    },
+                    "babyFoodStep2": {
+                        "label": "Baby Food Step 2"
+                    },
+                    "babyFoodStep3": {
+                        "label": "Baby Food Step 3"
+                    },
+                    "haedeul": {
+                        "label": "Haedeul"
+                    },
+                    "mixedGrainForSaladWithLentilBean(1Cup)": {
+                        "label": "Mixed Grain for Salad with Lentil Bean (1Cup)"
+                    },
+                    "brownRice100": {
+                        "label": "Brown Rice 100%"
+                    },
+                    "konjacRice": {
+                        "label": "Konjac Rice"
+                    },
+                    "beef,Apple,BroccoliPorridge": {
+                        "label": "Beef, Apple, Broccoli Porridge"
+                    },
+                    "mixedGrainForSaladWithOatRice": {
+                        "label": "Mixed Grain for Salad with Oat Rice"
+                    },
+                    "quinoaRice": {
+                        "label": "Quinoa Rice"
+                    },
+                    "abalonePorridge": {
+                        "label": "Abalone Porridge"
+                    },
+                    "whiteRice": {
+                        "label": "White Rice"
+                    },
+                    "yakbab": {
+                        "label": "Yakbab"
+                    },
+                    "mixedGrains": {
+                        "label": "Mixed Grains"
+                    },
+                    "riceWithBeefAndBeanSproutsInHotPot": {
+                        "label": "Rice with Beef and Bean Sprouts in Hot Pot"
+                    },
+                    "mixedGrainForSaladWithBrownRice(1Cup)": {
+                        "label": "Mixed Grain for Salad with Brown Rice (1 Cup)"
+                    },
+                    "cod-Meat,Vitamin,CarrotPorridge": {
+                        "label": "Cod-Meat, Vitamin, Carrot Porridge"
+                    },
+                    "quickMeal": {
+                        "label": "Quick Meal"
+                    },
+                    "riceWithSpicyWebfootOctopusInHotPot": {
+                        "label": "Rice with Spicy Webfoot Octopus in Hot Pot"
+                    },
+                    "mixedGrainForSaladWithMillet": {
+                        "label": "Mixed Grain for Salad with Millet"
+                    },
+                    "scorchedRice": {
+                        "label": "Scorched Rice"
+                    },
+                    "steamedPotato": {
+                        "label": "Steamed Potato"
+                    },
+                    "chicken,PineNut,Chestnut,Spinach,SoftBoiledRice": {
+                        "label": "Chicken, Pine Nut, Chestnut, Spinach, Soft Boiled Rice"
+                    },
+                    "riceWithBeefAndAssortedMushroomsInHotPot": {
+                        "label": "Rice with Beef and Assorted Mushrooms in Hot Pot"
+                    },
+                    "chicken,Zucchini,SweetPotato,StickyRicePorridge": {
+                        "label": "Chicken, Zucchini, Sweet Potato, Sticky Rice Porridge"
+                    },
+                    "beef,KingTrumpetMushroom,BroccoliPorridge": {
+                        "label": "Beef, King Trumpet Mushroom, Broccoli Porridge"
+                    },
+                    "nutritiousRiceInHotPot": {
+                        "label": "Nutritious Rice in Hot Pot"
+                    },
+                    "chicken,Cheese,Beet,Eggplant,SoftBoiledRice": {
+                        "label": "Chicken, Cheese, Beet, Eggplant, Soft Boiled Rice"
+                    },
+                    "noPressureSteaming": {
+                        "label": "No Pressure Steaming"
+                    },
+                    "chicken,SweetPotato,Beet,BeetPorridge": {
+                        "label": "Chicken, Sweet Potato, Beet, Beet Porridge"
+                    },
+                    "beef,Zucchini,PearPorridge": {
+                        "label": "Beef, Zucchini, Pear Porridge"
+                    },
+                    "nutritiousPorridge": {
+                        "label": "Nutritious Porridge"
+                    },
+                    "potatoCarrotPorridge": {
+                        "label": "Potato Carrot Porridge"
+                    },
+                    "chicken,BeanSprouts,Jujube,StickyRicePorridge": {
+                        "label": "Chicken, Bean Sprouts, Jujube, Sticky Rice Porridge"
+                    },
+                    "chicken,BokChoy,BananaPorridge": {
+                        "label": "Chicken, BokChoy, Banana Porridge"
+                    },
+                    "samgyetang": {
+                        "label": "Samgyetang"
+                    },
+                    "boiledEgg": {
+                        "label": "Boiled Egg"
+                    },
+                    "mixedGrainForSaladWithChickpea(1Cup)": {
+                        "label": "Mixed Grain for Salad with Chickpea (1 Cup)"
+                    },
+                    "lentilBeanRice": {
+                        "label": "Lentil Bean Rice"
+                    }
+                }
+            }
+        },
+        "startTime": {
+            "label": "Thời gian nóng",
+            "description": "Start time of the rice cooker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "cookerMode": {
+            "label": "Chế độ",
+            "description": "The running Modes of the rice cooker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "reheating": {
+                        "label": "Hâm nóng lại"
+                    },
+                    "soakInnerPot": {
+                        "label": "Ngâm bên trong nồi"
+                    },
+                    "keepWarm": {
+                        "label": "Nóng"
+                    },
+                    "cooking": {
+                        "label": "Đầu bếp"
+                    },
+                    "autoClean": {
+                        "label": "Vệ sinh tự động"
+                    }
+                }
+            }
+        },
+        "menu": {
+            "label": "Menu",
+            "description": "The rice cooker menu",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "mixedGrainForSaladWithAdlay": {
+                        "label": "Ngũ cốc và hạt ý dĩ trộn salad"
+                    },
+                    "scorchedRiceTea": {
+                        "label": "Trà cơm cháy"
+                    },
+                    "odaemi": {
+                        "label": "Odaemi"
+                    },
+                    "mixedGrainsQuick": {
+                        "label": "Ngũ cốc trộn nhanh"
+                    },
+                    "alchanmi": {
+                        "label": "Alchanmi"
+                    },
+                    "riceWithRipeKimchiAndAbaloneInHotPot": {
+                        "label": "Cơm thố đá với bào ngư và kim chi chín"
+                    },
+                    "riceForGimbap": {
+                        "label": "Cơm làm món kimbap"
+                    },
+                    "beef,ShiitakeMushroom,EggPorridge": {
+                        "label": "Cháo thịt bò, nấm đông cô, trứng"
+                    },
+                    "stickyPlainRice": {
+                        "label": "Gạo nếp trắng"
+                    },
+                    "frozenMixedGrain": {
+                        "label": "Ngũ cốc hỗn hợp đông lạnh"
+                    },
+                    "beef,Cabbage,WhiteMushroom,Jujube,SoftBoiledRice": {
+                        "label": "Cơm nấu mềm với thịt bò, bắp cải, nấm trắng, táo tàu"
+                    },
+                    "broccoliPorridge": {
+                        "label": "Cháo bông cải xanh"
+                    },
+                    "riceWithBeans": {
+                        "label": "Cơm với đậu"
+                    },
+                    "barleyMixedGrainRice": {
+                        "label": "Cơm với lúa mạch và ngũ cốc hỗn hợp"
+                    },
+                    "babyFood": {
+                        "label": "Đồ ăn em bé"
+                    },
+                    "codFlesh,SweetPumpkin,Mung-BeanSprouts,BlackSesame,SoftBoiledRice": {
+                        "label": "Cơm nấu mềm với cá tuyết, bí đỏ, giá đỗ, mè đen"
+                    },
+                    "riceWithTruffledBulgogiInHotPot": {
+                        "label": "Cơm thố đá với bít tết"
+                    },
+                    "riceWithAbaloneInHotPot": {
+                        "label": "Cơm thố đá với bào ngư"
+                    },
+                    "mixedGrainForSalad": {
+                        "label": "Ngũ cốc trộn salad"
+                    },
+                    "mixedGrainForSaladWithQuinoa(2Cup)": {
+                        "label": "Ngũ cốc và diêm mạch trộn salad (2 chén)"
+                    },
+                    "chicken,SweetPumpkin,Cabbage,StickyRicePorridge": {
+                        "label": "Cháo gà, bí đỏ, bắp cải, gạo nếp"
+                    },
+                    "steamedSweetPotato": {
+                        "label": "Khoai lang hấp"
+                    },
+                    "mixedGrainForSaladWithLentilBean": {
+                        "label": "Ngũ cốc và đậu lăng trộn salad"
+                    },
+                    "oatRice": {
+                        "label": "Cơm với yến mạch"
+                    },
+                    "mixedGrainForSaladWithBrownRice": {
+                        "label": "Ngũ cốc và gạo lứt trộn salad"
+                    },
+                    "mixedGrainForSaladWithLentilBean(2Cup)": {
+                        "label": "Ngũ cốc và đậu lăng trộn salad (2 chén)"
+                    },
+                    "riceWithBrackenAndSteakInHotPot": {
+                        "label": "Cơm thố đá với bít tết và dương xỉ diều hâu"
+                    },
+                    "cauldronRice": {
+                        "label": "Cơm thố đá"
+                    },
+                    "mixedGrainForSaladWithChickpea": {
+                        "label": "Ngũ cốc và đậu gà trộn salad"
+                    },
+                    "highHeatMixedGrains": {
+                        "label": "Hỗn hợp hạt nấu ở nhiệt độ cao"
+                    },
+                    "riceWithSteakInHotPot": {
+                        "label": "Cơm thố đá với bít tết"
+                    },
+                    "germinatedBrownRice": {
+                        "label": "Gạo lứt nảy mầm"
+                    },
+                    "mixedGrainForSaladWithBarley": {
+                        "label": "Ngũ cốc và lúa mạch trộn salad"
+                    },
+                    "riceWithSeasonedVegetablesInHotPot": {
+                        "label": "Cơm thố đá với rau gia vị"
+                    },
+                    "galbijjim": {
+                        "label": "Galbijjim"
+                    },
+                    "riceWithWebfootOctopusAndSaussureaInHotPot": {
+                        "label": "Cơm thố đá với râu bạch tuộc và tuyết liên"
+                    },
+                    "mixedGrainForSaladWithQuinoa": {
+                        "label": "Ngũ cốc và diêm mạch trộn salad"
+                    },
+                    "mixedGrainForSaladWithBrownRice(2Cup)": {
+                        "label": "Ngũ cốc và gạo lứt trộn salad (2 chén)"
+                    },
+                    "mixedGrainForVitality": {
+                        "label": "Ngũ cốc hỗn hợp để cung cấp năng lượng"
+                    },
+                    "plainQuick": {
+                        "label": "Cơm trắng nhanh"
+                    },
+                    "mixedGrainForSaladWithChickpea(2Cup)": {
+                        "label": "Ngũ cốc và đậu gà trộn salad (2 chén)"
+                    },
+                    "wellCookedPlainRice": {
+                        "label": "Cơm trắng nấu chín"
+                    },
+                    "beef,Beet,EnokiMushroom,PerillaSeeds,SoftBoiledRice": {
+                        "label": "Cơm nấu mềm với thịt bò, củ dền, nấm kim châm, hạt tía tô"
+                    },
+                    "vegetableRice": {
+                        "label": "Cơm rau củ"
+                    },
+                    "grains": {
+                        "label": "Ngũ cốc"
+                    },
+                    "frozenPlainRice": {
+                        "label": "Cơm trắng đông lạnh"
+                    },
+                    "customMenu08": {
+                        "label": "customMenu08"
+                    },
+                    "customMenu09": {
+                        "label": "customMenu09"
+                    },
+                    "customMenu02": {
+                        "label": "customMenu02"
+                    },
+                    "mixedGrainForSlim": {
+                        "label": "Ngũ cốc hỗn hợp cho chế độ ăn kiêng giữ dáng thon gọn"
+                    },
+                    "customMenu03": {
+                        "label": "customMenu03"
+                    },
+                    "customMenu01": {
+                        "label": "customMenu01"
+                    },
+                    "customMenu06": {
+                        "label": "customMenu06"
+                    },
+                    "customMenu07": {
+                        "label": "customMenu07"
+                    },
+                    "steamedDish": {
+                        "label": "Món hấp"
+                    },
+                    "customMenu04": {
+                        "label": "customMenu04"
+                    },
+                    "customMenu05": {
+                        "label": "customMenu05"
+                    },
+                    "superGrains": {
+                        "label": "Cơm với siêu ngũ cốc"
+                    },
+                    "customMenu10": {
+                        "label": "customMenu10"
+                    },
+                    "plainPorridge": {
+                        "label": "Cháo trắng"
+                    },
+                    "kamutRice": {
+                        "label": "Cơm với kamut"
+                    },
+                    "mixedGrainForSaladWithKamut": {
+                        "label": "Ngũ cốc và kamut trộn salad"
+                    },
+                    "sousVide": {
+                        "label": "Sous vide"
+                    },
+                    "customMenu19": {
+                        "label": "customMenu19"
+                    },
+                    "riceWithAssortedMushrommsInHotPot": {
+                        "label": "Cơm thố đá với các loại nấm"
+                    },
+                    "customMenu13": {
+                        "label": "customMenu13"
+                    },
+                    "bakedEgg": {
+                        "label": "Trứng nướng"
+                    },
+                    "chickpeaRice": {
+                        "label": "Cơm với đậu gà"
+                    },
+                    "pineNutPorridge": {
+                        "label": "Cháo hạt thông"
+                    },
+                    "customMenu14": {
+                        "label": "customMenu14"
+                    },
+                    "customMenu11": {
+                        "label": "customMenu11"
+                    },
+                    "customMenu12": {
+                        "label": "customMenu12"
+                    },
+                    "customMenu17": {
+                        "label": "customMenu17"
+                    },
+                    "customMenu18": {
+                        "label": "customMenu18"
+                    },
+                    "customMenu15": {
+                        "label": "customMenu15"
+                    },
+                    "customMenu16": {
+                        "label": "customMenu16"
+                    },
+                    "mixedGrainForSaladWithQuinoa(1Cup)": {
+                        "label": "Ngũ cốc và diêm mạch trộn salad (1 chén)"
+                    },
+                    "customMenu20": {
+                        "label": "customMenu20"
+                    },
+                    "babyFoodStep1": {
+                        "label": "Thức ăn dặm cho bé bước 1"
+                    },
+                    "babyFoodStep2": {
+                        "label": "Thức ăn dặm cho bé bước 2"
+                    },
+                    "babyFoodStep3": {
+                        "label": "Thức ăn dặm cho bé bước 3"
+                    },
+                    "haedeul": {
+                        "label": "Haedeul"
+                    },
+                    "mixedGrainForSaladWithLentilBean(1Cup)": {
+                        "label": "Ngũ cốc và đậu lăng trộn salad (1 chén)"
+                    },
+                    "brownRice100": {
+                        "label": "100% gạo lứt"
+                    },
+                    "konjacRice": {
+                        "label": "Gạo Konjac"
+                    },
+                    "mixedGrainForSaladWithOatRice": {
+                        "label": "Ngũ cốc và yến mạch trộn salad"
+                    },
+                    "beef,Apple,BroccoliPorridge": {
+                        "label": "Cháo thịt bò, táo, bông cải xanh"
+                    },
+                    "quinoaRice": {
+                        "label": "Cơm với diêm mạch"
+                    },
+                    "abalonePorridge": {
+                        "label": "Cháo bào ngư"
+                    },
+                    "whiteRice": {
+                        "label": "Gạo trắng"
+                    },
+                    "yakbab": {
+                        "label": "Yakbap"
+                    },
+                    "mixedGrains": {
+                        "label": "Ngũ cốc hỗn hợp"
+                    },
+                    "riceWithBeefAndBeanSproutsInHotPot": {
+                        "label": "Cơm thố đá với thịt bò và giá đỗ"
+                    },
+                    "mixedGrainForSaladWithBrownRice(1Cup)": {
+                        "label": "Ngũ cốc và gạo lứt trộn salad (1 chén)"
+                    },
+                    "cod-Meat,Vitamin,CarrotPorridge": {
+                        "label": "Cháo cá tuyết, vitamin, cà rốt"
+                    },
+                    "quickMeal": {
+                        "label": "Nấu nhanh"
+                    },
+                    "riceWithSpicyWebfootOctopusInHotPot": {
+                        "label": "Cơm thố đá với râu bạch tuộc"
+                    },
+                    "mixedGrainForSaladWithMillet": {
+                        "label": "Ngũ cốc và hạt kê trộn salad"
+                    },
+                    "scorchedRice": {
+                        "label": "Cơm cháy"
+                    },
+                    "steamedPotato": {
+                        "label": "Khoai tây hấp"
+                    },
+                    "riceWithBeefAndAssortedMushroomsInHotPot": {
+                        "label": "Cơm thố đá với thịt bò và các loại nấm"
+                    },
+                    "chicken,PineNut,Chestnut,Spinach,SoftBoiledRice": {
+                        "label": "Cơm nấu mềm với thịt gà, hạt thông, hạt dẻ, cải bó xôi"
+                    },
+                    "chicken,Zucchini,SweetPotato,StickyRicePorridge": {
+                        "label": "Cháo gà, bí ngòi, khoai lang, gạo nếp"
+                    },
+                    "beef,KingTrumpetMushroom,BroccoliPorridge": {
+                        "label": "Cháo thịt bò, nấm đùi gà, bông cải xanh"
+                    },
+                    "nutritiousRiceInHotPot": {
+                        "label": "Cơm thố đá dinh dưỡng"
+                    },
+                    "chicken,Cheese,Beet,Eggplant,SoftBoiledRice": {
+                        "label": "Cơm nấu mềm với thịt gà, phô mai, củ dền, cà tím"
+                    },
+                    "noPressureSteaming": {
+                        "label": "Hấp không áp suất"
+                    },
+                    "chicken,SweetPotato,Beet,BeetPorridge": {
+                        "label": "Cháo thịt gà, khoai lang, củ dền, lá củ dền"
+                    },
+                    "beef,Zucchini,PearPorridge": {
+                        "label": "Cháo thịt bò, bí ngòi, lê"
+                    },
+                    "nutritiousPorridge": {
+                        "label": "Cháo dinh dưỡng"
+                    },
+                    "potatoCarrotPorridge": {
+                        "label": "Cháo cà rốt khoai tây"
+                    },
+                    "chicken,BokChoy,BananaPorridge": {
+                        "label": "Cháo gà, cải thìa, chuối"
+                    },
+                    "chicken,BeanSprouts,Jujube,StickyRicePorridge": {
+                        "label": "Cháo gà, giá đỗ, táo tàu, gạo nếp"
+                    },
+                    "samgyetang": {
+                        "label": "Samgyetang"
+                    },
+                    "boiledEgg": {
+                        "label": "Trứng luộc"
+                    },
+                    "mixedGrainForSaladWithChickpea(1Cup)": {
+                        "label": "Ngũ cốc và đậu gà trộn salad (1 chén)"
+                    },
+                    "lentilBeanRice": {
+                        "label": "Cơm với đậu lăng"
+                    }
+                }
+            }
+        },
+        "supportedMenus": {
+            "label": "supported menus",
+            "description": "Supported menus for this rice cooker to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "mixedGrainForSaladWithAdlay": {
+                        "label": "Mixed Grain for Salad with Adlay"
+                    },
+                    "scorchedRiceTea": {
+                        "label": "Scorched Rice Tea"
+                    },
+                    "odaemi": {
+                        "label": "Odaemi"
+                    },
+                    "mixedGrainsQuick": {
+                        "label": "Mixed Grains Quick"
+                    },
+                    "alchanmi": {
+                        "label": "Alchanmi"
+                    },
+                    "riceWithRipeKimchiAndAbaloneInHotPot": {
+                        "label": "Rice with Ripe Kimchi and Abalone in Hot Pot"
+                    },
+                    "riceForGimbap": {
+                        "label": "Rice for Gimbap"
+                    },
+                    "beef,ShiitakeMushroom,EggPorridge": {
+                        "label": "Beef, Shiitake Mushroom, Egg Porridge"
+                    },
+                    "frozenMixedGrain": {
+                        "label": "Frozen Mixed Grain"
+                    },
+                    "stickyPlainRice": {
+                        "label": "Sticky Plain Rice"
+                    },
+                    "beef,Cabbage,WhiteMushroom,Jujube,SoftBoiledRice": {
+                        "label": "Beef,Cabbage,White Mushroom,Jujube,Soft Boiled Rice"
+                    },
+                    "broccoliPorridge": {
+                        "label": "Broccoli Porridge"
+                    },
+                    "riceWithBeans": {
+                        "label": "Rice with Beans"
+                    },
+                    "babyFood": {
+                        "label": "Baby Food"
+                    },
+                    "barleyMixedGrainRice": {
+                        "label": "Barley Mixed Grain Rice"
+                    },
+                    "codFlesh,SweetPumpkin,Mung-BeanSprouts,BlackSesame,SoftBoiledRice": {
+                        "label": "Cod Flesh, Sweet Pumpkin, Mung-Bean Sprouts, Black Sesame, Soft Boiled Rice"
+                    },
+                    "riceWithTruffledBulgogiInHotPot": {
+                        "label": "Rice with Truffled Bulgogi in Hot Pot"
+                    },
+                    "riceWithAbaloneInHotPot": {
+                        "label": "Rice with Abalone in Hot Pot"
+                    },
+                    "mixedGrainForSalad": {
+                        "label": "Mixed Grain for Salad"
+                    },
+                    "mixedGrainForSaladWithQuinoa(2Cup)": {
+                        "label": "Mixed Grain for Salad with Quinoa (2Cup)"
+                    },
+                    "chicken,SweetPumpkin,Cabbage,StickyRicePorridge": {
+                        "label": "Chicken, Sweet Pumpkin, Cabbage, Sticky Rice Porridge"
+                    },
+                    "steamedSweetPotato": {
+                        "label": "Steamed Sweet Potato"
+                    },
+                    "mixedGrainForSaladWithLentilBean": {
+                        "label": "Mixed Grain for Salad with Lentil Bean"
+                    },
+                    "mixedGrainForSaladWithBrownRice": {
+                        "label": "Mixed Grain for Salad with Brown Rice"
+                    },
+                    "oatRice": {
+                        "label": "Oat Rice"
+                    },
+                    "mixedGrainForSaladWithLentilBean(2Cup)": {
+                        "label": "Mixed Grain For Salad with Lentil Bean (2 Cup)"
+                    },
+                    "riceWithBrackenAndSteakInHotPot": {
+                        "label": "Rice with Bracken and Steak in Hot Pot"
+                    },
+                    "cauldronRice": {
+                        "label": "Cauldron Rice"
+                    },
+                    "mixedGrainForSaladWithChickpea": {
+                        "label": "Mixed Grain for Salad with Chickpea"
+                    },
+                    "highHeatMixedGrains": {
+                        "label": "High Heat Mixed Grains"
+                    },
+                    "germinatedBrownRice": {
+                        "label": "Germinated Brown Rice"
+                    },
+                    "riceWithSteakInHotPot": {
+                        "label": "rice with Steak in Hot Pot"
+                    },
+                    "mixedGrainForSaladWithBarley": {
+                        "label": "Mixed Grain for Salad with Barley"
+                    },
+                    "riceWithSeasonedVegetablesInHotPot": {
+                        "label": "Rice with Seasoned Vegetables in Hot Pot"
+                    },
+                    "galbijjim": {
+                        "label": "Galbijjim"
+                    },
+                    "riceWithWebfootOctopusAndSaussureaInHotPot": {
+                        "label": "Rice with Webfoot Octopus and Saussurea in Hot Pot"
+                    },
+                    "mixedGrainForSaladWithQuinoa": {
+                        "label": "Mixed Grain for Salad with Quinoa"
+                    },
+                    "mixedGrainForSaladWithBrownRice(2Cup)": {
+                        "label": "Mixed Grain for Salad with Brown Rice (2 Cup)"
+                    },
+                    "mixedGrainForVitality": {
+                        "label": "Mixed Grain for Vitality"
+                    },
+                    "plainQuick": {
+                        "label": "Plain Quick"
+                    },
+                    "mixedGrainForSaladWithChickpea(2Cup)": {
+                        "label": "Mixed Grain for Salad with Chickpea (2 Cup)"
+                    },
+                    "wellCookedPlainRice": {
+                        "label": "Well Cooked Plain Rice"
+                    },
+                    "beef,Beet,EnokiMushroom,PerillaSeeds,SoftBoiledRice": {
+                        "label": "Beef, Beet, Enoki Mushroom, Perilla Seeds, Soft Boiled Rice"
+                    },
+                    "vegetableRice": {
+                        "label": "Vegetable Rice"
+                    },
+                    "grains": {
+                        "label": "Grains"
+                    },
+                    "frozenPlainRice": {
+                        "label": "Frozen Plain Rice"
+                    },
+                    "mixedGrainForSlim": {
+                        "label": "Mixed Grain for Slim"
+                    },
+                    "steamedDish": {
+                        "label": "Steamed Dish"
+                    },
+                    "superGrains": {
+                        "label": "Super Grains"
+                    },
+                    "plainPorridge": {
+                        "label": "Plain Porridge"
+                    },
+                    "kamutRice": {
+                        "label": "Kamut Rice"
+                    },
+                    "mixedGrainForSaladWithKamut": {
+                        "label": "Mixed Grain for Salad with Kamut"
+                    },
+                    "sousVide": {
+                        "label": "Sous Vide"
+                    },
+                    "riceWithAssortedMushrommsInHotPot": {
+                        "label": "Rice with Assorted Mushromms in Hot Pot"
+                    },
+                    "pineNutPorridge": {
+                        "label": "Pine Nut Porridge"
+                    },
+                    "chickpeaRice": {
+                        "label": "Chickpea Rice"
+                    },
+                    "bakedEgg": {
+                        "label": "Baked Egg"
+                    },
+                    "mixedGrainForSaladWithQuinoa(1Cup)": {
+                        "label": "Mixed Grain for Salad with Quinoa (1Cup)"
+                    },
+                    "babyFoodStep1": {
+                        "label": "Baby Food Step 1"
+                    },
+                    "babyFoodStep2": {
+                        "label": "Baby Food Step 2"
+                    },
+                    "babyFoodStep3": {
+                        "label": "Baby Food Step 3"
+                    },
+                    "haedeul": {
+                        "label": "Haedeul"
+                    },
+                    "mixedGrainForSaladWithLentilBean(1Cup)": {
+                        "label": "Mixed Grain for Salad with Lentil Bean (1Cup)"
+                    },
+                    "brownRice100": {
+                        "label": "Brown Rice 100%"
+                    },
+                    "konjacRice": {
+                        "label": "Konjac Rice"
+                    },
+                    "mixedGrainForSaladWithOatRice": {
+                        "label": "Mixed Grain for Salad with Oat Rice"
+                    },
+                    "beef,Apple,BroccoliPorridge": {
+                        "label": "Beef, Apple, Broccoli Porridge"
+                    },
+                    "quinoaRice": {
+                        "label": "Quinoa Rice"
+                    },
+                    "abalonePorridge": {
+                        "label": "Abalone Porridge"
+                    },
+                    "whiteRice": {
+                        "label": "White Rice"
+                    },
+                    "yakbab": {
+                        "label": "Yakbab"
+                    },
+                    "mixedGrains": {
+                        "label": "Mixed Grains"
+                    },
+                    "riceWithBeefAndBeanSproutsInHotPot": {
+                        "label": "Rice with Beef and Bean Sprouts in Hot Pot"
+                    },
+                    "mixedGrainForSaladWithBrownRice(1Cup)": {
+                        "label": "Mixed Grain for Salad with Brown Rice (1 Cup)"
+                    },
+                    "cod-Meat,Vitamin,CarrotPorridge": {
+                        "label": "Cod-Meat, Vitamin, Carrot Porridge"
+                    },
+                    "quickMeal": {
+                        "label": "Quick Meal"
+                    },
+                    "riceWithSpicyWebfootOctopusInHotPot": {
+                        "label": "Rice with Spicy Webfoot Octopus in Hot Pot"
+                    },
+                    "mixedGrainForSaladWithMillet": {
+                        "label": "Mixed Grain for Salad with Millet"
+                    },
+                    "scorchedRice": {
+                        "label": "Scorched Rice"
+                    },
+                    "steamedPotato": {
+                        "label": "Steamed Potato"
+                    },
+                    "chicken,PineNut,Chestnut,Spinach,SoftBoiledRice": {
+                        "label": "Chicken, Pine Nut, Chestnut, Spinach, Soft Boiled Rice"
+                    },
+                    "riceWithBeefAndAssortedMushroomsInHotPot": {
+                        "label": "Rice with Beef and Assorted Mushrooms in Hot Pot"
+                    },
+                    "chicken,Zucchini,SweetPotato,StickyRicePorridge": {
+                        "label": "Chicken, Zucchini, Sweet Potato, Sticky Rice Porridge"
+                    },
+                    "beef,KingTrumpetMushroom,BroccoliPorridge": {
+                        "label": "Beef, King Trumpet Mushroom, Broccoli Porridge"
+                    },
+                    "chicken,Cheese,Beet,Eggplant,SoftBoiledRice": {
+                        "label": "Chicken, Cheese, Beet, Eggplant, Soft Boiled Rice"
+                    },
+                    "nutritiousRiceInHotPot": {
+                        "label": "Nutritious Rice in Hot Pot"
+                    },
+                    "noPressureSteaming": {
+                        "label": "No Pressure Steaming"
+                    },
+                    "chicken,SweetPotato,Beet,BeetPorridge": {
+                        "label": "Chicken, Sweet Potato, Beet, Beet Porridge"
+                    },
+                    "beef,Zucchini,PearPorridge": {
+                        "label": "Beef, Zucchini, Pear Porridge"
+                    },
+                    "potatoCarrotPorridge": {
+                        "label": "Potato Carrot Porridge"
+                    },
+                    "nutritiousPorridge": {
+                        "label": "Nutritious Porridge"
+                    },
+                    "chicken,BokChoy,BananaPorridge": {
+                        "label": "Chicken, BokChoy, Banana Porridge"
+                    },
+                    "chicken,BeanSprouts,Jujube,StickyRicePorridge": {
+                        "label": "Chicken, Bean Sprouts, Jujube, Sticky Rice Porridge"
+                    },
+                    "samgyetang": {
+                        "label": "Samgyetang"
+                    },
+                    "boiledEgg": {
+                        "label": "Boiled Egg"
+                    },
+                    "mixedGrainForSaladWithChickpea(1Cup)": {
+                        "label": "Mixed Grain for Salad with Chickpea (1 Cup)"
+                    },
+                    "lentilBeanRice": {
+                        "label": "Lentil Bean Rice"
+                    }
+                }
+            }
+        },
+        "event": {
+            "label": "Tiến trình",
+            "description": "Event for automation event trigger",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "autoCleanComplete": {
+                        "label": "Đã hoàn tất tự động làm sạch"
+                    },
+                    "reheatingComplete": {
+                        "label": "Đã hoàn tất hâm nóng"
+                    },
+                    "keepWarmComplete": {
+                        "label": "Đã dừng giữ nóng"
+                    },
+                    "cookingComplete": {
+                        "label": "Nấu xong"
+                    },
+                    "soakInnerPotComplete": {
+                        "label": "Đã hoàn tất ngâm bên trong nồi"
+                    },
+                    "steamEmission": {
+                        "label": "Thoát hơi nước"
+                    }
+                }
+            }
+        },
+        "supportedEvents": {
+            "label": "supported events",
+            "description": "All supported events for automation event trigger",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "autoCleanComplete": {
+                        "label": "auto clean complete"
+                    },
+                    "reheatingComplete": {
+                        "label": "reheating complete"
+                    },
+                    "keepWarmComplete": {
+                        "label": "keep warm complete"
+                    },
+                    "cookingComplete": {
+                        "label": "cooking complete"
+                    },
+                    "steamEmission": {
+                        "label": "steam emission"
+                    },
+                    "soakInnerPotComplete": {
+                        "label": "soak inner pot complete"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the rice cooker operation",
+            "arguments": {}
+        },
+        "startCooking": {
+            "label": "Bắt đầu",
+            "description": "Start the cooking mode",
+            "arguments": {
+                "menu": {
+                    "i18n": {},
+                    "description": "the menu for rice cooker cooking"
+                }
+            }
+        },
+        "setMode": {
+            "label": "Chế độ",
+            "description": "Start the normal mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "reheating": {
+                            "label": "Hâm nóng lại"
+                        },
+                        "soakInnerPot": {
+                            "label": "Ngâm bên trong nồi"
+                        },
+                        "keepWarm": {
+                            "label": "Nóng"
+                        },
+                        "cooking": {
+                            "label": "Đầu bếp"
+                        },
+                        "autoClean": {
+                            "label": "Vệ sinh tự động"
+                        }
+                    },
+                    "description": "the mode for rice cooker running"
+                }
+            }
+        },
+        "scheduleCooking": {
+            "label": "Lịch biểu",
+            "description": "Schedule cooking to start at a later time",
+            "arguments": {
+                "time": {
+                    "i18n": {},
+                    "description": "the scheduled start time of rice cooker"
+                },
+                "menu": {
+                    "i18n": {},
+                    "description": "the scheduled menu of rice cooker"
+                }
+            }
+        }
+    }
+}

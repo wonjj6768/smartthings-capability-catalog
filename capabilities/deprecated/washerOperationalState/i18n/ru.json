@@ -1,0 +1,94 @@
+{
+    "tag": "ru",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Время окончания",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Состояние машины",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "остановка"
+                    },
+                    "run": {
+                        "label": "работает"
+                    },
+                    "pause": {
+                        "label": "пауза"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Этап работы моечной машины",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "очистка воздухом"
+                    },
+                    "weightSensing": {
+                        "label": "измерение веса"
+                    },
+                    "drying": {
+                        "label": "просушка"
+                    },
+                    "spin": {
+                        "label": "вращение"
+                    },
+                    "cooling": {
+                        "label": "охлаждение"
+                    },
+                    "preWash": {
+                        "label": "этап перед мытьем"
+                    },
+                    "wash": {
+                        "label": "мытье"
+                    },
+                    "wrinklePrevent": {
+                        "label": "режим защиты от возникновения складок"
+                    },
+                    "delayWash": {
+                        "label": "задержка мытья"
+                    },
+                    "finish": {
+                        "label": "завершение"
+                    },
+                    "none": {
+                        "label": "отсутствует"
+                    },
+                    "rinse": {
+                        "label": "промывка"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Поддерживаемые состояния машины",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "tag": "et",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "lõpetamise aeg",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "masina olek",
+            "description": "Current status of the washer",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "seiskunud"
+                    },
+                    "run": {
+                        "label": "aktiivne"
+                    },
+                    "pause": {
+                        "label": "pausil"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "pesumasina tööolek",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "õhkpesu"
+                    },
+                    "weightSensing": {
+                        "label": "massituvastus"
+                    },
+                    "drying": {
+                        "label": "kuivatamine"
+                    },
+                    "spin": {
+                        "label": "tsentrifuug"
+                    },
+                    "cooling": {
+                        "label": "jahutamine"
+                    },
+                    "preWash": {
+                        "label": "eelpesu"
+                    },
+                    "wash": {
+                        "label": "pesemine"
+                    },
+                    "wrinklePrevent": {
+                        "label": "kortsude vältimine"
+                    },
+                    "delayWash": {
+                        "label": "viivitusega pesu"
+                    },
+                    "finish": {
+                        "label": "lõpetamine"
+                    },
+                    "none": {
+                        "label": "puudub"
+                    },
+                    "rinse": {
+                        "label": "loputus"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "toetatud masinaolekud",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

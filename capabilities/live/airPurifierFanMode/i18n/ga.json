@@ -1,0 +1,83 @@
+{
+    "tag": "ga",
+    "label": "Mód fean íontóra aeir",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Mód fean íontóra aeir",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Suan"
+                    },
+                    "auto": {
+                        "label": "Uath"
+                    },
+                    "high": {
+                        "label": "Ard"
+                    },
+                    "low": {
+                        "label": "Íseal"
+                    },
+                    "windFree": {
+                        "label": "Saor ó ghaoth"
+                    },
+                    "medium": {
+                        "label": "Measartha"
+                    },
+                    "quiet": {
+                        "label": "Ciúin"
+                    },
+                    "off": {
+                        "label": "As"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Suan"
+                        },
+                        "high": {
+                            "label": "Ard"
+                        },
+                        "auto": {
+                            "label": "Uath"
+                        },
+                        "windFree": {
+                            "label": "Saor ó ghaoth"
+                        },
+                        "low": {
+                            "label": "Íseal"
+                        },
+                        "medium": {
+                            "label": "Measartha"
+                        },
+                        "quiet": {
+                            "label": "Ciúin"
+                        },
+                        "off": {
+                            "label": "As"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

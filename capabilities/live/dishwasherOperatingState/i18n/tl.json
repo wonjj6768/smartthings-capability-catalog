@@ -1,0 +1,107 @@
+{
+    "tag": "tl",
+    "label": "Dishwasher",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Status ng device",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Handa"
+                    },
+                    "run": {
+                        "label": "Tumatakbo"
+                    },
+                    "pause": {
+                        "label": "Naka-pause"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Dishwasher",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "Nagpapatuyo"
+                    },
+                    "spin": {
+                        "label": "I-spin"
+                    },
+                    "cooling": {
+                        "label": "Pinapalamig"
+                    },
+                    "wash": {
+                        "label": "Maglaba"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Iwas Gusot"
+                    },
+                    "finish": {
+                        "label": "Tapos na"
+                    },
+                    "prewash": {
+                        "label": "Bago ang paghuhugas"
+                    },
+                    "airwash": {
+                        "label": "Air Wash"
+                    },
+                    "rinse": {
+                        "label": "Banlaw"
+                    },
+                    "unknown": {
+                        "label": "Hindi kilala"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Ikansela"
+                        },
+                        "run": {
+                            "label": "Simulan"
+                        },
+                        "pause": {
+                            "label": "Naka-pause"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

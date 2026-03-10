@@ -1,0 +1,50 @@
+{
+    "tag": "no",
+    "label": "Alarm",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Alarm",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} for {{device.label}} er: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirene"
+                    },
+                    "strobe": {
+                        "label": "Strobe"
+                    },
+                    "off": {
+                        "label": "Av"
+                    },
+                    "both": {
+                        "label": "Sirene og strobe"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Siren",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Strobe",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Off",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Siren and strobe",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

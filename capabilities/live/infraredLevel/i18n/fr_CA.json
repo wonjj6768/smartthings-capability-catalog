@@ -1,0 +1,25 @@
+{
+    "tag": "fr-CA",
+    "label": "Niveau d'infrarouge",
+    "description": "Allows for the control of the infrared level attribute of a device",
+    "attributes": {
+        "infraredLevel": {
+            "label": "Niveau infrarouge",
+            "description": "A number that represents the current infrared light level, ``0-100`` in percent",
+            "displayTemplate": "{{attribute}} de {{device.label}} est : {{value}} %",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setInfraredLevel": {
+            "label": "Définissez le niveau d'infrarouge",
+            "description": "Set the infrared level to the given value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The infrared level value, ``0-100`` in percent"
+                }
+            }
+        }
+    }
+}

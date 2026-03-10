@@ -1,0 +1,47 @@
+{
+    "tag": "ro",
+    "label": "Mod",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Mod",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Ridicată"
+                    },
+                    "regular": {
+                        "label": "Medie"
+                    },
+                    "lowHeat": {
+                        "label": "Redusă"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Ridicată"
+                        },
+                        "lowHeat": {
+                            "label": "Redusă"
+                        },
+                        "regular": {
+                            "label": "Medie"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

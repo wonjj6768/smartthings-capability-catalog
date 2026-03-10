@@ -1,0 +1,47 @@
+{
+    "tag": "ar",
+    "label": "الوضع",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "الوضع",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "عالٍ"
+                    },
+                    "regular": {
+                        "label": "متوسط"
+                    },
+                    "lowHeat": {
+                        "label": "منخفض"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "عالٍ"
+                        },
+                        "lowHeat": {
+                            "label": "منخفض"
+                        },
+                        "regular": {
+                            "label": "متوسط"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

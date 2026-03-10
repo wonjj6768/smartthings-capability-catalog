@@ -1,0 +1,56 @@
+{
+    "tag": "et",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "kontrollimisvälp",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}} s",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "tervise olek",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "võrguühenduseta"
+                    },
+                    "online": {
+                        "label": "võrgus"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "seadme kell- seadme olek",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "võrguühenduseta"
+                    },
+                    "online": {
+                        "label": "võrgus"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

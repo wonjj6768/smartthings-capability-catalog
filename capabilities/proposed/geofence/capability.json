@@ -1,0 +1,128 @@
+{
+    "id": "geofence",
+    "version": 1,
+    "status": "proposed",
+    "name": "Geofence",
+    "ephemeral": false,
+    "attributes": {
+        "name": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setName"
+        },
+        "geofence": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "GeofenceRadiusData",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "longitude": {
+                                "type": "number"
+                            },
+                            "latitude": {
+                                "type": "number"
+                            },
+                            "radius": {
+                                "type": "number"
+                            }
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setGeofence"
+        },
+        "enableState": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setEnableState"
+        }
+    },
+    "commands": {
+        "setName": {
+            "arguments": [
+                {
+                    "name": "name",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setName"
+        },
+        "setGeofence": {
+            "arguments": [
+                {
+                    "name": "geofence",
+                    "schema": {
+                        "title": "GeofenceRadiusData",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "longitude": {
+                                "type": "number"
+                            },
+                            "latitude": {
+                                "type": "number"
+                            },
+                            "radius": {
+                                "type": "number"
+                            }
+                        }
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setGeofence"
+        },
+        "setEnableState": {
+            "arguments": [
+                {
+                    "name": "enableState",
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setEnableState"
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "pl-SP",
+    "label": "Wymiana materiałów eksploatacyjnych",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Wymiana materiałów eksploatacyjnych",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Filter"
+                    },
+                    "diffuser": {
+                        "label": "Dyfuzor"
+                    },
+                    "desiccant": {
+                        "label": "Środek pochłaniający wilgoć"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Data ostatniej wymiany",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Wyzeruj",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

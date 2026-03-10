@@ -1,0 +1,71 @@
+{
+    "tag": "ro",
+    "label": "Stare",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Stare",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "În funcțiune"
+                    },
+                    "stopped": {
+                        "label": "Oprit"
+                    },
+                    "paused": {
+                        "label": "Întrerupt"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Nu s-a putut finaliza"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Nu s-a putut porni"
+                    },
+                    "standby": {
+                        "label": "În așteptare"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Nu s-a putut executa acțiunea"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Reluare",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Oprire",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Pornire",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Întrerupere",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

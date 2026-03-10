@@ -1,0 +1,29 @@
+{
+    "id": "waterSensor",
+    "version": 1,
+    "status": "live",
+    "name": "Water Sensor",
+    "ephemeral": false,
+    "attributes": {
+        "water": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "MoistureState",
+                        "type": "string",
+                        "enum": [
+                            "dry",
+                            "wet"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

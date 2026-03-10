@@ -1,0 +1,71 @@
+{
+    "tag": "uz-UZ",
+    "label": "Holat",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Holat",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Yugurish"
+                    },
+                    "stopped": {
+                        "label": "To‘xtagan"
+                    },
+                    "paused": {
+                        "label": "Pauzada"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Yakunlab bo‘lmadi"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Boshlab bo‘lmadi"
+                    },
+                    "standby": {
+                        "label": "Kutish rejimi"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Amalni bajarib bo‘lmadi"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Davom et",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "To‘xtatish",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Boshlash",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pauza",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

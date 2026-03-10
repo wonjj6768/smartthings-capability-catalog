@@ -1,0 +1,461 @@
+{
+    "tag": "et",
+    "label": "Thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "termostaadi seadistatud vahemik",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "kütmise seadistatud vahemik",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "termostaadi seadistatud väärtus",
+            "description": "The current setpoint value",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "toetatud termostaadi ventilaatorirežiimid",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "ajakava",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} värskendati",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "jahutamise seadistatud vahemik",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "kütmise temperatuur",
+            "description": "The current heating setpoint",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "jahutamise temperatuur",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "termostaadi tööolek",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "ootel"
+                    },
+                    "pending heat": {
+                        "label": "kütmine ootel"
+                    },
+                    "vent economizer": {
+                        "label": "ökonoomne ventilaator"
+                    },
+                    "cooling": {
+                        "label": "jahutamine"
+                    },
+                    "pending cool": {
+                        "label": "jahutamine ootel"
+                    },
+                    "fan only": {
+                        "label": "ainult ventilaator"
+                    },
+                    "heating": {
+                        "label": "kütmine"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperatuur",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "termostaadi ventilaatori režiim",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "plaanijärgne"
+                    },
+                    "auto": {
+                        "label": "automaatne"
+                    },
+                    "circulate": {
+                        "label": "ringlus"
+                    },
+                    "on": {
+                        "label": "sees"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "termostaadi režiim",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "kütmine"
+                    },
+                    "autowithreset": {
+                        "label": "autowithreset"
+                    },
+                    "autochangeoveractive": {
+                        "label": "autochangeoveractive"
+                    },
+                    "auto": {
+                        "label": "automaatne"
+                    },
+                    "away": {
+                        "label": "away"
+                    },
+                    "furnace": {
+                        "label": "furnace"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "auxiliaryemergencyheat"
+                    },
+                    "moistair": {
+                        "label": "moistair"
+                    },
+                    "manual": {
+                        "label": "manual"
+                    },
+                    "out": {
+                        "label": "out"
+                    },
+                    "eco": {
+                        "label": "öko"
+                    },
+                    "energysavecool": {
+                        "label": "energysavecool"
+                    },
+                    "autoheat": {
+                        "label": "autoheat"
+                    },
+                    "rush hour": {
+                        "label": "rush hour"
+                    },
+                    "auxheatonly": {
+                        "label": "auxheatonly"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "asleep"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "heatingoff"
+                    },
+                    "dryair": {
+                        "label": "dryair"
+                    },
+                    "emergencyheatactive": {
+                        "label": "emergencyheatactive"
+                    },
+                    "autowitheco": {
+                        "label": "autowitheco"
+                    },
+                    "resume": {
+                        "label": "resume"
+                    },
+                    "emergency heat": {
+                        "label": "hädaolukord"
+                    },
+                    "in": {
+                        "label": "in"
+                    },
+                    "cool": {
+                        "label": "jahutus"
+                    },
+                    "custom": {
+                        "label": "custom"
+                    },
+                    "dayoff": {
+                        "label": "dayoff"
+                    },
+                    "energysaveheat": {
+                        "label": "energysaveheat"
+                    },
+                    "off": {
+                        "label": "väljas"
+                    },
+                    "home": {
+                        "label": "home"
+                    },
+                    "autocool": {
+                        "label": "autocool"
+                    },
+                    "schedule": {
+                        "label": "schedule"
+                    },
+                    "fanonly": {
+                        "label": "fanonly"
+                    },
+                    "autochangeover": {
+                        "label": "autochangeover"
+                    },
+                    "frostguard": {
+                        "label": "frostguard"
+                    },
+                    "southernaway": {
+                        "label": "southernaway"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "toetatud termostaadirežiimid",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Ventilaatori režiim",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Ajakava"
+                        },
+                        "auto": {
+                            "label": "Automaatne"
+                        },
+                        "circulate": {
+                            "label": "Ringlus"
+                        },
+                        "on": {
+                            "label": "Sees"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Jahutamise temperatuur",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Kütmise temperatuur",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Režiim",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Kuum"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automaatne ümberlülitus on aktiivne"
+                        },
+                        "autowithreset": {
+                            "label": "Automaatne lähtestamisega"
+                        },
+                        "auto": {
+                            "label": "Automaatne"
+                        },
+                        "away": {
+                            "label": "Eemal"
+                        },
+                        "furnace": {
+                            "label": "Keskkütteahi"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Niiske õhk"
+                        },
+                        "manual": {
+                            "label": "Käsitsi"
+                        },
+                        "out": {
+                            "label": "Väljas"
+                        },
+                        "eco": {
+                            "label": "Öko"
+                        },
+                        "energysavecool": {
+                            "label": "Energiasääst, jahutus"
+                        },
+                        "autoheat": {
+                            "label": "Automaatne soojendus"
+                        },
+                        "rush hour": {
+                            "label": "Tipptund"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Tipptund"
+                        },
+                        "asleep": {
+                            "label": "Magamas"
+                        },
+                        "emergencyheat": {
+                            "label": "Hädaabisoojendus"
+                        },
+                        "heatingoff": {
+                            "label": "Küte on väljas"
+                        },
+                        "dryair": {
+                            "label": "Kuiv õhk"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automaatne ökorežiimiga"
+                        },
+                        "resume": {
+                            "label": "Jätka"
+                        },
+                        "emergency heat": {
+                            "label": "Hädaabisoojendus"
+                        },
+                        "in": {
+                            "label": "Sees"
+                        },
+                        "cool": {
+                            "label": "Jahe"
+                        },
+                        "dayoff": {
+                            "label": "Vaba päev"
+                        },
+                        "custom": {
+                            "label": "Kohandus"
+                        },
+                        "energysaveheat": {
+                            "label": "Energiasääst, soojendus"
+                        },
+                        "off": {
+                            "label": "Väljas"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automaatne jahutus"
+                        },
+                        "schedule": {
+                            "label": "Plaanitud"
+                        },
+                        "hotwateronly": {
+                            "label": "Ainult kuum vesi"
+                        },
+                        "antifreezing": {
+                            "label": "Külmumisvastane"
+                        },
+                        "fanonly": {
+                            "label": "Ainult ventilaator"
+                        },
+                        "autochangeover": {
+                            "label": "Automaatne ümberlülitus"
+                        },
+                        "frostguard": {
+                            "label": "Külmakaitse"
+                        },
+                        "southernaway": {
+                            "label": "Lõunapoolne, eemal"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

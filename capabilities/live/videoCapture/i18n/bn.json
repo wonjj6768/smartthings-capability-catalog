@@ -1,0 +1,39 @@
+{
+    "tag": "bn",
+    "label": "Video Capture",
+    "description": "Allows for the control of the video capture.",
+    "attributes": {
+        "stream": {
+            "label": "সম্প্রচার",
+            "description": "Video stream details",
+            "displayTemplate": "{{device.label}} এর {{attribute}} আপডেট হয়েছে",
+            "i18n": {}
+        },
+        "clip": {
+            "label": "ক্লিপ",
+            "description": "Video clip details",
+            "displayTemplate": "{{device.label}} এর {{attribute}} আপডেট হয়েছে",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "capture": {
+            "label": "রেকর্ড",
+            "description": "Set the video capture schedule",
+            "arguments": {
+                "captureTime": {
+                    "i18n": {},
+                    "description": "Video capture time, in ISO 8601 format"
+                },
+                "startTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should start"
+                },
+                "endTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should end"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "vi",
+    "label": "Trạng thái",
+    "description": "Gives the ability to see the current state that the thermostat is operating in",
+    "attributes": {
+        "supportedThermostatOperatingStates": {
+            "label": "Supported thermostat operating states",
+            "description": "The list of thermostat operating states that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Trạng thái",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Nghỉ"
+                    },
+                    "pending heat": {
+                        "label": "Chờ sưởi"
+                    },
+                    "vent economizer": {
+                        "label": "Thông gió tiết kiệm"
+                    },
+                    "cooling": {
+                        "label": "Làm mát"
+                    },
+                    "pending cool": {
+                        "label": "Chờ làm mát"
+                    },
+                    "fan only": {
+                        "label": "Chỉ quạt"
+                    },
+                    "heating": {
+                        "label": "Sưởi"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

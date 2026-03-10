@@ -1,0 +1,44 @@
+{
+    "tag": "bn-BD",
+    "label": "অডিও মৌন",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "অডিও মৌন",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} এর {{attribute}} হলো: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "সরব করা হয়েছে"
+                    },
+                    "muted": {
+                        "label": "মৌন হয়েছে"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "সাউন্ড বন্ধ",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "সাউন্ড চালু",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

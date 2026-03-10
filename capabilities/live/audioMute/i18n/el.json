@@ -1,0 +1,44 @@
+{
+    "tag": "el",
+    "label": "Σίγαση ήχου",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Σίγαση ήχου",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "Η {{attribute}} της συσκευής {{device.label}} είναι: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Η σίγαση καταργήθηκε"
+                    },
+                    "muted": {
+                        "label": "Σε σίγαση"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Απενεργοποίηση ήχου",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Ενεργοποίηση ήχου",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

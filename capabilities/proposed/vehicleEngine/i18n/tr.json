@@ -1,0 +1,40 @@
+{
+    "tag": "tr",
+    "label": "Motor",
+    "description": "Allows for the control of a vehicle engine",
+    "attributes": {
+        "engineState": {
+            "label": "Motor",
+            "description": "A string representation of the state of the engine",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Çalışıyor"
+                    },
+                    "starting": {
+                        "label": "Çalıştırılıyor"
+                    },
+                    "off": {
+                        "label": "Kapalı"
+                    },
+                    "unknown": {
+                        "label": "Bilinmeyen"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startEngine": {
+            "label": "Başlat",
+            "description": "Turn the engine on",
+            "arguments": {}
+        },
+        "stopEngine": {
+            "label": "Durdur",
+            "description": "Turn the engine off",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "tag": "hu",
+    "label": "Jelzés típusa",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Jelzés típusa",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{device.label}} – {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sziréna"
+                    },
+                    "strobe": {
+                        "label": "Villogás"
+                    },
+                    "off": {
+                        "label": "Kikapcsolva"
+                    },
+                    "both": {
+                        "label": "Sziréna és villogás"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sziréna",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Villogás",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Kikapcsolva",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sziréna és villogás",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

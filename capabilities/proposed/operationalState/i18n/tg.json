@@ -1,0 +1,71 @@
+{
+    "tag": "tg",
+    "label": "Ҳолат",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Ҳолат",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Фаъол аст"
+                    },
+                    "stopped": {
+                        "label": "Қатъ шуд"
+                    },
+                    "paused": {
+                        "label": "Таваққуф"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Анҷом барор наёфт"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Оғоз барор наёфт"
+                    },
+                    "standby": {
+                        "label": "Интизорӣ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Иҷрои амал барор наёфт"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Аз н. cар",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Қатъ кардан",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Аввал",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Таваққуф ддн",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

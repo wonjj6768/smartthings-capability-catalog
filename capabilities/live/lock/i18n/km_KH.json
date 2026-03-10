@@ -1,0 +1,69 @@
+{
+    "tag": "km-KH",
+    "label": "លក្ខណៈ​សោ",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "លក្ខណៈ​សោ",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "បាន​ដោះសោ​ជា​បណ្ដោះអាសន្ន"
+                    },
+                    "not fully locked": {
+                        "label": "មិន​បាន​ចាក់សោ​ពេញលេញ"
+                    },
+                    "unlatched": {
+                        "label": "បាន​ដោះ​គន្លឹះ"
+                    },
+                    "locked": {
+                        "label": "ជាប់សោ"
+                    },
+                    "unlocked": {
+                        "label": "បាន​ដោះសោ"
+                    },
+                    "unknown": {
+                        "label": "មិនស្គាល់"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "ដោះសោ",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "ដោះ​គន្លឹះ",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "ចាក់សោ",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

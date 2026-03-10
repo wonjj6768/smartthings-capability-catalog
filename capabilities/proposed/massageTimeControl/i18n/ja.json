@@ -1,0 +1,52 @@
+{
+    "tag": "ja",
+    "label": "マッサージ",
+    "attributes": {
+        "completionTime": {
+            "label": "時間",
+            "description": "The completion time of the massage.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "supportedSetTimes": {
+            "label": "Supported Set Times",
+            "description": "The list of supported set times that can be used to control the massage time in minutes.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setTime": {
+            "label": "時間",
+            "description": "Set the massage time for motion bed.",
+            "arguments": {
+                "massageTime": {
+                    "i18n": {
+                        "0": {
+                            "label": "オフ"
+                        },
+                        "60": {
+                            "label": "1時間"
+                        },
+                        "50": {
+                            "label": "50分"
+                        },
+                        "40": {
+                            "label": "40分"
+                        },
+                        "30": {
+                            "label": "30分"
+                        },
+                        "20": {
+                            "label": "20分"
+                        },
+                        "10": {
+                            "label": "10分"
+                        }
+                    },
+                    "description": "The desired massage time in minutes."
+                }
+            }
+        }
+    }
+}

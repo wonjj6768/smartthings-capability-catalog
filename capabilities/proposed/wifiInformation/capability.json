@@ -1,0 +1,69 @@
+{
+    "id": "wifiInformation",
+    "version": 1,
+    "status": "proposed",
+    "name": "Wifi Information",
+    "ephemeral": false,
+    "attributes": {
+        "ssid": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedWiFiAuthTypes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "WiFiAuthType",
+                            "type": "string",
+                            "enum": [
+                                "OPEN",
+                                "WEP",
+                                "WPA-PSK",
+                                "WPA2-PSK",
+                                "EAP",
+                                "SAE",
+                                "OWE",
+                                "FT-PSK"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "supportedWiFiFrequencies": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "WiFiFrequency",
+                            "type": "string",
+                            "enum": [
+                                "2.4G",
+                                "5G",
+                                "6G"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

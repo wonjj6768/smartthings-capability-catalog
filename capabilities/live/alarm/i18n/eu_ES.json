@@ -1,0 +1,50 @@
+{
+    "tag": "eu-ES",
+    "label": "Alarma mota",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Alarma mota",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} da",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirena"
+                    },
+                    "strobe": {
+                        "label": "Estroboskopioa"
+                    },
+                    "off": {
+                        "label": "Desaktibatuta"
+                    },
+                    "both": {
+                        "label": "Sirena eta estroboskopioa"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirena",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Estroboskopioa",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Desaktibatuta",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirena eta estroboskopioa",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

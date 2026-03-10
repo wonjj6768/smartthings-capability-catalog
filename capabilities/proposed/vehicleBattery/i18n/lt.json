@@ -1,0 +1,100 @@
+{
+    "tag": "lt",
+    "label": "Įkrovimo valdymas",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Likęs įkrovimo laikas",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Akumuliatorius",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X iškraunamas"
+                    },
+                    "reseveredCharging": {
+                        "label": "Rezervuotas įkrovimas"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L įkraunamas"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L iškraunamas"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X įkraunamas"
+                    },
+                    "charging": {
+                        "label": "Įkrovimas"
+                    },
+                    "v2lStop": {
+                        "label": "V2L sustabdytas"
+                    },
+                    "noCharging": {
+                        "label": "Nekraunama"
+                    },
+                    "veryFastCharging": {
+                        "label": "Labai greitas įkrovimas"
+                    },
+                    "fastCharging": {
+                        "label": "Spartusis įkrovimas"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Įkrovimo taško būsena",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Prisijungta"
+                    },
+                    "disconnected": {
+                        "label": "Atjungta"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Akumuliatorius",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Įkrovimo būsena",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Stabdyti"
+                    },
+                    "charging": {
+                        "label": "Įkrovimas"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Pradėti įkrovimą",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Stabdyti įkrovimą",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

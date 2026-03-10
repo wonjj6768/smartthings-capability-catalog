@@ -1,0 +1,100 @@
+{
+    "tag": "lv",
+    "label": "Uzlādes pārvaldība",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Atlikušais uzlādes laiks",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Akumulators",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Enerģijas padeve ar V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Ieplānota uzlāde"
+                    },
+                    "v2lCharging": {
+                        "label": "Uzlāde ar V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Enerģijas padeve ar V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Uzlāde ar V2X"
+                    },
+                    "charging": {
+                        "label": "Uzlāde"
+                    },
+                    "v2lStop": {
+                        "label": "V2L ir apturēts"
+                    },
+                    "noCharging": {
+                        "label": "Netiek uzlādēts"
+                    },
+                    "veryFastCharging": {
+                        "label": "Ļoti ātra uzlāde"
+                    },
+                    "fastCharging": {
+                        "label": "Ātra uzlāde"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Uzlādes stacijas stāvoklis",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Savienots"
+                    },
+                    "disconnected": {
+                        "label": "Atvienots"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Akumulators",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Uzlādes statuss",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Beigt"
+                    },
+                    "charging": {
+                        "label": "Uzlāde"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Sākt uzlādi",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Pārtraukt uzlādi",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

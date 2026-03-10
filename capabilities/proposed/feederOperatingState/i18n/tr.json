@@ -1,0 +1,32 @@
+{
+    "tag": "tr",
+    "label": "Otomatik evcil hayvan mama kabı",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "Otomatik evcil hayvan mama kabı",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Açık"
+                    },
+                    "feeding": {
+                        "label": "Besliyor"
+                    },
+                    "error": {
+                        "label": "Bir sorun var"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "Besliyor",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

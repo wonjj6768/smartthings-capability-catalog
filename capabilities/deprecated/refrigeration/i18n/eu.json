@@ -1,0 +1,81 @@
+{
+    "tag": "eu",
+    "label": "Refrigeration",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "Desizoztea",
+            "description": "Status of the defrost",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} da",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "Hozte azkarra",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} da",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "Izozte azkarra",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} da",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "Hozte bizkorra",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "Hozte bizkorra",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Desaktibatuta"
+                        },
+                        "on": {
+                            "label": "Aktibatuta"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

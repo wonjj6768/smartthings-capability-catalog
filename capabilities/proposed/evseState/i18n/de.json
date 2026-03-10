@@ -1,0 +1,122 @@
+{
+    "tag": "de",
+    "label": "Zustand der Ladestation",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Versorgungszustand des Elektrofahrzeugs",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Aufladen aktiviert"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Entladen aktiviert"
+                    },
+                    "disabledError": {
+                        "label": "Fehler"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Diagnosefehler"
+                    },
+                    "disabled": {
+                        "label": "Deaktiviert"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Fehlererkennung",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Überhitzung"
+                    },
+                    "emergencyStop": {
+                        "label": "Nothalt"
+                    },
+                    "other": {
+                        "label": "Sonstige"
+                    },
+                    "contactWetFailure": {
+                        "label": "Fehler wegen feuchtem Kontakt"
+                    },
+                    "overCurrent": {
+                        "label": "Überstrom"
+                    },
+                    "powerQuality": {
+                        "label": "Stromqualität"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Spannung/Null vertauscht"
+                    },
+                    "contactDryFailure": {
+                        "label": "Kontakt-Ausfall"
+                    },
+                    "underVoltage": {
+                        "label": "Unterspannung"
+                    },
+                    "groundFault": {
+                        "label": "Erdungsfehler"
+                    },
+                    "powerLoss": {
+                        "label": "Leistungsverlust"
+                    },
+                    "eVDisconnected": {
+                        "label": "Elektrofahrzeug getrennt"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Pilot-Kurzschluss"
+                    },
+                    "overVoltage": {
+                        "label": "Überspannung"
+                    },
+                    "noError": {
+                        "label": "Rauchfrei"
+                    },
+                    "meterFailure": {
+                        "label": "Zählerfehler"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Falsche Stromversorgung"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Status der Ladestation",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Aufladen"
+                    },
+                    "notPluggedIn": {
+                        "label": "Verfügbar"
+                    },
+                    "sessionEnding": {
+                        "label": "Fertig"
+                    },
+                    "fault": {
+                        "label": "Fehlerhaft"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Ladestation ausgesetzt"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Wird entladen"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Ausgesetztes Elektrofahrzeug"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

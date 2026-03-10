@@ -1,0 +1,40 @@
+{
+    "tag": "ko",
+    "label": "시동",
+    "description": "Allows for the control of a vehicle engine",
+    "attributes": {
+        "engineState": {
+            "label": "시동",
+            "description": "A string representation of the state of the engine",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "동작 중"
+                    },
+                    "starting": {
+                        "label": "시동 중"
+                    },
+                    "off": {
+                        "label": "꺼짐"
+                    },
+                    "unknown": {
+                        "label": "알 수 없음"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startEngine": {
+            "label": "켜기",
+            "description": "Turn the engine on",
+            "arguments": {}
+        },
+        "stopEngine": {
+            "label": "끄기",
+            "description": "Turn the engine off",
+            "arguments": {}
+        }
+    }
+}

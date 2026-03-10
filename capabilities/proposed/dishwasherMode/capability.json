@@ -1,0 +1,94 @@
+{
+    "id": "dishwasherMode",
+    "version": 1,
+    "status": "proposed",
+    "name": "Dishwasher Mode",
+    "ephemeral": false,
+    "attributes": {
+        "dishwasherMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "DishwasherMode",
+                        "type": "string",
+                        "enum": [
+                            "eco",
+                            "intense",
+                            "auto",
+                            "quick",
+                            "rinse",
+                            "dry",
+                            "smart",
+                            "daily",
+                            "superClean",
+                            "brightening",
+                            "prewash"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setDishwasherMode"
+        },
+        "supportedDishwasherModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "DishwasherMode",
+                            "type": "string",
+                            "enum": [
+                                "eco",
+                                "intense",
+                                "auto",
+                                "quick",
+                                "rinse",
+                                "dry",
+                                "smart",
+                                "daily",
+                                "superClean",
+                                "brightening",
+                                "prewash"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDishwasherMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "title": "DishwasherMode",
+                        "type": "string",
+                        "enum": [
+                            "eco",
+                            "intense",
+                            "auto",
+                            "quick",
+                            "rinse",
+                            "dry",
+                            "smart",
+                            "daily",
+                            "superClean",
+                            "brightening",
+                            "prewash"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setDishwasherMode"
+        }
+    }
+}

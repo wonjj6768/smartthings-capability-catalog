@@ -1,0 +1,54 @@
+{
+    "tag": "hr",
+    "label": "Robot dostavljač",
+    "attributes": {
+        "robotState": {
+            "label": "Robot dostavljač",
+            "description": "The current status of the delivery robot",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "using": {
+                        "label": "U upotrebi"
+                    },
+                    "called": {
+                        "label": "Pozvano"
+                    },
+                    "available": {
+                        "label": "Čeka na dostavu"
+                    },
+                    "callFailed": {
+                        "label": "Nije se moglo kontaktirati robota"
+                    },
+                    "error": {
+                        "label": "Pogreška"
+                    }
+                }
+            }
+        },
+        "supportedRobotStates": {
+            "label": "Supported delivery robot states",
+            "description": "The list of supported delivery robot states",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedRobotCommands": {
+            "label": "Supported delivery robot commands",
+            "description": "The list of supported delivery robot commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Pozovi",
+            "description": "Call a delivery robot",
+            "arguments": {}
+        },
+        "cancel": {
+            "label": "Otkazano",
+            "description": "Cancel a delivery robot call",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,461 @@
+{
+    "tag": "nb",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Område for termostatterskel",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Område for oppvarmingsterskel",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Angi temperatur",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Støttede termostatviftemoduser",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Tidsplan",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{attribute}} for {{device.label}} ble oppdatert",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Område for kjøleterskel",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Oppvarmingstemperatur",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Kjøletemperatur",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Status",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Inaktiv"
+                    },
+                    "pending heat": {
+                        "label": "Varming venter"
+                    },
+                    "vent economizer": {
+                        "label": "Ventilasjonssparing"
+                    },
+                    "cooling": {
+                        "label": "Kjøler"
+                    },
+                    "pending cool": {
+                        "label": "Kjøling venter"
+                    },
+                    "fan only": {
+                        "label": "Bare vifte"
+                    },
+                    "heating": {
+                        "label": "Varmer"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Temperatur",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Viftemodus",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Tidsplan"
+                    },
+                    "auto": {
+                        "label": "Automatisk"
+                    },
+                    "circulate": {
+                        "label": "Sirkuler"
+                    },
+                    "on": {
+                        "label": "På"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Termostatmodus",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Varme"
+                    },
+                    "autowithreset": {
+                        "label": "Automatisk med tilbakestilling"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Bytt automatisk aktiv"
+                    },
+                    "auto": {
+                        "label": "Automatisk"
+                    },
+                    "away": {
+                        "label": "Borte"
+                    },
+                    "furnace": {
+                        "label": "Ovn"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Fuktig luft"
+                    },
+                    "manual": {
+                        "label": "Manuelt"
+                    },
+                    "out": {
+                        "label": "Ut"
+                    },
+                    "eco": {
+                        "label": "Øko"
+                    },
+                    "energysavecool": {
+                        "label": "Strømspar kjølig"
+                    },
+                    "autoheat": {
+                        "label": "Automatisk oppvarming"
+                    },
+                    "rush hour": {
+                        "label": "Rushtid"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Sover"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Oppvarming av"
+                    },
+                    "dryair": {
+                        "label": "Tørr luft"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automatisk med øko"
+                    },
+                    "resume": {
+                        "label": "Fortsett"
+                    },
+                    "emergency heat": {
+                        "label": "Nødvarme"
+                    },
+                    "in": {
+                        "label": "Inn"
+                    },
+                    "cool": {
+                        "label": "Kjøling"
+                    },
+                    "custom": {
+                        "label": "Egendefinert"
+                    },
+                    "dayoff": {
+                        "label": "Fridag"
+                    },
+                    "energysaveheat": {
+                        "label": "Strømspar varme"
+                    },
+                    "off": {
+                        "label": "Av"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Automatisk kjølig"
+                    },
+                    "schedule": {
+                        "label": "Planlagt"
+                    },
+                    "fanonly": {
+                        "label": "Bare vifte"
+                    },
+                    "autochangeover": {
+                        "label": "Bytt automatisk"
+                    },
+                    "frostguard": {
+                        "label": "Frostvern"
+                    },
+                    "southernaway": {
+                        "label": "Sørlig borte"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Støttede termostatmoduser",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Viftemodus",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Tidsplan"
+                        },
+                        "auto": {
+                            "label": "Automatisk"
+                        },
+                        "circulate": {
+                            "label": "Sirkuler"
+                        },
+                        "on": {
+                            "label": "På"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Kjøletemperatur",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Oppvarmingstemperatur",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Modus",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Varme"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Bytt automatisk aktiv"
+                        },
+                        "autowithreset": {
+                            "label": "Automatisk med tilbakestilling"
+                        },
+                        "auto": {
+                            "label": "Automatisk"
+                        },
+                        "away": {
+                            "label": "Borte"
+                        },
+                        "furnace": {
+                            "label": "Ovn"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Fuktig luft"
+                        },
+                        "manual": {
+                            "label": "Manuelt"
+                        },
+                        "out": {
+                            "label": "Ut"
+                        },
+                        "eco": {
+                            "label": "Øko"
+                        },
+                        "energysavecool": {
+                            "label": "Strømspar kjølig"
+                        },
+                        "autoheat": {
+                            "label": "Automatisk oppvarming"
+                        },
+                        "rush hour": {
+                            "label": "Rushtid"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Rushtid"
+                        },
+                        "asleep": {
+                            "label": "Sover"
+                        },
+                        "emergencyheat": {
+                            "label": "Nødvarme"
+                        },
+                        "heatingoff": {
+                            "label": "Oppvarming av"
+                        },
+                        "dryair": {
+                            "label": "Tørr luft"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automatisk med øko"
+                        },
+                        "resume": {
+                            "label": "Fortsett"
+                        },
+                        "emergency heat": {
+                            "label": "Nødvarme"
+                        },
+                        "in": {
+                            "label": "Inn"
+                        },
+                        "cool": {
+                            "label": "Kjøling"
+                        },
+                        "dayoff": {
+                            "label": "Fridag"
+                        },
+                        "custom": {
+                            "label": "Egendefinert"
+                        },
+                        "energysaveheat": {
+                            "label": "Strømspar varme"
+                        },
+                        "off": {
+                            "label": "Av"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automatisk kjølig"
+                        },
+                        "schedule": {
+                            "label": "Planlagt"
+                        },
+                        "hotwateronly": {
+                            "label": "Bare varmt vann"
+                        },
+                        "antifreezing": {
+                            "label": "Anti-frysing"
+                        },
+                        "fanonly": {
+                            "label": "Bare vifte"
+                        },
+                        "autochangeover": {
+                            "label": "Bytt automatisk"
+                        },
+                        "frostguard": {
+                            "label": "Frostvern"
+                        },
+                        "southernaway": {
+                            "label": "Sørlig borte"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

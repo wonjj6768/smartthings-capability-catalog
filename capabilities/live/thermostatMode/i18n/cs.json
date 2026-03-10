@@ -1,0 +1,369 @@
+{
+    "tag": "cs",
+    "label": "Režim termostatu",
+    "description": "Set the current mode of the thermostat.",
+    "attributes": {
+        "thermostatMode": {
+            "label": "Režim termostatu",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} zařízení {{device.label}} je: {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "furnace": {
+                        "label": "Pec"
+                    },
+                    "eco": {
+                        "label": "Ekonomický"
+                    },
+                    "rush hour": {
+                        "label": "Rush Hour"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Usnutí"
+                    },
+                    "dryair": {
+                        "label": "Suchý vzduch"
+                    },
+                    "radiatingfloorandhotair": {
+                        "label": "radiatingfloorandhotair"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "24hourReservation": {
+                        "label": "24hodinová rezervace"
+                    },
+                    "veryhot": {
+                        "label": "Velmi horký"
+                    },
+                    "in": {
+                        "label": "Uvnitř"
+                    },
+                    "coolingfloorandcoldair": {
+                        "label": "coolingfloorandcoldair"
+                    },
+                    "autocool": {
+                        "label": "Automatické chlazení"
+                    },
+                    "warm": {
+                        "label": "Teplý"
+                    },
+                    "antifreezing": {
+                        "label": "Ochrana proti zamrznutí"
+                    },
+                    "fanonly": {
+                        "label": "Pouze ventilátor"
+                    },
+                    "lukewarm": {
+                        "label": "Mírně teplý"
+                    },
+                    "heat": {
+                        "label": "Vytápění"
+                    },
+                    "autowithreset": {
+                        "label": "Automaticky s resetem"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automatické přepnutí je aktivní"
+                    },
+                    "away": {
+                        "label": "Pryč"
+                    },
+                    "precooling": {
+                        "label": "Předchlazení"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Vlhký vzduch"
+                    },
+                    "manual": {
+                        "label": "Ručně"
+                    },
+                    "hot": {
+                        "label": "Horký"
+                    },
+                    "ondol": {
+                        "label": "Ondol"
+                    },
+                    "out": {
+                        "label": "Venku"
+                    },
+                    "energysavecool": {
+                        "label": "Úsporné chlazení"
+                    },
+                    "autoheat": {
+                        "label": "Automatické vytápění"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Vytápění vypnuto"
+                    },
+                    "radiatingfloor": {
+                        "label": "radiatingfloor"
+                    },
+                    "bath": {
+                        "label": "Koupelna"
+                    },
+                    "autowitheco": {
+                        "label": "Automaticky s eko"
+                    },
+                    "on": {
+                        "label": "Zapnuto"
+                    },
+                    "resume": {
+                        "label": "Pokračovat"
+                    },
+                    "emergency heat": {
+                        "label": "Emergency Heat"
+                    },
+                    "cool": {
+                        "label": "Chlazení"
+                    },
+                    "custom": {
+                        "label": "Vlastní"
+                    },
+                    "dayoff": {
+                        "label": "Volný den"
+                    },
+                    "energysaveheat": {
+                        "label": "Úsporné vytápění"
+                    },
+                    "comfort": {
+                        "label": "Pohodlí"
+                    },
+                    "off": {
+                        "label": "Vypnuto"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "schedule": {
+                        "label": "Naplánované"
+                    },
+                    "hotwateronly": {
+                        "label": "Pouze ohřev teplé vody"
+                    },
+                    "iterativeReservation": {
+                        "label": "Opakovaná rezervace"
+                    },
+                    "autochangeover": {
+                        "label": "Automatické přepnutí"
+                    },
+                    "frostguard": {
+                        "label": "Ochrana proti zamrznutí"
+                    },
+                    "southernaway": {
+                        "label": "Jižní v nepřítomnosti"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Podporované režimy termostatu",
+            "description": "If set, determines which thermostat modes are user-selectable options.",
+            "displayTemplate": "{{attribute}} zařízení {{device.label}} je: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "setThermostatMode": {
+            "label": "setThermostatMode",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "furnace": {
+                            "label": "Pec"
+                        },
+                        "eco": {
+                            "label": "Ekonomický"
+                        },
+                        "rush hour": {
+                            "label": "Špička"
+                        },
+                        "rushhour": {
+                            "label": "Špička"
+                        },
+                        "asleep": {
+                            "label": "Usnutí"
+                        },
+                        "dryair": {
+                            "label": "Suchý vzduch"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "24hourReservation": {
+                            "label": "24hodinová rezervace"
+                        },
+                        "veryhot": {
+                            "label": "Velmi horký"
+                        },
+                        "in": {
+                            "label": "Uvnitř"
+                        },
+                        "autocool": {
+                            "label": "Automatické chlazení"
+                        },
+                        "warm": {
+                            "label": "Teplý"
+                        },
+                        "antifreezing": {
+                            "label": "Ochrana proti zamrznutí"
+                        },
+                        "fanonly": {
+                            "label": "Pouze ventilátor"
+                        },
+                        "lukewarm": {
+                            "label": "Mírně teplý"
+                        },
+                        "heat": {
+                            "label": "Vytápění"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automatické přepnutí je aktivní"
+                        },
+                        "autowithreset": {
+                            "label": "Automaticky s resetem"
+                        },
+                        "away": {
+                            "label": "Pryč"
+                        },
+                        "precooling": {
+                            "label": "Předchlazení"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Vlhký vzduch"
+                        },
+                        "hot": {
+                            "label": "Horký"
+                        },
+                        "manual": {
+                            "label": "Ručně"
+                        },
+                        "ondol": {
+                            "label": "Ondol"
+                        },
+                        "out": {
+                            "label": "Venku"
+                        },
+                        "energysavecool": {
+                            "label": "Úsporné chlazení"
+                        },
+                        "autoheat": {
+                            "label": "Automatické vytápění"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "emergencyheat": {
+                            "label": "Tísňové vytápění"
+                        },
+                        "heatingoff": {
+                            "label": "Vytápění vypnuto"
+                        },
+                        "bath": {
+                            "label": "Koupelna"
+                        },
+                        "on": {
+                            "label": "Zapnuto"
+                        },
+                        "autowitheco": {
+                            "label": "Automaticky s eko"
+                        },
+                        "resume": {
+                            "label": "Pokračovat"
+                        },
+                        "emergency heat": {
+                            "label": "Tísňové vytápění"
+                        },
+                        "custom": {
+                            "label": "Vlastní"
+                        },
+                        "dayoff": {
+                            "label": "Volný den"
+                        },
+                        "cool": {
+                            "label": "Chlazení"
+                        },
+                        "energysaveheat": {
+                            "label": "Úsporné vytápění"
+                        },
+                        "off": {
+                            "label": "Vypnuto"
+                        },
+                        "comfort": {
+                            "label": "Pohodlí"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "schedule": {
+                            "label": "Naplánované"
+                        },
+                        "hotwateronly": {
+                            "label": "Pouze ohřev teplé vody"
+                        },
+                        "iterativeReservation": {
+                            "label": "Opakovaná rezervace"
+                        },
+                        "autochangeover": {
+                            "label": "Automatické přepnutí"
+                        },
+                        "frostguard": {
+                            "label": "Ochrana proti zamrznutí"
+                        },
+                        "southernaway": {
+                            "label": "Jižní v nepřítomnosti"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        }
+    }
+}

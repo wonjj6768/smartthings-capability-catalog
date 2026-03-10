@@ -1,0 +1,41 @@
+{
+    "tag": "bn-IN",
+    "label": "শাফল",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "শাফল",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "বন্ধ করুন"
+                    },
+                    "enabled": {
+                        "label": "চালু করুন"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "বন্ধ করুন"
+                        },
+                        "enabled": {
+                            "label": "চালু করুন"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

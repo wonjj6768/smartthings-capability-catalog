@@ -1,0 +1,47 @@
+{
+    "id": "statelessRobotCleanerActionButton",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Stateless Robot Cleaner Action Button",
+    "ephemeral": false,
+    "attributes": {
+        "availableRobotCleanerActionButtons": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "start",
+                                "stop",
+                                "quit"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setButton": {
+            "arguments": [
+                {
+                    "name": "button",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "start",
+                            "stop",
+                            "quit"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setButton"
+        }
+    }
+}

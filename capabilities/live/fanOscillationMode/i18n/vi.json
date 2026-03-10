@@ -1,0 +1,152 @@
+{
+    "tag": "vi",
+    "label": "Sự dao động của quạt",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "Sự dao động của quạt",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Tất cả"
+                    },
+                    "individual": {
+                        "label": "Cá nhân"
+                    },
+                    "indirect": {
+                        "label": "Gián tiếp"
+                    },
+                    "wide": {
+                        "label": "Rộng"
+                    },
+                    "direct": {
+                        "label": "Trực tiếp"
+                    },
+                    "mid": {
+                        "label": "Trung bình"
+                    },
+                    "vertical": {
+                        "label": "Dọc"
+                    },
+                    "off": {
+                        "label": "Tắt"
+                    },
+                    "horizontal": {
+                        "label": "Ngang"
+                    },
+                    "fixedLeft": {
+                        "label": "Trái"
+                    },
+                    "swing": {
+                        "label": "Đảo gió"
+                    },
+                    "rightZone": {
+                        "label": "Khu vực bên phải"
+                    },
+                    "far": {
+                        "label": "Dài"
+                    },
+                    "spot": {
+                        "label": "Theo điểm"
+                    },
+                    "fixedRight": {
+                        "label": "Phải"
+                    },
+                    "fixedCenter": {
+                        "label": "Giữa"
+                    },
+                    "fixed": {
+                        "label": "Cố định"
+                    },
+                    "leftZone": {
+                        "label": "Khu vực bên trái"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Tất cả"
+                        },
+                        "wide": {
+                            "label": "Rộng"
+                        },
+                        "individual": {
+                            "label": "Cá nhân"
+                        },
+                        "indirect": {
+                            "label": "Gián tiếp"
+                        },
+                        "direct": {
+                            "label": "Trực tiếp"
+                        },
+                        "vertcal": {
+                            "label": "Dọc"
+                        },
+                        "mid": {
+                            "label": "Trung bình"
+                        },
+                        "vertical": {
+                            "label": "Dọc"
+                        },
+                        "off": {
+                            "label": "Tắt"
+                        },
+                        "fixedLeft": {
+                            "label": "Trái"
+                        },
+                        "horizontal": {
+                            "label": "Ngang"
+                        },
+                        "swing": {
+                            "label": "Đảo gió"
+                        },
+                        "rightZone": {
+                            "label": "Khu vực bên phải"
+                        },
+                        "far": {
+                            "label": "Dài"
+                        },
+                        "spot": {
+                            "label": "Theo điểm"
+                        },
+                        "fixedRight": {
+                            "label": "Phải"
+                        },
+                        "fixedCenter": {
+                            "label": "Giữa"
+                        },
+                        "fixed": {
+                            "label": "Cố định"
+                        },
+                        "leftZone": {
+                            "label": "Khu vực bên trái"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

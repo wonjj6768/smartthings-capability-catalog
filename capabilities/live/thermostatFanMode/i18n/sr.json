@@ -1,0 +1,74 @@
+{
+    "tag": "sr",
+    "label": "Režim ventilatora termostata",
+    "description": "Set the current mode of the thermostat fan.",
+    "attributes": {
+        "thermostatFanMode": {
+            "label": "Režim ventilatora termostata",
+            "description": "The current mode of the fan controlled by the thermostat",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Raspored"
+                    },
+                    "auto": {
+                        "label": "Automatski"
+                    },
+                    "circulate": {
+                        "label": "Cirkulacija"
+                    },
+                    "on": {
+                        "label": "Uključeno"
+                    }
+                }
+            }
+        },
+        "supportedThermostatFanModes": {
+            "label": "Podržani režimi ventilatora termostata",
+            "description": "If set, determines which fan modes are user-selectable options.",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "setThermostatFanMode",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Raspored"
+                        },
+                        "auto": {
+                            "label": "Automatski"
+                        },
+                        "circulate": {
+                            "label": "Cirkulacija"
+                        },
+                        "on": {
+                            "label": "Uključeno"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        }
+    }
+}

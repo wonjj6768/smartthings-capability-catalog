@@ -1,0 +1,65 @@
+{
+    "tag": "vi",
+    "label": "Đang dọn",
+    "description": "Allows for the control of the robot cleaner cleaning mode.",
+    "attributes": {
+        "robotCleanerCleaningMode": {
+            "label": "Đang dọn",
+            "description": "Current status of the robot cleaner cleaning mode",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Tự động"
+                    },
+                    "stop": {
+                        "label": "Dừng"
+                    },
+                    "part": {
+                        "label": "Theo điểm"
+                    },
+                    "repeat": {
+                        "label": "Lặp lại"
+                    },
+                    "manual": {
+                        "label": "Thủ công"
+                    },
+                    "map": {
+                        "label": "Bản đồ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerCleaningMode": {
+            "label": "setRobotCleanerCleaningMode",
+            "description": "Set the robot cleaner cleaning mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Tự động"
+                        },
+                        "stop": {
+                            "label": "Dừng"
+                        },
+                        "part": {
+                            "label": "Theo điểm"
+                        },
+                        "repeat": {
+                            "label": "Lặp lại"
+                        },
+                        "manual": {
+                            "label": "Thủ công"
+                        },
+                        "map": {
+                            "label": "Bản đồ"
+                        }
+                    },
+                    "description": "Set the robot cleaner cleaning mode, to \"auto\", \"part\", \"repeat\", \"manual\" or \"stop\" modes"
+                }
+            }
+        }
+    }
+}

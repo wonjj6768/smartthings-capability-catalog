@@ -1,0 +1,44 @@
+{
+    "tag": "tr",
+    "label": "Ses kapatma",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Ses kapatma",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} için {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Ses açıldı"
+                    },
+                    "muted": {
+                        "label": "Sessize alındı"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Ses kapalı",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Ses açık",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

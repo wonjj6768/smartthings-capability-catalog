@@ -1,0 +1,74 @@
+{
+    "tag": "bg",
+    "label": "Режим на вентилатор на термостат",
+    "description": "Set the current mode of the thermostat fan.",
+    "attributes": {
+        "thermostatFanMode": {
+            "label": "Режим на вентилатор на термостат",
+            "description": "The current mode of the fan controlled by the thermostat",
+            "displayTemplate": "{{attribute}} на {{device.label}} е: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "График"
+                    },
+                    "auto": {
+                        "label": "Автоматично"
+                    },
+                    "circulate": {
+                        "label": "Циркулиране"
+                    },
+                    "on": {
+                        "label": "Включено"
+                    }
+                }
+            }
+        },
+        "supportedThermostatFanModes": {
+            "label": "Поддържани режими на вентилатора на термостата",
+            "description": "If set, determines which fan modes are user-selectable options.",
+            "displayTemplate": "{{attribute}} на {{device.label}} е: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "setThermostatFanMode",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "График"
+                        },
+                        "auto": {
+                            "label": "Автоматично"
+                        },
+                        "circulate": {
+                            "label": "Циркулиране"
+                        },
+                        "on": {
+                            "label": "Включено"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        }
+    }
+}

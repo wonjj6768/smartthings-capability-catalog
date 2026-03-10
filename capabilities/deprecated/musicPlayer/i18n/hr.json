@@ -1,0 +1,157 @@
+{
+    "tag": "hr",
+    "label": "Music player",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "Opis pjesme",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "Glasnoća",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "Utišaj",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Uključiti zvuk"
+                    },
+                    "muted": {
+                        "label": "Utišaj"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "Medijska kontrola pjesama",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} aktualizirao se",
+            "i18n": {}
+        },
+        "status": {
+            "label": "status",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "Reproduciraj"
+                    },
+                    "paused": {
+                        "label": "Pauzirano"
+                    },
+                    "stopped": {
+                        "label": "Zaustavljeno"
+                    },
+                    "standby": {
+                        "label": "Mirovanje"
+                    },
+                    "stop": {
+                        "label": "Zaustavi"
+                    },
+                    "playing": {
+                        "label": "Reprodukcija"
+                    },
+                    "pause": {
+                        "label": "Pauziraj"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Reproduciraj",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Zaustavi",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Prethodno",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Sljedeće",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Utišaj",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Uključiti zvuk",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Pauziraj",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

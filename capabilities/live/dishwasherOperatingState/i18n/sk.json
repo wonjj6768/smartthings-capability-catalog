@@ -1,0 +1,107 @@
+{
+    "tag": "sk",
+    "label": "Umývačka riadu",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Čas dokončenia",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stav zariadenia",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Pripravené"
+                    },
+                    "run": {
+                        "label": "Spustené"
+                    },
+                    "pause": {
+                        "label": "Pozastavené"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Podporovaný stav zariadenia",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Umývačka riadu",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Predbežné vypustenie"
+                    },
+                    "drying": {
+                        "label": "Sušenie"
+                    },
+                    "spin": {
+                        "label": "Odstreďovanie"
+                    },
+                    "cooling": {
+                        "label": "Ochladzovanie"
+                    },
+                    "wash": {
+                        "label": "Prať"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Zabrániť pokrčeniu"
+                    },
+                    "finish": {
+                        "label": "Dokončené"
+                    },
+                    "prewash": {
+                        "label": "Predpranie"
+                    },
+                    "airwash": {
+                        "label": "Pranie vzduchom"
+                    },
+                    "rinse": {
+                        "label": "Opláchnuť"
+                    },
+                    "unknown": {
+                        "label": "Neznáme"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Zrušiť"
+                        },
+                        "run": {
+                            "label": "Štart"
+                        },
+                        "pause": {
+                            "label": "Pozastaviť"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

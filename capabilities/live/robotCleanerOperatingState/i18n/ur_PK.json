@@ -1,0 +1,102 @@
+{
+    "tag": "ur-PK",
+    "label": "حالت",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "حالت",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "کوڑے دان بھرا ہوا ہے"
+                    },
+                    "stopped": {
+                        "label": "رک گيا"
+                    },
+                    "paused": {
+                        "label": "موقوف"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "شروع نہیں ہو سکا"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "مقام نہ ڈھونڈ سکا"
+                    },
+                    "charging": {
+                        "label": "چارج ہورہا ہے"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "جھاڑو غائب ہے"
+                    },
+                    "running": {
+                        "label": "صفائی"
+                    },
+                    "seekingCharger": {
+                        "label": "واپسی جاری"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "مکمل نہیں ہو سکا"
+                    },
+                    "commandInvalidInState": {
+                        "label": "کارروائی نہیں کی جا سکی"
+                    },
+                    "stuck": {
+                        "label": "پھنس گیا"
+                    },
+                    "waterTankEmpty": {
+                        "label": "پانی کی ٹنکی خالی ہے"
+                    },
+                    "waterTankMissing": {
+                        "label": "پانی کی ٹنکی غائب ہے"
+                    },
+                    "docked": {
+                        "label": "مکمل چارج ہو گیا"
+                    },
+                    "dustBinMissing": {
+                        "label": "کوڑے دان غائب ہے"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "پانی کی ٹنکی کا ڈھکن کھلا ہے"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "واپس جائیں",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "شروع",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "موقوف کریں",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

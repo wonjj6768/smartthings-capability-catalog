@@ -1,0 +1,44 @@
+{
+    "tag": "pa-IN",
+    "label": "ਆਡੀਓ ਮਿਊਟ",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "ਆਡੀਓ ਮਿਊਟ",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "ਅਨਮਿਊਟ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "muted": {
+                        "label": "ਮਿਊਟ ਕੀਤਾ ਗਿਆ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "ਧੁਨੀ ਬੰਦ ਹੈ",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "ਧੁਨੀ ਚਾਲੂ ਹੈ",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

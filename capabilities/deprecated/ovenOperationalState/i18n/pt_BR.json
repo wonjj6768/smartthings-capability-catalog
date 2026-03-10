@@ -1,0 +1,138 @@
+{
+    "tag": "pt-BR",
+    "label": "Oven Operational State",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Hora da conclusão",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Status da máquina",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Em execução"
+                    },
+                    "paused": {
+                        "label": "Em pausa"
+                    },
+                    "ready": {
+                        "label": "Pronto"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "Progresso",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}} %",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Status da máquina aceito",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Em execução"
+                    },
+                    "paused": {
+                        "label": "Em pausa"
+                    },
+                    "ready": {
+                        "label": "Pronto"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "Estado de trabalho do fogão",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "Limpando"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "Pré-aquecimento"
+                    },
+                    "rinsing": {
+                        "label": "Enxaguando"
+                    },
+                    "ready": {
+                        "label": "Pronto"
+                    },
+                    "draining": {
+                        "label": "Drenando"
+                    },
+                    "cooling": {
+                        "label": "Esfriando"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "Cozinhando"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "Tempo de operação",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the oven to this state"
+                }
+            }
+        }
+    }
+}

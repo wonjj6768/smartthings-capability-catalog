@@ -1,0 +1,71 @@
+{
+    "tag": "tr",
+    "label": "Güneşlik",
+    "description": "Allows for the control of the window shade.",
+    "attributes": {
+        "supportedWindowShadeCommands": {
+            "label": "supportedWindowShadeCommands",
+            "description": "Window shade commands supported by this instance of Window Shade",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {
+                "value": {
+                    "close": {
+                        "label": "close"
+                    },
+                    "open": {
+                        "label": "open"
+                    },
+                    "pause": {
+                        "label": "pause"
+                    }
+                }
+            }
+        },
+        "windowShade": {
+            "label": "Güneşlik",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "closing": {
+                        "label": "Kapatılıyor…"
+                    },
+                    "partially open": {
+                        "label": "Kısmen açık"
+                    },
+                    "closed": {
+                        "label": "Kapalı"
+                    },
+                    "opening": {
+                        "label": "Açılıyor…"
+                    },
+                    "open": {
+                        "label": "Aç"
+                    },
+                    "unknown": {
+                        "label": "Bilinmeyen"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "close": {
+            "label": "Kapat",
+            "description": "Close the window shade",
+            "arguments": {}
+        },
+        "open": {
+            "label": "Aç",
+            "description": "Open the window shade",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Duraklat",
+            "description": "Pause opening or closing the window shade",
+            "arguments": {}
+        }
+    }
+}

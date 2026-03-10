@@ -1,0 +1,40 @@
+{
+    "tag": "ru",
+    "label": "Беспроводной режим работы",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Беспроводной режим работы",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{attribute}}, который использовался на {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "По необходимости"
+                    },
+                    "alwaysOn": {
+                        "label": "Всегда включено"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "По необходимости"
+                        },
+                        "alwaysOn": {
+                            "label": "Всегда включено"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

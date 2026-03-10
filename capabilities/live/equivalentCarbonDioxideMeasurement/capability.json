@@ -1,0 +1,33 @@
+{
+    "id": "equivalentCarbonDioxideMeasurement",
+    "version": 1,
+    "status": "live",
+    "name": "Equivalent Carbon Dioxide Measurement",
+    "ephemeral": false,
+    "attributes": {
+        "equivalentCarbonDioxideMeasurement": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "ppm"
+                        ],
+                        "default": "ppm"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

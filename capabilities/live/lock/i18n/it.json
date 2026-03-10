@@ -1,0 +1,69 @@
+{
+    "tag": "it",
+    "label": "Stato blocco",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Stato blocco",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Sbloccato temporaneamente"
+                    },
+                    "not fully locked": {
+                        "label": "Non completamente bloccato"
+                    },
+                    "unlatched": {
+                        "label": "Sbloccata"
+                    },
+                    "locked": {
+                        "label": "Bloccato"
+                    },
+                    "unlocked": {
+                        "label": "Sbloccato"
+                    },
+                    "unknown": {
+                        "label": "Sconosciuto"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Sblocca",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Sblocca",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Blocca",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

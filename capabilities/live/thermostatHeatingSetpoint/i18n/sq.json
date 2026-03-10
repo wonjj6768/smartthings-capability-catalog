@@ -1,0 +1,31 @@
+{
+    "tag": "sq",
+    "label": "Thermostat Heating Setpoint",
+    "description": "Allows for setting the heating setpoint on a thermostat",
+    "attributes": {
+        "heatingSetpoint": {
+            "label": "Temperatura e ngrohjes",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} është: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Constraints on the heating setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setHeatingSetpoint": {
+            "label": "Temperatura e ngrohjes",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        }
+    }
+}

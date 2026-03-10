@@ -1,0 +1,100 @@
+{
+    "tag": "ar",
+    "label": "مجموعة مكبر الصوت",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "كتم صوت المجموعة",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "تم إلغاء كتم الصوت"
+                    },
+                    "muted": {
+                        "label": "تم كتم الصوت"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "التعرف على المتحكّم بالمجموعة",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "التعرف على المجموعة",
+            "description": "An identifier for the group",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "مستوى صوت المجموعة",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} لـ {{device.label}} هو {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "مجموعة مكبر الصوت",
+            "description": "Current role in the group",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "غير مقترنة"
+                    },
+                    "auxilary": {
+                        "label": "مكبر الصوت الثانوي"
+                    },
+                    "primary": {
+                        "label": "مكبر الصوت الرئيسي"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "تم كتم الصوت",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "مستوى صوت المجموعة",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "تم إلغاء كتم الصوت",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

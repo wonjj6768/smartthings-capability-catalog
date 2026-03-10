@@ -1,0 +1,100 @@
+{
+    "tag": "th",
+    "label": "กลุ่มลำโพง",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "ปิดเสียงกลุ่ม",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "เปิดเสียงแล้ว"
+                    },
+                    "muted": {
+                        "label": "ปิดเสียงแล้ว"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "การระบุผู้ควบคุมกลุ่ม",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "การระบุกลุ่ม",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "จับกลุ่มระดับเสียง",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} ของ {{device.label}}: {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "กลุ่มลำโพง",
+            "description": "Current role in the group",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "ไม่ได้จัดกลุ่ม"
+                    },
+                    "auxilary": {
+                        "label": "ลำโพงรอง"
+                    },
+                    "primary": {
+                        "label": "ลำโพงหลัก"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "ปิดเสียงแล้ว",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "จับกลุ่มระดับเสียง",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "เปิดเสียงแล้ว",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

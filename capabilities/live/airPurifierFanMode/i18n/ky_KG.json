@@ -1,0 +1,83 @@
+{
+    "tag": "ky-KG",
+    "label": "Аба тазалагычтын желдеткич режими",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Аба тазалагычтын желдеткич режими",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Уйкуда"
+                    },
+                    "auto": {
+                        "label": "Авто"
+                    },
+                    "high": {
+                        "label": "Жогору"
+                    },
+                    "low": {
+                        "label": "Төмөн"
+                    },
+                    "windFree": {
+                        "label": "Шамалсыз"
+                    },
+                    "medium": {
+                        "label": "Орточо"
+                    },
+                    "quiet": {
+                        "label": "Тынч"
+                    },
+                    "off": {
+                        "label": "Өчүк"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Уйкуда"
+                        },
+                        "high": {
+                            "label": "Жогору"
+                        },
+                        "auto": {
+                            "label": "Авто"
+                        },
+                        "windFree": {
+                            "label": "Шамалсыз"
+                        },
+                        "low": {
+                            "label": "Төмөн"
+                        },
+                        "medium": {
+                            "label": "Орточо"
+                        },
+                        "quiet": {
+                            "label": "Тынч"
+                        },
+                        "off": {
+                            "label": "Өчүк"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

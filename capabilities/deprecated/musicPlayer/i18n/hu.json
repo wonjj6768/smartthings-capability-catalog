@@ -1,0 +1,157 @@
+{
+    "tag": "hu",
+    "label": "Zenelejátszó",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "szám leírása",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "Hangerő",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "Némítás",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Némítás feloldása"
+                    },
+                    "muted": {
+                        "label": "Némítás"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "Multimédiás számok vezérlése",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{device.label}} – {{attribute}} frissült",
+            "i18n": {}
+        },
+        "status": {
+            "label": "állapot",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "Lejátszás"
+                    },
+                    "paused": {
+                        "label": "Szünet"
+                    },
+                    "stopped": {
+                        "label": "Áll"
+                    },
+                    "standby": {
+                        "label": "Készenlét"
+                    },
+                    "stop": {
+                        "label": "Leállítás"
+                    },
+                    "playing": {
+                        "label": "Lejátszás"
+                    },
+                    "pause": {
+                        "label": "Szüneteltetés"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Lejátszás",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Leállítás",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Előző",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Következő",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Némítás",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Némítás feloldása",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Szüneteltetés",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

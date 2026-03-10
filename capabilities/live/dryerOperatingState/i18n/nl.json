@@ -1,0 +1,113 @@
+{
+    "tag": "nl",
+    "label": "Droger",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Voltooiingstijd",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Apparaatstatus",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Gestopt"
+                    },
+                    "run": {
+                        "label": "Drogen"
+                    },
+                    "pause": {
+                        "label": "Onderbroken"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Ondersteunde machinestatus",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Droger",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Gewicht controleren"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Kreukels voorkomen"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Einde uitstellen"
+                    },
+                    "finished": {
+                        "label": "Voltooid"
+                    },
+                    "none": {
+                        "label": "Geen"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Drogen"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Afkoelen"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Gestopt"
+                        },
+                        "run": {
+                            "label": "Drogen"
+                        },
+                        "pause": {
+                            "label": "Onderbroken"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

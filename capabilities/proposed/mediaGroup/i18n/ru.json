@@ -1,0 +1,100 @@
+{
+    "tag": "ru",
+    "label": "Группа динамиков",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Отключить звук для группы",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Звук включен"
+                    },
+                    "muted": {
+                        "label": "Без звука"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Идентификатор контроллера группы",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{attribute}} {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Идентификатор группы",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Громкость группы",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} {{device.label}}: {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Группа динамиков",
+            "description": "Current role in the group",
+            "displayTemplate": "{{attribute}} {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Без группы"
+                    },
+                    "auxilary": {
+                        "label": "Дополнительный динамик"
+                    },
+                    "primary": {
+                        "label": "Основной динамик"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Без звука",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Громкость группы",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Звук включен",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

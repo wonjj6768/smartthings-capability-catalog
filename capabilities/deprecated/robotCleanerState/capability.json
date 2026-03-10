@@ -1,0 +1,144 @@
+{
+    "id": "robotCleanerState",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Robot Cleaner State",
+    "ephemeral": false,
+    "attributes": {
+        "robotCleanerCleaningState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "cleaningAuto",
+                            "cleaningManual",
+                            "cleaningPart",
+                            "cleaningRepeat",
+                            "cleaningStop"
+                        ]
+                    }
+                }
+            },
+            "setter": "setRobotCleanerCleaningState"
+        },
+        "robotCleanerControlState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "controlAfter",
+                            "controlAlarm",
+                            "controlCharging",
+                            "controlCleaning",
+                            "controlHoming",
+                            "controlIdle",
+                            "controlPause",
+                            "controlPoint",
+                            "controlPowerOff",
+                            "controlReserve"
+                        ]
+                    }
+                }
+            },
+            "setter": "setRobotCleanerControlState"
+        },
+        "robotCleanerTurboState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "turboOff",
+                            "turboOn",
+                            "turboSilence"
+                        ]
+                    }
+                }
+            },
+            "setter": "setRobotCleanerTurboState"
+        },
+        "supportedRobotCleanerStates": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "cleaningAuto",
+                                "cleaningManual",
+                                "cleaningPart",
+                                "cleaningRepeat",
+                                "cleaningStop"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerCleaningState": {
+            "arguments": [
+                {
+                    "name": "state",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "cleaningAuto",
+                            "cleaningStop"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setRobotCleanerCleaningState"
+        },
+        "setRobotCleanerControlState": {
+            "arguments": [
+                {
+                    "name": "state",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "controlHoming"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setRobotCleanerControlState"
+        },
+        "setRobotCleanerTurboState": {
+            "arguments": [
+                {
+                    "name": "state",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "turboOff",
+                            "turboOn",
+                            "turboSilence"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setRobotCleanerTurboState"
+        },
+        "stop": {
+            "arguments": [],
+            "name": "stop"
+        }
+    }
+}

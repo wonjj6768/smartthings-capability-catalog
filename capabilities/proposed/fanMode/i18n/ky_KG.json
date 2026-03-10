@@ -1,0 +1,89 @@
+{
+    "tag": "ky-KG",
+    "label": "Желдетүү режими",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "Желдетүү режими",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Авто"
+                    },
+                    "high": {
+                        "label": "Жогору"
+                    },
+                    "low": {
+                        "label": "Төмөн"
+                    },
+                    "turbo": {
+                        "label": "Турбо"
+                    },
+                    "medium": {
+                        "label": "Орто"
+                    },
+                    "off": {
+                        "label": "Өчүк"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Авто"
+                        },
+                        "high": {
+                            "label": "Жогору"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "Төмөн"
+                        },
+                        "turbo": {
+                            "label": "Турбо"
+                        },
+                        "medium": {
+                            "label": "Орто"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "Өчүк"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

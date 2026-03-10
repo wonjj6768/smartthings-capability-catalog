@@ -1,0 +1,39 @@
+{
+    "id": "energyMeter",
+    "version": 1,
+    "status": "live",
+    "name": "Energy Meter",
+    "ephemeral": false,
+    "attributes": {
+        "energy": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "number"
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "Wh",
+                            "kWh",
+                            "mWh",
+                            "kVAh"
+                        ],
+                        "default": "kWh"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "resetEnergyMeter": {
+            "arguments": [],
+            "name": "resetEnergyMeter"
+        }
+    }
+}

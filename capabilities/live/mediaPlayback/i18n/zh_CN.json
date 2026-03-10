@@ -1,0 +1,77 @@
+{
+    "tag": "zh-CN",
+    "label": "媒体播放",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "支持的播放指令",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是：{{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "媒体播放",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "暂停"
+                    },
+                    "stopped": {
+                        "label": "停止"
+                    },
+                    "rewinding": {
+                        "label": "快退"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "播放"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "播放",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "停止",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "快退",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "快进",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "暂停",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

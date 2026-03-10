@@ -1,0 +1,53 @@
+{
+    "tag": "ca",
+    "label": "Mode de vent",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "Mode de vent",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "Vent per dormir"
+                    },
+                    "noWind": {
+                        "label": "Desactivat"
+                    },
+                    "naturalWind": {
+                        "label": "Vent natural"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "Vent per dormir"
+                        },
+                        "noWind": {
+                            "label": "Desactivat"
+                        },
+                        "naturalWind": {
+                            "label": "Vent natural"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

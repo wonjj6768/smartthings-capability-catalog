@@ -1,0 +1,152 @@
+{
+    "tag": "te-IN",
+    "label": "ఫ్యాన్ తిరగడం",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "ఫ్యాన్ తిరగడం",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "అన్నీ"
+                    },
+                    "individual": {
+                        "label": "వ్యక్తిగతం"
+                    },
+                    "indirect": {
+                        "label": "పరోక్షం"
+                    },
+                    "wide": {
+                        "label": "వెడల్పు"
+                    },
+                    "direct": {
+                        "label": "ప్రత్యక్షం"
+                    },
+                    "mid": {
+                        "label": "మధ్యస్థం"
+                    },
+                    "vertical": {
+                        "label": "నిలువు"
+                    },
+                    "off": {
+                        "label": "ఆఫ్"
+                    },
+                    "horizontal": {
+                        "label": "సమాంతరం"
+                    },
+                    "fixedLeft": {
+                        "label": "ఎడమవైపు"
+                    },
+                    "swing": {
+                        "label": "స్వింగ్"
+                    },
+                    "rightZone": {
+                        "label": "కుడి జోన్"
+                    },
+                    "far": {
+                        "label": "ఎక్కువ"
+                    },
+                    "spot": {
+                        "label": "స్పాట్"
+                    },
+                    "fixedRight": {
+                        "label": "కుడివైపు"
+                    },
+                    "fixedCenter": {
+                        "label": "కేంద్రం"
+                    },
+                    "fixed": {
+                        "label": "పరిష్కరించబడింది"
+                    },
+                    "leftZone": {
+                        "label": "ఎడమ జోన్"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "అన్నీ"
+                        },
+                        "wide": {
+                            "label": "వెడల్పు"
+                        },
+                        "individual": {
+                            "label": "వ్యక్తిగతం"
+                        },
+                        "indirect": {
+                            "label": "పరోక్షం"
+                        },
+                        "direct": {
+                            "label": "ప్రత్యక్షం"
+                        },
+                        "vertcal": {
+                            "label": "నిలువు"
+                        },
+                        "mid": {
+                            "label": "మధ్యస్థం"
+                        },
+                        "vertical": {
+                            "label": "నిలువు"
+                        },
+                        "off": {
+                            "label": "ఆఫ్"
+                        },
+                        "fixedLeft": {
+                            "label": "ఎడమవైపు"
+                        },
+                        "horizontal": {
+                            "label": "సమాంతరం"
+                        },
+                        "swing": {
+                            "label": "స్వింగ్"
+                        },
+                        "rightZone": {
+                            "label": "కుడి జోన్"
+                        },
+                        "far": {
+                            "label": "ఎక్కువ"
+                        },
+                        "spot": {
+                            "label": "స్పాట్"
+                        },
+                        "fixedRight": {
+                            "label": "కుడివైపు"
+                        },
+                        "fixedCenter": {
+                            "label": "కేంద్రం"
+                        },
+                        "fixed": {
+                            "label": "పరిష్కరించబడింది"
+                        },
+                        "leftZone": {
+                            "label": "ఎడమ జోన్"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

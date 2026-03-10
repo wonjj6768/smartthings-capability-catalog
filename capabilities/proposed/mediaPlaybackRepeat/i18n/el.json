@@ -1,0 +1,47 @@
+{
+    "tag": "el",
+    "label": "Επανάληψη",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "Επανάληψη",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Όλες"
+                    },
+                    "one": {
+                        "label": "Ένα"
+                    },
+                    "off": {
+                        "label": "Ανενεργό"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Όλες"
+                        },
+                        "one": {
+                            "label": "Ένα"
+                        },
+                        "off": {
+                            "label": "Ανενεργό"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

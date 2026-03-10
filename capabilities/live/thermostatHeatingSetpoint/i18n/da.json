@@ -1,0 +1,31 @@
+{
+    "tag": "da",
+    "label": "Opvarmningstemperatur",
+    "description": "Allows for setting the heating setpoint on a thermostat",
+    "attributes": {
+        "heatingSetpoint": {
+            "label": "Opvarmningstemperatur",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} for {{device.label}} er: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Constraints on the heating setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setHeatingSetpoint": {
+            "label": "Opvarmningstemperatur",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        }
+    }
+}

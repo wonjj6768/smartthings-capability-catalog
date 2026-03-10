@@ -1,0 +1,350 @@
+{
+    "tag": "lt",
+    "label": "Būsena",
+    "description": "Allows for the control of the coffee maker.",
+    "attributes": {
+        "temperatureRange": {
+            "label": "Temperature range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedArgument": {
+            "label": "Arguments",
+            "description": "Arguments supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {}
+            }
+        },
+        "errorState": {
+            "label": "Klaida",
+            "description": "Status supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "pipelineBlockage": {
+                        "label": "Vamzdelis užblokuotas"
+                    },
+                    "grindingSystemAbnormality": {
+                        "label": "Patikrinkite malimo sistemą"
+                    },
+                    "coffeeBeansRunOut": {
+                        "label": "Baigėsi kavos pupelės"
+                    },
+                    "wasteWaterTrayFull": {
+                        "label": "Vandens padėkas pilnas"
+                    },
+                    "coffeeGroundsTankFull": {
+                        "label": "Kavos tirščių rezervuaras pilnas"
+                    },
+                    "wasteWaterTrayError": {
+                        "label": "Patikrinkite vandens padėklą"
+                    },
+                    "ntcAbnormality": {
+                        "label": "Patikrinkite temperatūros jutiklį"
+                    },
+                    "brewingBoilerError": {
+                        "label": "Patikrinkite virimo aparatą"
+                    },
+                    "abnormalCommunication": {
+                        "label": "Ryšio problema"
+                    },
+                    "transmissionSystemAbnormality": {
+                        "label": "Signalo problema"
+                    },
+                    "waterTankShortOfWater": {
+                        "label": "Rezervuare nepakanka vandens"
+                    },
+                    "coffeeSpoutCoverError": {
+                        "label": "Patikrinkite kavos snapelio dangtelį"
+                    },
+                    "coffeeGroundsTankError": {
+                        "label": "Patikrinkite kavos tirščių rezervuarą"
+                    },
+                    "valveFaulty": {
+                        "label": "Patikrinkite vožtuvą"
+                    },
+                    "brewingUnitError": {
+                        "label": "Patikrinkite virimo įrenginį"
+                    },
+                    "temperatureIsTooLow": {
+                        "label": "Per žema temperatūra"
+                    },
+                    "noError": {
+                        "label": "No error"
+                    },
+                    "temperatureIsTooHigh": {
+                        "label": "Per aukšta temperatūra"
+                    },
+                    "brewingDoorOpen": {
+                        "label": "Atidarytos virimo durelės"
+                    },
+                    "boilerDisconnection": {
+                        "label": "Kavos virimo aparatas atjungtas"
+                    }
+                }
+            }
+        },
+        "waterAmountRange": {
+            "label": "Water amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "coffeeMakerOperationStatus": {
+            "label": "Būsena",
+            "description": "Current state of the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "making": {
+                        "label": "Verdama"
+                    },
+                    "stopped": {
+                        "label": "Sustabdyta"
+                    },
+                    "ready": {
+                        "label": "Paruošta"
+                    },
+                    "initializing": {
+                        "label": "Inicijuojama…"
+                    },
+                    "complete": {
+                        "label": "Užbaigti"
+                    },
+                    "error": {
+                        "label": "Klaida"
+                    }
+                }
+            }
+        },
+        "coffeeAmountRange": {
+            "label": "Coffee amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported extra commands by the coffee maker",
+            "description": "Extra commands supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stop"
+                    },
+                    "makeCoffee": {
+                        "label": "Make Coffee"
+                    },
+                    "makeCustomizedCoffee": {
+                        "label": "Make Manual Coffee"
+                    }
+                }
+            }
+        },
+        "supportedCoffeeMakerOperationStatus": {
+            "label": "supported machine statuses",
+            "description": "Status supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Stopped"
+                    },
+                    "making": {
+                        "label": "Making"
+                    },
+                    "ready": {
+                        "label": "Ready"
+                    },
+                    "initializing": {
+                        "label": "Initializing"
+                    },
+                    "error": {
+                        "label": "Error"
+                    },
+                    "complete": {
+                        "label": "Complete"
+                    }
+                }
+            }
+        },
+        "coffeeStrengthRange": {
+            "label": "Coffee strength range",
+            "description": "``{\"minimum\":\"1..5\", \"maximum\":\"1..5\", \"step\":\"1..5\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedMenu": {
+            "label": "supported menu by the coffee maker",
+            "description": "Menu supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "hotMilkFoam": {
+                        "label": "Hot Milk Foam"
+                    },
+                    "espresso": {
+                        "label": "Espresso"
+                    },
+                    "cappuccino": {
+                        "label": "Cappuccino"
+                    },
+                    "aPotOfCoffee": {
+                        "label": "A Pot Of Coffee"
+                    },
+                    "ristretto": {
+                        "label": "Ristretto"
+                    },
+                    "demitasse": {
+                        "label": "Demitasse"
+                    },
+                    "americano": {
+                        "label": "Americano"
+                    },
+                    "latteMacchiato": {
+                        "label": "Latte Macchiato"
+                    },
+                    "hotMilk": {
+                        "label": "Hot Milk"
+                    },
+                    "cremaCoffee": {
+                        "label": "Crema Coffee"
+                    },
+                    "coffeeLatte": {
+                        "label": "Coffee Latte"
+                    },
+                    "doubleEspresso": {
+                        "label": "Double Espresso"
+                    },
+                    "cafeaulait": {
+                        "label": "Cafe au Lait"
+                    },
+                    "classicCoffee": {
+                        "label": "Classic Coffee"
+                    },
+                    "flatWhite": {
+                        "label": "Flat White"
+                    },
+                    "hotWater": {
+                        "label": "Hot Water"
+                    }
+                }
+            }
+        },
+        "milkAmountRange": {
+            "label": "Milk amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "Nustok",
+            "description": "Stop making coffee",
+            "arguments": {}
+        },
+        "makeCoffee": {
+            "label": "Meniu",
+            "description": "Make coffee with menu",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "hotMilkFoam": {
+                            "label": "Karšto pieno puta"
+                        },
+                        "espresso": {
+                            "label": "Espresas"
+                        },
+                        "cappuccino": {
+                            "label": "Kapučinas"
+                        },
+                        "aPotOfCoffee": {
+                            "label": "Kavos puodelis"
+                        },
+                        "americano": {
+                            "label": "Amerikietiška kava"
+                        },
+                        "ristretto": {
+                            "label": "Sodrusis espresas"
+                        },
+                        "latteMacchiato": {
+                            "label": "Pienas su espresu"
+                        },
+                        "demitasse": {
+                            "label": "Espreso kavos puodelis"
+                        },
+                        "hotMilk": {
+                            "label": "Karštas pienas"
+                        },
+                        "coffeeLatte": {
+                            "label": "Latės kava"
+                        },
+                        "cremaCoffee": {
+                            "label": "Juoda kava"
+                        },
+                        "doubleEspresso": {
+                            "label": "Dvigubas espresas"
+                        },
+                        "cafeaulait": {
+                            "label": "Kava su pienu"
+                        },
+                        "classicCoffee": {
+                            "label": "Klasikinė kava"
+                        },
+                        "flatWhite": {
+                            "label": "Fletvaitas"
+                        },
+                        "hotWater": {
+                            "label": "Karštas vanduo"
+                        }
+                    },
+                    "description": "The menu to be made"
+                }
+            }
+        },
+        "makeCustomizedCoffee": {
+            "label": "Make manual coffee",
+            "description": "Make coffee with customizable settings including strength, amount, and temperature",
+            "arguments": {
+                "beverageSetting": {
+                    "i18n": {
+                        "wateramount description": {
+                            "label": "The amount of water"
+                        },
+                        "wateramount": {
+                            "label": "Water Amount"
+                        },
+                        "temperature description": {
+                            "label": "The temperature of the coffee"
+                        },
+                        "coffeestrength": {
+                            "label": "Coffee Strength"
+                        },
+                        "temperature": {
+                            "label": "Temperature"
+                        },
+                        "milkamount": {
+                            "label": "Milk Amount"
+                        },
+                        "milkamount description": {
+                            "label": "The amount of milk"
+                        },
+                        "coffeeamount description": {
+                            "label": "The amount of coffee"
+                        },
+                        "coffeeamount": {
+                            "label": "Coffee Amount"
+                        },
+                        "coffeestrength description": {
+                            "label": "The strength of the coffee"
+                        }
+                    },
+                    "description": "The settings to use when making coffee"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "tag": "ar",
+    "label": "وضع الاسترخاء",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "وضع الاسترخاء",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "الاسترخاء قبل النوم"
+                    },
+                    "noWind": {
+                        "label": "إيقاف التشغيل"
+                    },
+                    "naturalWind": {
+                        "label": "الاسترخاء الطبيعي"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "الاسترخاء قبل النوم"
+                        },
+                        "noWind": {
+                            "label": "إيقاف التشغيل"
+                        },
+                        "naturalWind": {
+                            "label": "الاسترخاء الطبيعي"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

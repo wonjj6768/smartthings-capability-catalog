@@ -1,0 +1,71 @@
+{
+    "tag": "cs",
+    "label": "Stav",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Stav",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Spuštěno"
+                    },
+                    "stopped": {
+                        "label": "Zastaveno"
+                    },
+                    "paused": {
+                        "label": "Pozast."
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Nelze dokončit"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Nelze spustit"
+                    },
+                    "standby": {
+                        "label": "Pohotovostní režim"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Akci nelze provést"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Pokračovat",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Stop",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Start",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pozastavit",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

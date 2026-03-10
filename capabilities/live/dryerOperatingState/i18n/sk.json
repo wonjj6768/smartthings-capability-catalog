@@ -1,0 +1,113 @@
+{
+    "tag": "sk",
+    "label": "Sušička",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Čas dokončenia",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stav zariadenia",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Zastavené"
+                    },
+                    "run": {
+                        "label": "Sušenie"
+                    },
+                    "pause": {
+                        "label": "Pozastavený"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Podporovaný stav zariadenia",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Sušička",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Kontrola hmotnosti"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Zabrániť pokrčeniu"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Odloženie skončenia"
+                    },
+                    "finished": {
+                        "label": "Dokončené"
+                    },
+                    "none": {
+                        "label": "Žiadne"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Sušenie"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Ochladzovanie"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Zastavené"
+                        },
+                        "run": {
+                            "label": "Sušenie"
+                        },
+                        "pause": {
+                            "label": "Pozastavený"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

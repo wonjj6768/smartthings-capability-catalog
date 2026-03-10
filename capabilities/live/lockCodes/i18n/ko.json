@@ -1,0 +1,185 @@
+{
+    "tag": "ko",
+    "label": "Lock Codes",
+    "description": "Allows for the control of the lock codes from the Smart Lock Guest Access service in the SmartThings mobile app. Note that this capability does not appear in the device detail page.",
+    "attributes": {
+        "codeLength": {
+            "label": "코드 길이",
+            "description": "Length of the code, an integer",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "maxCodes": {
+            "label": "최대 코드",
+            "description": "Maximum number of codes, an integer",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "maxCodeLength": {
+            "label": "최대 코드 길이",
+            "description": "Maximum code length, an integer",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "codeChanged": {
+            "label": "코드 변경됨",
+            "description": "Indicator if the code has changed",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "잠금",
+            "description": "The state of the lock",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "시간 제한으로 잠금 해제됨"
+                    },
+                    "not fully locked": {
+                        "label": "not fully locked"
+                    },
+                    "unlatched": {
+                        "label": "unlatched"
+                    },
+                    "locked": {
+                        "label": "잠김"
+                    },
+                    "unlocked": {
+                        "label": "잠금 해제됨"
+                    },
+                    "unknown": {
+                        "label": "알 수 없음"
+                    }
+                }
+            }
+        },
+        "minCodeLength": {
+            "label": "최소 코드 길이",
+            "description": "Minimum code length, an integer",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "migrated": {
+            "label": "migrated",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "codeReport": {
+            "label": "코드 보고",
+            "description": "A report on the code",
+            "displayTemplate": "{{device.label}} {{attribute}}이(가) 업데이트되었습니다",
+            "i18n": {}
+        },
+        "scanCodes": {
+            "label": "스캔 코드",
+            "description": "Scan codes",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "lockCodes": {
+            "label": "잠금 코드",
+            "description": "Lock codes",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setCodeLength": {
+            "label": "setCodeLength",
+            "description": "Set the code length for the code",
+            "arguments": {
+                "length": {
+                    "i18n": {},
+                    "description": "Length to which the code should be set"
+                }
+            }
+        },
+        "reloadAllCodes": {
+            "label": "reloadAllCodes",
+            "description": "Reload all the codes",
+            "arguments": {}
+        },
+        "unlock": {
+            "label": "unlock",
+            "description": "Unlock the lock",
+            "arguments": {}
+        },
+        "unlockWithTimeout": {
+            "label": "unlockWithTimeout",
+            "description": "Unlock the lock with a timeout",
+            "arguments": {}
+        },
+        "setCode": {
+            "label": "setCode",
+            "description": "Set a code",
+            "arguments": {
+                "codeName": {
+                    "i18n": {},
+                    "description": "Set the code name"
+                },
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Set the code in this code slot"
+                },
+                "codePIN": {
+                    "i18n": {},
+                    "description": "Set the code pin"
+                }
+            }
+        },
+        "updateCodes": {
+            "label": "updateCodes",
+            "description": "Update the codes",
+            "arguments": {
+                "codes": {
+                    "i18n": {},
+                    "description": "Update to these codes"
+                }
+            }
+        },
+        "lock": {
+            "label": "lock",
+            "description": "Lock the lock",
+            "arguments": {}
+        },
+        "requestCode": {
+            "label": "requestCode",
+            "description": "Request a code",
+            "arguments": {
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Request the code from this code slot"
+                }
+            }
+        },
+        "deleteCode": {
+            "label": "deleteCode",
+            "description": "Delete the code",
+            "arguments": {
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Delete the code in this code slot"
+                }
+            }
+        },
+        "nameSlot": {
+            "label": "nameSlot",
+            "description": "Set the name slot for the code",
+            "arguments": {
+                "codeName": {
+                    "i18n": {},
+                    "description": "Code name for the code"
+                },
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Code slot number for the code"
+                }
+            }
+        },
+        "migrate": {
+            "label": "migrate",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "et-EE",
+    "label": "Heli vaigistamine",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Heli vaigistamine",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "Seadme {{device.label}} funktsiooni {{attribute}} seisund: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Vaigistamata"
+                    },
+                    "muted": {
+                        "label": "Vaigistatud"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Heli välja",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Heli sisse",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

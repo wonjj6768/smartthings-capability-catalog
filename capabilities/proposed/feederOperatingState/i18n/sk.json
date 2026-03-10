@@ -1,0 +1,32 @@
+{
+    "tag": "sk",
+    "label": "Kŕmidlo pre domáce zvieratá",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "Kŕmidlo pre domáce zvieratá",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Zapnuté"
+                    },
+                    "feeding": {
+                        "label": "Kŕmenie"
+                    },
+                    "error": {
+                        "label": "Vyskytol sa nejaký problém"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "Kŕmenie",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

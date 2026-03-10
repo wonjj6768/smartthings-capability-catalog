@@ -1,0 +1,100 @@
+{
+    "tag": "bs",
+    "label": "Grupa zvučnika",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Isključi zvuk grupe",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Zvuk je uključen"
+                    },
+                    "muted": {
+                        "label": "Utišano"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "group controller identifier",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "group identifier",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Jačina zvuka grupe",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} of {{device.label}}: {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Grupa zvučnika",
+            "description": "Current role in the group",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Negrupisano"
+                    },
+                    "auxilary": {
+                        "label": "Sporedni zvučnik"
+                    },
+                    "primary": {
+                        "label": "Glavni zvučnik"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Utišano",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Jačina zvuka grupe",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Zvuk je uključen",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

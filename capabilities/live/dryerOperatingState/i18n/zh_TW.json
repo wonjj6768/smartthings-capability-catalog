@@ -1,0 +1,113 @@
+{
+    "tag": "zh-TW",
+    "label": "烘乾機",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "完成时间",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "裝置狀態",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "已停止"
+                    },
+                    "run": {
+                        "label": "烘乾中"
+                    },
+                    "pause": {
+                        "label": "已暫停"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "支持的机器状态",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "烘乾機",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "正在查看重量"
+                    },
+                    "wrinklePrevent": {
+                        "label": "防皺"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "延遲結束"
+                    },
+                    "finished": {
+                        "label": "已完成"
+                    },
+                    "none": {
+                        "label": "無"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "烘乾中"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "降溫中"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "已停止"
+                        },
+                        "run": {
+                            "label": "烘乾中"
+                        },
+                        "pause": {
+                            "label": "已暫停"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "tag": "ja",
+    "label": "ターボ",
+    "description": "Allows for the control of the robot cleaner turbo mode.",
+    "attributes": {
+        "robotCleanerTurboMode": {
+            "label": "ターボ",
+            "description": "Current status of the robot cleaner turbo mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "extraSilence": {
+                        "label": "非常に静か"
+                    },
+                    "silence": {
+                        "label": "静音"
+                    },
+                    "off": {
+                        "label": "OFF"
+                    },
+                    "on": {
+                        "label": "ON"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerTurboMode": {
+            "label": "setRobotCleanerTurboMode",
+            "description": "Set the robot cleaner turbo mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "extraSilence": {
+                            "label": "非常に静か"
+                        },
+                        "silence": {
+                            "label": "静音"
+                        },
+                        "off": {
+                            "label": "OFF"
+                        },
+                        "on": {
+                            "label": "ON"
+                        }
+                    },
+                    "description": "Set the robot cleaner movement mode to 'on', 'off', 'silence' or 'extraSilence' mode"
+                }
+            }
+        }
+    }
+}

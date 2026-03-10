@@ -1,0 +1,40 @@
+{
+    "tag": "bs",
+    "label": "Motor",
+    "description": "Allows for the control of a vehicle engine",
+    "attributes": {
+        "engineState": {
+            "label": "Motor",
+            "description": "A string representation of the state of the engine",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Pokrenuto"
+                    },
+                    "starting": {
+                        "label": "Pokretanje"
+                    },
+                    "off": {
+                        "label": "Isključeno"
+                    },
+                    "unknown": {
+                        "label": "Nepoznato"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startEngine": {
+            "label": "Upali",
+            "description": "Turn the engine on",
+            "arguments": {}
+        },
+        "stopEngine": {
+            "label": "Ugasi",
+            "description": "Turn the engine off",
+            "arguments": {}
+        }
+    }
+}

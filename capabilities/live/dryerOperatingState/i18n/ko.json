@@ -1,0 +1,113 @@
+{
+    "tag": "ko",
+    "label": "건조기",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "완료 시간",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "기기 상태",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "중지됨"
+                    },
+                    "run": {
+                        "label": "건조 중"
+                    },
+                    "pause": {
+                        "label": "일시정지됨"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "지원되는 기기 상태",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "건조기",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "무게 감지 중"
+                    },
+                    "wrinklePrevent": {
+                        "label": "구김 방지 중"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "예약"
+                    },
+                    "finished": {
+                        "label": "종료"
+                    },
+                    "none": {
+                        "label": "설정 안 함"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "건조 중"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "냉각 중"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "중지됨"
+                        },
+                        "run": {
+                            "label": "건조 중"
+                        },
+                        "pause": {
+                            "label": "일시정지됨"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

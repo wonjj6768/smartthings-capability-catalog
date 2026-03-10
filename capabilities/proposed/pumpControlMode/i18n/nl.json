@@ -1,0 +1,119 @@
+{
+    "tag": "nl",
+    "label": "Bedieningsstand",
+    "description": "Allows to view the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "Bedieningsstand",
+            "description": "The current effective control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constante temperatuur"
+                    },
+                    "constantFlow": {
+                        "label": "Constante stroom"
+                    },
+                    "automatic": {
+                        "label": "Automatisch"
+                    },
+                    "constantSpeed": {
+                        "label": "Constante snelheid"
+                    },
+                    "constantPressure": {
+                        "label": "Constante druk"
+                    },
+                    "proportionalPressure": {
+                        "label": "Automatische druk"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "Constante temperatuur"
+                        },
+                        "constantFlow": {
+                            "label": "Constante stroom"
+                        },
+                        "automatic": {
+                            "label": "Automatisch"
+                        },
+                        "constantPressure": {
+                            "label": "Constante druk"
+                        },
+                        "proportionalPressure": {
+                            "label": "Automatische druk"
+                        },
+                        "constantSpeed": {
+                            "label": "Constante snelheid"
+                        }
+                    },
+                    "description": "The control mode to set the device to"
+                }
+            }
+        }
+    }
+}

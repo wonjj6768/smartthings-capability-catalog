@@ -1,0 +1,100 @@
+{
+    "tag": "km-KH",
+    "label": "ការគ្រប់គ្រង​បន្ទុក",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "ពេល​សាក​នៅសល់",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "ថ្ម",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X ជិត​អស់​បន្ទុក"
+                    },
+                    "reseveredCharging": {
+                        "label": "ការសាក​បម្រុង"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L កំពុង​សាក"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L ជិត​អស់​បន្ទុក"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X កំពុង​សាក"
+                    },
+                    "charging": {
+                        "label": "កំពុង​សាក​ថ្ម"
+                    },
+                    "v2lStop": {
+                        "label": "V2L បាន​ឈប់"
+                    },
+                    "noCharging": {
+                        "label": "មិន​កំពុង​សាក​ថ្ម"
+                    },
+                    "veryFastCharging": {
+                        "label": "ការសាក​លឿន​ខ្លាំង"
+                    },
+                    "fastCharging": {
+                        "label": "ការសាក​លឿន"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "រដ្ឋ​មាន​កន្លែង​សាក",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "បាន​ភ្ជាប់"
+                    },
+                    "disconnected": {
+                        "label": "បាន​ដាច់"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "ថ្ម",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "ឈប់"
+                    },
+                    "charging": {
+                        "label": "កំពុង​សាក​ថ្ម"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "ចាប់ផ្ដើម​ការសាក",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "បញ្ឈប់​ការសាក",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

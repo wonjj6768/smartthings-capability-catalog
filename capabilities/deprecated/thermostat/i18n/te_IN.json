@@ -1,0 +1,461 @@
+{
+    "tag": "te-IN",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "ఉష్ణోగ్రతను సెట్ చేయండి",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "ఉష్టోగ్రత ఎక్కువ అవుతోంది",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "ఉష్ణోగ్రత తక్కువ అవుతోంది",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "స్థితి",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "నిష్క్రియం"
+                    },
+                    "pending heat": {
+                        "label": "పెండింగ్ వేడిగా ఉంది"
+                    },
+                    "vent economizer": {
+                        "label": "పీడనాన్ని బయటకు పంపే ఎకనామైజర్"
+                    },
+                    "cooling": {
+                        "label": "చల్లబడుతోంది"
+                    },
+                    "pending cool": {
+                        "label": "పెండింగ్ చల్లగా ఉంది"
+                    },
+                    "fan only": {
+                        "label": "ఫ్యాన్ మాత్రమే"
+                    },
+                    "heating": {
+                        "label": "వేడవుతోంది"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "ఫ్యాన్ మోడ్",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "షెడ్యూల్ చేయి"
+                    },
+                    "auto": {
+                        "label": "స్వీయ"
+                    },
+                    "circulate": {
+                        "label": "పంపిణీ చేయి"
+                    },
+                    "on": {
+                        "label": "ఆన్"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "థర్మోస్టాట్ మోడ్",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "వేడి"
+                    },
+                    "autowithreset": {
+                        "label": "రీసెట్‌తో స్వీయం"
+                    },
+                    "autochangeoveractive": {
+                        "label": "స్వీయ మార్పు సక్రియంగా ఉంది"
+                    },
+                    "auto": {
+                        "label": "స్వీయ"
+                    },
+                    "away": {
+                        "label": "దూరంగా"
+                    },
+                    "furnace": {
+                        "label": "కొలిమి"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "తడి గాలి"
+                    },
+                    "manual": {
+                        "label": "మాన్యువల్"
+                    },
+                    "out": {
+                        "label": "అవుట్"
+                    },
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "energysavecool": {
+                        "label": "శక్తి ఆదా చల్లదనం"
+                    },
+                    "autoheat": {
+                        "label": "స్వీయ వేడి"
+                    },
+                    "rush hour": {
+                        "label": "రద్దీ సమయం"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "నిద్రపోతున్న"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "హీటింగ్ ఆఫ్‌లో ఉంది"
+                    },
+                    "dryair": {
+                        "label": "పొడి గాలి"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "ఎకోతో స్వీయం"
+                    },
+                    "resume": {
+                        "label": "మళ్లీ ప్రారంభించు"
+                    },
+                    "emergency heat": {
+                        "label": "అత్యవసర హెచ్చరిక"
+                    },
+                    "in": {
+                        "label": "ఇన్"
+                    },
+                    "cool": {
+                        "label": "చల్లగా ఉంది"
+                    },
+                    "custom": {
+                        "label": "అనుకూలం"
+                    },
+                    "dayoff": {
+                        "label": "పగటిపూట ఆఫ్"
+                    },
+                    "energysaveheat": {
+                        "label": "శక్తి ఆదా వేడి"
+                    },
+                    "off": {
+                        "label": "ఆఫ్"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "స్వీయ చల్లదనం"
+                    },
+                    "schedule": {
+                        "label": "షెడ్యూల్ చేసినవి"
+                    },
+                    "fanonly": {
+                        "label": "ఫ్యాన్ మాత్రమే"
+                    },
+                    "autochangeover": {
+                        "label": "స్వీయ మార్పు"
+                    },
+                    "frostguard": {
+                        "label": "గడ్డకట్టిన మంచు గార్డ్"
+                    },
+                    "southernaway": {
+                        "label": "దక్షిణంవైపు దూరంగా"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "మద్దతు ఉన్న థర్మోస్టాట్ మోడ్‌లు",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "ఫ్యాన్ మోడ్",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "షెడ్యూల్ చేయి"
+                        },
+                        "auto": {
+                            "label": "స్వీయ"
+                        },
+                        "circulate": {
+                            "label": "పంపిణీ చేయి"
+                        },
+                        "on": {
+                            "label": "ఆన్"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "ఉష్ణోగ్రత తక్కువ అవుతోంది",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "ఉష్టోగ్రత ఎక్కువ అవుతోంది",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "మోడ్",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "వేడి"
+                        },
+                        "autochangeoveractive": {
+                            "label": "స్వీయ మార్పు సక్రియంగా ఉంది"
+                        },
+                        "autowithreset": {
+                            "label": "రీసెట్‌తో స్వీయం"
+                        },
+                        "auto": {
+                            "label": "స్వీయ"
+                        },
+                        "away": {
+                            "label": "దూరంగా"
+                        },
+                        "furnace": {
+                            "label": "కొలిమి"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "తడి గాలి"
+                        },
+                        "manual": {
+                            "label": "మాన్యువల్"
+                        },
+                        "out": {
+                            "label": "అవుట్"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "శక్తి ఆదా చల్లదనం"
+                        },
+                        "autoheat": {
+                            "label": "స్వీయ వేడి"
+                        },
+                        "rush hour": {
+                            "label": "రద్దీ సమయం"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "రద్దీ సమయం"
+                        },
+                        "asleep": {
+                            "label": "నిద్రపోతున్న"
+                        },
+                        "emergencyheat": {
+                            "label": "అత్యవసర హెచ్చరిక"
+                        },
+                        "heatingoff": {
+                            "label": "హీటింగ్ ఆఫ్‌లో ఉంది"
+                        },
+                        "dryair": {
+                            "label": "పొడి గాలి"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "ఎకోతో స్వీయం"
+                        },
+                        "resume": {
+                            "label": "మళ్లీ ప్రారంభించు"
+                        },
+                        "emergency heat": {
+                            "label": "అత్యవసర హెచ్చరిక"
+                        },
+                        "in": {
+                            "label": "ఇన్"
+                        },
+                        "cool": {
+                            "label": "చల్లగా ఉంది"
+                        },
+                        "dayoff": {
+                            "label": "పగటిపూట ఆఫ్"
+                        },
+                        "custom": {
+                            "label": "అనుకూలం"
+                        },
+                        "energysaveheat": {
+                            "label": "శక్తి ఆదా వేడి"
+                        },
+                        "off": {
+                            "label": "ఆఫ్"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "స్వీయ చల్లదనం"
+                        },
+                        "schedule": {
+                            "label": "షెడ్యూల్ చేసినవి"
+                        },
+                        "hotwateronly": {
+                            "label": "వేడి నీరు మాత్రమే"
+                        },
+                        "antifreezing": {
+                            "label": "యాంటీ-ఫ్రీజింగ్"
+                        },
+                        "fanonly": {
+                            "label": "ఫ్యాన్ మాత్రమే"
+                        },
+                        "autochangeover": {
+                            "label": "స్వీయ మార్పు"
+                        },
+                        "frostguard": {
+                            "label": "గడ్డకట్టిన మంచు గార్డ్"
+                        },
+                        "southernaway": {
+                            "label": "దక్షిణంవైపు దూరంగా"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

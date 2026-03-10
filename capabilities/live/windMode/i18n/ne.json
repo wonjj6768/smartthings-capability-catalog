@@ -1,0 +1,53 @@
+{
+    "tag": "ne",
+    "label": "हावाको मोड",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "हावाको मोड",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "सुत्दाको हावा"
+                    },
+                    "noWind": {
+                        "label": "अफ"
+                    },
+                    "naturalWind": {
+                        "label": "प्राकृतिक हावा"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "सुत्दाको हावा"
+                        },
+                        "noWind": {
+                            "label": "अफ"
+                        },
+                        "naturalWind": {
+                            "label": "प्राकृतिक हावा"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

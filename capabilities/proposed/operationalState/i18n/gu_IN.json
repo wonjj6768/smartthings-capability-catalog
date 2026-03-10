@@ -1,0 +1,71 @@
+{
+    "tag": "gu-IN",
+    "label": "સ્થિતિ",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "સ્થિતિ",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ચાલે છે"
+                    },
+                    "stopped": {
+                        "label": "બંધ થયું"
+                    },
+                    "paused": {
+                        "label": "થોભાવેલું"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "પૂર્ણ કરી શકાયું નથી"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ચાલુ કરી શકાયું નથી"
+                    },
+                    "standby": {
+                        "label": "સ્ટેન્ડબાય"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "ક્રિયા કરી શકાઈ નથી"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "ફરી શરૂ કરો",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "રોકો",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "પ્રારંભ કરો",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "થોભો",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

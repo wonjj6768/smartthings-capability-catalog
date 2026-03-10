@@ -1,0 +1,100 @@
+{
+    "tag": "ru",
+    "label": "Управление зарядкой",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Оставшееся время зарядки",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Аккумулятор",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X: разрядка"
+                    },
+                    "reseveredCharging": {
+                        "label": "Резервное заряжание"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L: зарядка"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L: разрядка"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X: зарядка"
+                    },
+                    "charging": {
+                        "label": "Зарядка"
+                    },
+                    "v2lStop": {
+                        "label": "V2L: приостановлено"
+                    },
+                    "noCharging": {
+                        "label": "Не заряжается"
+                    },
+                    "veryFastCharging": {
+                        "label": "Очень быстрая зарядка"
+                    },
+                    "fastCharging": {
+                        "label": "Быстрая зарядка"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Состояние зарядной станции",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Подключено"
+                    },
+                    "disconnected": {
+                        "label": "Отключено"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Аккумулятор",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Статус зарядки",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Стоп"
+                    },
+                    "charging": {
+                        "label": "Зарядка"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Запустить зарядку",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Остановить зарядку",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

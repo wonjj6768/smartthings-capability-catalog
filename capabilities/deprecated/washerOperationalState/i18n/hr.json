@@ -1,0 +1,94 @@
+{
+    "tag": "hr",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Vrijeme pranja",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Status perilice",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Zaustavljena"
+                    },
+                    "run": {
+                        "label": "Pokrenuta"
+                    },
+                    "pause": {
+                        "label": "Pauzirana"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Status posla perilice",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "Zračno pranje"
+                    },
+                    "weightSensing": {
+                        "label": "Prepoznavanje težine"
+                    },
+                    "drying": {
+                        "label": "Sušenje"
+                    },
+                    "spin": {
+                        "label": "Centrifuga"
+                    },
+                    "cooling": {
+                        "label": "Hlađenje"
+                    },
+                    "preWash": {
+                        "label": "Predpranje"
+                    },
+                    "wash": {
+                        "label": "Pranje"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Sprečavanje gužvanja"
+                    },
+                    "delayWash": {
+                        "label": "Odgoda pranja"
+                    },
+                    "finish": {
+                        "label": "Završeno"
+                    },
+                    "none": {
+                        "label": "Nema"
+                    },
+                    "rinse": {
+                        "label": "Ispiranje"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Podržan status perilice",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

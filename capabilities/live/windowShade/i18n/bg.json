@@ -1,0 +1,71 @@
+{
+    "tag": "bg",
+    "label": "Щора",
+    "description": "Allows for the control of the window shade.",
+    "attributes": {
+        "supportedWindowShadeCommands": {
+            "label": "supportedWindowShadeCommands",
+            "description": "Window shade commands supported by this instance of Window Shade",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {
+                "value": {
+                    "close": {
+                        "label": "close"
+                    },
+                    "open": {
+                        "label": "open"
+                    },
+                    "pause": {
+                        "label": "pause"
+                    }
+                }
+            }
+        },
+        "windowShade": {
+            "label": "Щора",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "closing": {
+                        "label": "Затваряне…"
+                    },
+                    "partially open": {
+                        "label": "Частично отворено"
+                    },
+                    "closed": {
+                        "label": "Затворен"
+                    },
+                    "opening": {
+                        "label": "Отваряне…"
+                    },
+                    "open": {
+                        "label": "Отваряне"
+                    },
+                    "unknown": {
+                        "label": "Неизвестно"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "close": {
+            "label": "Затваряне",
+            "description": "Close the window shade",
+            "arguments": {}
+        },
+        "open": {
+            "label": "Отваряне",
+            "description": "Open the window shade",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Пауза",
+            "description": "Pause opening or closing the window shade",
+            "arguments": {}
+        }
+    }
+}

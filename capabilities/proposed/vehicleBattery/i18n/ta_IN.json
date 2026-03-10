@@ -1,0 +1,100 @@
+{
+    "tag": "ta-IN",
+    "label": "சார்ஜ் மேலாண்மை",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "மீதமுள்ள சார்ஜிங் நேரம்",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "மின்கலம்",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X டிஸ்சார்ஜிங்"
+                    },
+                    "reseveredCharging": {
+                        "label": "திட்டமிடப்பட்ட சார்ஜிங்"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L சார்ஜிங்"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L டிஸ்சார்ஜிங்"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X சார்ஜிங்"
+                    },
+                    "charging": {
+                        "label": "சார்ஜிங்"
+                    },
+                    "v2lStop": {
+                        "label": "V2L நிறுத்தப்பட்டது"
+                    },
+                    "noCharging": {
+                        "label": "சார்ஜ் ஆகவில்லை"
+                    },
+                    "veryFastCharging": {
+                        "label": "மிக துரித சார்ஜிங்"
+                    },
+                    "fastCharging": {
+                        "label": "துரித சார்ஜிங்"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "சார்ஜிங் நிலை",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "இணைக்கபட்டது"
+                    },
+                    "disconnected": {
+                        "label": "துண்டிக்கப்பட்டது"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "மின்கலம்",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "நிறுத்தம்"
+                    },
+                    "charging": {
+                        "label": "சார்ஜிங்"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "சார்ஜ் செய்வதைத் துவங்குக",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "சார்ஜ் செய்வதை நிறுத்துக",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

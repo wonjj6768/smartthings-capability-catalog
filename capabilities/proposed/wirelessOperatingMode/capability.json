@@ -1,0 +1,46 @@
+{
+    "id": "wirelessOperatingMode",
+    "version": 1,
+    "status": "proposed",
+    "name": "Wireless Operating Mode",
+    "ephemeral": false,
+    "attributes": {
+        "wirelessOperatingMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "whenNeeded",
+                            "alwaysOn"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setWirelessOperatingMode"
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "arguments": [
+                {
+                    "name": "wirelessOperatingMode",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "whenNeeded",
+                            "alwaysOn"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setWirelessOperatingMode"
+        }
+    }
+}

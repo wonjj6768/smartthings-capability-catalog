@@ -1,0 +1,71 @@
+{
+    "tag": "sq-AL",
+    "label": "Statusi",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Statusi",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Në punë"
+                    },
+                    "stopped": {
+                        "label": "Ka ndaluar"
+                    },
+                    "paused": {
+                        "label": "Në pauzë"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "S’e kompletova dot"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "S’e nisa dot"
+                    },
+                    "standby": {
+                        "label": "Gatishmëri"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "S‘e kreva dot veprimin"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Vazhdo",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Ndal",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Fillo",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pauzë",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

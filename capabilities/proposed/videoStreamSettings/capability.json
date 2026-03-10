@@ -1,0 +1,326 @@
+{
+    "id": "videoStreamSettings",
+    "version": 1,
+    "status": "proposed",
+    "name": "Video Stream Settings",
+    "ephemeral": false,
+    "attributes": {
+        "videoStreams": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "VideoStream",
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "streamId": {
+                                    "type": "integer"
+                                },
+                                "data": {
+                                    "type": "object",
+                                    "additionalProperties": false,
+                                    "properties": {
+                                        "label": {
+                                            "type": "string"
+                                        },
+                                        "type": {
+                                            "type": "string",
+                                            "enum": [
+                                                "liveStream",
+                                                "clipRecording"
+                                            ]
+                                        },
+                                        "resolution": {
+                                            "title": "VideoResolution",
+                                            "type": "object",
+                                            "additionalProperties": false,
+                                            "properties": {
+                                                "width": {
+                                                    "type": "integer"
+                                                },
+                                                "height": {
+                                                    "type": "integer"
+                                                },
+                                                "fps": {
+                                                    "type": "integer"
+                                                }
+                                            },
+                                            "required": [
+                                                "width",
+                                                "height"
+                                            ]
+                                        },
+                                        "viewport": {
+                                            "title": "Viewport",
+                                            "type": "object",
+                                            "additionalProperties": false,
+                                            "properties": {
+                                                "upperLeftVertex": {
+                                                    "title": "CartesianCoordinate",
+                                                    "type": "object",
+                                                    "additionalProperties": false,
+                                                    "properties": {
+                                                        "x": {
+                                                            "type": "integer"
+                                                        },
+                                                        "y": {
+                                                            "type": "integer"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "x",
+                                                        "y"
+                                                    ]
+                                                },
+                                                "lowerRightVertex": {
+                                                    "title": "CartesianCoordinate",
+                                                    "type": "object",
+                                                    "additionalProperties": false,
+                                                    "properties": {
+                                                        "x": {
+                                                            "type": "integer"
+                                                        },
+                                                        "y": {
+                                                            "type": "integer"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "x",
+                                                        "y"
+                                                    ]
+                                                }
+                                            },
+                                            "required": [
+                                                "upperLeftVertex",
+                                                "lowerRightVertex"
+                                            ]
+                                        },
+                                        "watermark": {
+                                            "title": "EnableState",
+                                            "type": "string",
+                                            "enum": [
+                                                "enabled",
+                                                "disabled"
+                                            ]
+                                        },
+                                        "onScreenDisplay": {
+                                            "title": "EnableState",
+                                            "type": "string",
+                                            "enum": [
+                                                "enabled",
+                                                "disabled"
+                                            ]
+                                        }
+                                    },
+                                    "required": [
+                                        "label",
+                                        "type",
+                                        "resolution"
+                                    ]
+                                }
+                            },
+                            "required": [
+                                "streamId",
+                                "data"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedResolutions": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "VideoResolution",
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "width": {
+                                    "type": "integer"
+                                },
+                                "height": {
+                                    "type": "integer"
+                                },
+                                "fps": {
+                                    "type": "integer"
+                                }
+                            },
+                            "required": [
+                                "width",
+                                "height"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedFeatures": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "liveStreaming",
+                                "clipRecording",
+                                "perStreamViewports",
+                                "watermark",
+                                "onScreenDisplay"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "setStream": {
+            "name": "setStream",
+            "arguments": [
+                {
+                    "name": "streamId",
+                    "schema": {
+                        "type": "integer"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "type",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "liveStream",
+                            "clipRecording"
+                        ]
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "label",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "resolution",
+                    "schema": {
+                        "title": "VideoResolution",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "width": {
+                                "type": "integer"
+                            },
+                            "height": {
+                                "type": "integer"
+                            },
+                            "fps": {
+                                "type": "integer"
+                            }
+                        },
+                        "required": [
+                            "width",
+                            "height"
+                        ]
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "viewport",
+                    "schema": {
+                        "title": "Viewport",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "upperLeftVertex": {
+                                "title": "CartesianCoordinate",
+                                "type": "object",
+                                "additionalProperties": false,
+                                "properties": {
+                                    "x": {
+                                        "type": "integer"
+                                    },
+                                    "y": {
+                                        "type": "integer"
+                                    }
+                                },
+                                "required": [
+                                    "x",
+                                    "y"
+                                ]
+                            },
+                            "lowerRightVertex": {
+                                "title": "CartesianCoordinate",
+                                "type": "object",
+                                "additionalProperties": false,
+                                "properties": {
+                                    "x": {
+                                        "type": "integer"
+                                    },
+                                    "y": {
+                                        "type": "integer"
+                                    }
+                                },
+                                "required": [
+                                    "x",
+                                    "y"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "upperLeftVertex",
+                            "lowerRightVertex"
+                        ]
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "watermark",
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "onScreenDisplay",
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    },
+                    "optional": true
+                }
+            ]
+        }
+    }
+}

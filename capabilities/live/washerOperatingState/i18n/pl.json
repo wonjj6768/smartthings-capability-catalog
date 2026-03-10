@@ -1,0 +1,116 @@
+{
+    "tag": "pl",
+    "label": "Pralka",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Czas ukończenia",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stan urządzenia",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Zatrzymano"
+                    },
+                    "run": {
+                        "label": "Pranie"
+                    },
+                    "pause": {
+                        "label": "Wstrzymano"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Pralka",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Płukanie z użyciem SI"
+                    },
+                    "weightSensing": {
+                        "label": "Sprawdzanie masy"
+                    },
+                    "wash": {
+                        "label": "Pranie"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Zapobieganie zagnieceniom"
+                    },
+                    "delayWash": {
+                        "label": "Koniec opóźnienia"
+                    },
+                    "none": {
+                        "label": "Brak"
+                    },
+                    "airWash": {
+                        "label": "Pranie powietrzem"
+                    },
+                    "aIWash": {
+                        "label": "Pranie z użyciem SI"
+                    },
+                    "drying": {
+                        "label": "Suszenie"
+                    },
+                    "spin": {
+                        "label": "Wiruj"
+                    },
+                    "aISpin": {
+                        "label": "Wirowanie z użyciem SI"
+                    },
+                    "cooling": {
+                        "label": "Stygnięcie"
+                    },
+                    "preWash": {
+                        "label": "Mycie wstępne"
+                    },
+                    "finish": {
+                        "label": "Zakończono"
+                    },
+                    "rinse": {
+                        "label": "Płucz"
+                    },
+                    "freezeProtection": {
+                        "label": "Ochrona przed zamarzaniem"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Obsługiwany stan maszyny",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Zatrzymano"
+                        },
+                        "run": {
+                            "label": "Pranie"
+                        },
+                        "pause": {
+                            "label": "Wstrzymano"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

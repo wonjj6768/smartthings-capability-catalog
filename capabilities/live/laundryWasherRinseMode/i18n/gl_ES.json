@@ -1,0 +1,60 @@
+{
+    "tag": "gl-ES",
+    "label": "Modo Enxugado",
+    "description": "Allows for the control of the laundry washer rinse mode.",
+    "attributes": {
+        "rinseMode": {
+            "label": "Modo Enxugado",
+            "description": "Mode representing the number of rinse cycles performed by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "Normal"
+                    },
+                    "max": {
+                        "label": "Máx."
+                    },
+                    "extra": {
+                        "label": "Extra"
+                    },
+                    "none": {
+                        "label": "Ningunha"
+                    }
+                }
+            }
+        },
+        "supportedRinseModes": {
+            "label": "supported rinse modes",
+            "description": "Rinse modes supported by the laundry washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRinseMode": {
+            "label": "setRinseMode",
+            "description": "Set the laundry washer rinse mode",
+            "arguments": {
+                "rinseMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "Normal"
+                        },
+                        "max": {
+                            "label": "Máx."
+                        },
+                        "extra": {
+                            "label": "Extra"
+                        },
+                        "none": {
+                            "label": "Ningunha"
+                        }
+                    },
+                    "label": "Rinse Mode",
+                    "description": "Set the laundry washer rinse mode to rinse, none, normal, extra or max"
+                }
+            }
+        }
+    }
+}

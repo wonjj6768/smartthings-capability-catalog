@@ -1,0 +1,65 @@
+{
+    "tag": "ko",
+    "label": "청소",
+    "description": "Allows for the control of the robot cleaner cleaning mode.",
+    "attributes": {
+        "robotCleanerCleaningMode": {
+            "label": "청소",
+            "description": "Current status of the robot cleaner cleaning mode",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "자동"
+                    },
+                    "stop": {
+                        "label": "중지"
+                    },
+                    "part": {
+                        "label": "부분청소"
+                    },
+                    "repeat": {
+                        "label": "반복청소"
+                    },
+                    "manual": {
+                        "label": "수동청소"
+                    },
+                    "map": {
+                        "label": "맵 기반 청소"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerCleaningMode": {
+            "label": "setRobotCleanerCleaningMode",
+            "description": "Set the robot cleaner cleaning mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "자동"
+                        },
+                        "stop": {
+                            "label": "중지"
+                        },
+                        "part": {
+                            "label": "부분청소"
+                        },
+                        "repeat": {
+                            "label": "반복청소"
+                        },
+                        "manual": {
+                            "label": "수동청소"
+                        },
+                        "map": {
+                            "label": "맵 기반 청소"
+                        }
+                    },
+                    "description": "Set the robot cleaner cleaning mode, to \"auto\", \"part\", \"repeat\", \"manual\" or \"stop\" modes"
+                }
+            }
+        }
+    }
+}

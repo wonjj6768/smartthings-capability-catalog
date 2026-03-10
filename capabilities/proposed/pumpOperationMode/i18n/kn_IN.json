@@ -1,0 +1,83 @@
+{
+    "tag": "kn-IN",
+    "label": "ಕಾರ್ಯನಿರ್ವಹಣೆ ಮೋಡ್",
+    "description": "Allows for setting the operation mode on a pump.",
+    "attributes": {
+        "operationMode": {
+            "label": "Operation Mode",
+            "description": "The operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "Normal"
+                    },
+                    "localSetting": {
+                        "label": "localSetting"
+                    },
+                    "maximum": {
+                        "label": "Maximum"
+                    },
+                    "minimum": {
+                        "label": "Minimum"
+                    }
+                }
+            }
+        },
+        "supportedOperationModes": {
+            "label": "supported operation modes",
+            "description": "Supported operation modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "currentOperationMode": {
+            "label": "ಕಾರ್ಯನಿರ್ವಹಣೆ ಮೋಡ್",
+            "description": "The current effective operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "ಸಾಮಾನ್ಯ"
+                    },
+                    "localSetting": {
+                        "label": "ಸ್ಥಳೀಯ"
+                    },
+                    "maximum": {
+                        "label": "ಗರಿಷ್ಠ"
+                    },
+                    "minimum": {
+                        "label": "ಕನಿಷ್ಠ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setOperationMode": {
+            "label": "setOperationMode",
+            "description": "Set the operation mode",
+            "arguments": {
+                "operationMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "ಸಾಮಾನ್ಯ"
+                        },
+                        "localSetting": {
+                            "label": "ಸ್ಥಳೀಯ"
+                        },
+                        "maximum": {
+                            "label": "ಗರಿಷ್ಠ"
+                        },
+                        "minimum": {
+                            "label": "ಕನಿಷ್ಠ"
+                        },
+                        "local": {
+                            "label": "ಸ್ಥಳೀಯ"
+                        }
+                    },
+                    "description": "The operation mode to set the device to"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{soundPressureLevel.value}}{{soundPressureLevel.unit}}"
+            }
+        ],
+        "actions": [],
+        "panelItems": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    0.0,
+                    194.0
+                ],
+                "unit": "soundPressureLevel.unit",
+                "value": "soundPressureLevel.value",
+                "valueType": "number"
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "value": "soundPressureLevel.value",
+                    "valueType": "number",
+                    "unit": "soundPressureLevel.unit",
+                    "range": [
+                        0.0,
+                        194.0
+                    ]
+                }
+            }
+        ],
+        "actions": []
+    },
+    "id": "soundPressureLevel",
+    "version": 1
+}

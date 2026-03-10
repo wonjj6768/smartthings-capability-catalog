@@ -1,0 +1,25 @@
+{
+    "tag": "fi",
+    "label": "Aseta lämpötila",
+    "description": "Allows for the control of the refrigeration set point.",
+    "attributes": {
+        "refrigerationSetpoint": {
+            "label": "Aseta lämpötila",
+            "description": "The temperature at which refrigeration should trigger",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}{{unit}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRefrigerationSetpoint": {
+            "label": "Aseta lämpötila",
+            "description": "Set the refrigeration setpoint.",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A temperature value to which the refrigeration setpoint should be set to"
+                }
+            }
+        }
+    }
+}

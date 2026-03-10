@@ -1,0 +1,100 @@
+{
+    "tag": "et-EE",
+    "label": "Laadimise haldus",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Järelejäänud laadimisaeg",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Aku",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X tühjenemine"
+                    },
+                    "reseveredCharging": {
+                        "label": "Piiratud laadimine"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L laadimine"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L tühjenemine"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X laadimine"
+                    },
+                    "charging": {
+                        "label": "Laadimine"
+                    },
+                    "v2lStop": {
+                        "label": "V2L peatatud"
+                    },
+                    "noCharging": {
+                        "label": "Ei lae"
+                    },
+                    "veryFastCharging": {
+                        "label": "Ülikiire laadimine"
+                    },
+                    "fastCharging": {
+                        "label": "Kiirlaadimine"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Laadimispunkti olek",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Ühendatud"
+                    },
+                    "disconnected": {
+                        "label": "Ühendus katkes"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Aku",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Laadimise olek",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Peata"
+                    },
+                    "charging": {
+                        "label": "Laadimine"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Alusta laadimist",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Lõpeta laadimine",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "de",
+    "label": "Audio stumm",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Audio stumm",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} von {{device.label}} ist: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Lautgeschaltet"
+                    },
+                    "muted": {
+                        "label": "Stummgeschaltet"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Ton aus",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Ton ein",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

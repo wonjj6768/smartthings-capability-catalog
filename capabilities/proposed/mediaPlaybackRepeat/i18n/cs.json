@@ -1,0 +1,47 @@
+{
+    "tag": "cs",
+    "label": "Opakovat",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "Opakovat",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Vše"
+                    },
+                    "one": {
+                        "label": "Jedna"
+                    },
+                    "off": {
+                        "label": "Vypnuto"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Vše"
+                        },
+                        "one": {
+                            "label": "Jedna"
+                        },
+                        "off": {
+                            "label": "Vypnuto"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

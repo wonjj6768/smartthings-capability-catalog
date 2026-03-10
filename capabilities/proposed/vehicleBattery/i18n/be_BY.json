@@ -1,0 +1,100 @@
+{
+    "tag": "be-BY",
+    "label": "Кіраванне зарадкай",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Засталося часу да зарадкі",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Акумулятар",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X разраджаецца"
+                    },
+                    "reseveredCharging": {
+                        "label": "Рэзервовая зарадка"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L зараджаецца"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L разраджаецца"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X зараджаецца"
+                    },
+                    "charging": {
+                        "label": "Зарадка"
+                    },
+                    "v2lStop": {
+                        "label": "V2L спынена"
+                    },
+                    "noCharging": {
+                        "label": "Не зараджаецца"
+                    },
+                    "veryFastCharging": {
+                        "label": "Суперхуткая зарадка"
+                    },
+                    "fastCharging": {
+                        "label": "Хуткая зарадка"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Стан пункту зарадкі",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Падлучана"
+                    },
+                    "disconnected": {
+                        "label": "Адлучана"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Акумулятар",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Спыніць"
+                    },
+                    "charging": {
+                        "label": "Зарадка"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Пачаць зарадку",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Скончыць зарадку",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

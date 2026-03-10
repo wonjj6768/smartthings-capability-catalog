@@ -1,0 +1,102 @@
+{
+    "tag": "si-LK",
+    "label": "තත්ත්වය",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "තත්ත්වය",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "කුණු බඳුන පිරී ඇත"
+                    },
+                    "stopped": {
+                        "label": "නැවතිණි"
+                    },
+                    "paused": {
+                        "label": "විරාමයි"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ආරම්භ කළ නොහැකි විය"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "පිහිටීම සොයා ගත නොහැකි විය"
+                    },
+                    "charging": {
+                        "label": "චාර්ජ් වේ"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "මොපය අස්ථානගතයි"
+                    },
+                    "running": {
+                        "label": "පිරිසිදු වේ"
+                    },
+                    "seekingCharger": {
+                        "label": "ආපසු එමින්"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "සම්පූර්ණ කළ නොහැකි විය"
+                    },
+                    "commandInvalidInState": {
+                        "label": "ක්‍රියාව කළ නොහැකි විය"
+                    },
+                    "stuck": {
+                        "label": "සිර වී ඇත"
+                    },
+                    "waterTankEmpty": {
+                        "label": "වතුර ටැංකිය හිස්"
+                    },
+                    "waterTankMissing": {
+                        "label": "වතුර ටැංකිය අස්ථානගතයි"
+                    },
+                    "docked": {
+                        "label": "පූර්ණව චාර්ජ් විය"
+                    },
+                    "dustBinMissing": {
+                        "label": "කුණු බඳුන අස්ථානගත වී ඇත"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "වතුර ටැංකියේ පියන විවෘතයි"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "ආපසු එන්න",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "අරඹන්න",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "විරාමය",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

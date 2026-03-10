@@ -1,0 +1,83 @@
+{
+    "tag": "sl",
+    "label": "Način ventilatorja za čistilnik zraka",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Način ventilatorja za čistilnik zraka",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Spanje"
+                    },
+                    "auto": {
+                        "label": "Samodejno"
+                    },
+                    "high": {
+                        "label": "Visoko"
+                    },
+                    "low": {
+                        "label": "Nizko"
+                    },
+                    "windFree": {
+                        "label": "Brezvetrje"
+                    },
+                    "medium": {
+                        "label": "Srednje"
+                    },
+                    "quiet": {
+                        "label": "Tiho"
+                    },
+                    "off": {
+                        "label": "Izklopljeno"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Spanje"
+                        },
+                        "high": {
+                            "label": "Visoko"
+                        },
+                        "auto": {
+                            "label": "Samodejno"
+                        },
+                        "windFree": {
+                            "label": "Brezvetrje"
+                        },
+                        "low": {
+                            "label": "Nizko"
+                        },
+                        "medium": {
+                            "label": "Srednje"
+                        },
+                        "quiet": {
+                            "label": "Tiho"
+                        },
+                        "off": {
+                            "label": "Izklopljeno"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

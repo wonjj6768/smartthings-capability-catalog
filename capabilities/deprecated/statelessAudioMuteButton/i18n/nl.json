@@ -1,0 +1,29 @@
+{
+    "tag": "nl",
+    "label": "Dempen",
+    "description": "Allows for the control of a device with a stateless audio mute toggle button",
+    "attributes": {
+        "availableAudioMuteButtons": {
+            "label": "Geconfigureerde knoppen",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{attribute}} van {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "muteToggle": {
+                            "label": "Dempen"
+                        }
+                    },
+                    "description": "The button in availableAudioMuteButtons to send to the device"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "fi",
+    "label": "Äänen mykistys",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Äänen mykistys",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}}, {{attribute}} on: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Mykistys poistettu"
+                    },
+                    "muted": {
+                        "label": "Mykistetty"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Ääni poistettu käytöstä",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Ääni käytössä",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

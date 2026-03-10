@@ -1,0 +1,40 @@
+{
+    "tag": "cs",
+    "label": "Bezdrátový provozní režim",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Bezdrátový provozní režim",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{attribute}} uživatele {{device.label}} byl {{value}}.",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "V případě potřeby"
+                    },
+                    "alwaysOn": {
+                        "label": "Vždy zapnuto"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "V případě potřeby"
+                        },
+                        "alwaysOn": {
+                            "label": "Vždy zapnuto"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

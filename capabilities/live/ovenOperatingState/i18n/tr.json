@@ -1,0 +1,166 @@
+{
+    "tag": "tr",
+    "label": "Fırın",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Pişirme süresi",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Cihaz durumu",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Çalışıyor"
+                    },
+                    "paused": {
+                        "label": "Duraklatıldı"
+                    },
+                    "ready": {
+                        "label": "Hazır"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "ilerleme",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{device.label}} için {{attribute}}: %{{value}} idi",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "desteklenen makine durumları",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "çalışıyor"
+                    },
+                    "paused": {
+                        "label": "duraklatıldı"
+                    },
+                    "ready": {
+                        "label": "hazır"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "Fırın",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "Temizlik yapılıyor"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "Ön ısıtma yapılıyor"
+                    },
+                    "rinsing": {
+                        "label": "Durulanıyor"
+                    },
+                    "ready": {
+                        "label": "Hazır"
+                    },
+                    "draining": {
+                        "label": "Su boşaltılıyor"
+                    },
+                    "cooling": {
+                        "label": "Soğutuluyor"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "Yemek pişiriliyor"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "çalışma süresi",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "Başlat"
+                        },
+                        "ready": {
+                            "label": "İptal et"
+                        },
+                        "pause": {
+                            "label": "Duraklat"
+                        }
+                    },
+                    "description": "Set the oven to this state"
+                }
+            }
+        },
+        "start": {
+            "label": "start",
+            "description": "Start the oven operation",
+            "arguments": {
+                "mode": {
+                    "i18n": {},
+                    "description": "the mode for oven-mode"
+                },
+                "setpoint": {
+                    "i18n": {},
+                    "description": "the setpoint for oven-setpoint"
+                },
+                "time": {
+                    "i18n": {},
+                    "description": "operationTime for oven-operaitng-state"
+                }
+            }
+        }
+    }
+}

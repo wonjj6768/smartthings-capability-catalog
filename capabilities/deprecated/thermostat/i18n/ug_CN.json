@@ -1,0 +1,461 @@
+{
+    "tag": "ug-CN",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "تېمپېراتۇرىنى قۇرۇش",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "قىزدۇرۇش تېمپېراتۇرىسى",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "سالقىنلىتىش تېمپېراتۇرىسى",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "ھالەت",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "بوش يۈرۈش"
+                    },
+                    "pending heat": {
+                        "label": "كۈتىلىۋاتقان ئىسسق"
+                    },
+                    "vent economizer": {
+                        "label": "ھاۋا تۆشۈكى ئېكونومايزېرى"
+                    },
+                    "cooling": {
+                        "label": "سوغۇتىۋاتىدۇ"
+                    },
+                    "pending cool": {
+                        "label": "كۈتىلىۋاتقان سوغۇق"
+                    },
+                    "fan only": {
+                        "label": "پەقەت شامالدۇرغۇچ"
+                    },
+                    "heating": {
+                        "label": "قىزدۇرۇش"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "شامالدۇرغۇچ مودى",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "ئورۇنلاشتۇرۇش"
+                    },
+                    "auto": {
+                        "label": "ئاپتوماتىك"
+                    },
+                    "circulate": {
+                        "label": "ئايلىنىش"
+                    },
+                    "on": {
+                        "label": "ئاچ"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "ئىسسىقلىق ھالىتى",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "قىززىقلىق"
+                    },
+                    "autowithreset": {
+                        "label": "自动重置"
+                    },
+                    "autochangeoveractive": {
+                        "label": "自动切换激活"
+                    },
+                    "auto": {
+                        "label": "ئاپتوماتىك"
+                    },
+                    "away": {
+                        "label": "外出"
+                    },
+                    "furnace": {
+                        "label": "火炉"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "加湿"
+                    },
+                    "manual": {
+                        "label": "قولدا"
+                    },
+                    "out": {
+                        "label": "室外"
+                    },
+                    "eco": {
+                        "label": "مۇھىت ئاسراش"
+                    },
+                    "energysavecool": {
+                        "label": "节能制冷"
+                    },
+                    "autoheat": {
+                        "label": "自动制热"
+                    },
+                    "rush hour": {
+                        "label": "ئالدىراش ۋاقىت"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "ئۇخلاق"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "制热关闭"
+                    },
+                    "dryair": {
+                        "label": "除湿"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "自动节能"
+                    },
+                    "resume": {
+                        "label": "ئەسلىگە كەلتۈرۈش"
+                    },
+                    "emergency heat": {
+                        "label": "جىددىي ئىسسىتىش"
+                    },
+                    "in": {
+                        "label": "室内"
+                    },
+                    "cool": {
+                        "label": "سالقىنلىق"
+                    },
+                    "custom": {
+                        "label": "ئۆزلەشتۈرۈش"
+                    },
+                    "dayoff": {
+                        "label": "休息日"
+                    },
+                    "energysaveheat": {
+                        "label": "节能制热"
+                    },
+                    "off": {
+                        "label": "ئېتىك"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "自动制冷"
+                    },
+                    "schedule": {
+                        "label": "已定时"
+                    },
+                    "fanonly": {
+                        "label": "仅风扇"
+                    },
+                    "autochangeover": {
+                        "label": "自动切换"
+                    },
+                    "frostguard": {
+                        "label": "除霜"
+                    },
+                    "southernaway": {
+                        "label": "南方除湿"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "支持的温控器模式",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "شامالدۇرغۇچ مودى",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "ئورۇنلاشتۇرۇش"
+                        },
+                        "auto": {
+                            "label": "ئاپتوماتىك"
+                        },
+                        "circulate": {
+                            "label": "ئايلىنىش"
+                        },
+                        "on": {
+                            "label": "ئاچ"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "سالقىنلىتىش تېمپېراتۇرىسى",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "قىزدۇرۇش تېمپېراتۇرىسى",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "مود",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "قىززىقلىق"
+                        },
+                        "autochangeoveractive": {
+                            "label": "自动切换激活"
+                        },
+                        "autowithreset": {
+                            "label": "自动重置"
+                        },
+                        "auto": {
+                            "label": "ئاپتوماتىك"
+                        },
+                        "away": {
+                            "label": "外出"
+                        },
+                        "furnace": {
+                            "label": "火炉"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "加湿"
+                        },
+                        "manual": {
+                            "label": "قولدا"
+                        },
+                        "out": {
+                            "label": "室外"
+                        },
+                        "eco": {
+                            "label": "مۇھىت ئاسراش"
+                        },
+                        "energysavecool": {
+                            "label": "节能制冷"
+                        },
+                        "autoheat": {
+                            "label": "自动制热"
+                        },
+                        "rush hour": {
+                            "label": "ئالدىراش ۋاقىت"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "ئالدىراش ۋاقىت"
+                        },
+                        "asleep": {
+                            "label": "ئۇخلاق"
+                        },
+                        "emergencyheat": {
+                            "label": "جىددىي ئىسسىتىش"
+                        },
+                        "heatingoff": {
+                            "label": "制热关闭"
+                        },
+                        "dryair": {
+                            "label": "除湿"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "自动节能"
+                        },
+                        "resume": {
+                            "label": "ئەسلىگە كەلتۈرۈش"
+                        },
+                        "emergency heat": {
+                            "label": "جىددىي ئىسسىتىش"
+                        },
+                        "in": {
+                            "label": "室内"
+                        },
+                        "cool": {
+                            "label": "سالقىنلىق"
+                        },
+                        "dayoff": {
+                            "label": "休息日"
+                        },
+                        "custom": {
+                            "label": "ئۆزلەشتۈرۈش"
+                        },
+                        "energysaveheat": {
+                            "label": "节能制热"
+                        },
+                        "off": {
+                            "label": "ئېتىك"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "自动制冷"
+                        },
+                        "schedule": {
+                            "label": "已定时"
+                        },
+                        "hotwateronly": {
+                            "label": "仅热水"
+                        },
+                        "antifreezing": {
+                            "label": "Anti-freezing"
+                        },
+                        "fanonly": {
+                            "label": "仅风扇"
+                        },
+                        "autochangeover": {
+                            "label": "自动切换"
+                        },
+                        "frostguard": {
+                            "label": "除霜"
+                        },
+                        "southernaway": {
+                            "label": "南方除湿"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

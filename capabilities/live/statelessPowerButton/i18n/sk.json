@@ -1,0 +1,32 @@
+{
+    "tag": "sk",
+    "label": "Napájanie",
+    "description": "Allows for the control of a device with a stateless power button",
+    "attributes": {
+        "availablePowerButtons": {
+            "label": "nakonfigurované tlačidlá",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio {{value}}.",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "powerOn": {
+                            "label": "Zapnuté"
+                        },
+                        "powerOff": {
+                            "label": "Vypnuté"
+                        }
+                    },
+                    "description": "The button in availablePowerButtons to send to the device"
+                }
+            }
+        }
+    }
+}

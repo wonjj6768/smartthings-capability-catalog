@@ -1,0 +1,69 @@
+{
+    "tag": "hy-AM",
+    "label": "Կողպման վիճակ",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Կողպման վիճակ",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Ժամանակավորապես արգելաբացված"
+                    },
+                    "not fully locked": {
+                        "label": "Ոչ լրիվ կողպված"
+                    },
+                    "unlatched": {
+                        "label": "Փականը բացված է"
+                    },
+                    "locked": {
+                        "label": "Կողպված"
+                    },
+                    "unlocked": {
+                        "label": "Արգելաբացված"
+                    },
+                    "unknown": {
+                        "label": "Անհայտ"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Արգլբցել",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Բացել փականը",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Կողպել",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

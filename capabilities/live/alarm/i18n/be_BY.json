@@ -1,0 +1,50 @@
+{
+    "tag": "be-BY",
+    "label": "Тып будзільніка",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Тып будзільніка",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Сірэна"
+                    },
+                    "strobe": {
+                        "label": "Проблескавы сігнал"
+                    },
+                    "off": {
+                        "label": "Выкл."
+                    },
+                    "both": {
+                        "label": "Сірэна і проблеск. сігнал"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Сірэна",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Проблескавы сігнал",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Выкл.",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Сірэна і проблеск. сігнал",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "tag": "bn",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "সম্পন্ন করার সময়",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "মেশিনের স্ট্যাটাস",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "বন্ধ"
+                    },
+                    "run": {
+                        "label": "চলমান"
+                    },
+                    "pause": {
+                        "label": "পজ"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "ওয়াশারের কাজের স্ট্যাটাস",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "বাতাস দিয়ে ধোয়া"
+                    },
+                    "weightSensing": {
+                        "label": "ওয়েট সেন্সিং"
+                    },
+                    "drying": {
+                        "label": "শুকানো হচ্ছে"
+                    },
+                    "spin": {
+                        "label": "ঘূর্ণন"
+                    },
+                    "cooling": {
+                        "label": "ঠাণ্ডা হচ্ছে"
+                    },
+                    "preWash": {
+                        "label": "ধোয়ার আগে"
+                    },
+                    "wash": {
+                        "label": "ধৌতকরণ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ভাঁজ পড়া এড়ানো"
+                    },
+                    "delayWash": {
+                        "label": "বিলম্বিত ধৌতকরণ"
+                    },
+                    "finish": {
+                        "label": "সমাপ্ত"
+                    },
+                    "none": {
+                        "label": "কোনোটিই নয়"
+                    },
+                    "rinse": {
+                        "label": "ধোয়া"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "মেশিনের সমর্থিত স্ট্যাটাস",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} of {{device.label}} was: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

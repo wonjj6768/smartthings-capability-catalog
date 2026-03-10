@@ -1,0 +1,122 @@
+{
+    "tag": "vi",
+    "label": "Trạng thái Trạm sạc xe điện",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Trạng thái sạc xe điện",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Đã bật sạc"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Đã bật xả pin"
+                    },
+                    "disabledError": {
+                        "label": "Lỗi"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Lỗi chẩn đoán"
+                    },
+                    "disabled": {
+                        "label": "Đã tắt"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Dò lỗi",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Quá nhiệt"
+                    },
+                    "emergencyStop": {
+                        "label": "Dừng khẩn cấp"
+                    },
+                    "other": {
+                        "label": "Khác"
+                    },
+                    "contactWetFailure": {
+                        "label": "Tiếp điểm ướt bị lỗi"
+                    },
+                    "overCurrent": {
+                        "label": "Quá dòng"
+                    },
+                    "powerQuality": {
+                        "label": "Chất lượng điện"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Hoán đổi dây nóng/trung tính"
+                    },
+                    "contactDryFailure": {
+                        "label": "Tiếp điểm khô bị lỗi"
+                    },
+                    "underVoltage": {
+                        "label": "Thiếu áp"
+                    },
+                    "groundFault": {
+                        "label": "Lỗi tiếp đất"
+                    },
+                    "powerLoss": {
+                        "label": "Mất điện"
+                    },
+                    "eVDisconnected": {
+                        "label": "Xe điện bị rút dây"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Điều khiển ngắn mạch"
+                    },
+                    "overVoltage": {
+                        "label": "Quá áp"
+                    },
+                    "noError": {
+                        "label": "Sạch"
+                    },
+                    "meterFailure": {
+                        "label": "Đồng hồ đo bị lỗi"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Nguồn điện không đúng"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Trạng thái của điểm sạc",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Đang sạc"
+                    },
+                    "notPluggedIn": {
+                        "label": "Hiện có"
+                    },
+                    "sessionEnding": {
+                        "label": "Hoàn tất"
+                    },
+                    "fault": {
+                        "label": "Lỗi"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Trạm sạc xe điện bị treo"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Đang xả pin"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Xe điện bị treo"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

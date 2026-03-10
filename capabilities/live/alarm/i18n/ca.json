@@ -1,0 +1,50 @@
+{
+    "tag": "ca",
+    "label": "Tipus d'alarma",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Tipus d'alarma",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirena"
+                    },
+                    "strobe": {
+                        "label": "Llum estroboscòpica"
+                    },
+                    "off": {
+                        "label": "Desactivat"
+                    },
+                    "both": {
+                        "label": "Sirena i llum estroboscòp"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirena",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Llum estroboscòpica",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Desactivat",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirena i llum estroboscòp",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

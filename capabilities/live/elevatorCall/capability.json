@@ -1,0 +1,34 @@
+{
+    "id": "elevatorCall",
+    "version": 1,
+    "status": "live",
+    "name": "Elevator Call",
+    "ephemeral": false,
+    "attributes": {
+        "callStatus": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "called",
+                            "standby",
+                            "unknown"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "arguments": [],
+            "name": "call"
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "tag": "sv",
+    "label": "Högtalargrupp",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Tysta gruppen",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Ljud på"
+                    },
+                    "muted": {
+                        "label": "Tystat"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Gruppkontrollsidentifiering",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Grupperad identifiering",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Gruppvolym",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} för {{device.label}}: {{value}} %",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Högtalargrupp",
+            "description": "Current role in the group",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Ej grupperad"
+                    },
+                    "auxilary": {
+                        "label": "Sekundär högtalare"
+                    },
+                    "primary": {
+                        "label": "Huvudhögtalare"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Tystat",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Gruppvolym",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Ljud på",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

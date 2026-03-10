@@ -1,0 +1,39 @@
+{
+    "tag": "ko",
+    "label": "녹화",
+    "description": "Allows for the control of the video capture.",
+    "attributes": {
+        "stream": {
+            "label": "스트림",
+            "description": "Video stream details",
+            "displayTemplate": "{{device.label}}의 {{attribute}}이(가) 업데이트되었습니다",
+            "i18n": {}
+        },
+        "clip": {
+            "label": "클립",
+            "description": "Video clip details",
+            "displayTemplate": "{{device.label}}의 {{attribute}}이(가) 업데이트되었습니다",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "capture": {
+            "label": "녹화",
+            "description": "Set the video capture schedule",
+            "arguments": {
+                "captureTime": {
+                    "i18n": {},
+                    "description": "Video capture time, in ISO 8601 format"
+                },
+                "startTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should start"
+                },
+                "endTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should end"
+                }
+            }
+        }
+    }
+}

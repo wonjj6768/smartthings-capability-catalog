@@ -1,0 +1,71 @@
+{
+    "tag": "el",
+    "label": "Κατάσταση",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Κατάσταση",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Σε λειτουργία"
+                    },
+                    "stopped": {
+                        "label": "Διακόπηκε"
+                    },
+                    "paused": {
+                        "label": "Σε παύση"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Δεν ήταν δυνατή η ολοκλήρωση"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Δεν ήταν δυνατή η έναρξη"
+                    },
+                    "standby": {
+                        "label": "Αναμονή"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Δεν ήταν δυνατή η εκτέλεση της ενέργειας"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Συνέχιση",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Στοπ",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Έναρξη",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Παύση",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

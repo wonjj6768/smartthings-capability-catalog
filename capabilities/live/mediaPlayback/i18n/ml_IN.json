@@ -1,0 +1,77 @@
+{
+    "tag": "ml-IN",
+    "label": "മീഡിയ പ്ലേബാക്ക്",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "supported playback commands",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "മീഡിയ പ്ലേബാക്ക്",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "തല്‍ക്കാലം നിർത്തുക"
+                    },
+                    "stopped": {
+                        "label": "നിര്‍ത്തുക"
+                    },
+                    "rewinding": {
+                        "label": "റിവൈന്‍‌ഡ് ചെയ്യുക"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "പ്ലേ ചെയ്യുക"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "പ്ലേ ചെയ്യുക",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "നിര്‍ത്തുക",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "റിവൈന്‍‌ഡ് ചെയ്യുക",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "ഫാസ്റ്റ് ഫോർവേഡ്",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "തല്‍ക്കാലം നിർത്തുക",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

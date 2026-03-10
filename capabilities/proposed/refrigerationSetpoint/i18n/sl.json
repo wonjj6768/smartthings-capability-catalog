@@ -1,0 +1,25 @@
+{
+    "tag": "sl",
+    "label": "Nastavi temperaturo",
+    "description": "Allows for the control of the refrigeration set point.",
+    "attributes": {
+        "refrigerationSetpoint": {
+            "label": "Nastavi temperaturo",
+            "description": "The temperature at which refrigeration should trigger",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}{{unit}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRefrigerationSetpoint": {
+            "label": "Nastavi temperaturo",
+            "description": "Set the refrigeration setpoint.",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A temperature value to which the refrigeration setpoint should be set to"
+                }
+            }
+        }
+    }
+}

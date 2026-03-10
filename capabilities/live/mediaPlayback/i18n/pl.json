@@ -1,0 +1,77 @@
+{
+    "tag": "pl",
+    "label": "Odtwarzanie multimediów",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "Obsługiwane polecenia odtwarzania",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "Odtwarzanie multimediów",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "Wstrzymaj"
+                    },
+                    "stopped": {
+                        "label": "Zatrzymaj"
+                    },
+                    "rewinding": {
+                        "label": "Do tyłu"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "Odtwórz"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Odtwórz",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Zatrzymaj",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "Do tyłu",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "Do przodu",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "Wstrzymaj",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

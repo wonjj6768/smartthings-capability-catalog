@@ -1,0 +1,100 @@
+{
+    "tag": "ms-MY",
+    "label": "Pengurusan pengecasan",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Baki masa mengecas",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Bateri",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Nyahcas V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Pengecasan simpanan"
+                    },
+                    "v2lCharging": {
+                        "label": "Pengecasan V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Nyahcas V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Pengecasan V2X"
+                    },
+                    "charging": {
+                        "label": "Mengecas"
+                    },
+                    "v2lStop": {
+                        "label": "V2L dihentikan"
+                    },
+                    "noCharging": {
+                        "label": "Tidak dicas"
+                    },
+                    "veryFastCharging": {
+                        "label": "Pengecasan sangat pantas"
+                    },
+                    "fastCharging": {
+                        "label": "Pengecasan pantas"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Keadaan titik pengecasan",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Disambungkan"
+                    },
+                    "disconnected": {
+                        "label": "Dinyahsambung"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Bateri",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Status pengecasan",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Hentikan"
+                    },
+                    "charging": {
+                        "label": "Mengecas"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Mulakan pengecasan",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Hentikan pengecasan",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

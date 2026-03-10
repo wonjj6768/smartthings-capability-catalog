@@ -1,0 +1,461 @@
+{
+    "tag": "my-MM",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "အပူချိန် သတ်မှတ်ပါ",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "အပူခံအပူချိန်",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "အအေးခံအပူချိန်",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "အနေအထား",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "အားနေပါသည်"
+                    },
+                    "pending heat": {
+                        "label": "အပူပေးရန် ဆိုင်းငံ့နေမှု"
+                    },
+                    "vent economizer": {
+                        "label": "လေဝင်လေထွက် ချိန်ညှိကိရိယာ"
+                    },
+                    "cooling": {
+                        "label": "အအေးခံခြင်း"
+                    },
+                    "pending cool": {
+                        "label": "အအေးပေးရန် ဆိုင်းငံ့နေမှု"
+                    },
+                    "fan only": {
+                        "label": "ပန်ကာ သီးသန့်"
+                    },
+                    "heating": {
+                        "label": "အပူပေးခြင်း"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "ပန်ကာအနေအထား",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "အစီအစဉ်"
+                    },
+                    "auto": {
+                        "label": "အော်တို"
+                    },
+                    "circulate": {
+                        "label": "ဖြန့်ဝေပါ"
+                    },
+                    "on": {
+                        "label": "ဖွင့်"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "အပူထိန်း ကိရိယာ အနေအထား",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "အပူ"
+                    },
+                    "autowithreset": {
+                        "label": "ပြန်လည်သတ်မှတ်မှုဖြင့် အလိုအလျောက်လုပ်"
+                    },
+                    "autochangeoveractive": {
+                        "label": "အလိုအလျောက် အကူးအပြောင်း ဖွင့်ထားသည်"
+                    },
+                    "auto": {
+                        "label": "အော်တို"
+                    },
+                    "away": {
+                        "label": "အဝေး"
+                    },
+                    "furnace": {
+                        "label": "မီးပြင်းဖို"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "စိုထိုင်းလေ"
+                    },
+                    "manual": {
+                        "label": "လမ်းညွှန်"
+                    },
+                    "out": {
+                        "label": "အထွက်"
+                    },
+                    "eco": {
+                        "label": "ချွေတာ"
+                    },
+                    "energysavecool": {
+                        "label": "စွမ်းအင် ချွေတာသည့် အအေး"
+                    },
+                    "autoheat": {
+                        "label": "အလိုအလျောက်ပူ"
+                    },
+                    "rush hour": {
+                        "label": "လူပြုံကျချိန်"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "အိပ်ပျော်နေသော"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "အပူပေးခြင်း ပိတ်ထား"
+                    },
+                    "dryair": {
+                        "label": "ခြောက်သွေ့လေ"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "အီကိုဖြင့် အလိုအလျောက်လုပ်"
+                    },
+                    "resume": {
+                        "label": "ပြန်စပါ"
+                    },
+                    "emergency heat": {
+                        "label": "အရေးပေါ် အပူချိန်"
+                    },
+                    "in": {
+                        "label": "အဝင်"
+                    },
+                    "cool": {
+                        "label": "အေးမြ"
+                    },
+                    "custom": {
+                        "label": "စိတ်ကြိုက်"
+                    },
+                    "dayoff": {
+                        "label": "နားရက်"
+                    },
+                    "energysaveheat": {
+                        "label": "စွမ်းအင် ချွေတာသည့် အပူ"
+                    },
+                    "off": {
+                        "label": "ပိတ်"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "အလိုအလျောက်အေး"
+                    },
+                    "schedule": {
+                        "label": "အချိန်စီစဉ်ထားသည်"
+                    },
+                    "fanonly": {
+                        "label": "ပန်ကာ သီးသန့်"
+                    },
+                    "autochangeover": {
+                        "label": "အလိုအလျောက် အကူးအပြောင်း"
+                    },
+                    "frostguard": {
+                        "label": "နှင်းခဲကာ"
+                    },
+                    "southernaway": {
+                        "label": "တောင်ပိုင်းဒေသ အဝေးရောက်"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "ပံ့ပိုးထားသော အပူထိန်းကိရိယာ အနေအထားများ",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "ပန်ကာအနေအထား",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "အစီအစဉ်"
+                        },
+                        "auto": {
+                            "label": "အော်တို"
+                        },
+                        "circulate": {
+                            "label": "ဖြန့်ဝေပါ"
+                        },
+                        "on": {
+                            "label": "ဖွင့်"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "အအေးခံအပူချိန်",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "အပူခံအပူချိန်",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "အနေအထား",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "အပူ"
+                        },
+                        "autochangeoveractive": {
+                            "label": "အလိုအလျောက် အကူးအပြောင်း ဖွင့်ထားသည်"
+                        },
+                        "autowithreset": {
+                            "label": "ပြန်လည်သတ်မှတ်မှုဖြင့် အလိုအလျောက်လုပ်"
+                        },
+                        "auto": {
+                            "label": "အော်တို"
+                        },
+                        "away": {
+                            "label": "အဝေး"
+                        },
+                        "furnace": {
+                            "label": "မီးပြင်းဖို"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "စိုထိုင်းလေ"
+                        },
+                        "manual": {
+                            "label": "လမ်းညွှန်"
+                        },
+                        "out": {
+                            "label": "အထွက်"
+                        },
+                        "eco": {
+                            "label": "ချွေတာ"
+                        },
+                        "energysavecool": {
+                            "label": "စွမ်းအင် ချွေတာသည့် အအေး"
+                        },
+                        "autoheat": {
+                            "label": "အလိုအလျောက်ပူ"
+                        },
+                        "rush hour": {
+                            "label": "လူပြုံကျချိန်"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "လူပြုံကျချိန်"
+                        },
+                        "asleep": {
+                            "label": "အိပ်ပျော်နေသော"
+                        },
+                        "emergencyheat": {
+                            "label": "အရေးပေါ် အပူချိန်"
+                        },
+                        "heatingoff": {
+                            "label": "အပူပေးခြင်း ပိတ်ထား"
+                        },
+                        "dryair": {
+                            "label": "ခြောက်သွေ့လေ"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "အီကိုဖြင့် အလိုအလျောက်လုပ်"
+                        },
+                        "resume": {
+                            "label": "ပြန်စပါ"
+                        },
+                        "emergency heat": {
+                            "label": "အရေးပေါ် အပူချိန်"
+                        },
+                        "in": {
+                            "label": "အဝင်"
+                        },
+                        "cool": {
+                            "label": "အေးမြ"
+                        },
+                        "dayoff": {
+                            "label": "နားရက်"
+                        },
+                        "custom": {
+                            "label": "စိတ်ကြိုက်"
+                        },
+                        "energysaveheat": {
+                            "label": "စွမ်းအင် ချွေတာသည့် အပူ"
+                        },
+                        "off": {
+                            "label": "ပိတ်"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "အလိုအလျောက်အေး"
+                        },
+                        "schedule": {
+                            "label": "အချိန်စီစဉ်ထားသည်"
+                        },
+                        "hotwateronly": {
+                            "label": "ရေပူသီးသန့်"
+                        },
+                        "antifreezing": {
+                            "label": "ရေခဲမှုကာကွယ်ခြင်း"
+                        },
+                        "fanonly": {
+                            "label": "ပန်ကာ သီးသန့်"
+                        },
+                        "autochangeover": {
+                            "label": "အလိုအလျောက် အကူးအပြောင်း"
+                        },
+                        "frostguard": {
+                            "label": "နှင်းခဲကာ"
+                        },
+                        "southernaway": {
+                            "label": "တောင်ပိုင်းဒေသ အဝေးရောက်"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "tag": "th",
+    "label": "กลิ่น",
+    "description": "Allows for the control of the intensity attribute of a scent",
+    "attributes": {
+        "scentName": {
+            "label": "ชื่อ",
+            "description": "A string that represents the name of the scent",
+            "displayTemplate": "{{device.label}} {{attribute}} คือ {{value}}",
+            "i18n": {}
+        },
+        "scentIntensity": {
+            "label": "ความเข้ม",
+            "description": "A number that represents the current scent intensity, usually ``0-100`` in percent",
+            "displayTemplate": "{{attribute}} ของ {{device.label}} เท่ากับ {{value}}%",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setScentIntensity": {
+            "label": "setScentIntensity",
+            "description": "Set the intensity to the given value",
+            "arguments": {
+                "intensity": {
+                    "i18n": {},
+                    "description": "The intensity value, usually ``0-100`` in percent"
+                }
+            }
+        }
+    }
+}

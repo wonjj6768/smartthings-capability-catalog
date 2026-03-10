@@ -1,0 +1,74 @@
+{
+    "tag": "kn-IN",
+    "label": "ಥರ್ಮೋಸ್ಟ್ಯಾಟ್ ಫ್ಯಾನ್ ಮೋಡ್",
+    "description": "Set the current mode of the thermostat fan.",
+    "attributes": {
+        "thermostatFanMode": {
+            "label": "ಥರ್ಮೋಸ್ಟ್ಯಾಟ್ ಫ್ಯಾನ್ ಮೋಡ್",
+            "description": "The current mode of the fan controlled by the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "ವೇಳಾಪಟ್ಟಿ"
+                    },
+                    "auto": {
+                        "label": "ಸ್ವಯಂ"
+                    },
+                    "circulate": {
+                        "label": "ಪ್ರಸಾರ ಮಾಡು"
+                    },
+                    "on": {
+                        "label": "ಆನ್"
+                    }
+                }
+            }
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "If set, determines which fan modes are user-selectable options.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "setThermostatFanMode",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "ವೇಳಾಪಟ್ಟಿ"
+                        },
+                        "auto": {
+                            "label": "ಸ್ವಯಂ"
+                        },
+                        "circulate": {
+                            "label": "ಪ್ರಸಾರ ಮಾಡು"
+                        },
+                        "on": {
+                            "label": "ಆನ್"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        }
+    }
+}

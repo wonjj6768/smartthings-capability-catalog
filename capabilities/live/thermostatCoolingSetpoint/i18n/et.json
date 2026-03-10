@@ -1,0 +1,31 @@
+{
+    "tag": "et",
+    "label": "Thermostat Cooling Setpoint",
+    "description": "Allows for setting the cooling setpoint on a thermostat",
+    "attributes": {
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Constraints on the cooling setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "jahutamise seadepunkt",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "Seadme {{device.label}} funktsiooni {{attribute}} seisund: {{value}} {{unit}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setCoolingSetpoint": {
+            "label": "Jahutamise temperatuur",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        }
+    }
+}

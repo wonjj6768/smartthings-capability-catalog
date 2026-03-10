@@ -1,0 +1,369 @@
+{
+    "tag": "hu",
+    "label": "Termosztátüzemmód",
+    "description": "Set the current mode of the thermostat.",
+    "attributes": {
+        "thermostatMode": {
+            "label": "Termosztátüzemmód",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} – {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automatikus"
+                    },
+                    "furnace": {
+                        "label": "Kazán"
+                    },
+                    "eco": {
+                        "label": "Takarékos"
+                    },
+                    "rush hour": {
+                        "label": "Rush Hour"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Alvás"
+                    },
+                    "dryair": {
+                        "label": "Száraz levegő"
+                    },
+                    "radiatingfloorandhotair": {
+                        "label": "radiatingfloorandhotair"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "24hourReservation": {
+                        "label": "24 órás foglalás"
+                    },
+                    "veryhot": {
+                        "label": "Nagyon forró"
+                    },
+                    "in": {
+                        "label": "Be"
+                    },
+                    "coolingfloorandcoldair": {
+                        "label": "coolingfloorandcoldair"
+                    },
+                    "autocool": {
+                        "label": "Automatikus hűtés"
+                    },
+                    "warm": {
+                        "label": "Meleg"
+                    },
+                    "antifreezing": {
+                        "label": "Fagyvédelem"
+                    },
+                    "fanonly": {
+                        "label": "Csak ventilátor"
+                    },
+                    "lukewarm": {
+                        "label": "Enyhén meleg"
+                    },
+                    "heat": {
+                        "label": "Fűtés"
+                    },
+                    "autowithreset": {
+                        "label": "Automatikus visszaállítással"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automatikus átállás aktív"
+                    },
+                    "away": {
+                        "label": "Távol"
+                    },
+                    "precooling": {
+                        "label": "Előhűtés"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Nedves levegő"
+                    },
+                    "manual": {
+                        "label": "Kézi"
+                    },
+                    "hot": {
+                        "label": "Forró"
+                    },
+                    "ondol": {
+                        "label": "Ondol (padlófűtés)"
+                    },
+                    "out": {
+                        "label": "Ki"
+                    },
+                    "energysavecool": {
+                        "label": "Energiatakarékos hűtés"
+                    },
+                    "autoheat": {
+                        "label": "Automatikus fűtés"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Fűtés ki"
+                    },
+                    "radiatingfloor": {
+                        "label": "radiatingfloor"
+                    },
+                    "bath": {
+                        "label": "Fürdő"
+                    },
+                    "autowitheco": {
+                        "label": "Automatikus öko móddal"
+                    },
+                    "on": {
+                        "label": "Bekapcsolva"
+                    },
+                    "resume": {
+                        "label": "Folytatás"
+                    },
+                    "emergency heat": {
+                        "label": "Emergency Heat"
+                    },
+                    "cool": {
+                        "label": "Hűtés"
+                    },
+                    "custom": {
+                        "label": "Egyedi"
+                    },
+                    "dayoff": {
+                        "label": "Szabadnap"
+                    },
+                    "energysaveheat": {
+                        "label": "Energiatakarékos fűtés"
+                    },
+                    "comfort": {
+                        "label": "Komfort"
+                    },
+                    "off": {
+                        "label": "Kikapcsolva"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "schedule": {
+                        "label": "Ütemezett"
+                    },
+                    "hotwateronly": {
+                        "label": "Csak meleg víz"
+                    },
+                    "iterativeReservation": {
+                        "label": "Ismétlődő foglalás"
+                    },
+                    "autochangeover": {
+                        "label": "Automatikus átállás"
+                    },
+                    "frostguard": {
+                        "label": "Fagyvédelem"
+                    },
+                    "southernaway": {
+                        "label": "Távol délre"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Támogatott termosztátüzemmódok",
+            "description": "If set, determines which thermostat modes are user-selectable options.",
+            "displayTemplate": "{{device.label}} – {{attribute}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "setThermostatMode": {
+            "label": "setThermostatMode",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatikus"
+                        },
+                        "furnace": {
+                            "label": "Kazán"
+                        },
+                        "eco": {
+                            "label": "Takarékos"
+                        },
+                        "rush hour": {
+                            "label": "Csúcsfogyasztás"
+                        },
+                        "rushhour": {
+                            "label": "Csúcsfogyasztás"
+                        },
+                        "asleep": {
+                            "label": "Alvás"
+                        },
+                        "dryair": {
+                            "label": "Száraz levegő"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "24hourReservation": {
+                            "label": "24 órás foglalás"
+                        },
+                        "veryhot": {
+                            "label": "Nagyon forró"
+                        },
+                        "in": {
+                            "label": "Be"
+                        },
+                        "autocool": {
+                            "label": "Automatikus hűtés"
+                        },
+                        "warm": {
+                            "label": "Meleg"
+                        },
+                        "antifreezing": {
+                            "label": "Fagyvédelem"
+                        },
+                        "fanonly": {
+                            "label": "Csak ventilátor"
+                        },
+                        "lukewarm": {
+                            "label": "Enyhén meleg"
+                        },
+                        "heat": {
+                            "label": "Fűtés"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automatikus átállás aktív"
+                        },
+                        "autowithreset": {
+                            "label": "Automatikus visszaállítással"
+                        },
+                        "away": {
+                            "label": "Távol"
+                        },
+                        "precooling": {
+                            "label": "Előhűtés"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Nedves levegő"
+                        },
+                        "hot": {
+                            "label": "Forró"
+                        },
+                        "manual": {
+                            "label": "Kézi"
+                        },
+                        "ondol": {
+                            "label": "Ondol (padlófűtés)"
+                        },
+                        "out": {
+                            "label": "Ki"
+                        },
+                        "energysavecool": {
+                            "label": "Energiatakarékos hűtés"
+                        },
+                        "autoheat": {
+                            "label": "Automatikus fűtés"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "emergencyheat": {
+                            "label": "Gyorsfűtés"
+                        },
+                        "heatingoff": {
+                            "label": "Fűtés ki"
+                        },
+                        "bath": {
+                            "label": "Fürdő"
+                        },
+                        "on": {
+                            "label": "Bekapcsolva"
+                        },
+                        "autowitheco": {
+                            "label": "Automatikus öko móddal"
+                        },
+                        "resume": {
+                            "label": "Folytatás"
+                        },
+                        "emergency heat": {
+                            "label": "Gyorsfűtés"
+                        },
+                        "custom": {
+                            "label": "Egyedi"
+                        },
+                        "dayoff": {
+                            "label": "Szabadnap"
+                        },
+                        "cool": {
+                            "label": "Hűtés"
+                        },
+                        "energysaveheat": {
+                            "label": "Energiatakarékos fűtés"
+                        },
+                        "off": {
+                            "label": "Kikapcsolva"
+                        },
+                        "comfort": {
+                            "label": "Komfort"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "schedule": {
+                            "label": "Ütemezett"
+                        },
+                        "hotwateronly": {
+                            "label": "Csak meleg víz"
+                        },
+                        "iterativeReservation": {
+                            "label": "Ismétlődő foglalás"
+                        },
+                        "autochangeover": {
+                            "label": "Automatikus átállás"
+                        },
+                        "frostguard": {
+                            "label": "Fagyvédelem"
+                        },
+                        "southernaway": {
+                            "label": "Távol délre"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,461 @@
+{
+    "tag": "pa-IN",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "ਤਾਪਮਾਨ ਸੈੱਟ ਕਰੋ",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "ਗਰਮ ਤਾਪਮਾਨ",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "ਠੰਢਾ ਤਾਪਮਾਨ",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "ਰਾਜ",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "ਨਿਸ਼ਕ੍ਰਿਆ"
+                    },
+                    "pending heat": {
+                        "label": "ਲੰਬਿਤ ਗਰਮੀ"
+                    },
+                    "vent economizer": {
+                        "label": "ਵੈਂਟ ਇਕੋਨੋਮਾਈਜ਼ਰ"
+                    },
+                    "cooling": {
+                        "label": "ਕੂਲਿੰਗ"
+                    },
+                    "pending cool": {
+                        "label": "ਲੰਬਿਤ ਠੰਡ"
+                    },
+                    "fan only": {
+                        "label": "ਸਿਰਫ ਪੱਖਾ"
+                    },
+                    "heating": {
+                        "label": "ਗਰਮ"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "ਪੱਖਾ ਮੋਡ",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "ਸ਼ੈਡਿਊਲ"
+                    },
+                    "auto": {
+                        "label": "ਸਵੈ"
+                    },
+                    "circulate": {
+                        "label": "ਪ੍ਰਚਲਿਤ ਕਰੋ"
+                    },
+                    "on": {
+                        "label": "ਚਾਲੂ"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "ਥਰਮੋਸਟੇਟ ਮੋਡ",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "ਗਰਮ"
+                    },
+                    "autowithreset": {
+                        "label": "ਰੀਸੈੱਟ ਨਾਲ ਆਟੋ ਮੋਡ"
+                    },
+                    "autochangeoveractive": {
+                        "label": "ਸਵੈ ਚੇਂਜਓਵਰ ਕਿਰਿਆਸ਼ੀਲ"
+                    },
+                    "auto": {
+                        "label": "ਸਵੈ"
+                    },
+                    "away": {
+                        "label": "ਦੂਰ"
+                    },
+                    "furnace": {
+                        "label": "ਭੱਠੀ"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "ਨਮੀਦਾਰ ਹਵਾ"
+                    },
+                    "manual": {
+                        "label": "ਮੈਨੁਅਲ"
+                    },
+                    "out": {
+                        "label": "ਬਾਹਰ"
+                    },
+                    "eco": {
+                        "label": "ਈਕੋ"
+                    },
+                    "energysavecool": {
+                        "label": "ਊਰਜਾ ਬੱਚਤ ਠੰਡਾ"
+                    },
+                    "autoheat": {
+                        "label": "ਸਵੈ ਗਰਮ"
+                    },
+                    "rush hour": {
+                        "label": "ਵਿਅਸਤ ਸਮਾਂ"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "ਸੁੱਤੇ"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "ਗਰਮ ਕਰਨਾ ਬੰਦ"
+                    },
+                    "dryair": {
+                        "label": "ਖੁਸ਼ਕ ਹਵਾ"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "ਈਕੋ ਨਾਲ ਆਟੋ ਮੋਡ"
+                    },
+                    "resume": {
+                        "label": "ਦੁਬਾਰਾ ਸ਼ੁਰੂ"
+                    },
+                    "emergency heat": {
+                        "label": "ਅਪਾਤਕਾਲ ਗਰਮੀ"
+                    },
+                    "in": {
+                        "label": "ਅੰਦਰ"
+                    },
+                    "cool": {
+                        "label": "ਠੰਡਾ"
+                    },
+                    "custom": {
+                        "label": "ਕਸਟਮ"
+                    },
+                    "dayoff": {
+                        "label": "ਛੁੱਟੀ"
+                    },
+                    "energysaveheat": {
+                        "label": "ਊਰਜਾ ਬੱਚਤ ਗਰਮ"
+                    },
+                    "off": {
+                        "label": "ਬੰਦ"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "ਸਵੈ ਠੰਡਾ"
+                    },
+                    "schedule": {
+                        "label": "ਸ਼ੈਡਿਊਲ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "fanonly": {
+                        "label": "ਸਿਰਫ਼ ਪੱਖਾ"
+                    },
+                    "autochangeover": {
+                        "label": "ਸਵੈ ਚੇਂਜਓਵਰ"
+                    },
+                    "frostguard": {
+                        "label": "ਫ੍ਰੋਸਟ ਗਾਰਡ"
+                    },
+                    "southernaway": {
+                        "label": "ਸਾਉਥਰਨ ਅਵੇ"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "ਸਮਰਥਿਤ ਥਰਮੋਸਟੈਟ ਮੋਡ",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "ਪੱਖਾ ਮੋਡ",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "ਸ਼ੈਡਿਊਲ"
+                        },
+                        "auto": {
+                            "label": "ਸਵੈ"
+                        },
+                        "circulate": {
+                            "label": "ਪ੍ਰਚਲਿਤ ਕਰੋ"
+                        },
+                        "on": {
+                            "label": "ਚਾਲੂ"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "ਠੰਢਾ ਤਾਪਮਾਨ",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "ਗਰਮ ਤਾਪਮਾਨ",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "ਮੋਡ",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "ਗਰਮ"
+                        },
+                        "autochangeoveractive": {
+                            "label": "ਸਵੈ ਚੇਂਜਓਵਰ ਕਿਰਿਆਸ਼ੀਲ"
+                        },
+                        "autowithreset": {
+                            "label": "ਰੀਸੈੱਟ ਨਾਲ ਆਟੋ ਮੋਡ"
+                        },
+                        "auto": {
+                            "label": "ਸਵੈ"
+                        },
+                        "away": {
+                            "label": "ਦੂਰ"
+                        },
+                        "furnace": {
+                            "label": "ਭੱਠੀ"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "ਨਮੀਦਾਰ ਹਵਾ"
+                        },
+                        "manual": {
+                            "label": "ਮੈਨੁਅਲ"
+                        },
+                        "out": {
+                            "label": "ਬਾਹਰ"
+                        },
+                        "eco": {
+                            "label": "ਈਕੋ"
+                        },
+                        "energysavecool": {
+                            "label": "ਊਰਜਾ ਬੱਚਤ ਠੰਡਾ"
+                        },
+                        "autoheat": {
+                            "label": "ਸਵੈ ਗਰਮ"
+                        },
+                        "rush hour": {
+                            "label": "ਵਿਅਸਤ ਸਮਾਂ"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "ਵਿਅਸਤ ਸਮਾਂ"
+                        },
+                        "asleep": {
+                            "label": "ਸੁੱਤੇ"
+                        },
+                        "emergencyheat": {
+                            "label": "ਅਪਾਤਕਾਲ ਗਰਮੀ"
+                        },
+                        "heatingoff": {
+                            "label": "ਗਰਮ ਕਰਨਾ ਬੰਦ"
+                        },
+                        "dryair": {
+                            "label": "ਖੁਸ਼ਕ ਹਵਾ"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "ਈਕੋ ਨਾਲ ਆਟੋ ਮੋਡ"
+                        },
+                        "resume": {
+                            "label": "ਦੁਬਾਰਾ ਸ਼ੁਰੂ"
+                        },
+                        "emergency heat": {
+                            "label": "ਅਪਾਤਕਾਲ ਗਰਮੀ"
+                        },
+                        "in": {
+                            "label": "ਅੰਦਰ"
+                        },
+                        "cool": {
+                            "label": "ਠੰਡਾ"
+                        },
+                        "dayoff": {
+                            "label": "ਛੁੱਟੀ"
+                        },
+                        "custom": {
+                            "label": "ਕਸਟਮ"
+                        },
+                        "energysaveheat": {
+                            "label": "ਊਰਜਾ ਬੱਚਤ ਗਰਮ"
+                        },
+                        "off": {
+                            "label": "ਬੰਦ"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "ਸਵੈ ਠੰਡਾ"
+                        },
+                        "schedule": {
+                            "label": "ਸ਼ੈਡਿਊਲ ਕੀਤਾ ਗਿਆ"
+                        },
+                        "hotwateronly": {
+                            "label": "ਸਿਰਫ਼ ਗਰਮ ਪਾਣੀ"
+                        },
+                        "antifreezing": {
+                            "label": "ਐਂਟੀ-ਫ੍ਰੀਜ਼ਿੰਗ"
+                        },
+                        "fanonly": {
+                            "label": "ਸਿਰਫ਼ ਪੱਖਾ"
+                        },
+                        "autochangeover": {
+                            "label": "ਸਵੈ ਚੇਂਜਓਵਰ"
+                        },
+                        "frostguard": {
+                            "label": "ਫ੍ਰੋਸਟ ਗਾਰਡ"
+                        },
+                        "southernaway": {
+                            "label": "ਸਾਉਥਰਨ ਅਵੇ"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

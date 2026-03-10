@@ -1,0 +1,430 @@
+{
+    "id": "mechanicalPanTiltZoom",
+    "version": 1,
+    "status": "proposed",
+    "name": "Mechanical Pan Tilt Zoom",
+    "ephemeral": false,
+    "attributes": {
+        "pan": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": -180,
+                        "maximum": 180
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "°"
+                        ],
+                        "default": "°"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setPan",
+            "actedOnBy": [
+                "panRelative",
+                "setPan",
+                "setPanTiltZoom",
+                "moveToPreset"
+            ]
+        },
+        "panRange": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "minimum": {
+                                "type": "integer",
+                                "minimum": -180,
+                                "maximum": 179
+                            },
+                            "maximum": {
+                                "type": "integer",
+                                "minimum": -179,
+                                "maximum": 180
+                            }
+                        },
+                        "required": [
+                            "minimum",
+                            "maximum"
+                        ]
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "°"
+                        ],
+                        "default": "°"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "tilt": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": -180,
+                        "maximum": 180
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "°"
+                        ],
+                        "default": "°"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setTilt",
+            "actedOnBy": [
+                "tiltRelative",
+                "setTilt",
+                "setPanTiltZoom",
+                "moveToPreset"
+            ]
+        },
+        "tiltRange": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "minimum": {
+                                "type": "integer",
+                                "minimum": -180,
+                                "maximum": 179
+                            },
+                            "maximum": {
+                                "type": "integer",
+                                "minimum": -179,
+                                "maximum": 180
+                            }
+                        },
+                        "required": [
+                            "minimum",
+                            "maximum"
+                        ]
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "°"
+                        ],
+                        "default": "°"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "zoom": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 100
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setZoom",
+            "actedOnBy": [
+                "zoomRelative",
+                "setZoom",
+                "setPanTiltZoom",
+                "moveToPreset"
+            ]
+        },
+        "zoomRange": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "minimum": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 99
+                            },
+                            "maximum": {
+                                "type": "integer",
+                                "minimum": 2,
+                                "maximum": 100
+                            }
+                        },
+                        "required": [
+                            "minimum",
+                            "maximum"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "presets": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "id": {
+                                    "type": "integer"
+                                },
+                                "label": {
+                                    "type": "string"
+                                },
+                                "pan": {
+                                    "type": "integer",
+                                    "minimum": -180,
+                                    "maximum": 180
+                                },
+                                "tilt": {
+                                    "type": "integer",
+                                    "minimum": -180,
+                                    "maximum": 180
+                                },
+                                "zoom": {
+                                    "type": "integer",
+                                    "minimum": 1,
+                                    "maximum": 100
+                                }
+                            }
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "maxPresets": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedAttributes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "pan",
+                                "panRange",
+                                "tilt",
+                                "tiltRange",
+                                "zoom",
+                                "zoomRange",
+                                "presets",
+                                "maxPresets"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "panRelative": {
+            "name": "panRelative",
+            "arguments": [
+                {
+                    "name": "delta",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": -360,
+                        "maximum": 360
+                    }
+                }
+            ]
+        },
+        "tiltRelative": {
+            "name": "tiltRelative",
+            "arguments": [
+                {
+                    "name": "delta",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": -360,
+                        "maximum": 360
+                    }
+                }
+            ]
+        },
+        "zoomRelative": {
+            "name": "zoomRelative",
+            "arguments": [
+                {
+                    "name": "delta",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": -99,
+                        "maximum": 99
+                    }
+                }
+            ]
+        },
+        "setPan": {
+            "name": "setPan",
+            "arguments": [
+                {
+                    "name": "pan",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": -180,
+                        "maximum": 180
+                    }
+                }
+            ]
+        },
+        "setTilt": {
+            "name": "setTilt",
+            "arguments": [
+                {
+                    "name": "tilt",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": -180,
+                        "maximum": 180
+                    }
+                }
+            ]
+        },
+        "setZoom": {
+            "name": "setZoom",
+            "arguments": [
+                {
+                    "name": "zoom",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 100
+                    }
+                }
+            ]
+        },
+        "setPanTiltZoom": {
+            "name": "setPanTiltZoom",
+            "arguments": [
+                {
+                    "name": "pan",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": -180,
+                        "maximum": 180
+                    }
+                },
+                {
+                    "name": "tilt",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": -180,
+                        "maximum": 180
+                    }
+                },
+                {
+                    "name": "zoom",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 100
+                    }
+                }
+            ]
+        },
+        "savePreset": {
+            "name": "savePreset",
+            "arguments": [
+                {
+                    "name": "id",
+                    "schema": {
+                        "type": "integer"
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "label",
+                    "schema": {
+                        "type": "string"
+                    }
+                }
+            ]
+        },
+        "removePreset": {
+            "name": "removePreset",
+            "arguments": [
+                {
+                    "name": "id",
+                    "schema": {
+                        "type": "integer"
+                    }
+                }
+            ]
+        },
+        "moveToPreset": {
+            "name": "moveToPreset",
+            "arguments": [
+                {
+                    "name": "id",
+                    "schema": {
+                        "type": "integer"
+                    }
+                }
+            ]
+        }
+    }
+}

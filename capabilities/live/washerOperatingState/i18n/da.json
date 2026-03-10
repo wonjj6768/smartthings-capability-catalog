@@ -1,0 +1,116 @@
+{
+    "tag": "da",
+    "label": "Vaskemaskine",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Fuldførelsestid",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Enhedsstatus",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stoppet"
+                    },
+                    "run": {
+                        "label": "Vask"
+                    },
+                    "pause": {
+                        "label": "Sat på pause"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Vaskemaskine",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI-skylning"
+                    },
+                    "weightSensing": {
+                        "label": "Tjekker vægt"
+                    },
+                    "wash": {
+                        "label": "Vask"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Antikrøl"
+                    },
+                    "delayWash": {
+                        "label": "Slut på forsinkelse"
+                    },
+                    "none": {
+                        "label": "Ingen"
+                    },
+                    "airWash": {
+                        "label": "Air Wash"
+                    },
+                    "aIWash": {
+                        "label": "AI-vask"
+                    },
+                    "drying": {
+                        "label": "Tørrer"
+                    },
+                    "spin": {
+                        "label": "Centrifugering"
+                    },
+                    "aISpin": {
+                        "label": "AI-centrifugering"
+                    },
+                    "cooling": {
+                        "label": "Køler af"
+                    },
+                    "preWash": {
+                        "label": "Forvask"
+                    },
+                    "finish": {
+                        "label": "Afsluttet"
+                    },
+                    "rinse": {
+                        "label": "Skyl"
+                    },
+                    "freezeProtection": {
+                        "label": "Frostsikring"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Status for understøttet maskine",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Stoppet"
+                        },
+                        "run": {
+                            "label": "Vask"
+                        },
+                        "pause": {
+                            "label": "Sat på pause"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

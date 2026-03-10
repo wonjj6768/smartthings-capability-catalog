@@ -1,0 +1,94 @@
+{
+    "tag": "zh-CN",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "完成时间",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "机器状态",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "停止"
+                    },
+                    "run": {
+                        "label": "运行"
+                    },
+                    "pause": {
+                        "label": "暂停"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "洗衣机作业状态",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "空气清洗"
+                    },
+                    "weightSensing": {
+                        "label": "测重"
+                    },
+                    "drying": {
+                        "label": "干燥"
+                    },
+                    "spin": {
+                        "label": "旋转"
+                    },
+                    "cooling": {
+                        "label": "制冷"
+                    },
+                    "preWash": {
+                        "label": "预清洗"
+                    },
+                    "wash": {
+                        "label": "清洗"
+                    },
+                    "wrinklePrevent": {
+                        "label": "防止起皱"
+                    },
+                    "delayWash": {
+                        "label": "延迟清洗"
+                    },
+                    "finish": {
+                        "label": "完成"
+                    },
+                    "none": {
+                        "label": "无"
+                    },
+                    "rinse": {
+                        "label": "漂洗"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "支持的机器状态",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

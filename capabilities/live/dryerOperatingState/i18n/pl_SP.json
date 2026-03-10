@@ -1,0 +1,113 @@
+{
+    "tag": "pl-SP",
+    "label": "Suszarka",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Czas ukończenia",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stan masziny",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Sztopniynto"
+                    },
+                    "run": {
+                        "label": "Suszynie"
+                    },
+                    "pause": {
+                        "label": "Sztopniynto"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Obsługiwany stan maszyny",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Suszarka",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Badanie wŏgi"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Chrōń przed gniecyniym"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Kōniyc niyskorości"
+                    },
+                    "finished": {
+                        "label": "Skōńczōne"
+                    },
+                    "none": {
+                        "label": "Niy ma"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Suszynie"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Chłodniyńcie"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Sztopniynto"
+                        },
+                        "run": {
+                            "label": "Suszynie"
+                        },
+                        "pause": {
+                            "label": "Sztopniynto"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

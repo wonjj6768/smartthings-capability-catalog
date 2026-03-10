@@ -1,0 +1,119 @@
+{
+    "tag": "zh-TW",
+    "label": "操控模式",
+    "description": "Allows to view the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "操控模式",
+            "description": "The current effective control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "恆溫"
+                    },
+                    "constantFlow": {
+                        "label": "恆流"
+                    },
+                    "automatic": {
+                        "label": "自動"
+                    },
+                    "constantSpeed": {
+                        "label": "恆速"
+                    },
+                    "constantPressure": {
+                        "label": "恆壓"
+                    },
+                    "proportionalPressure": {
+                        "label": "自動調節水壓"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "恆溫"
+                        },
+                        "constantFlow": {
+                            "label": "恆流"
+                        },
+                        "automatic": {
+                            "label": "自動"
+                        },
+                        "constantPressure": {
+                            "label": "恆壓"
+                        },
+                        "proportionalPressure": {
+                            "label": "自動調節水壓"
+                        },
+                        "constantSpeed": {
+                            "label": "恆速"
+                        }
+                    },
+                    "description": "The control mode to set the device to"
+                }
+            }
+        }
+    }
+}

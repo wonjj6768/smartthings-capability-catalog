@@ -1,0 +1,44 @@
+{
+    "tag": "gu-IN",
+    "label": "ઓડિયો મ્યૂટ છે",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "ઓડિયો મ્યૂટ છે",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "અનમ્યૂટ કરેલું"
+                    },
+                    "muted": {
+                        "label": "મ્યૂટ કરેલ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "ધ્વનિ બંધ",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "ધ્વનિ ચાલુ",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

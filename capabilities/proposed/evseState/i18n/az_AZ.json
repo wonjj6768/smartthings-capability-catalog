@@ -1,0 +1,122 @@
+{
+    "tag": "az-AZ",
+    "label": "EVSE vəziyyəti",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "EV təchizat vəziyyəti",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Doldurma aktiv edildi"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Boşaldılma aktiv edildi"
+                    },
+                    "disabledError": {
+                        "label": "Xəta"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Diaqnostika xətası"
+                    },
+                    "disabled": {
+                        "label": "Qeyri-aktiv edilib"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Nasazlıq detektoru",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Temperatur həddindən yuxarı"
+                    },
+                    "emergencyStop": {
+                        "label": "Fövqəladə hal zamanı dayanma"
+                    },
+                    "other": {
+                        "label": "Başqaları"
+                    },
+                    "contactWetFailure": {
+                        "label": "Enerji təmin edən rele çıxışları ilə bağlı nasazlıq"
+                    },
+                    "overCurrent": {
+                        "label": "Normal cərəyandan yuxarı"
+                    },
+                    "powerQuality": {
+                        "label": "Enerji keyfiyyəti"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Canlı/neytral yerdəyişməsi"
+                    },
+                    "contactDryFailure": {
+                        "label": "Enerji təmin etməyən rele çıxışları ilə bağlı nasazlıq"
+                    },
+                    "underVoltage": {
+                        "label": "Limitdən aşağı gərginlik"
+                    },
+                    "groundFault": {
+                        "label": "Torpaqlama nasazlığı"
+                    },
+                    "powerLoss": {
+                        "label": "Enerji itkisi"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV əlaqəsi kəsildi"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Pilot qısa qapanma"
+                    },
+                    "overVoltage": {
+                        "label": "Limitdən yuxarı gərginlik"
+                    },
+                    "noError": {
+                        "label": "Təmiz"
+                    },
+                    "meterFailure": {
+                        "label": "Sayğac nasazlığı"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Yanlış enerji təchizatı"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Doldurma nöqtəsinin vəziyyəti",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Doldurulur"
+                    },
+                    "notPluggedIn": {
+                        "label": "Əlçatandır"
+                    },
+                    "sessionEnding": {
+                        "label": "Bitdi"
+                    },
+                    "fault": {
+                        "label": "Xətalı"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Dayandırılmış EVSE"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Boşaldılır"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Dayandırılmış EV"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

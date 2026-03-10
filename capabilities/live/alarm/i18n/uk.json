@@ -1,0 +1,50 @@
+{
+    "tag": "uk",
+    "label": "Тип сигналу",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Тип сигналу",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Звукове сповіщення"
+                    },
+                    "strobe": {
+                        "label": "Світлове сповіщення"
+                    },
+                    "off": {
+                        "label": "Вимкнено"
+                    },
+                    "both": {
+                        "label": "Звукове/світлове сповіщ."
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Звукове сповіщення",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Світлове сповіщення",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Вимкнено",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Звукове/світлове сповіщ.",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

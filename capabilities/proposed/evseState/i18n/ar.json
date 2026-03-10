@@ -1,0 +1,122 @@
+{
+    "tag": "ar",
+    "label": "حالة EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "حالة إمداد EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "تم تفعيل الشحن"
+                    },
+                    "dischargingEnabled": {
+                        "label": "تم تفعيل ‏‫تفريغ الشحن"
+                    },
+                    "disabledError": {
+                        "label": "خطأ"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "خطأ في التشخيص"
+                    },
+                    "disabled": {
+                        "label": "غير مفعل"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "أداة اكتشاف الأخطاء",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "درجة حرارة زائدة"
+                    },
+                    "emergencyStop": {
+                        "label": "التوقف في حالات الطوارئ"
+                    },
+                    "other": {
+                        "label": "غير ذلك"
+                    },
+                    "contactWetFailure": {
+                        "label": "عطل في التلامس الرطب"
+                    },
+                    "overCurrent": {
+                        "label": "تيار زائد"
+                    },
+                    "powerQuality": {
+                        "label": "جودة الطاقة"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "تبديل مباشر/محايد"
+                    },
+                    "contactDryFailure": {
+                        "label": "عطل في التلامس الجاف"
+                    },
+                    "underVoltage": {
+                        "label": "الجهد أقل من المستوى المسموح به"
+                    },
+                    "groundFault": {
+                        "label": "عطل أرضي"
+                    },
+                    "powerLoss": {
+                        "label": "فقد الطاقة"
+                    },
+                    "eVDisconnected": {
+                        "label": "تم قطع اتصال EV"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "قصر دائرة كهربي تجريبي"
+                    },
+                    "overVoltage": {
+                        "label": "الجهد زائد عن المستوى المسموح به"
+                    },
+                    "noError": {
+                        "label": "خالٍ من أول أكسيد الكربون"
+                    },
+                    "meterFailure": {
+                        "label": "عطل في العداد"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "إمداد طاقة خاطئ"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "حالة نقطة الشحن",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "الشحن"
+                    },
+                    "notPluggedIn": {
+                        "label": "متوفر"
+                    },
+                    "sessionEnding": {
+                        "label": "تم الإنهاء"
+                    },
+                    "fault": {
+                        "label": "معطل"
+                    },
+                    "pluggedInDemand": {
+                        "label": "تم تعليق EVSE"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "تفريغ الشحن"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "تم تعليق EV"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

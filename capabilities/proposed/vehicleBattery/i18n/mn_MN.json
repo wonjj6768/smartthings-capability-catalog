@@ -1,0 +1,100 @@
+{
+    "tag": "mn-MN",
+    "label": "Цэнэглэлтийн удирдлага",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Үлдсэн цэнэглэх хугацаа",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Зай",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X цэнэг алдалт"
+                    },
+                    "reseveredCharging": {
+                        "label": "Нөөцөлсөн цэнэглэлт"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L цэнэглэлт"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L цэнэг алдалт"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X цэнэглэлт"
+                    },
+                    "charging": {
+                        "label": "Цэнэглэх"
+                    },
+                    "v2lStop": {
+                        "label": "V2L зогслоо"
+                    },
+                    "noCharging": {
+                        "label": "Цэнэглэхгүй байна"
+                    },
+                    "veryFastCharging": {
+                        "label": "Маш хурдан цэнэглэлт"
+                    },
+                    "fastCharging": {
+                        "label": "Хурдан цэнэглэлт"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Цэнэглэх цэгийн төлөв",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Холбогдсон"
+                    },
+                    "disconnected": {
+                        "label": "Салгагдсан"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Зай",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Зогс"
+                    },
+                    "charging": {
+                        "label": "Цэнэглэх"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Цэнэглэлтийг эхлүүлэх",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Цэнэглэлтийг зогсоох",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

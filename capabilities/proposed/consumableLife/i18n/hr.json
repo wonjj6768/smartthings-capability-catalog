@@ -1,0 +1,44 @@
+{
+    "tag": "hr",
+    "label": "Zamjena potrošnog materijala",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Zamjena potrošnog materijala",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Filtriranje"
+                    },
+                    "diffuser": {
+                        "label": "Raspršivač"
+                    },
+                    "desiccant": {
+                        "label": "Isušivač"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Datum posljednje zamjene",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Poništavanje",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

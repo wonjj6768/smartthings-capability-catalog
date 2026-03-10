@@ -1,0 +1,122 @@
+{
+    "tag": "el",
+    "label": "Κατάσταση EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Κατάσταση τροφοδοσίας EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Η φόρτιση ενεργοποιήθηκε"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Η αποφόρτιση ενεργοποιήθηκε"
+                    },
+                    "disabledError": {
+                        "label": "Σφάλμα"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Σφάλμα διαγνωστικών"
+                    },
+                    "disabled": {
+                        "label": "Απενεργοποιημένη"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Ανιχνευτής σφάλματος",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Υπερβολικά υψηλή θερμοκρασία"
+                    },
+                    "emergencyStop": {
+                        "label": "Στάση έκτακτης ανάγκης"
+                    },
+                    "other": {
+                        "label": "Άλλα"
+                    },
+                    "contactWetFailure": {
+                        "label": "Αστοχία υγρής επαφής"
+                    },
+                    "overCurrent": {
+                        "label": "Υπερβολική τάση"
+                    },
+                    "powerQuality": {
+                        "label": "Ποιότητα ισχύος"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Ζωντανή/ουδέτερη ανταλλαγή"
+                    },
+                    "contactDryFailure": {
+                        "label": "Αστοχία στεγνής επαφής"
+                    },
+                    "underVoltage": {
+                        "label": "Υπερβολικά χαμηλή τάση"
+                    },
+                    "groundFault": {
+                        "label": "Σφάλμα γείωσης"
+                    },
+                    "powerLoss": {
+                        "label": "Απώλεια ισχύος"
+                    },
+                    "eVDisconnected": {
+                        "label": "Το EV αποσυνδέθηκε"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Βραχυκύκλωμα πιλότου"
+                    },
+                    "overVoltage": {
+                        "label": "Υπερβολικά υψηλή τάση"
+                    },
+                    "noError": {
+                        "label": "Καθαρή ατμόσφαιρα"
+                    },
+                    "meterFailure": {
+                        "label": "Αποτυχία μετρητή"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Λάθος τροφοδοσία ισχύος"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Κατάσταση σημείου φόρτισης",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Φόρτιση"
+                    },
+                    "notPluggedIn": {
+                        "label": "Διαθέσιμη"
+                    },
+                    "sessionEnding": {
+                        "label": "Ολοκληρώθηκε"
+                    },
+                    "fault": {
+                        "label": "Με σφάλματα"
+                    },
+                    "pluggedInDemand": {
+                        "label": "EVSE σε αναστολή"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Αποφόρτιση"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "EV σε αναστολή"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

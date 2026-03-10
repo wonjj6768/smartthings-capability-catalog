@@ -1,0 +1,71 @@
+{
+    "tag": "pa-IN",
+    "label": "ਸਥਿਤੀ",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "ਸਥਿਤੀ",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ਭੱਜਣਾ"
+                    },
+                    "stopped": {
+                        "label": "ਬੰਦ ਹੋਇਆ"
+                    },
+                    "paused": {
+                        "label": "ਵਿਰਾਮ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "ਪੂਰਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
+                    },
+                    "standby": {
+                        "label": "ਸਟੈਂਡਬਾਏ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "ਕਾਰਜ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "ਦੁਬਾਰਾ ਸ਼ੁਰੂ",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ਬੰਦ ਕਰੋ",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ਅਰੰਭ ਕਰੋ",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "ਵਿਰਾਮ ਕਰੋ",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

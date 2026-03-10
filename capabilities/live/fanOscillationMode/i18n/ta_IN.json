@@ -1,0 +1,152 @@
+{
+    "tag": "ta-IN",
+    "label": "விசிறியின் அலைவு",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "விசிறியின் அலைவு",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "எல்லாம்"
+                    },
+                    "individual": {
+                        "label": "தனிப்பட்டது"
+                    },
+                    "indirect": {
+                        "label": "மறைமுகம்"
+                    },
+                    "wide": {
+                        "label": "பரந்த அளவு"
+                    },
+                    "direct": {
+                        "label": "நேரடி"
+                    },
+                    "mid": {
+                        "label": "நடுத்தரம்"
+                    },
+                    "vertical": {
+                        "label": "செங்குத்து"
+                    },
+                    "off": {
+                        "label": "ஆஃப்"
+                    },
+                    "horizontal": {
+                        "label": "கிடைமட்டம்"
+                    },
+                    "fixedLeft": {
+                        "label": "இடது"
+                    },
+                    "swing": {
+                        "label": "அசைந்தாடுதல்"
+                    },
+                    "rightZone": {
+                        "label": "வலப்பக்கம்"
+                    },
+                    "far": {
+                        "label": "நீளம்"
+                    },
+                    "spot": {
+                        "label": "ஸ்பாட்"
+                    },
+                    "fixedRight": {
+                        "label": "வலது"
+                    },
+                    "fixedCenter": {
+                        "label": "மையம்"
+                    },
+                    "fixed": {
+                        "label": "நிலையானது"
+                    },
+                    "leftZone": {
+                        "label": "இடப்பக்கம்"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "எல்லாம்"
+                        },
+                        "wide": {
+                            "label": "பரந்த அளவு"
+                        },
+                        "individual": {
+                            "label": "தனிப்பட்டது"
+                        },
+                        "indirect": {
+                            "label": "மறைமுகம்"
+                        },
+                        "direct": {
+                            "label": "நேரடி"
+                        },
+                        "vertcal": {
+                            "label": "செங்குத்து"
+                        },
+                        "mid": {
+                            "label": "நடுத்தரம்"
+                        },
+                        "vertical": {
+                            "label": "செங்குத்து"
+                        },
+                        "off": {
+                            "label": "ஆஃப்"
+                        },
+                        "fixedLeft": {
+                            "label": "இடது"
+                        },
+                        "horizontal": {
+                            "label": "கிடைமட்டம்"
+                        },
+                        "swing": {
+                            "label": "அசைந்தாடுதல்"
+                        },
+                        "rightZone": {
+                            "label": "வலப்பக்கம்"
+                        },
+                        "far": {
+                            "label": "நீளம்"
+                        },
+                        "spot": {
+                            "label": "ஸ்பாட்"
+                        },
+                        "fixedRight": {
+                            "label": "வலது"
+                        },
+                        "fixedCenter": {
+                            "label": "மையம்"
+                        },
+                        "fixed": {
+                            "label": "நிலையானது"
+                        },
+                        "leftZone": {
+                            "label": "இடப்பக்கம்"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,152 @@
+{
+    "tag": "az-AZ",
+    "label": "Ventilyator hərəkəti",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "Ventilyator hərəkəti",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Hamısı"
+                    },
+                    "individual": {
+                        "label": "Fərdi"
+                    },
+                    "indirect": {
+                        "label": "Dolayı"
+                    },
+                    "wide": {
+                        "label": "Geniş"
+                    },
+                    "direct": {
+                        "label": "Birbaşa"
+                    },
+                    "mid": {
+                        "label": "Orta"
+                    },
+                    "vertical": {
+                        "label": "Şaquli"
+                    },
+                    "off": {
+                        "label": "Sönülü"
+                    },
+                    "horizontal": {
+                        "label": "Üfüqi"
+                    },
+                    "fixedLeft": {
+                        "label": "Sol"
+                    },
+                    "swing": {
+                        "label": "Fırlanan"
+                    },
+                    "rightZone": {
+                        "label": "Sağ zona"
+                    },
+                    "far": {
+                        "label": "Uzun"
+                    },
+                    "spot": {
+                        "label": "Sabit"
+                    },
+                    "fixedRight": {
+                        "label": "Sağ"
+                    },
+                    "fixedCenter": {
+                        "label": "Mərkəz"
+                    },
+                    "fixed": {
+                        "label": "Uyğunlaşdırıldı"
+                    },
+                    "leftZone": {
+                        "label": "Sol zona"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Hamısı"
+                        },
+                        "wide": {
+                            "label": "Geniş"
+                        },
+                        "individual": {
+                            "label": "Fərdi"
+                        },
+                        "indirect": {
+                            "label": "Dolayı"
+                        },
+                        "direct": {
+                            "label": "Birbaşa"
+                        },
+                        "vertcal": {
+                            "label": "Şaquli"
+                        },
+                        "mid": {
+                            "label": "Orta"
+                        },
+                        "vertical": {
+                            "label": "Şaquli"
+                        },
+                        "off": {
+                            "label": "Sönülü"
+                        },
+                        "fixedLeft": {
+                            "label": "Sol"
+                        },
+                        "horizontal": {
+                            "label": "Üfüqi"
+                        },
+                        "swing": {
+                            "label": "Fırlanan"
+                        },
+                        "rightZone": {
+                            "label": "Sağ zona"
+                        },
+                        "far": {
+                            "label": "Uzun"
+                        },
+                        "spot": {
+                            "label": "Sabit"
+                        },
+                        "fixedRight": {
+                            "label": "Sağ"
+                        },
+                        "fixedCenter": {
+                            "label": "Mərkəz"
+                        },
+                        "fixed": {
+                            "label": "Uyğunlaşdırıldı"
+                        },
+                        "leftZone": {
+                            "label": "Sol zona"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

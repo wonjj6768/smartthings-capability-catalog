@@ -1,0 +1,102 @@
+{
+    "tag": "ne",
+    "label": "स्‍थिति",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "स्‍थिति",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "डस्ट बिन भरिएको छ"
+                    },
+                    "stopped": {
+                        "label": "रोकियो"
+                    },
+                    "paused": {
+                        "label": "पज गरियो"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "सुरु गर्न सकिएन"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "लोकेशन पत्ता लगाउन सकिएन"
+                    },
+                    "charging": {
+                        "label": "चार्ज गर्दैछ"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "मोप छैन"
+                    },
+                    "running": {
+                        "label": "सफाइ"
+                    },
+                    "seekingCharger": {
+                        "label": "फर्किँदै"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "काम पूरा गर्न सकिएन"
+                    },
+                    "commandInvalidInState": {
+                        "label": "कार्य गर्न सकिएन"
+                    },
+                    "stuck": {
+                        "label": "अड्कियो"
+                    },
+                    "waterTankEmpty": {
+                        "label": "वाटर ट्याङ्क खाली छ"
+                    },
+                    "waterTankMissing": {
+                        "label": "वाटर ट्याङ्क छैन"
+                    },
+                    "docked": {
+                        "label": "पूरा चार्ज भएको छ"
+                    },
+                    "dustBinMissing": {
+                        "label": "डस्ट बिन छैन"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "वाटर ट्याङ्कको ढक्कन खुला छ"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "फर्कनुहोस्",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "प्रारम्‍भ",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "पज गर्नुहोस्",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

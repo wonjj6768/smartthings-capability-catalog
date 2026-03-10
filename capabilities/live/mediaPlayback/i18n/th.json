@@ -1,0 +1,77 @@
+{
+    "tag": "th",
+    "label": "การเล่นมีเดีย",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "คำสั่งการเล่นที่รองรับ",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} ของ {{device.label}} คือ: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "การเล่นมีเดีย",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "พัก"
+                    },
+                    "stopped": {
+                        "label": "หยุด"
+                    },
+                    "rewinding": {
+                        "label": "ย้อนกลับ"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "เล่น"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "เล่น",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "หยุด",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "ย้อนกลับ",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "ไปข้างหน้า",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "พัก",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

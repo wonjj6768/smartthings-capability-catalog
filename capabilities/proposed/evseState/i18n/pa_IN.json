@@ -1,0 +1,122 @@
+{
+    "tag": "pa-IN",
+    "label": "EVSE ਸਥਿਤੀ",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "EV ਦੀ ਸਪਲਾਈ ਦੀ ਸਥਿਤੀ",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "ਚਾਰਜਿੰਗ ਨੂੰ ਸਮਰੱਥ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "dischargingEnabled": {
+                        "label": "ਡਿਸਚਾਰਜਿੰਗ ਨੂੰ ਸਮਰੱਥ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "disabledError": {
+                        "label": "ਤਰੁੱਟੀ"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "ਡਾਇਗਨੌਸਟਿਕ ਤਰੁੱਟੀ"
+                    },
+                    "disabled": {
+                        "label": "ਅਸਮਰੱਥ ਕੀਤਾ ਗਿਆ"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "ਤਰੁੱਟੀ ਡਿਟੈਕਟਰ",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "ਜ਼ਿਆਦਾ ਤਾਪਮਾਨ"
+                    },
+                    "emergencyStop": {
+                        "label": "ਐਮਰਜੈਂਸੀ ਸਟਾਪ"
+                    },
+                    "other": {
+                        "label": "ਹੋਰ"
+                    },
+                    "contactWetFailure": {
+                        "label": "ਪਾਵਰ ਸਪਲਾਈ ਸੰਪਰਕ ਅਸਫਲਤਾ"
+                    },
+                    "overCurrent": {
+                        "label": "ਜ਼ਿਆਦਾ ਕਰੰਟ"
+                    },
+                    "powerQuality": {
+                        "label": "ਪਾਵਰ ਦੀ ਗੁਣਵੱਤਾ"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "ਲਾਈਵ/ਨਿਰਪੱਖ ਸਵੈਪ"
+                    },
+                    "contactDryFailure": {
+                        "label": "ਗੈਰ-ਊਰਜਾ ਵਾਲੀ ਸੰਪਰਕ ਅਸਫਲਤਾ"
+                    },
+                    "underVoltage": {
+                        "label": "ਘੱਟ ਵੋਲਟੇਜ"
+                    },
+                    "groundFault": {
+                        "label": "ਗ੍ਰਾਉਂਡ ਤਰੁੱਟੀ"
+                    },
+                    "powerLoss": {
+                        "label": "ਪਾਵਰ ਦੀ ਕਮੀ"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV ਨੂੰ ਡਿਸਕਨੈਕਟ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "ਪਾਇਲਟ ਸ਼ੌਰਟ ਸਰਕਟ"
+                    },
+                    "overVoltage": {
+                        "label": "ਜ਼ਿਆਦਾ ਵੋਲਟੇਜ"
+                    },
+                    "noError": {
+                        "label": "ਸਾਫ਼ ਕਰੋ"
+                    },
+                    "meterFailure": {
+                        "label": "ਮੀਟਰ ਅਸਫਲਤਾ"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "ਗਲਤ ਪਾਵਰ ਸਪਲਾਈ"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "ਚਾਰਜਿੰਗ ਪੌਇੰਟ ਦੀ ਸਥਿਤੀ",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "ਚਾਰਜਿੰਗ"
+                    },
+                    "notPluggedIn": {
+                        "label": "ਉਪਲਬਧ"
+                    },
+                    "sessionEnding": {
+                        "label": "ਸਮਾਪਤ"
+                    },
+                    "fault": {
+                        "label": "ਤਰੁੱਟੀ"
+                    },
+                    "pluggedInDemand": {
+                        "label": "ਮੁਅੱਤਲ ਕੀਤਾ ਗਿਆ EVSE"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "ਡਿਸਚਾਰਜ ਜੋ ਰਿਹਾ ਹੈ"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "ਮੁਅੱਤਲ ਕੀਤਾ ਗਿਆ EV"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,100 @@
+{
+    "tag": "te-IN",
+    "label": "ఛార్జ్ నిర్వహణ",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "మిగిలి ఉన్న ఛార్జింగ్ సమయం",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "బ్యాటరీ",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X డిశ్చార్జింగ్"
+                    },
+                    "reseveredCharging": {
+                        "label": "రిజర్వ్ చేయబడిన ఛార్జింగ్"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L ఛార్జింగ్"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L డిశ్చార్జింగ్"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X ఛార్జింగ్"
+                    },
+                    "charging": {
+                        "label": "ఛార్జింగ్"
+                    },
+                    "v2lStop": {
+                        "label": "V2L ఆపివేయబడింది"
+                    },
+                    "noCharging": {
+                        "label": "చార్జ్ కావడం లేదు"
+                    },
+                    "veryFastCharging": {
+                        "label": "చాలా వేగవంతమైన ఛార్జింగ్"
+                    },
+                    "fastCharging": {
+                        "label": "వేగవంతమైన ఛార్జింగ్"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "ఛార్జింగ్ పాయింట్ స్థితి",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "కనెక్ట్ అయింది"
+                    },
+                    "disconnected": {
+                        "label": "డిస్‌కనెక్ట్ చేయబడింది"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "బ్యాటరీ",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "ఆపు"
+                    },
+                    "charging": {
+                        "label": "ఛార్జింగ్"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "ఛార్జింగ్‌ను ప్రారంభించు",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ఛార్జింగ్‌ను ఆపివేయి",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

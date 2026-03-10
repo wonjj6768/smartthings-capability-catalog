@@ -1,0 +1,113 @@
+{
+    "tag": "bo",
+    "label": "སྐམ་ཆས།",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "སྒྲིག་ཆས་གནས་བབ།",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "མཚམས་འཇོག་ཟིན།"
+                    },
+                    "run": {
+                        "label": "སྐམ།"
+                    },
+                    "pause": {
+                        "label": "འཕྲལ་མཚམས་བཞག་ཟིན།"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "སྐམ་ཆས།",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "ལྗིད་ཚད་ལ་ལྟ་རྟོག་བྱེད།"
+                    },
+                    "wrinklePrevent": {
+                        "label": "གཉེར་འགོག"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "འགོར་འགྱངས་བྱས་ནས་མཇུག་རྫོགས་པར་བྱེད།"
+                    },
+                    "finished": {
+                        "label": "འགྲུབ་པར་བྱས་ཟིན།"
+                    },
+                    "none": {
+                        "label": "མེད།"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "སྐམ།"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "གྲང་མོར་འབེབ།"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "མཚམས་འཇོག་ཟིན།"
+                        },
+                        "run": {
+                            "label": "སྐམ།"
+                        },
+                        "pause": {
+                            "label": "འཕྲལ་མཚམས་བཞག་ཟིན།"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

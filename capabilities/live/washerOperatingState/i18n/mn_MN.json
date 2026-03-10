@@ -1,0 +1,116 @@
+{
+    "tag": "mn-MN",
+    "label": "Угаагч",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Төхөөрөмжийн төлөв",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Зогсоосон"
+                    },
+                    "run": {
+                        "label": "Угаах"
+                    },
+                    "pause": {
+                        "label": "Түр зогссон"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Угаагч",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI зайлах"
+                    },
+                    "weightSensing": {
+                        "label": "Жин шалгаж байна"
+                    },
+                    "wash": {
+                        "label": "Угаах"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Үрчлээнээс сэргийлэх"
+                    },
+                    "delayWash": {
+                        "label": "Дуусгахад саатсан"
+                    },
+                    "none": {
+                        "label": "Алга"
+                    },
+                    "airWash": {
+                        "label": "Агаар цэвэршүүлэх"
+                    },
+                    "aIWash": {
+                        "label": "AI угаах"
+                    },
+                    "drying": {
+                        "label": "Хатаах"
+                    },
+                    "spin": {
+                        "label": "Эргэх"
+                    },
+                    "aISpin": {
+                        "label": "AI эргүүлэх"
+                    },
+                    "cooling": {
+                        "label": "Хөргөх"
+                    },
+                    "preWash": {
+                        "label": "Урьдчилан угаах"
+                    },
+                    "finish": {
+                        "label": "Дуусгасан"
+                    },
+                    "rinse": {
+                        "label": "Зайлуур"
+                    },
+                    "freezeProtection": {
+                        "label": "Хөлдөлтийн хамгаалалт"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Зогсоосон"
+                        },
+                        "run": {
+                            "label": "Угаах"
+                        },
+                        "pause": {
+                            "label": "Түр зогссон"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

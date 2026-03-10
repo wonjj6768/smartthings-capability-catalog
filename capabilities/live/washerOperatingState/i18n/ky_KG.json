@@ -1,0 +1,116 @@
+{
+    "tag": "ky-KG",
+    "label": "Жуугуч",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Түзмөк абалы",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Токтотулду"
+                    },
+                    "run": {
+                        "label": "Жуу"
+                    },
+                    "pause": {
+                        "label": "Тынытылды"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Жуугуч",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "ЖИ чайкоо"
+                    },
+                    "weightSensing": {
+                        "label": "Салмак текшерилүүдө"
+                    },
+                    "wash": {
+                        "label": "Жуу"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Беттеги бырыштардын алдын алууга арналган"
+                    },
+                    "delayWash": {
+                        "label": "Кечиктирүүнү аяктоо"
+                    },
+                    "none": {
+                        "label": "Эч бири"
+                    },
+                    "airWash": {
+                        "label": "Кургак Жуу"
+                    },
+                    "aIWash": {
+                        "label": "ЖИ жуу"
+                    },
+                    "drying": {
+                        "label": "Кургатуу"
+                    },
+                    "spin": {
+                        "label": "Айлантуу"
+                    },
+                    "aISpin": {
+                        "label": "ЖИ айлануу"
+                    },
+                    "cooling": {
+                        "label": "Муздатылууда"
+                    },
+                    "preWash": {
+                        "label": "Алдын ала жуу"
+                    },
+                    "finish": {
+                        "label": "Бүттү"
+                    },
+                    "rinse": {
+                        "label": "Чайкоо"
+                    },
+                    "freezeProtection": {
+                        "label": "Тоңуудан коргоо"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Токтотулду"
+                        },
+                        "run": {
+                            "label": "Жуу"
+                        },
+                        "pause": {
+                            "label": "Тынытылды"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

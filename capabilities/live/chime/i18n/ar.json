@@ -1,0 +1,34 @@
+{
+    "tag": "ar",
+    "label": "الجرس",
+    "description": "The Chime capability allows for interacting with devices that serve as a non-alarming attention getter; such as door bells and time-of-day indicators.",
+    "attributes": {
+        "chime": {
+            "label": "الجرس",
+            "description": "A string representation of whether the chime is active or off",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "إيقاف التشغيل"
+                    },
+                    "chime": {
+                        "label": "الجرس"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "off": {
+            "label": "إيقاف التشغيل",
+            "description": "Disable the chime",
+            "arguments": {}
+        },
+        "chime": {
+            "label": "الجرس",
+            "description": "Enable the chime",
+            "arguments": {}
+        }
+    }
+}

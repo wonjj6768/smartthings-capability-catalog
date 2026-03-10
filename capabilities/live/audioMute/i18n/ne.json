@@ -1,0 +1,44 @@
+{
+    "tag": "ne",
+    "label": "अडियो म्यूट",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "अडियो म्यूट",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "अनम्यूट गरियो"
+                    },
+                    "muted": {
+                        "label": "म्यूट गरियो"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "साउन्ड अफ छ",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "साउन्ड अन छ",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

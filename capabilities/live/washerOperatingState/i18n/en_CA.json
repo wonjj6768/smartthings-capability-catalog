@@ -1,0 +1,116 @@
+{
+    "tag": "en-CA",
+    "label": "Washer",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Device status",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stopped"
+                    },
+                    "run": {
+                        "label": "Wash"
+                    },
+                    "pause": {
+                        "label": "Paused"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Washer",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI rinse"
+                    },
+                    "weightSensing": {
+                        "label": "Checking weight"
+                    },
+                    "wash": {
+                        "label": "Wash"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Wrinkle Prevent"
+                    },
+                    "delayWash": {
+                        "label": "Delay end"
+                    },
+                    "none": {
+                        "label": "None"
+                    },
+                    "airWash": {
+                        "label": "Air Wash"
+                    },
+                    "aIWash": {
+                        "label": "AI wash"
+                    },
+                    "drying": {
+                        "label": "Drying"
+                    },
+                    "spin": {
+                        "label": "Spin"
+                    },
+                    "aISpin": {
+                        "label": "AI spin"
+                    },
+                    "cooling": {
+                        "label": "Cooling down"
+                    },
+                    "preWash": {
+                        "label": "Pre-washing"
+                    },
+                    "finish": {
+                        "label": "Finished"
+                    },
+                    "rinse": {
+                        "label": "Rinse"
+                    },
+                    "freezeProtection": {
+                        "label": "Freeze protection"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Stopped"
+                        },
+                        "run": {
+                            "label": "Wash"
+                        },
+                        "pause": {
+                            "label": "Paused"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

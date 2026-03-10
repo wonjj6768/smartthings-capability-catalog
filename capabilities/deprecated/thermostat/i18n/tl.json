@@ -1,0 +1,461 @@
+{
+    "tag": "tl",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "I-set ang temperatura",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Temperatura ng pag-init",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Temperatura ng pagpalamig",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Estado",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Naka-idle"
+                    },
+                    "pending heat": {
+                        "label": "Nakabinbin na init"
+                    },
+                    "vent economizer": {
+                        "label": "Vent economizer"
+                    },
+                    "cooling": {
+                        "label": "Pagpapalamig"
+                    },
+                    "pending cool": {
+                        "label": "Nakabinbin na lamig"
+                    },
+                    "fan only": {
+                        "label": "Fan lang"
+                    },
+                    "heating": {
+                        "label": "Pagpapa-init"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Fan mode",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Schedule"
+                    },
+                    "auto": {
+                        "label": "Awto"
+                    },
+                    "circulate": {
+                        "label": "I-circulate"
+                    },
+                    "on": {
+                        "label": "Naka-on"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Thermostat mode",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Init"
+                    },
+                    "autowithreset": {
+                        "label": "Awto na may reset"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Aktibo ang awto na changeover"
+                    },
+                    "auto": {
+                        "label": "Awto"
+                    },
+                    "away": {
+                        "label": "Wala sa bahay"
+                    },
+                    "furnace": {
+                        "label": "Furnace"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Basang hangin"
+                    },
+                    "manual": {
+                        "label": "Manual"
+                    },
+                    "out": {
+                        "label": "Labas"
+                    },
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "energysavecool": {
+                        "label": "Lamig na nakaka-save ng enerhiya"
+                    },
+                    "autoheat": {
+                        "label": "Awto na init"
+                    },
+                    "rush hour": {
+                        "label": "Rush Hour"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Tulog"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Naka-off ang pagpainit"
+                    },
+                    "dryair": {
+                        "label": "Tuyong hangin"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Awto na may eco"
+                    },
+                    "resume": {
+                        "label": "Ituloy"
+                    },
+                    "emergency heat": {
+                        "label": "Emergency na init"
+                    },
+                    "in": {
+                        "label": "Sa"
+                    },
+                    "cool": {
+                        "label": "Malamig"
+                    },
+                    "custom": {
+                        "label": "Custom"
+                    },
+                    "dayoff": {
+                        "label": "Day off"
+                    },
+                    "energysaveheat": {
+                        "label": "Init na nakaka-save ng enerhiya"
+                    },
+                    "off": {
+                        "label": "Naka-off"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Awto na lamig"
+                    },
+                    "schedule": {
+                        "label": "Naka-schedule"
+                    },
+                    "fanonly": {
+                        "label": "Fan lang"
+                    },
+                    "autochangeover": {
+                        "label": "Awto na changeover"
+                    },
+                    "frostguard": {
+                        "label": "Frost guard"
+                    },
+                    "southernaway": {
+                        "label": "Southern away"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Mga suportadong mode ng thermostat",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Fan mode",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Schedule"
+                        },
+                        "auto": {
+                            "label": "Awto"
+                        },
+                        "circulate": {
+                            "label": "I-circulate"
+                        },
+                        "on": {
+                            "label": "Naka-on"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Temperatura ng pagpalamig",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Temperatura ng pag-init",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Mode",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Init"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Aktibo ang awto na changeover"
+                        },
+                        "autowithreset": {
+                            "label": "Awto na may reset"
+                        },
+                        "auto": {
+                            "label": "Awto"
+                        },
+                        "away": {
+                            "label": "Wala sa bahay"
+                        },
+                        "furnace": {
+                            "label": "Furnace"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Basang hangin"
+                        },
+                        "manual": {
+                            "label": "Manual"
+                        },
+                        "out": {
+                            "label": "Labas"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "Lamig na nakaka-save ng enerhiya"
+                        },
+                        "autoheat": {
+                            "label": "Awto na init"
+                        },
+                        "rush hour": {
+                            "label": "Rush Hour"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Rush Hour"
+                        },
+                        "asleep": {
+                            "label": "Tulog"
+                        },
+                        "emergencyheat": {
+                            "label": "Emergency na init"
+                        },
+                        "heatingoff": {
+                            "label": "Naka-off ang pagpainit"
+                        },
+                        "dryair": {
+                            "label": "Tuyong hangin"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Awto na may eco"
+                        },
+                        "resume": {
+                            "label": "Ituloy"
+                        },
+                        "emergency heat": {
+                            "label": "Emergency na init"
+                        },
+                        "in": {
+                            "label": "Sa"
+                        },
+                        "cool": {
+                            "label": "Malamig"
+                        },
+                        "dayoff": {
+                            "label": "Day off"
+                        },
+                        "custom": {
+                            "label": "Custom"
+                        },
+                        "energysaveheat": {
+                            "label": "Init na nakaka-save ng enerhiya"
+                        },
+                        "off": {
+                            "label": "Naka-off"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Awto na lamig"
+                        },
+                        "schedule": {
+                            "label": "Naka-schedule"
+                        },
+                        "hotwateronly": {
+                            "label": "Mainit na tubig lamang"
+                        },
+                        "antifreezing": {
+                            "label": "Anti-freezing"
+                        },
+                        "fanonly": {
+                            "label": "Fan lang"
+                        },
+                        "autochangeover": {
+                            "label": "Awto na changeover"
+                        },
+                        "frostguard": {
+                            "label": "Frost guard"
+                        },
+                        "southernaway": {
+                            "label": "Southern away"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

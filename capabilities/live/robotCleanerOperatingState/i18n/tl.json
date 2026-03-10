@@ -1,0 +1,102 @@
+{
+    "tag": "tl",
+    "label": "Katayuan",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "Katayuan",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "Puno na ang dust bin"
+                    },
+                    "stopped": {
+                        "label": "Inihinto"
+                    },
+                    "paused": {
+                        "label": "Naka-pause"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Hindi makapagsimula"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "Hindi mahanap ang lokasyon"
+                    },
+                    "charging": {
+                        "label": "Nagcha-charge"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "Nawawala ang mop"
+                    },
+                    "running": {
+                        "label": "Naglilinis"
+                    },
+                    "seekingCharger": {
+                        "label": "Bumabalik"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Hindi matapos"
+                    },
+                    "commandInvalidInState": {
+                        "label": "Hindi magawa ang aksiyon"
+                    },
+                    "stuck": {
+                        "label": "Naipit"
+                    },
+                    "waterTankEmpty": {
+                        "label": "Walang laman ang tangke ng tubig"
+                    },
+                    "waterTankMissing": {
+                        "label": "Nawawala ang tangke ng tubig"
+                    },
+                    "docked": {
+                        "label": "Fully charged"
+                    },
+                    "dustBinMissing": {
+                        "label": "Nawawala ang dust bin"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "Nakabukas ang takip ng tangke ng tubig"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "Balik",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Simulan",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Naka-pause",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

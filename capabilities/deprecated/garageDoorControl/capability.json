@@ -1,0 +1,50 @@
+{
+    "id": "garageDoorControl",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Garage Door Control",
+    "ephemeral": false,
+    "attributes": {
+        "door": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "closed",
+                            "closing",
+                            "open",
+                            "opening",
+                            "unknown"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "close",
+                    "value": "closed"
+                },
+                {
+                    "command": "open",
+                    "value": "open"
+                }
+            ]
+        }
+    },
+    "commands": {
+        "close": {
+            "arguments": [],
+            "name": "close"
+        },
+        "open": {
+            "arguments": [],
+            "name": "open"
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "my-MM",
+    "label": "အသံ ပိတ်ထားသည်",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "အသံ ပိတ်ထားသည်",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "အသံပြန်ဖွင့်ထားသည်"
+                    },
+                    "muted": {
+                        "label": "အသံပိတ်ထားသည်"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "အသံပိတ်",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "အသံဖွင့်",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

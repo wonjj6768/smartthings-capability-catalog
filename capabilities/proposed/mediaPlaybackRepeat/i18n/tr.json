@@ -1,0 +1,47 @@
+{
+    "tag": "tr",
+    "label": "Tekrarla",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "Tekrarla",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Hepsi"
+                    },
+                    "one": {
+                        "label": "Tek"
+                    },
+                    "off": {
+                        "label": "Kapalı"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Hepsi"
+                        },
+                        "one": {
+                            "label": "Tek"
+                        },
+                        "off": {
+                            "label": "Kapalı"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

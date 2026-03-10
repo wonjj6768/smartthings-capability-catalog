@@ -1,0 +1,119 @@
+{
+    "tag": "ga",
+    "label": "Mód rialaithe",
+    "description": "Allows to view the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "Mód rialaithe",
+            "description": "The current effective control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Teocht sheasmhach"
+                    },
+                    "constantFlow": {
+                        "label": "Sreabhadh seasmhach"
+                    },
+                    "automatic": {
+                        "label": "Uathoibríoch"
+                    },
+                    "constantSpeed": {
+                        "label": "Luas seasmhach"
+                    },
+                    "constantPressure": {
+                        "label": "Brú seasmhach"
+                    },
+                    "proportionalPressure": {
+                        "label": "Brú uathoibríoch"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "Teocht sheasmhach"
+                        },
+                        "constantFlow": {
+                            "label": "Sreabhadh seasmhach"
+                        },
+                        "automatic": {
+                            "label": "Uathoibríoch"
+                        },
+                        "constantPressure": {
+                            "label": "Brú seasmhach"
+                        },
+                        "proportionalPressure": {
+                            "label": "Brú uathoibríoch"
+                        },
+                        "constantSpeed": {
+                            "label": "Luas seasmhach"
+                        }
+                    },
+                    "description": "The control mode to set the device to"
+                }
+            }
+        }
+    }
+}

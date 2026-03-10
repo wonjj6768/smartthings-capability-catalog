@@ -1,0 +1,53 @@
+{
+    "tag": "bn",
+    "label": "Humidifier Mode",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "হিউমিডিফায়ার",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}}-এর {{attribute}} ছিল {{value}}৷",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "auto"
+                    },
+                    "high": {
+                        "label": "high"
+                    },
+                    "low": {
+                        "label": "low"
+                    },
+                    "medium": {
+                        "label": "medium"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "স্বতঃ"
+                        },
+                        "high": {
+                            "label": "উচ্চ"
+                        },
+                        "low": {
+                            "label": "কম"
+                        },
+                        "medium": {
+                            "label": "মাঝারি"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

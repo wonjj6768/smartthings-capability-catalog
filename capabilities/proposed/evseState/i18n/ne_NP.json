@@ -1,0 +1,122 @@
+{
+    "tag": "ne-NP",
+    "label": "EVSE को अवस्था",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "EV आपूर्तिको अवस्था",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "चार्जिङ सक्षम पारिएको छ"
+                    },
+                    "dischargingEnabled": {
+                        "label": "डिस्चार्जिङ सक्षम पारिएको छ"
+                    },
+                    "disabledError": {
+                        "label": "त्रुटि"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "डायग्नोस्टिक्ससम्बन्धी त्रुटि"
+                    },
+                    "disabled": {
+                        "label": "असक्षम पारिएको छ"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "गडबडी डिटेक्टर",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "अधिक तापक्रम"
+                    },
+                    "emergencyStop": {
+                        "label": "आपत्कालीन स्टप"
+                    },
+                    "other": {
+                        "label": "अन्य"
+                    },
+                    "contactWetFailure": {
+                        "label": "कन्ट्याक्ट वेटसम्बन्धी विफलता"
+                    },
+                    "overCurrent": {
+                        "label": "अधिक करेन्ट"
+                    },
+                    "powerQuality": {
+                        "label": "पावर क्वालिटी"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "लाइभ/न्युट्रल स्वाप"
+                    },
+                    "contactDryFailure": {
+                        "label": "कन्ट्याक्ट ड्राइसम्बन्धी विफलता"
+                    },
+                    "underVoltage": {
+                        "label": "कम भोल्टेज"
+                    },
+                    "groundFault": {
+                        "label": "ग्राउन्डसम्बन्धी गडबडी"
+                    },
+                    "powerLoss": {
+                        "label": "पावर नोक्सानी"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV डिस्कनेक्ट गरियो"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "पाइलट शर्ट सर्किट"
+                    },
+                    "overVoltage": {
+                        "label": "अधिक भोल्टेज"
+                    },
+                    "noError": {
+                        "label": "सफा"
+                    },
+                    "meterFailure": {
+                        "label": "मिटरको विफलता"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "गलत पावर आपूर्ति"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "चार्जिङ पोइन्टको अवस्था",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "चार्ज हुँदै"
+                    },
+                    "notPluggedIn": {
+                        "label": "उपलब्ध"
+                    },
+                    "sessionEnding": {
+                        "label": "काम पूरा भयो"
+                    },
+                    "fault": {
+                        "label": "बिग्रिएको छ"
+                    },
+                    "pluggedInDemand": {
+                        "label": "निलम्बन गरिएको EVSE"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "डिस्चार्जिङ"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "निलम्बन गरिएको EV"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,38 @@
+{
+    "id": "vehicleRange",
+    "version": 1,
+    "status": "proposed",
+    "name": "Vehicle Range",
+    "ephemeral": false,
+    "attributes": {
+        "estimatedRemainingRange": {
+            "schema": {
+                "title": "Distance",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PositiveNumber",
+                        "type": "number",
+                        "minimum": 0
+                    },
+                    "unit": {
+                        "title": "DistanceUnit",
+                        "type": "string",
+                        "enum": [
+                            "mi",
+                            "km",
+                            "m"
+                        ],
+                        "default": "km"
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

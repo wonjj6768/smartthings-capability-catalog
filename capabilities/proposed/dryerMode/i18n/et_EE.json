@@ -1,0 +1,47 @@
+{
+    "tag": "et-EE",
+    "label": "Režiim",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Režiim",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Kõrge"
+                    },
+                    "regular": {
+                        "label": "Keskmine"
+                    },
+                    "lowHeat": {
+                        "label": "Madal"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Kõrge"
+                        },
+                        "lowHeat": {
+                            "label": "Madal"
+                        },
+                        "regular": {
+                            "label": "Keskmine"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

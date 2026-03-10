@@ -1,0 +1,100 @@
+{
+    "tag": "ga",
+    "label": "Bainistiú luchtaithe",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Am luchtaithe fágtha",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Ceallra",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Díluchtú V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Luchtú forchoimeádta"
+                    },
+                    "v2lCharging": {
+                        "label": "Luchtú V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Díluchtú V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Luchtú V2X"
+                    },
+                    "charging": {
+                        "label": "Luchtú"
+                    },
+                    "v2lStop": {
+                        "label": "V2L stoptha"
+                    },
+                    "noCharging": {
+                        "label": "Níl luchtú ar siúl"
+                    },
+                    "veryFastCharging": {
+                        "label": "Luchtú an-tapa"
+                    },
+                    "fastCharging": {
+                        "label": "Mearluchtú"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Staid an phointe luchtaithe",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Nasctha"
+                    },
+                    "disconnected": {
+                        "label": "Dínasctha"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Ceallra",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Stop"
+                    },
+                    "charging": {
+                        "label": "Luchtú"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Tosaigh ar luchtú",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Stop luchtú",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

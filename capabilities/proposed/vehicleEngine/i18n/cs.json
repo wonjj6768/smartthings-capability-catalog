@@ -1,0 +1,40 @@
+{
+    "tag": "cs",
+    "label": "Motor",
+    "description": "Allows for the control of a vehicle engine",
+    "attributes": {
+        "engineState": {
+            "label": "Motor",
+            "description": "A string representation of the state of the engine",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Spuštěno"
+                    },
+                    "starting": {
+                        "label": "Startování"
+                    },
+                    "off": {
+                        "label": "Vypnuto"
+                    },
+                    "unknown": {
+                        "label": "Neznámý"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startEngine": {
+            "label": "Spustit",
+            "description": "Turn the engine on",
+            "arguments": {}
+        },
+        "stopEngine": {
+            "label": "Zastavit",
+            "description": "Turn the engine off",
+            "arguments": {}
+        }
+    }
+}

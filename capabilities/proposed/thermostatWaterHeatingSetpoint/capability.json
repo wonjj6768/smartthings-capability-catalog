@@ -1,0 +1,102 @@
+{
+    "id": "thermostatWaterHeatingSetpoint",
+    "version": 1,
+    "status": "proposed",
+    "name": "Thermostat Water Heating Setpoint",
+    "ephemeral": false,
+    "attributes": {
+        "heatingSetpoint": {
+            "schema": {
+                "title": "Temperature",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "unit": {
+                        "title": "TemperatureUnit",
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            },
+            "setter": "setHeatingSetpoint"
+        },
+        "heatingSetpointRange": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "minimum": {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            },
+                            "maximum": {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            },
+                            "step": {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            }
+                        },
+                        "required": [
+                            "minimum",
+                            "maximum"
+                        ]
+                    },
+                    "unit": {
+                        "title": "TemperatureUnit",
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "setHeatingSetpoint": {
+            "arguments": [
+                {
+                    "name": "setpoint",
+                    "schema": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setHeatingSetpoint"
+        }
+    }
+}

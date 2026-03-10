@@ -1,0 +1,87 @@
+{
+    "id": "astronomicalData",
+    "version": 1,
+    "status": "dead",
+    "name": "Astronomical Data",
+    "ephemeral": false,
+    "attributes": {
+        "sunrise": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "true"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "sunset": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "true"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "sunriseTime": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        },
+        "sunsetTime": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "sendEvent(sunrise)": {
+            "arguments": [],
+            "name": "sendEvent(sunrise)"
+        },
+        "sendEvent(sunset)": {
+            "arguments": [],
+            "name": "sendEvent(sunset)"
+        },
+        "sendEvent(sunriseTime)": {
+            "arguments": [],
+            "name": "sendEvent(sunriseTime)"
+        },
+        "sendEvent(sunsetTime)": {
+            "arguments": [],
+            "name": "sendEvent(sunsetTime)"
+        }
+    }
+}

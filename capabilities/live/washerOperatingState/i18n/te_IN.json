@@ -1,0 +1,116 @@
+{
+    "tag": "te-IN",
+    "label": "వాషర్",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "పరికర స్థితి",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "ఆపివేయబడింది"
+                    },
+                    "run": {
+                        "label": "వాష్"
+                    },
+                    "pause": {
+                        "label": "పాజ్ చేయబడింది"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "వాషర్",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI రిన్స్"
+                    },
+                    "weightSensing": {
+                        "label": "బరువును తనిఖీ చేయడం"
+                    },
+                    "wash": {
+                        "label": "వాష్"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ముడుతల నిరోధం"
+                    },
+                    "delayWash": {
+                        "label": "ఆలస్యం ముగిసింది"
+                    },
+                    "none": {
+                        "label": "ఏదీకాదు"
+                    },
+                    "airWash": {
+                        "label": "ఎయిర్ వాష్"
+                    },
+                    "aIWash": {
+                        "label": "AI వాష్"
+                    },
+                    "drying": {
+                        "label": "డ్రయింగ్"
+                    },
+                    "spin": {
+                        "label": "స్పిన్"
+                    },
+                    "aISpin": {
+                        "label": "AI స్పిన్"
+                    },
+                    "cooling": {
+                        "label": "చల్లబడుతోంది"
+                    },
+                    "preWash": {
+                        "label": "ప్రీ-వాషింగ్"
+                    },
+                    "finish": {
+                        "label": "ముగిసింది"
+                    },
+                    "rinse": {
+                        "label": "రిన్స్"
+                    },
+                    "freezeProtection": {
+                        "label": "ఫ్రీజ్ రక్షణ"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ఆపివేయబడింది"
+                        },
+                        "run": {
+                            "label": "వాష్"
+                        },
+                        "pause": {
+                            "label": "పాజ్ చేయబడింది"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

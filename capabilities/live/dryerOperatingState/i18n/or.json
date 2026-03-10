@@ -1,0 +1,113 @@
+{
+    "tag": "or",
+    "label": "ଡ୍ରାୟର୍",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ଡିଭାଇସ୍ ସ୍ଥିତି",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "ସ୍ଥଗିତ"
+                    },
+                    "run": {
+                        "label": "ଶୁଖିଲା କରିବା"
+                    },
+                    "pause": {
+                        "label": "ବିରତ ହୋଇଛି"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "ଡ୍ରାୟର୍",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "ଓଜନ ଯାଞ୍ଚ କରନ୍ତୁ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ରିଙ୍କେଲ୍ ପ୍ରତିରୋଧ"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "ବିଳମ୍ବ ଶେଷ"
+                    },
+                    "finished": {
+                        "label": "ଶେଷ ହୋଇଛି"
+                    },
+                    "none": {
+                        "label": "କିଛି ନାହିଁ"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "ଶୁଖିଲା କରିବା"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "ଥଣ୍ଡା ହେଉଛି"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ସ୍ଥଗିତ"
+                        },
+                        "run": {
+                            "label": "ଶୁଖିଲା କରିବା"
+                        },
+                        "pause": {
+                            "label": "ବିରତ ହୋଇଛି"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

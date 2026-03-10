@@ -1,0 +1,95 @@
+{
+    "tag": "fi",
+    "label": "Wifi Mesh Router",
+    "description": "Allows for basic control of a mesh router",
+    "attributes": {
+        "disconnectedRouterCount": {
+            "label": "Katkaistujen reitittimien määrä",
+            "description": "A numeric representation of the quantity of disconnected routers in the mesh network",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "wifiGuestNetworkStatus": {
+            "label": "Wi-Fi-vierasverkon tila",
+            "description": "The current state of the guest network.  Possible values are \"enabled\", \"disabled\", and \"not configured\"",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "disabled"
+                    },
+                    "not configured": {
+                        "label": "not configured"
+                    },
+                    "enabled": {
+                        "label": "enabled"
+                    }
+                }
+            }
+        },
+        "connectedRouterCount": {
+            "label": "Yhdistettyjen reitittimien määrä",
+            "description": "A numeric representation of the quantity of connected routers in the mesh network",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "connectedDeviceCount": {
+            "label": "Yhdistettyjen laitteiden määrä",
+            "description": "A numeric representation of the quantity of connected WiFi devices in the network",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "wifiNetworkName": {
+            "label": "Wi-Fi-verkon nimi",
+            "description": "A string representation of the primary WiFi network name",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "wifiGuestNetworkName": {
+            "label": "Wi-Fi-vierasverkon nimi",
+            "description": "A string representation of the guest WiFi network name",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "wifiNetworkStatus": {
+            "label": "Wi-Fi-verkon tila",
+            "description": "The current state of the primary network.  Possible values are \"enabled\", \"disabled\", and \"not configured\"",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "disabled"
+                    },
+                    "not configured": {
+                        "label": "not configured"
+                    },
+                    "enabled": {
+                        "label": "enabled"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "enableWifiGuestNetwork": {
+            "label": "enableWifiGuestNetwork",
+            "description": "Enable the guest WiFi network",
+            "arguments": {}
+        },
+        "disableWifiNetwork": {
+            "label": "disableWifiNetwork",
+            "description": "Disable the primary WiFi network",
+            "arguments": {}
+        },
+        "enableWifiNetwork": {
+            "label": "enableWifiNetwork",
+            "description": "Enable the primary WiFi network",
+            "arguments": {}
+        },
+        "disableWifiGuestNetwork": {
+            "label": "disableWifiGuestNetwork",
+            "description": "Disable the guest WiFi network",
+            "arguments": {}
+        }
+    }
+}

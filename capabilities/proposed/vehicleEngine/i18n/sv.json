@@ -1,0 +1,40 @@
+{
+    "tag": "sv",
+    "label": "Motor",
+    "description": "Allows for the control of a vehicle engine",
+    "attributes": {
+        "engineState": {
+            "label": "Motor",
+            "description": "A string representation of the state of the engine",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Körs"
+                    },
+                    "starting": {
+                        "label": "Startar"
+                    },
+                    "off": {
+                        "label": "Av"
+                    },
+                    "unknown": {
+                        "label": "Okänt"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startEngine": {
+            "label": "Starta",
+            "description": "Turn the engine on",
+            "arguments": {}
+        },
+        "stopEngine": {
+            "label": "Stäng av",
+            "description": "Turn the engine off",
+            "arguments": {}
+        }
+    }
+}

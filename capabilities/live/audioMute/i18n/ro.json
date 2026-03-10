@@ -1,0 +1,44 @@
+{
+    "tag": "ro",
+    "label": "Sunet oprit",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Sunet oprit",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} este: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Sunet activat"
+                    },
+                    "muted": {
+                        "label": "Silențios"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Sunet oprit",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Sunet pornit",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

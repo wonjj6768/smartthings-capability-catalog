@@ -1,0 +1,32 @@
+{
+    "tag": "sv",
+    "label": "Hisstatus",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "Hisstatus",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "Anropad"
+                    },
+                    "standby": {
+                        "label": "Inte anropad"
+                    },
+                    "unknown": {
+                        "label": "Okänd"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Anropa",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "tag": "bn-IN",
+    "label": "ঠান্ডা করার তাপমাত্রা",
+    "description": "Allows for setting the cooling setpoint on a thermostat",
+    "attributes": {
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Constraints on the cooling setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "ঠান্ডা করার তাপমাত্রা",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} এর {{attribute}} হলো: {{value}}{{unit}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setCoolingSetpoint": {
+            "label": "ঠান্ডা করার তাপমাত্রা",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        }
+    }
+}

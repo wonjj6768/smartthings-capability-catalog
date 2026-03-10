@@ -1,0 +1,50 @@
+{
+    "tag": "pl-SP",
+    "label": "Zorta alarmu",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Zorta alarmu",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Syryna"
+                    },
+                    "strobe": {
+                        "label": "Stroboskop"
+                    },
+                    "off": {
+                        "label": "Wyłōnczōne"
+                    },
+                    "both": {
+                        "label": "Syryny i stroboskop"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Syryna",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Stroboskop",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Wyłōnczōne",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Syryny i stroboskop",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

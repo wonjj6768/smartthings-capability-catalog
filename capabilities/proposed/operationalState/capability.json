@@ -1,0 +1,114 @@
+{
+    "id": "operationalState",
+    "version": 1,
+    "status": "proposed",
+    "name": "Operational State",
+    "ephemeral": false,
+    "attributes": {
+        "operationalState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "OperationalState",
+                        "type": "string",
+                        "enum": [
+                            "running",
+                            "stopped",
+                            "paused",
+                            "unableToStartOrResume",
+                            "unableToCompleteOperation",
+                            "commandInvalidInCurrentState",
+                            "standby"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "start",
+                    "value": "running"
+                },
+                {
+                    "command": "stop",
+                    "value": "stopped"
+                },
+                {
+                    "command": "pause",
+                    "value": "paused"
+                },
+                {
+                    "command": "resume",
+                    "value": "running"
+                }
+            ]
+        },
+        "supportedOperationalStates": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "OperationalState",
+                            "type": "string",
+                            "enum": [
+                                "running",
+                                "stopped",
+                                "paused",
+                                "unableToStartOrResume",
+                                "unableToCompleteOperation",
+                                "commandInvalidInCurrentState",
+                                "standby"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "supportedCommands": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "OperationalStateCommands",
+                            "type": "string",
+                            "enum": [
+                                "start",
+                                "stop",
+                                "resume",
+                                "pause"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "start": {
+            "name": "start",
+            "arguments": []
+        },
+        "stop": {
+            "name": "stop",
+            "arguments": []
+        },
+        "pause": {
+            "name": "pause",
+            "arguments": []
+        },
+        "resume": {
+            "name": "resume",
+            "arguments": []
+        }
+    }
+}

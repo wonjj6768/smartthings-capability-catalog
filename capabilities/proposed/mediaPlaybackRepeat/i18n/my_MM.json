@@ -1,0 +1,47 @@
+{
+    "tag": "my-MM",
+    "label": "ထပ်လုပ်ပါ",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "ထပ်လုပ်ပါ",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "အားလုံး"
+                    },
+                    "one": {
+                        "label": "တခု"
+                    },
+                    "off": {
+                        "label": "ပိတ်"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "အားလုံး"
+                        },
+                        "one": {
+                            "label": "တခု"
+                        },
+                        "off": {
+                            "label": "ပိတ်"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

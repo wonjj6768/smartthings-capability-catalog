@@ -1,0 +1,29 @@
+{
+    "tag": "sl",
+    "label": "Stanje vklopa stikala",
+    "description": "Allows for the control of a device with a stateless power button",
+    "attributes": {
+        "availablePowerToggleButtons": {
+            "label": "Konfigurirani gumbi",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "powerToggle": {
+                            "label": "Stanje vklopa stikala"
+                        }
+                    },
+                    "description": "The button in availablePowerToggleButtons to send to the device"
+                }
+            }
+        }
+    }
+}

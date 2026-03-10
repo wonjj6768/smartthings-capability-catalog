@@ -1,0 +1,166 @@
+{
+    "tag": "or",
+    "label": "ଓଭେନ୍",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "ରନ୍ଧନ ସମୟ",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ଡିଭାଇସ୍ ସ୍ଥିତି",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ରନିଂ"
+                    },
+                    "paused": {
+                        "label": "ବିରତ"
+                    },
+                    "ready": {
+                        "label": "ପ୍ରସ୍ତୁତ"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "running"
+                    },
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "ready": {
+                        "label": "ready"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "ଓଭେନ୍",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "ସଫା କରିବା"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "ପ୍ରିହିଟିଂ"
+                    },
+                    "rinsing": {
+                        "label": "ରିଂସିଙ୍ଗ"
+                    },
+                    "ready": {
+                        "label": "ପ୍ରସ୍ତୁତ"
+                    },
+                    "draining": {
+                        "label": "ଡ୍ରେନିଙ୍ଗ୍"
+                    },
+                    "cooling": {
+                        "label": "ଥଣ୍ଡା ହେଉଛି"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "ରାନ୍ଧିବା"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "operation time",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "ଆରମ୍ଭ"
+                        },
+                        "ready": {
+                            "label": "ବାତିଲ୍"
+                        },
+                        "pause": {
+                            "label": "ବିରତ"
+                        }
+                    },
+                    "description": "Set the oven to this state"
+                }
+            }
+        },
+        "start": {
+            "label": "start",
+            "description": "Start the oven operation",
+            "arguments": {
+                "mode": {
+                    "i18n": {},
+                    "description": "the mode for oven-mode"
+                },
+                "setpoint": {
+                    "i18n": {},
+                    "description": "the setpoint for oven-setpoint"
+                },
+                "time": {
+                    "i18n": {},
+                    "description": "operationTime for oven-operaitng-state"
+                }
+            }
+        }
+    }
+}

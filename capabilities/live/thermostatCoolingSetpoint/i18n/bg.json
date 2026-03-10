@@ -1,0 +1,31 @@
+{
+    "tag": "bg",
+    "label": "Температура на охлаждане",
+    "description": "Allows for setting the cooling setpoint on a thermostat",
+    "attributes": {
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Constraints on the cooling setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Температура на охлаждане",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}} на {{device.label}} е: {{value}}{{unit}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setCoolingSetpoint": {
+            "label": "Температура на охлаждане",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        }
+    }
+}

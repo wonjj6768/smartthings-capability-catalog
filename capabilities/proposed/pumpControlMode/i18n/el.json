@@ -1,0 +1,119 @@
+{
+    "tag": "el",
+    "label": "Λειτουργία ελέγχου",
+    "description": "Allows to view the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "Λειτουργία ελέγχου",
+            "description": "The current effective control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Σταθερή θερμοκρασία"
+                    },
+                    "constantFlow": {
+                        "label": "Σταθερή ροή"
+                    },
+                    "automatic": {
+                        "label": "Αυτόματη"
+                    },
+                    "constantSpeed": {
+                        "label": "Σταθερή ταχύτητα"
+                    },
+                    "constantPressure": {
+                        "label": "Σταθερή πίεση"
+                    },
+                    "proportionalPressure": {
+                        "label": "Αυτόματη πίεση"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "Σταθερή θερμοκρασία"
+                        },
+                        "constantFlow": {
+                            "label": "Σταθερή ροή"
+                        },
+                        "automatic": {
+                            "label": "Αυτόματη"
+                        },
+                        "constantPressure": {
+                            "label": "Σταθερή πίεση"
+                        },
+                        "proportionalPressure": {
+                            "label": "Αυτόματη πίεση"
+                        },
+                        "constantSpeed": {
+                            "label": "Σταθερή ταχύτητα"
+                        }
+                    },
+                    "description": "The control mode to set the device to"
+                }
+            }
+        }
+    }
+}

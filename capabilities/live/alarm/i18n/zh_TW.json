@@ -1,0 +1,50 @@
+{
+    "tag": "zh-TW",
+    "label": "警報類型",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "警報類型",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是：{{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "警報"
+                    },
+                    "strobe": {
+                        "label": "閃光"
+                    },
+                    "off": {
+                        "label": "關"
+                    },
+                    "both": {
+                        "label": "警報與閃光"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "警報",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "閃光",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "關",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "警報與閃光",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

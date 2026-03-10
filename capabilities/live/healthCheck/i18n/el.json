@@ -1,0 +1,56 @@
+{
+    "tag": "el",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Διάστημα ελέγχου",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}} δευτερόλεπτα.",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "Κατάσταση υγείας",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Ρολόι συσκευής-κατάσταση συσκευής",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "tag": "ar",
+    "label": "غسالة أطباق",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "وقت الاكتمال",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "حالة الجهاز",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "جاهز"
+                    },
+                    "run": {
+                        "label": "قيد التشغيل"
+                    },
+                    "pause": {
+                        "label": "متوقف مؤقتاً"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "حالات الآلة المدعومة",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "غسالة أطباق",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "التصريف المسبق"
+                    },
+                    "drying": {
+                        "label": "التجفيف"
+                    },
+                    "spin": {
+                        "label": "العصر"
+                    },
+                    "cooling": {
+                        "label": "التبريد"
+                    },
+                    "wash": {
+                        "label": "غسيل"
+                    },
+                    "wrinklePrevent": {
+                        "label": "تجنّب التجعّد"
+                    },
+                    "finish": {
+                        "label": "تم الإنهاء"
+                    },
+                    "prewash": {
+                        "label": "دورة ما قبل الغسيل"
+                    },
+                    "airwash": {
+                        "label": "الغسيل بالهواء"
+                    },
+                    "rinse": {
+                        "label": "التشطيف"
+                    },
+                    "unknown": {
+                        "label": "غير معروف"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "إلغاء"
+                        },
+                        "run": {
+                            "label": "بدء"
+                        },
+                        "pause": {
+                            "label": "الإيقاف المؤقت"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

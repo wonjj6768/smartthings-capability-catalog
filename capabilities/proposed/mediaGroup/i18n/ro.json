@@ -1,0 +1,100 @@
+{
+    "tag": "ro",
+    "label": "Grup difuzoare",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Dezactivare sunet grup",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Sunet activat"
+                    },
+                    "muted": {
+                        "label": "Silențios"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Identificarea controlerului de grup",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Identificarea grupată",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Volumul grupului",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} pentru {{device.label}}: {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Grup difuzoare",
+            "description": "Current role in the group",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Negrupate"
+                    },
+                    "auxilary": {
+                        "label": "Difuzor secundar"
+                    },
+                    "primary": {
+                        "label": "Difuzor principal"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Silențios",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Volumul grupului",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Sunet activat",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

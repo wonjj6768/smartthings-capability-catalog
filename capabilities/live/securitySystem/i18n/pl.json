@@ -1,0 +1,75 @@
+{
+    "tag": "pl",
+    "label": "Tryb zabezpieczenia",
+    "description": "Allows for the control of a security system",
+    "attributes": {
+        "sensorStatus": {
+            "label": "Sensor Status",
+            "description": "Array of sensors that are open or otherwise not functional, requiring a bypass to arm the system",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "ready": {
+                        "label": "Ready"
+                    },
+                    "bypassedNotReady": {
+                        "label": "Bypassed / Not Ready"
+                    }
+                }
+            }
+        },
+        "alarm": {
+            "label": "Alarm",
+            "description": "[DEPRECATED] The reference to the device that most recently generated an event to trigger an alarm",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "supportedSecuritySystemCommands": {
+            "label": "supported security system commands",
+            "description": "The complete list of security system commands that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "securitySystemStatus": {
+            "label": "Tryb zabezpieczenia",
+            "description": "The current arming status of the security system",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "disarmed": {
+                        "label": "Nie uzbrojono"
+                    },
+                    "armedStay": {
+                        "label": "Uzbrojono (wewnątrz)"
+                    },
+                    "armedAway": {
+                        "label": "Uzbrojono (na zewnątrz)"
+                    }
+                }
+            }
+        },
+        "supportedSecuritySystemStatuses": {
+            "label": "supported security system statuses",
+            "description": "The complete list of security system statuses that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "armStay": {
+            "label": "Uzbrojono (wewnątrz)",
+            "description": "Set the security system to ``armedStay``",
+            "arguments": {}
+        },
+        "disarm": {
+            "label": "Nie uzbrojono",
+            "description": "Set the security system to ``disarmed``",
+            "arguments": {}
+        },
+        "armAway": {
+            "label": "Uzbrojono (na zewnątrz)",
+            "description": "Set the security system to ``armedAway``",
+            "arguments": {}
+        }
+    }
+}

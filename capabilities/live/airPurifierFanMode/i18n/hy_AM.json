@@ -1,0 +1,83 @@
+{
+    "tag": "hy-AM",
+    "label": "Օդամաքրիչ օդափոխիչի ռեժիմ",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Օդամաքրիչ օդափոխիչի ռեժիմ",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Նիրհում"
+                    },
+                    "auto": {
+                        "label": "Ինքնաբար"
+                    },
+                    "high": {
+                        "label": "Բարձր"
+                    },
+                    "low": {
+                        "label": "Ցածր"
+                    },
+                    "windFree": {
+                        "label": "Քամուց զերծ"
+                    },
+                    "medium": {
+                        "label": "Միջին"
+                    },
+                    "quiet": {
+                        "label": "Հանդարտ"
+                    },
+                    "off": {
+                        "label": "Անջատել"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Նիրհում"
+                        },
+                        "high": {
+                            "label": "Բարձր"
+                        },
+                        "auto": {
+                            "label": "Ինքնաբար"
+                        },
+                        "windFree": {
+                            "label": "Քամուց զերծ"
+                        },
+                        "low": {
+                            "label": "Ցածր"
+                        },
+                        "medium": {
+                            "label": "Միջին"
+                        },
+                        "quiet": {
+                            "label": "Հանդարտ"
+                        },
+                        "off": {
+                            "label": "Անջատել"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

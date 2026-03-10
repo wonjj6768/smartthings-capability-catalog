@@ -1,0 +1,83 @@
+{
+    "tag": "ms-MY",
+    "label": "Mod kipas pembersih udara",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Mod kipas pembersih udara",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Tidur"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "high": {
+                        "label": "Tinggi"
+                    },
+                    "low": {
+                        "label": "Rendah"
+                    },
+                    "windFree": {
+                        "label": "Bebas angin"
+                    },
+                    "medium": {
+                        "label": "Sederhana"
+                    },
+                    "quiet": {
+                        "label": "Senyap"
+                    },
+                    "off": {
+                        "label": "Mati"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Tidur"
+                        },
+                        "high": {
+                            "label": "Tinggi"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "windFree": {
+                            "label": "Bebas angin"
+                        },
+                        "low": {
+                            "label": "Rendah"
+                        },
+                        "medium": {
+                            "label": "Sederhana"
+                        },
+                        "quiet": {
+                            "label": "Senyap"
+                        },
+                        "off": {
+                            "label": "Mati"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

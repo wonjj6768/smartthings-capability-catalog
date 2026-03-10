@@ -1,0 +1,53 @@
+{
+    "tag": "pa-IN",
+    "label": "ਹਯੂਮੀਡੀਫਾਈਰ ਮੋਡ",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "ਹਯੂਮੀਡੀਫਾਈਰ ਮੋਡ",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ਸਵੈ"
+                    },
+                    "high": {
+                        "label": "ਜ਼ਿਆਦਾ"
+                    },
+                    "low": {
+                        "label": "ਘੱਟ"
+                    },
+                    "medium": {
+                        "label": "ਮੱਧਮ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ਸਵੈ"
+                        },
+                        "high": {
+                            "label": "ਜ਼ਿਆਦਾ"
+                        },
+                        "low": {
+                            "label": "ਘੱਟ"
+                        },
+                        "medium": {
+                            "label": "ਮੱਧਮ"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

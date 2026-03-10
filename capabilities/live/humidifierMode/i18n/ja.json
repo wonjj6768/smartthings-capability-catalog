@@ -1,0 +1,53 @@
+{
+    "tag": "ja",
+    "label": "加湿器モード",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "加湿器モード",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "自動"
+                    },
+                    "high": {
+                        "label": "高"
+                    },
+                    "low": {
+                        "label": "低"
+                    },
+                    "medium": {
+                        "label": "中"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "自動"
+                        },
+                        "high": {
+                            "label": "高"
+                        },
+                        "low": {
+                            "label": "低"
+                        },
+                        "medium": {
+                            "label": "中"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

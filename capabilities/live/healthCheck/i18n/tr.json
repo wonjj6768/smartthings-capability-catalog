@@ -1,0 +1,56 @@
+{
+    "tag": "tr",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "kontrol aralığı",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{device.label}} için {{attribute}}: {{value}} sn idi",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "sağlık durumu",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "çevrimdışı"
+                    },
+                    "online": {
+                        "label": "çevrimiçi"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "cihaz kontrolü-cihaz durumu",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "çevrimdışı"
+                    },
+                    "online": {
+                        "label": "çevrimiçi"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

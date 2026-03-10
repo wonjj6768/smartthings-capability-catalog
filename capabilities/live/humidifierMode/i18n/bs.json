@@ -1,0 +1,53 @@
+{
+    "tag": "bs",
+    "label": "Režim ovlaživača",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Režim ovlaživača",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automatski"
+                    },
+                    "high": {
+                        "label": "Visoko"
+                    },
+                    "low": {
+                        "label": "Nisko"
+                    },
+                    "medium": {
+                        "label": "Umjereno"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatski"
+                        },
+                        "high": {
+                            "label": "Visoko"
+                        },
+                        "low": {
+                            "label": "Nisko"
+                        },
+                        "medium": {
+                            "label": "Umjereno"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

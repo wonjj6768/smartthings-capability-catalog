@@ -1,0 +1,42 @@
+{
+    "id": "locationMode",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Location Mode",
+    "ephemeral": false,
+    "attributes": {
+        "mode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setMode"
+        }
+    },
+    "commands": {
+        "setMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setMode"
+        }
+    }
+}

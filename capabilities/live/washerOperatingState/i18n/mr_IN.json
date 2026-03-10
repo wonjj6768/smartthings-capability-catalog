@@ -1,0 +1,116 @@
+{
+    "tag": "mr-IN",
+    "label": "वॉशर",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "उपकरण स्थिती",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "थांबले"
+                    },
+                    "run": {
+                        "label": "वॉश करा"
+                    },
+                    "pause": {
+                        "label": "विराम दिला"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "वॉशर",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI रिंस"
+                    },
+                    "weightSensing": {
+                        "label": "वजन तपासत आहे"
+                    },
+                    "wash": {
+                        "label": "वॉश करा"
+                    },
+                    "wrinklePrevent": {
+                        "label": "रिंकल प्रतिबंध"
+                    },
+                    "delayWash": {
+                        "label": "विलंब समाप्त"
+                    },
+                    "none": {
+                        "label": "काहीही नाही"
+                    },
+                    "airWash": {
+                        "label": "एअर वॉश"
+                    },
+                    "aIWash": {
+                        "label": "AI वॉश"
+                    },
+                    "drying": {
+                        "label": "ड्राय करत आहे"
+                    },
+                    "spin": {
+                        "label": "स्पिन"
+                    },
+                    "aISpin": {
+                        "label": "AI स्पिन"
+                    },
+                    "cooling": {
+                        "label": "थंड करत आहे"
+                    },
+                    "preWash": {
+                        "label": "प्री-वॉशिंग"
+                    },
+                    "finish": {
+                        "label": "समाप्‍त झाले"
+                    },
+                    "rinse": {
+                        "label": "धुवा"
+                    },
+                    "freezeProtection": {
+                        "label": "फ्रीझ संरक्षण"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "थांबले"
+                        },
+                        "run": {
+                            "label": "वॉश करा"
+                        },
+                        "pause": {
+                            "label": "विराम दिला"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

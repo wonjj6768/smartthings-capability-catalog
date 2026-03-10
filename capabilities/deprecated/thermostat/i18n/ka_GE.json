@@ -1,0 +1,461 @@
+{
+    "tag": "ka-GE",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "ტემპერატურის დაყენება",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "გაცხელების ტემპერატურა",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "გაგრილების ტემპერატურა",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "მდგომარეობა",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "უქმე"
+                    },
+                    "pending heat": {
+                        "label": "გათბობის ლოდინი"
+                    },
+                    "vent economizer": {
+                        "label": "ვენტილაციის ეკონომიური მუშაობა"
+                    },
+                    "cooling": {
+                        "label": "გაგრილება"
+                    },
+                    "pending cool": {
+                        "label": "გაგრილების ლოდინი"
+                    },
+                    "fan only": {
+                        "label": "მხოლოდ ვენტილატორი"
+                    },
+                    "heating": {
+                        "label": "გათბობა"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "ვენტილატორის რეჟიმი",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "განრიგი"
+                    },
+                    "auto": {
+                        "label": "ავტომატური"
+                    },
+                    "circulate": {
+                        "label": "ცირკულაცია"
+                    },
+                    "on": {
+                        "label": "ჩართვა"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "თერმოსტატის რეჟიმი",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "სითბო"
+                    },
+                    "autowithreset": {
+                        "label": "ავტომატური, საწყისი პარამეტრების დაბრუნებით"
+                    },
+                    "autochangeoveractive": {
+                        "label": "ავტომატური გადართვა ჩართულია"
+                    },
+                    "auto": {
+                        "label": "ავტომატური"
+                    },
+                    "away": {
+                        "label": "გასული"
+                    },
+                    "furnace": {
+                        "label": "ღუმელი"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "ტენიანი ჰაერი"
+                    },
+                    "manual": {
+                        "label": "მექანიკური"
+                    },
+                    "out": {
+                        "label": "გარეთ"
+                    },
+                    "eco": {
+                        "label": "ეკოლოგია"
+                    },
+                    "energysavecool": {
+                        "label": "ენერგიის დამზოგი გაგრილება"
+                    },
+                    "autoheat": {
+                        "label": "ავტომატური გათბობა"
+                    },
+                    "rush hour": {
+                        "label": "პიკის საათი"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "მძინარე"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "გათბობა გამორთულია"
+                    },
+                    "dryair": {
+                        "label": "ჰაერის გაშრობა"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "ავტომატური ეკოლოგიურით"
+                    },
+                    "resume": {
+                        "label": "განახლება"
+                    },
+                    "emergency heat": {
+                        "label": "საგანგებო სიცხე"
+                    },
+                    "in": {
+                        "label": "შენობაში"
+                    },
+                    "cool": {
+                        "label": "გრილი"
+                    },
+                    "custom": {
+                        "label": "შერჩეული"
+                    },
+                    "dayoff": {
+                        "label": "დასვენების დღე"
+                    },
+                    "energysaveheat": {
+                        "label": "ენერგიის დამზოგი გათბობა"
+                    },
+                    "off": {
+                        "label": "გამორთული"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "ავტომატური გაგრილება"
+                    },
+                    "schedule": {
+                        "label": "დაგეგმილი"
+                    },
+                    "fanonly": {
+                        "label": "მხოლოდ ვენტილატორი"
+                    },
+                    "autochangeover": {
+                        "label": "ავტომატური გადართვა"
+                    },
+                    "frostguard": {
+                        "label": "გაყინვის კონტროლი"
+                    },
+                    "southernaway": {
+                        "label": "ცხელი და ტენიანი"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "მხარდაჭერილი თერმოსტატის რეჟიმები",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "ვენტილატორის რეჟიმი",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "განრიგი"
+                        },
+                        "auto": {
+                            "label": "ავტომატური"
+                        },
+                        "circulate": {
+                            "label": "ცირკულაცია"
+                        },
+                        "on": {
+                            "label": "ჩართვა"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "გაგრილების ტემპერატურა",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "გაცხელების ტემპერატურა",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "რეჟიმი",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "სითბო"
+                        },
+                        "autochangeoveractive": {
+                            "label": "ავტომატური გადართვა ჩართულია"
+                        },
+                        "autowithreset": {
+                            "label": "ავტომატური, საწყისი პარამეტრების დაბრუნებით"
+                        },
+                        "auto": {
+                            "label": "ავტომატური"
+                        },
+                        "away": {
+                            "label": "გასული"
+                        },
+                        "furnace": {
+                            "label": "ღუმელი"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "ტენიანი ჰაერი"
+                        },
+                        "manual": {
+                            "label": "მექანიკური"
+                        },
+                        "out": {
+                            "label": "გარეთ"
+                        },
+                        "eco": {
+                            "label": "ეკოლოგია"
+                        },
+                        "energysavecool": {
+                            "label": "ენერგიის დამზოგი გაგრილება"
+                        },
+                        "autoheat": {
+                            "label": "ავტომატური გათბობა"
+                        },
+                        "rush hour": {
+                            "label": "პიკის საათი"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "პიკის საათი"
+                        },
+                        "asleep": {
+                            "label": "მძინარე"
+                        },
+                        "emergencyheat": {
+                            "label": "საგანგებო სიცხე"
+                        },
+                        "heatingoff": {
+                            "label": "გათბობა გამორთულია"
+                        },
+                        "dryair": {
+                            "label": "ჰაერის გაშრობა"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "ავტომატური ეკოლოგიურით"
+                        },
+                        "resume": {
+                            "label": "განახლება"
+                        },
+                        "emergency heat": {
+                            "label": "საგანგებო სიცხე"
+                        },
+                        "in": {
+                            "label": "შენობაში"
+                        },
+                        "cool": {
+                            "label": "გრილი"
+                        },
+                        "dayoff": {
+                            "label": "დასვენების დღე"
+                        },
+                        "custom": {
+                            "label": "შერჩეული"
+                        },
+                        "energysaveheat": {
+                            "label": "ენერგიის დამზოგი გათბობა"
+                        },
+                        "off": {
+                            "label": "გამორთული"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "ავტომატური გაგრილება"
+                        },
+                        "schedule": {
+                            "label": "დაგეგმილი"
+                        },
+                        "hotwateronly": {
+                            "label": "მხოლოდ ცხელი წყალი"
+                        },
+                        "antifreezing": {
+                            "label": "გაყინვის საწინააღმდეგო"
+                        },
+                        "fanonly": {
+                            "label": "მხოლოდ ვენტილატორი"
+                        },
+                        "autochangeover": {
+                            "label": "ავტომატური გადართვა"
+                        },
+                        "frostguard": {
+                            "label": "გაყინვის კონტროლი"
+                        },
+                        "southernaway": {
+                            "label": "ცხელი და ტენიანი"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

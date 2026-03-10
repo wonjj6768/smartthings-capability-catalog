@@ -1,0 +1,47 @@
+{
+    "tag": "th",
+    "label": "ซ้ำ",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "ซ้ำ",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "ทั้ง​หมด"
+                    },
+                    "one": {
+                        "label": "หนึ่ง"
+                    },
+                    "off": {
+                        "label": "ปิด"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "ทั้ง​หมด"
+                        },
+                        "one": {
+                            "label": "หนึ่ง"
+                        },
+                        "off": {
+                            "label": "ปิด"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

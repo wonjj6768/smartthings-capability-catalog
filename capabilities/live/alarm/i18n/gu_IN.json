@@ -1,0 +1,50 @@
+{
+    "tag": "gu-IN",
+    "label": "એલાર્મનો પ્રકાર",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "એલાર્મનો પ્રકાર",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "સાયરન"
+                    },
+                    "strobe": {
+                        "label": "સ્ટ્રોબ"
+                    },
+                    "off": {
+                        "label": "બંધ"
+                    },
+                    "both": {
+                        "label": "સાયરન અને સ્ટ્રોબ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "સાયરન",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "સ્ટ્રોબ",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "બંધ",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "સાયરન અને સ્ટ્રોબ",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

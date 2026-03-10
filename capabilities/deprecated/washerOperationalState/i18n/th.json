@@ -1,0 +1,94 @@
+{
+    "tag": "th",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "ระยะเวลาที่เสร็จสิ้น",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "สถานะเครื่อง",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} {{device.label}} คือ {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "หยุด"
+                    },
+                    "run": {
+                        "label": "ทำงาน"
+                    },
+                    "pause": {
+                        "label": "พัก"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "สถานะการทำงานเครื่องซักผ้า",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "airWash"
+                    },
+                    "weightSensing": {
+                        "label": "ตรวจจับน้ำหนัก"
+                    },
+                    "drying": {
+                        "label": "อบแห้ง"
+                    },
+                    "spin": {
+                        "label": "ปั่น"
+                    },
+                    "cooling": {
+                        "label": "ทำความเย็น"
+                    },
+                    "preWash": {
+                        "label": "preWash"
+                    },
+                    "wash": {
+                        "label": "ล้าง"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ป้องกันรอยยับ"
+                    },
+                    "delayWash": {
+                        "label": "delayWash"
+                    },
+                    "finish": {
+                        "label": "เสร็จสิ้น"
+                    },
+                    "none": {
+                        "label": "ไม่มี"
+                    },
+                    "rinse": {
+                        "label": "ล้างออก"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "สถานะเครื่องที่รองรับ",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

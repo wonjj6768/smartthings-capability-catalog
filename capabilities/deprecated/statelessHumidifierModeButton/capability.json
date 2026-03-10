@@ -1,0 +1,43 @@
+{
+    "id": "statelessHumidifierModeButton",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Stateless Humidifier Mode Button",
+    "ephemeral": false,
+    "attributes": {
+        "availableHumidifierModeButtons": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "changeMode"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setButton": {
+            "arguments": [
+                {
+                    "name": "button",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "changeMode"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setButton"
+        }
+    }
+}

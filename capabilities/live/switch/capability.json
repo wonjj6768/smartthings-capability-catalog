@@ -1,0 +1,48 @@
+{
+    "id": "switch",
+    "version": 1,
+    "status": "live",
+    "name": "Switch",
+    "ephemeral": false,
+    "attributes": {
+        "switch": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "SwitchState",
+                        "type": "string",
+                        "enum": [
+                            "on",
+                            "off"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "on",
+                    "value": "on"
+                },
+                {
+                    "command": "off",
+                    "value": "off"
+                }
+            ]
+        }
+    },
+    "commands": {
+        "off": {
+            "arguments": [],
+            "name": "off"
+        },
+        "on": {
+            "arguments": [],
+            "name": "on"
+        }
+    }
+}

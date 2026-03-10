@@ -1,0 +1,39 @@
+{
+    "tag": "hu",
+    "label": "Videófelvétel",
+    "description": "Allows for the control of the video capture.",
+    "attributes": {
+        "stream": {
+            "label": "streamje",
+            "description": "Video stream details",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}} frissítve",
+            "i18n": {}
+        },
+        "clip": {
+            "label": "klipje",
+            "description": "Video clip details",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}} frissítve",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "capture": {
+            "label": "Videófelvétel",
+            "description": "Set the video capture schedule",
+            "arguments": {
+                "captureTime": {
+                    "i18n": {},
+                    "description": "Video capture time, in ISO 8601 format"
+                },
+                "startTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should start"
+                },
+                "endTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should end"
+                }
+            }
+        }
+    }
+}

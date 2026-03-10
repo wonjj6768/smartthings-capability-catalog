@@ -1,0 +1,60 @@
+{
+    "tag": "ur-PK",
+    "label": "رِنس موڈ",
+    "description": "Allows for the control of the laundry washer rinse mode.",
+    "attributes": {
+        "rinseMode": {
+            "label": "رِنس موڈ",
+            "description": "Mode representing the number of rinse cycles performed by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "عام"
+                    },
+                    "max": {
+                        "label": "زیادہ سے زیادہ"
+                    },
+                    "extra": {
+                        "label": "اضافی"
+                    },
+                    "none": {
+                        "label": "نہیں"
+                    }
+                }
+            }
+        },
+        "supportedRinseModes": {
+            "label": "supported rinse modes",
+            "description": "Rinse modes supported by the laundry washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRinseMode": {
+            "label": "setRinseMode",
+            "description": "Set the laundry washer rinse mode",
+            "arguments": {
+                "rinseMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "عام"
+                        },
+                        "max": {
+                            "label": "زیادہ سے زیادہ"
+                        },
+                        "extra": {
+                            "label": "اضافی"
+                        },
+                        "none": {
+                            "label": "نہیں"
+                        }
+                    },
+                    "label": "Rinse Mode",
+                    "description": "Set the laundry washer rinse mode to rinse, none, normal, extra or max"
+                }
+            }
+        }
+    }
+}

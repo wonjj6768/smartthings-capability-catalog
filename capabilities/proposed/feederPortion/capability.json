@@ -1,0 +1,70 @@
+{
+    "id": "feederPortion",
+    "version": 1,
+    "status": "proposed",
+    "name": "Feeder Portion",
+    "ephemeral": false,
+    "attributes": {
+        "feedPortion": {
+            "schema": {
+                "title": "FeedPortion",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 2000
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "g",
+                            "lbs",
+                            "oz",
+                            "servings"
+                        ],
+                        "default": "g"
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            },
+            "setter": "setPortion"
+        }
+    },
+    "commands": {
+        "setPortion": {
+            "arguments": [
+                {
+                    "name": "portion",
+                    "schema": {
+                        "title": "FeedPortion",
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 2000
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "unit",
+                    "schema": {
+                        "title": "unit",
+                        "type": "string",
+                        "enum": [
+                            "g",
+                            "lbs",
+                            "oz",
+                            "servings"
+                        ],
+                        "default": "g"
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "setPortion"
+        }
+    }
+}

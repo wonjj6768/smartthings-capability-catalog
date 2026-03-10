@@ -1,0 +1,41 @@
+{
+    "tag": "ne",
+    "label": "Media Playback Button",
+    "description": "Allows for the control of a media playback device with stateless action buttons",
+    "attributes": {
+        "availableMediaPlaybackButtons": {
+            "label": "configured buttons",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "play": {
+                            "label": "प्ले गर्नुहोस्"
+                        },
+                        "rewind": {
+                            "label": "रिवाइन्ड"
+                        },
+                        "stop": {
+                            "label": "रोक्नुहोस्"
+                        },
+                        "fastForward": {
+                            "label": "फास्ट फरवार्ड गर्नुहोस्"
+                        },
+                        "pause": {
+                            "label": "पज गर्नुहोस्"
+                        }
+                    },
+                    "description": "The button in availableMediaPlaybackButtons to send to the device"
+                }
+            }
+        }
+    }
+}

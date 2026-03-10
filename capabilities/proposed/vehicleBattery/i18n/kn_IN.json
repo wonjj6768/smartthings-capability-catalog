@@ -1,0 +1,100 @@
+{
+    "tag": "kn-IN",
+    "label": "ಚಾರ್ಜ್ ನಿರ್ವಹಣೆ",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "ಬಾಕಿ ಉಳಿದಿರುವ ಚಾರ್ಜಿಂಗ್‌ ಸಮಯ",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "ಬ್ಯಾಟರಿ",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X ಡಿಸ್‌ಚಾರ್ಜಿಂಗ್"
+                    },
+                    "reseveredCharging": {
+                        "label": "ಕಾಯ್ದಿರಿಸಿದ ಚಾರ್ಜಿಂಗ್"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L ಚಾರ್ಜಿಂಗ್"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L ಡಿಸ್‌ಚಾರ್ಜಿಂಗ್"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X ಚಾರ್ಜಿಂಗ್"
+                    },
+                    "charging": {
+                        "label": "ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ"
+                    },
+                    "v2lStop": {
+                        "label": "V2L ನಿಲ್ಲಿಸಲಾಗಿದೆ"
+                    },
+                    "noCharging": {
+                        "label": "ಚಾರ್ಜ್ ಆಗುತ್ತಿಲ್ಲ"
+                    },
+                    "veryFastCharging": {
+                        "label": "ತುಂಬಾ ವೇಗದ ಚಾರ್ಜಿಂಗ್"
+                    },
+                    "fastCharging": {
+                        "label": "ತ್ವರಿತ ಚಾರ್ಜಿಂಗ್"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "ಚಾರ್ಜಿಂಗ್ ಪಾಯಿಂಟ್ ಸ್ಥಿತಿ",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "ಸಂಪರ್ಕಿಸಲಾಗಿದೆ"
+                    },
+                    "disconnected": {
+                        "label": "ಸಂಪರ್ಕಕಡಿತಗೊಳಿಸಿದೆ"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "ಬ್ಯಾಟರಿ",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "ನಿಲ್ಲಿಸಿ"
+                    },
+                    "charging": {
+                        "label": "ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "ಚಾರ್ಜಿಂಗ್ ಆರಂಭಿಸು",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ಚಾರ್ಜಿಂಗ್ ನಿಲ್ಲಿಸು",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

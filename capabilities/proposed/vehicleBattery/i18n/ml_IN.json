@@ -1,0 +1,100 @@
+{
+    "tag": "ml-IN",
+    "label": "ചാർജ്ജ് മാനേജ്മെന്റ്",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "ശേഷിക്കുന്ന ചാർജ്ജ് ചെയ്യൽ സമയം",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "ബാറ്ററി",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X ഡിസ്‌ചാർജ്ജ് ചെയ്യൽ"
+                    },
+                    "reseveredCharging": {
+                        "label": "റിസർവ്‌ഡ് ചാർജ്ജ് ചെയ്യൽ"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L ചാർജ്ജ് ചെയ്യൽ"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L ഡിസ്‌ചാർജ്ജ് ചെയ്യൽ"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X ചാർജ്ജ് ചെയ്യൽ"
+                    },
+                    "charging": {
+                        "label": "ചാർജ്ജിംഗ്"
+                    },
+                    "v2lStop": {
+                        "label": "V2L നിർത്തി"
+                    },
+                    "noCharging": {
+                        "label": "ചാർജ്ജ് ചെയ്യുന്നില്ല"
+                    },
+                    "veryFastCharging": {
+                        "label": "അതിവേഗ ചാർജ്ജ് ചെയ്യൽ"
+                    },
+                    "fastCharging": {
+                        "label": "വേഗത്തിലുള്ള ചാർജ്ജ് ചെയ്യൽ"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "ചാർജ്ജ് ചെയ്യൽ പോയിന്റ് നില",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "ബന്ധിപ്പിച്ചു"
+                    },
+                    "disconnected": {
+                        "label": "വിച്ഛേദിച്ചു"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "ബാറ്ററി",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "നിര്‍ത്തുക"
+                    },
+                    "charging": {
+                        "label": "ചാർജ്ജിംഗ്"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "ചാർജ്ജ് ചെയ്യൽ ആരംഭിക്കുക",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ചാർജ്ജ് ചെയ്യൽ നിർത്തുക",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

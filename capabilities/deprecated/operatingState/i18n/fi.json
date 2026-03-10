@@ -1,0 +1,65 @@
+{
+    "tag": "fi",
+    "label": "Laitteen tila",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "machineState": {
+            "label": "Laitteen tila",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Käynnissä"
+                    },
+                    "paused": {
+                        "label": "Keskeytetty"
+                    },
+                    "ready": {
+                        "label": "Valmis"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "States supported by the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "running"
+                    },
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "ready": {
+                        "label": "ready"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "Käynnissä"
+                        },
+                        "paused": {
+                            "label": "Keskeytetty"
+                        },
+                        "ready": {
+                            "label": "Valmis"
+                        }
+                    },
+                    "description": "Set the machine to this state"
+                }
+            }
+        }
+    }
+}

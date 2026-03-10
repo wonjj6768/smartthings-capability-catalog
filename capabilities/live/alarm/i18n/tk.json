@@ -1,0 +1,50 @@
+{
+    "tag": "tk",
+    "label": "Oýaryjy görnüşi",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Oýaryjy görnüşi",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirena"
+                    },
+                    "strobe": {
+                        "label": "Strob"
+                    },
+                    "off": {
+                        "label": "Ýapyk"
+                    },
+                    "both": {
+                        "label": "Sirena we strob"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirena",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Strob",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Ýapyk",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirena we strob",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

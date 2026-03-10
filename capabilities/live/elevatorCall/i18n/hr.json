@@ -1,0 +1,32 @@
+{
+    "tag": "hr",
+    "label": "Status dizala",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "Status dizala",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "Pozvano"
+                    },
+                    "standby": {
+                        "label": "Nije pozvano"
+                    },
+                    "unknown": {
+                        "label": "Nepoznato"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Pozovi",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

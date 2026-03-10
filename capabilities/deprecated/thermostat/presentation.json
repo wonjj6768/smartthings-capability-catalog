@@ -1,0 +1,1201 @@
+{
+    "detailView": [
+        {
+            "label": "{{i18n.attributes.heatingSetpoint.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    0.0,
+                    40.0
+                ],
+                "unit": "heatingSetpoint.unit",
+                "command": "setHeatingSetpoint",
+                "argumentType": "number",
+                "value": "heatingSetpoint.value",
+                "valueType": "number"
+            }
+        },
+        {
+            "label": "{{i18n.attributes.coolingSetpoint.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    0.0,
+                    40.0
+                ],
+                "unit": "coolingSetpoint.unit",
+                "command": "setCoolingSetpoint",
+                "argumentType": "number",
+                "value": "coolingSetpoint.value",
+                "valueType": "number"
+            }
+        },
+        {
+            "label": "{{i18n.attributes.thermostatOperatingState.label}}",
+            "displayType": "state",
+            "state": {
+                "label": "{{thermostatOperatingState.value}}",
+                "alternatives": [
+                    {
+                        "key": "cooling",
+                        "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.cooling.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "fan only",
+                        "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.fan only.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "heating",
+                        "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.heating.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "idle",
+                        "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.idle.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "pending cool",
+                        "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.pending cool.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "pending heat",
+                        "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.pending heat.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "vent economizer",
+                        "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.vent economizer.label}}",
+                        "type": "active"
+                    }
+                ]
+            }
+        },
+        {
+            "label": "{{i18n.attributes.thermostatMode.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "name": "setThermostatMode",
+                    "alternatives": [
+                        {
+                            "key": "antifreezing",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.antifreezing.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "asleep",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.asleep.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autowitheco",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autowitheco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autowithreset",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autowithreset.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autochangeover",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autochangeover.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autochangeoveractive",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autochangeoveractive.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autocool",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autocool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autoheat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autoheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auxheatonly",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.auxheatonly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auxiliaryemergencyheat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.auxiliaryemergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "away",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.away.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cool",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.cool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "custom",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.custom.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "dayoff",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.dayoff.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "dryair",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.dryair.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "eco",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.eco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergency heat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.emergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergencyheat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.emergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergencyheatactive",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.emergencyheatactive.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "energysavecool",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.energysavecool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "energysaveheat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.energysaveheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "fanonly",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.fanonly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "frostguard",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.frostguard.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "furnace",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.furnace.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.heat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heatingoff",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.heatingoff.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "home",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.home.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "hotwateronly",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.hotwateronly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "in",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.in.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "manual",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.manual.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "moistair",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.moistair.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "off",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.off.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "out",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.out.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "resume",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.resume.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "rush hour",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.rushhour.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "rushhour",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.rushhour.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "schedule",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.schedule.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "southernaway",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.southernaway.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "argumentType": "string",
+                    "supportedValues": "supportedThermostatModes.value"
+                },
+                "state": {
+                    "value": "thermostatMode.value",
+                    "valueType": "string",
+                    "alternatives": [
+                        {
+                            "key": "antifreezing",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.antifreezing.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "asleep",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.asleep.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autowitheco",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autowitheco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autowithreset",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autowithreset.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autochangeover",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autochangeover.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autochangeoveractive",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autochangeoveractive.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autocool",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autocool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autoheat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autoheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auxheatonly",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.auxheatonly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auxiliaryemergencyheat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.auxiliaryemergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "away",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.away.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cool",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.cool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "custom",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.custom.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "dayoff",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.dayoff.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "dryair",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.dryair.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "eco",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.eco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergency heat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.emergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergencyheat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.emergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergencyheatactive",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.emergencyheatactive.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "energysavecool",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.energysavecool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "energysaveheat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.energysaveheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "fanonly",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.fanonly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "frostguard",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.frostguard.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "furnace",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.furnace.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.heat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heatingoff",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.heatingoff.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "home",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.home.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "hotwateronly",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.hotwateronly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "in",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.in.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "manual",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.manual.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "moistair",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.moistair.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "off",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.off.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "out",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.out.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "resume",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.resume.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "rush hour",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.rushhour.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "rushhour",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.rushhour.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "schedule",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.schedule.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "southernaway",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.southernaway.label}}",
+                            "type": "active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "label": "{{i18n.attributes.thermostatFanMode.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "name": "setThermostatFanMode",
+                    "alternatives": [
+                        {
+                            "key": "on",
+                            "value": "{{i18n.commands.setThermostatFanMode.arguments.fanmode.i18n.on.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.commands.setThermostatFanMode.arguments.fanmode.i18n.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "circulate",
+                            "value": "{{i18n.commands.setThermostatFanMode.arguments.fanmode.i18n.circulate.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "followschedule",
+                            "value": "{{i18n.commands.setThermostatFanMode.arguments.fanmode.i18n.followschedule.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autohigh",
+                            "value": "Auto High",
+                            "type": "active"
+                        },
+                        {
+                            "key": "automedium",
+                            "value": "Auto Medium",
+                            "type": "active"
+                        },
+                        {
+                            "key": "circulation",
+                            "value": "Circulation",
+                            "type": "active"
+                        },
+                        {
+                            "key": "high",
+                            "value": "High",
+                            "type": "active"
+                        },
+                        {
+                            "key": "humiditycirculation",
+                            "value": "Humidity Circulation",
+                            "type": "active"
+                        },
+                        {
+                            "key": "low",
+                            "value": "Low",
+                            "type": "active"
+                        },
+                        {
+                            "key": "medium",
+                            "value": "Medium",
+                            "type": "active"
+                        }
+                    ],
+                    "argumentType": "string",
+                    "supportedValues": "supportedThermostatFanModes.value"
+                },
+                "state": {
+                    "value": "thermostatFanMode.value",
+                    "valueType": "string",
+                    "alternatives": [
+                        {
+                            "key": "on",
+                            "value": "{{i18n.attributes.thermostatFanMode.i18n.value.on.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.attributes.thermostatFanMode.i18n.value.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "circulate",
+                            "value": "{{i18n.attributes.thermostatFanMode.i18n.value.circulate.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "followschedule",
+                            "value": "{{i18n.attributes.thermostatFanMode.i18n.value.followschedule.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autohigh",
+                            "value": "Auto High",
+                            "type": "active"
+                        },
+                        {
+                            "key": "automedium",
+                            "value": "Auto Medium",
+                            "type": "active"
+                        },
+                        {
+                            "key": "circulation",
+                            "value": "Circulation",
+                            "type": "active"
+                        },
+                        {
+                            "key": "high",
+                            "value": "High",
+                            "type": "active"
+                        },
+                        {
+                            "key": "humiditycirculation",
+                            "value": "Humidity Circulation",
+                            "type": "active"
+                        },
+                        {
+                            "key": "low",
+                            "value": "Low",
+                            "type": "active"
+                        },
+                        {
+                            "key": "medium",
+                            "value": "Medium",
+                            "type": "active"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.attributes.heatingSetpoint.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "value": "heatingSetpoint.value",
+                    "valueType": "number",
+                    "unit": "heatingSetpoint.unit",
+                    "range": [
+                        0.0,
+                        40.0
+                    ]
+                }
+            },
+            {
+                "label": "{{i18n.attributes.coolingSetpoint.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "value": "coolingSetpoint.value",
+                    "valueType": "number",
+                    "unit": "coolingSetpoint.unit",
+                    "range": [
+                        0.0,
+                        40.0
+                    ]
+                }
+            },
+            {
+                "label": "{{i18n.attributes.thermostatOperatingState.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "cooling",
+                            "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.cooling.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "fan only",
+                            "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.fan only.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heating",
+                            "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.heating.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "idle",
+                            "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.idle.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "pending cool",
+                            "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.pending cool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "pending heat",
+                            "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.pending heat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "vent economizer",
+                            "value": "{{i18n.attributes.thermostatOperatingState.i18n.value.vent economizer.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "value": "thermostatOperatingState.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            },
+            {
+                "label": "{{i18n.attributes.thermostatMode.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "antifreezing",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.antifreezing.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "asleep",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.asleep.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autowitheco",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autowitheco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autowithreset",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autowithreset.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autochangeover",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autochangeover.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autochangeoveractive",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autochangeoveractive.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autocool",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autocool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autoheat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.autoheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auxheatonly",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.auxheatonly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auxiliaryemergencyheat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.auxiliaryemergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "away",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.away.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cool",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.cool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "custom",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.custom.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "dayoff",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.dayoff.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "dryair",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.dryair.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "eco",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.eco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergency heat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.emergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergencyheat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.emergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergencyheatactive",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.emergencyheatactive.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "energysavecool",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.energysavecool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "energysaveheat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.energysaveheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "fanonly",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.fanonly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "frostguard",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.frostguard.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "furnace",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.furnace.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heat",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.heat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heatingoff",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.heatingoff.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "home",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.home.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "hotwateronly",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.hotwateronly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "in",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.in.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "manual",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.manual.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "moistair",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.moistair.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "off",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.off.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "out",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.out.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "resume",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.resume.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "rush hour",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.rushhour.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "rushhour",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.rushhour.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "schedule",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.schedule.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "southernaway",
+                            "value": "{{i18n.attributes.thermostatMode.i18n.value.southernaway.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedThermostatModes.value",
+                    "value": "thermostatMode.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.attributes.heatingSetpoint.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "command": "setHeatingSetpoint",
+                    "argumentType": "number",
+                    "unit": "heatingSetpoint.unit",
+                    "range": [
+                        0.0,
+                        40.0
+                    ]
+                }
+            },
+            {
+                "label": "{{i18n.attributes.coolingSetpoint.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "command": "setCoolingSetpoint",
+                    "argumentType": "number",
+                    "unit": "coolingSetpoint.unit",
+                    "range": [
+                        0.0,
+                        40.0
+                    ]
+                }
+            },
+            {
+                "label": "{{i18n.attributes.thermostatMode.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "antifreezing",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.antifreezing.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "asleep",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.asleep.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autowitheco",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autowitheco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autowithreset",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autowithreset.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autochangeover",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autochangeover.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autochangeoveractive",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autochangeoveractive.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autocool",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autocool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autoheat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.autoheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auxheatonly",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.auxheatonly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auxiliaryemergencyheat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.auxiliaryemergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "away",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.away.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cool",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.cool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "custom",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.custom.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "dayoff",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.dayoff.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "dryair",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.dryair.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "eco",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.eco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergency heat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.emergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergencyheat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.emergencyheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "emergencyheatactive",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.emergencyheatactive.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "energysavecool",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.energysavecool.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "energysaveheat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.energysaveheat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "fanonly",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.fanonly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "frostguard",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.frostguard.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "furnace",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.furnace.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heat",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.heat.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "heatingoff",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.heatingoff.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "home",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.home.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "hotwateronly",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.hotwateronly.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "in",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.in.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "manual",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.manual.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "moistair",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.moistair.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "off",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.off.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "out",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.out.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "resume",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.resume.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "rush hour",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.rushhour.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "rushhour",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.rushhour.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "schedule",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.schedule.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "southernaway",
+                            "value": "{{i18n.commands.setThermostatMode.arguments.mode.i18n.southernaway.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedThermostatModes.value",
+                    "command": "setThermostatMode",
+                    "argumentType": "string"
+                }
+            },
+            {
+                "label": "{{i18n.attributes.thermostatFanMode.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "on",
+                            "value": "{{i18n.commands.setThermostatFanMode.arguments.fanmode.i18n.on.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.commands.setThermostatFanMode.arguments.fanmode.i18n.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "circulate",
+                            "value": "{{i18n.commands.setThermostatFanMode.arguments.fanmode.i18n.circulate.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "followschedule",
+                            "value": "{{i18n.commands.setThermostatFanMode.arguments.fanmode.i18n.followschedule.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "autohigh",
+                            "value": "Auto High",
+                            "type": "active"
+                        },
+                        {
+                            "key": "automedium",
+                            "value": "Auto Medium",
+                            "type": "active"
+                        },
+                        {
+                            "key": "circulation",
+                            "value": "Circulation",
+                            "type": "active"
+                        },
+                        {
+                            "key": "high",
+                            "value": "High",
+                            "type": "active"
+                        },
+                        {
+                            "key": "humiditycirculation",
+                            "value": "Humidity Circulation",
+                            "type": "active"
+                        },
+                        {
+                            "key": "low",
+                            "value": "Low",
+                            "type": "active"
+                        },
+                        {
+                            "key": "medium",
+                            "value": "Medium",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedThermostatFanModes.value",
+                    "command": "setThermostatFanMode",
+                    "argumentType": "string"
+                }
+            }
+        ]
+    },
+    "id": "thermostat",
+    "version": 1
+}

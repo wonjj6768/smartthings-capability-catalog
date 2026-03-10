@@ -1,0 +1,34 @@
+{
+    "tag": "ru",
+    "label": "Звон",
+    "description": "The Chime capability allows for interacting with devices that serve as a non-alarming attention getter; such as door bells and time-of-day indicators.",
+    "attributes": {
+        "chime": {
+            "label": "Звон",
+            "description": "A string representation of whether the chime is active or off",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "Выкл."
+                    },
+                    "chime": {
+                        "label": "Звон"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "off": {
+            "label": "Выкл.",
+            "description": "Disable the chime",
+            "arguments": {}
+        },
+        "chime": {
+            "label": "Звон",
+            "description": "Enable the chime",
+            "arguments": {}
+        }
+    }
+}

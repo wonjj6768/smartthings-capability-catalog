@@ -1,0 +1,44 @@
+{
+    "tag": "zh-CN",
+    "label": "耗材更换",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "耗材更换",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "筛选"
+                    },
+                    "diffuser": {
+                        "label": "香薰机"
+                    },
+                    "desiccant": {
+                        "label": "干燥剂"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "上次更换日期",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "重置",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

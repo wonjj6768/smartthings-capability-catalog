@@ -1,0 +1,71 @@
+{
+    "tag": "sr",
+    "label": "Status",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Status",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Pokrenut"
+                    },
+                    "stopped": {
+                        "label": "Zaustavljeno"
+                    },
+                    "paused": {
+                        "label": "Pauzirano"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Dovršavanje nije bilo moguće"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Pokretanje nije bilo moguće"
+                    },
+                    "standby": {
+                        "label": "Pasivni režim"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Obavljanje radnje nije bilo moguće"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Nastavi",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Prekini",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Počni",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pauziraj",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "si",
+    "label": "තත්ත්වය",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "තත්ත්වය",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ධාවනය වේ"
+                    },
+                    "stopped": {
+                        "label": "නැවතිණි"
+                    },
+                    "paused": {
+                        "label": "විරාමයක්"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "සම්පූර්ණ කළ නොහැකි විය"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ආරම්භ කළ නොහැකි විය"
+                    },
+                    "standby": {
+                        "label": "පොරොත්තු"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "ක්‍රියාව කළ නොහැකි විය"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "යළි අරඹන්න",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "නවතන්න",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "අරඹන්න",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "විරාමය",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

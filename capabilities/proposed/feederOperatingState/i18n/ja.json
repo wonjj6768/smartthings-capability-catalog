@@ -1,0 +1,32 @@
+{
+    "tag": "ja",
+    "label": "給餌器",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "給餌器",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "ON"
+                    },
+                    "feeding": {
+                        "label": "給餌中"
+                    },
+                    "error": {
+                        "label": "問題が発生"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "給餌中",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

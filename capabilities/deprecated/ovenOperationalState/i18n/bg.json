@@ -1,0 +1,138 @@
+{
+    "tag": "bg",
+    "label": "Oven Operational State",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Час на завършване",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Състояние на машина",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Изпълняващи се"
+                    },
+                    "paused": {
+                        "label": "На пауза"
+                    },
+                    "ready": {
+                        "label": "Готово"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "Напредък",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}} %",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Състояние на поддържана машина",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Изпълняващи се"
+                    },
+                    "paused": {
+                        "label": "На пауза"
+                    },
+                    "ready": {
+                        "label": "Готово"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "Състояние на задача на фурната",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "Почистване"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "Подгряване"
+                    },
+                    "rinsing": {
+                        "label": "Изплакване"
+                    },
+                    "ready": {
+                        "label": "Готово"
+                    },
+                    "draining": {
+                        "label": "Изцеждане"
+                    },
+                    "cooling": {
+                        "label": "Охлаждане"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "Готвене"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "Време на работа",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the oven to this state"
+                }
+            }
+        }
+    }
+}

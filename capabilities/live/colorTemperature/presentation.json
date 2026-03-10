@@ -1,0 +1,65 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{colorTemperature.value}} {{colorTemperature.unit}}"
+            }
+        ],
+        "actions": [],
+        "panelItems": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "slider",
+            "slider": {
+                "range": [
+                    2200.0,
+                    6500.0
+                ],
+                "unit": "colorTemperature.unit",
+                "supportedValues": "colorTemperatureRange.value",
+                "command": "setColorTemperature",
+                "argumentType": "integer",
+                "value": "colorTemperature.value",
+                "valueType": "integer"
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "slider",
+                "slider": {
+                    "range": [
+                        2200.0,
+                        6500.0
+                    ],
+                    "unit": "colorTemperature.unit",
+                    "supportedValues": "colorTemperatureRange.value",
+                    "value": "colorTemperature.value",
+                    "valueType": "integer"
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "slider",
+                "slider": {
+                    "range": [
+                        2200.0,
+                        6500.0
+                    ],
+                    "unit": "colorTemperature.unit",
+                    "supportedValues": "colorTemperatureRange.value",
+                    "command": "setColorTemperature",
+                    "argumentType": "integer"
+                }
+            }
+        ]
+    },
+    "id": "colorTemperature",
+    "version": 1
+}

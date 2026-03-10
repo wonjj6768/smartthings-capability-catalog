@@ -1,0 +1,102 @@
+{
+    "tag": "te-IN",
+    "label": "స్థితి",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "స్థితి",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "డస్ట్ బిన్ నిండిపోయింది"
+                    },
+                    "stopped": {
+                        "label": "ఆపివేయబడింది"
+                    },
+                    "paused": {
+                        "label": "పాజ్ చేయబడింది"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ప్రారంభించడం సాధ్యం కాలేదు"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "స్థానాన్ని గుర్తించడం సాధ్యం కాదు"
+                    },
+                    "charging": {
+                        "label": "ఛార్జింగ్"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "మాప్ లేదు"
+                    },
+                    "running": {
+                        "label": "శుభ్రపరుస్తోంది"
+                    },
+                    "seekingCharger": {
+                        "label": "తిరిగి వెళ్ళుతుంది"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "పూర్తి చేయడం సాధ్యం కాలేదు"
+                    },
+                    "commandInvalidInState": {
+                        "label": "చర్యను చేయడం సాధ్యం కాలేదు"
+                    },
+                    "stuck": {
+                        "label": "చిక్కుకుపోవడం"
+                    },
+                    "waterTankEmpty": {
+                        "label": "నీటి ట్యాంక్ ఖాళీగా ఉంది"
+                    },
+                    "waterTankMissing": {
+                        "label": "నీటి ట్యాంక్ లేదు"
+                    },
+                    "docked": {
+                        "label": "పూర్తిగా ఛార్జ్ చేయబడింది"
+                    },
+                    "dustBinMissing": {
+                        "label": "డస్ట్ బిన్ లేదు"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "నీటి ట్యాంక్ మూత తెరవబడింది"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "తిరిగి వెళ్లు",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "మొదలు",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "పాజ్ చేయి",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

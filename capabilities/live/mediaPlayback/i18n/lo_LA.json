@@ -1,0 +1,77 @@
+{
+    "tag": "lo-LA",
+    "label": "ການຫຼິ້ນມີເດຍ",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "supported playback commands",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "ການຫຼິ້ນມີເດຍ",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "ຢຸດຊົ່ວຄາວ"
+                    },
+                    "stopped": {
+                        "label": "ຢຸດ"
+                    },
+                    "rewinding": {
+                        "label": "ມ້ວນກັບຄືນ"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "ຫຼິ້ນ"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "ຫຼິ້ນ",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ຢຸດ",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "ມ້ວນກັບຄືນ",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "ສົ່ງຕໍ່ດ່ວນ",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "ຢຸດຊົ່ວຄາວ",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

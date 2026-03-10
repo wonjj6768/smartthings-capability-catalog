@@ -1,0 +1,69 @@
+{
+    "tag": "mk-MK",
+    "label": "Состојба на заклучување",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Состојба на заклучување",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Привремено отклучено"
+                    },
+                    "not fully locked": {
+                        "label": "Не е целосно заклучено"
+                    },
+                    "unlatched": {
+                        "label": "Отклучено"
+                    },
+                    "locked": {
+                        "label": "Заклучено"
+                    },
+                    "unlocked": {
+                        "label": "Отклучено"
+                    },
+                    "unknown": {
+                        "label": "Непознато"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Отклучи",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Отклучи",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Заклучи",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

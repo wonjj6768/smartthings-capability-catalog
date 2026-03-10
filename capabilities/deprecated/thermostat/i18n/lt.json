@@ -1,0 +1,461 @@
+{
+    "tag": "lt",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Nustatyti temperatūrą",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Šildymo temperatūra",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Šaldymo temperatūra",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Būsena",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Laisvas"
+                    },
+                    "pending heat": {
+                        "label": "Laukiama šildymo"
+                    },
+                    "vent economizer": {
+                        "label": "Ventiliacijos angų ekonomiškumo įrenginys"
+                    },
+                    "cooling": {
+                        "label": "Šaldoma"
+                    },
+                    "pending cool": {
+                        "label": "Laukiama šaldymo"
+                    },
+                    "fan only": {
+                        "label": "Tik ventiliatorius"
+                    },
+                    "heating": {
+                        "label": "Šildoma"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Ventiliatoriaus režimas",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Tvarkaraštis"
+                    },
+                    "auto": {
+                        "label": "Autom."
+                    },
+                    "circulate": {
+                        "label": "Cirkuliuoti"
+                    },
+                    "on": {
+                        "label": "Įjungta"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Termostato režimas",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Šildymas"
+                    },
+                    "autowithreset": {
+                        "label": "Automatinis su nustatymu iš naujo"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automatinis perjungimas aktyvus"
+                    },
+                    "auto": {
+                        "label": "Autom."
+                    },
+                    "away": {
+                        "label": "Išvykus"
+                    },
+                    "furnace": {
+                        "label": "Krosnis"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Drėkinti orą"
+                    },
+                    "manual": {
+                        "label": "Rankinis"
+                    },
+                    "out": {
+                        "label": "Išpūtimas"
+                    },
+                    "eco": {
+                        "label": "Eko"
+                    },
+                    "energysavecool": {
+                        "label": "Vėsinimas taupant energiją"
+                    },
+                    "autoheat": {
+                        "label": "Automatinis šildymas"
+                    },
+                    "rush hour": {
+                        "label": "Piko valanda"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Miegantis"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Šildymas išjungtas"
+                    },
+                    "dryair": {
+                        "label": "Sausinti orą"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automatinis ir eko"
+                    },
+                    "resume": {
+                        "label": "Tęsti"
+                    },
+                    "emergency heat": {
+                        "label": "Pavojingas karštis"
+                    },
+                    "in": {
+                        "label": "Įsiurbimas"
+                    },
+                    "cool": {
+                        "label": "Šaldymas"
+                    },
+                    "custom": {
+                        "label": "Pasirinktinis"
+                    },
+                    "dayoff": {
+                        "label": "Išjungimo diena"
+                    },
+                    "energysaveheat": {
+                        "label": "Šildymas taupant energiją"
+                    },
+                    "off": {
+                        "label": "Išjungta"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Automatinis vėsinimas"
+                    },
+                    "schedule": {
+                        "label": "Suplanuota"
+                    },
+                    "fanonly": {
+                        "label": "Tik ventiliatorius"
+                    },
+                    "autochangeover": {
+                        "label": "Automatinis perjungimas"
+                    },
+                    "frostguard": {
+                        "label": "Apsauga nuo šalčio"
+                    },
+                    "southernaway": {
+                        "label": "Pietinis, išvykęs"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Palaikomi termostato režimai",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Ventiliatoriaus režimas",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Tvarkaraštis"
+                        },
+                        "auto": {
+                            "label": "Autom."
+                        },
+                        "circulate": {
+                            "label": "Cirkuliuoti"
+                        },
+                        "on": {
+                            "label": "Įjungta"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Šaldymo temperatūra",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Šildymo temperatūra",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Režimas",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Šildymas"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automatinis perjungimas aktyvus"
+                        },
+                        "autowithreset": {
+                            "label": "Automatinis su nustatymu iš naujo"
+                        },
+                        "auto": {
+                            "label": "Autom."
+                        },
+                        "away": {
+                            "label": "Išvykus"
+                        },
+                        "furnace": {
+                            "label": "Krosnis"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Drėkinti orą"
+                        },
+                        "manual": {
+                            "label": "Rankinis"
+                        },
+                        "out": {
+                            "label": "Išpūtimas"
+                        },
+                        "eco": {
+                            "label": "Eko"
+                        },
+                        "energysavecool": {
+                            "label": "Vėsinimas taupant energiją"
+                        },
+                        "autoheat": {
+                            "label": "Automatinis šildymas"
+                        },
+                        "rush hour": {
+                            "label": "Piko valanda"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Piko valanda"
+                        },
+                        "asleep": {
+                            "label": "Miegantis"
+                        },
+                        "emergencyheat": {
+                            "label": "Pavojingas karštis"
+                        },
+                        "heatingoff": {
+                            "label": "Šildymas išjungtas"
+                        },
+                        "dryair": {
+                            "label": "Sausinti orą"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automatinis ir eko"
+                        },
+                        "resume": {
+                            "label": "Tęsti"
+                        },
+                        "emergency heat": {
+                            "label": "Pavojingas karštis"
+                        },
+                        "in": {
+                            "label": "Įsiurbimas"
+                        },
+                        "cool": {
+                            "label": "Šaldymas"
+                        },
+                        "dayoff": {
+                            "label": "Išjungimo diena"
+                        },
+                        "custom": {
+                            "label": "Pasirinktinis"
+                        },
+                        "energysaveheat": {
+                            "label": "Šildymas taupant energiją"
+                        },
+                        "off": {
+                            "label": "Išjungta"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automatinis vėsinimas"
+                        },
+                        "schedule": {
+                            "label": "Suplanuota"
+                        },
+                        "hotwateronly": {
+                            "label": "Tik karštas vanduo"
+                        },
+                        "antifreezing": {
+                            "label": "Apsauga nuo užšalimo"
+                        },
+                        "fanonly": {
+                            "label": "Tik ventiliatorius"
+                        },
+                        "autochangeover": {
+                            "label": "Automatinis perjungimas"
+                        },
+                        "frostguard": {
+                            "label": "Apsauga nuo šalčio"
+                        },
+                        "southernaway": {
+                            "label": "Pietinis, išvykęs"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

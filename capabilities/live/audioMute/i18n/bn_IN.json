@@ -1,0 +1,44 @@
+{
+    "tag": "bn-IN",
+    "label": "অডিও নীরব করুন",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "অডিও নীরব করুন",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} এর {{attribute}} হলো: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "নীরবমুক্ত হয়েছে"
+                    },
+                    "muted": {
+                        "label": "নীরব করা হয়েছে"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "শব্দ বন্ধ",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "শব্দ চালু",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

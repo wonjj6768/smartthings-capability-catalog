@@ -1,0 +1,32 @@
+{
+    "tag": "tk",
+    "label": "Güýç",
+    "description": "Allows for the control of a device with a stateless power button",
+    "attributes": {
+        "availablePowerButtons": {
+            "label": "configured buttons",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "powerOn": {
+                            "label": "Açyk"
+                        },
+                        "powerOff": {
+                            "label": "Ýapyk"
+                        }
+                    },
+                    "description": "The button in availablePowerButtons to send to the device"
+                }
+            }
+        }
+    }
+}

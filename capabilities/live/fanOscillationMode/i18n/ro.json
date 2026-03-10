@@ -1,0 +1,152 @@
+{
+    "tag": "ro",
+    "label": "Oscilație ventilator",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "Oscilație ventilator",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Toate"
+                    },
+                    "individual": {
+                        "label": "Individuală"
+                    },
+                    "indirect": {
+                        "label": "Indirect"
+                    },
+                    "wide": {
+                        "label": "Largă"
+                    },
+                    "direct": {
+                        "label": "Direct"
+                    },
+                    "mid": {
+                        "label": "Medie"
+                    },
+                    "vertical": {
+                        "label": "Vertical"
+                    },
+                    "off": {
+                        "label": "Oprită"
+                    },
+                    "horizontal": {
+                        "label": "Orizontal"
+                    },
+                    "fixedLeft": {
+                        "label": "Stânga"
+                    },
+                    "swing": {
+                        "label": "Rotire"
+                    },
+                    "rightZone": {
+                        "label": "Zonă dreapta"
+                    },
+                    "far": {
+                        "label": "Lungă"
+                    },
+                    "spot": {
+                        "label": "Punct"
+                    },
+                    "fixedRight": {
+                        "label": "Dreapta"
+                    },
+                    "fixedCenter": {
+                        "label": "Centrat"
+                    },
+                    "fixed": {
+                        "label": "Fixă"
+                    },
+                    "leftZone": {
+                        "label": "Zonă stânga"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Toate"
+                        },
+                        "wide": {
+                            "label": "Largă"
+                        },
+                        "individual": {
+                            "label": "Individuală"
+                        },
+                        "indirect": {
+                            "label": "Indirect"
+                        },
+                        "direct": {
+                            "label": "Direct"
+                        },
+                        "vertcal": {
+                            "label": "Vertical"
+                        },
+                        "mid": {
+                            "label": "Medie"
+                        },
+                        "vertical": {
+                            "label": "Vertical"
+                        },
+                        "off": {
+                            "label": "Oprită"
+                        },
+                        "fixedLeft": {
+                            "label": "Stânga"
+                        },
+                        "horizontal": {
+                            "label": "Orizontal"
+                        },
+                        "swing": {
+                            "label": "Rotire"
+                        },
+                        "rightZone": {
+                            "label": "Zonă dreapta"
+                        },
+                        "far": {
+                            "label": "Lungă"
+                        },
+                        "spot": {
+                            "label": "Punct"
+                        },
+                        "fixedRight": {
+                            "label": "Dreapta"
+                        },
+                        "fixedCenter": {
+                            "label": "Centrat"
+                        },
+                        "fixed": {
+                            "label": "Fixă"
+                        },
+                        "leftZone": {
+                            "label": "Zonă stânga"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

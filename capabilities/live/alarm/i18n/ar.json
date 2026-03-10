@@ -1,0 +1,50 @@
+{
+    "tag": "ar",
+    "label": "نوع المنبه",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "نوع المنبه",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} لـ {{device.label}} هي: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "صفارة الإنذار"
+                    },
+                    "strobe": {
+                        "label": "الومّاض"
+                    },
+                    "off": {
+                        "label": "إيقاف التشغيل"
+                    },
+                    "both": {
+                        "label": "صفارة الإنذار والومّاض"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "صفارة الإنذار",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "الومّاض",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "إيقاف التشغيل",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "صفارة الإنذار والومّاض",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

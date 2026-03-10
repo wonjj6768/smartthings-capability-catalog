@@ -1,0 +1,31 @@
+{
+    "tag": "sk",
+    "label": "Vône",
+    "description": "Allows for the control of the intensity attribute of a scent",
+    "attributes": {
+        "scentName": {
+            "label": "názov",
+            "description": "A string that represents the name of the scent",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio {{value}}.",
+            "i18n": {}
+        },
+        "scentIntensity": {
+            "label": "intenzita",
+            "description": "A number that represents the current scent intensity, usually ``0-100`` in percent",
+            "displayTemplate": "Parameter „{{attribute}}“ zariadenia {{device.label}}: {{value}}%",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setScentIntensity": {
+            "label": "setScentIntensity",
+            "description": "Set the intensity to the given value",
+            "arguments": {
+                "intensity": {
+                    "i18n": {},
+                    "description": "The intensity value, usually ``0-100`` in percent"
+                }
+            }
+        }
+    }
+}

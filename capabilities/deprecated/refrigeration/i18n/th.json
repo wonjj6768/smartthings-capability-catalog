@@ -1,0 +1,81 @@
+{
+    "tag": "th",
+    "label": "ทำความเย็นเร็ว",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "การละลายน้ำแข็ง",
+            "description": "Status of the defrost",
+            "displayTemplate": "{{attribute}} ของ {{device.label}} มีสถานะ: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "การทำความเย็นด่วน",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "{{attribute}} ของ {{device.label}} มีสถานะ: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "การแช่แข็งด่วน",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "{{attribute}} ของ {{device.label}} มีสถานะ: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "ทำความเย็นเร็ว",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "ทำความเย็นเร็ว",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "ปิด"
+                        },
+                        "on": {
+                            "label": "เปิด"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

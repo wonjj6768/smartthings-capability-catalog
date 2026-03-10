@@ -1,0 +1,369 @@
+{
+    "tag": "hr",
+    "label": "Način termostata",
+    "description": "Set the current mode of the thermostat.",
+    "attributes": {
+        "thermostatMode": {
+            "label": "Način termostata",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automatski"
+                    },
+                    "furnace": {
+                        "label": "Peć"
+                    },
+                    "eco": {
+                        "label": "Eko"
+                    },
+                    "rush hour": {
+                        "label": "Rush Hour"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Spavanje"
+                    },
+                    "dryair": {
+                        "label": "Suhi zrak"
+                    },
+                    "radiatingfloorandhotair": {
+                        "label": "radiatingfloorandhotair"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "24hourReservation": {
+                        "label": "24-satna rezervacija"
+                    },
+                    "veryhot": {
+                        "label": "Jako vruće"
+                    },
+                    "in": {
+                        "label": "Ulazno"
+                    },
+                    "coolingfloorandcoldair": {
+                        "label": "coolingfloorandcoldair"
+                    },
+                    "autocool": {
+                        "label": "Automatsko hlađenje"
+                    },
+                    "warm": {
+                        "label": "Toplo"
+                    },
+                    "antifreezing": {
+                        "label": "Sprečavanje smrzavanja"
+                    },
+                    "fanonly": {
+                        "label": "Samo ventilator"
+                    },
+                    "lukewarm": {
+                        "label": "Mlako"
+                    },
+                    "heat": {
+                        "label": "Zagrij"
+                    },
+                    "autowithreset": {
+                        "label": "Automatski s ponovnim postavljanjem"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automatsko prebacivanje je aktivno"
+                    },
+                    "away": {
+                        "label": "Odsutno"
+                    },
+                    "precooling": {
+                        "label": "Prethodno hlađenje"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Vlažan zrak"
+                    },
+                    "manual": {
+                        "label": "Ručno"
+                    },
+                    "hot": {
+                        "label": "Vruće"
+                    },
+                    "ondol": {
+                        "label": "Podno grijanje"
+                    },
+                    "out": {
+                        "label": "Izlazno"
+                    },
+                    "energysavecool": {
+                        "label": "Energetski štedljivo hlađenje"
+                    },
+                    "autoheat": {
+                        "label": "Automatsko grijanje"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Grijanje isključeno"
+                    },
+                    "radiatingfloor": {
+                        "label": "radiatingfloor"
+                    },
+                    "bath": {
+                        "label": "Kada"
+                    },
+                    "autowitheco": {
+                        "label": "Automatski s ekološkim načinom"
+                    },
+                    "on": {
+                        "label": "Uključeno"
+                    },
+                    "resume": {
+                        "label": "Nastavi"
+                    },
+                    "emergency heat": {
+                        "label": "Emergency Heat"
+                    },
+                    "cool": {
+                        "label": "Ohladi"
+                    },
+                    "custom": {
+                        "label": "Prilagođeno"
+                    },
+                    "dayoff": {
+                        "label": "Slobodan dan"
+                    },
+                    "energysaveheat": {
+                        "label": "Energetski štedljivo grijanje"
+                    },
+                    "comfort": {
+                        "label": "Udobnost"
+                    },
+                    "off": {
+                        "label": "Isključeno"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "schedule": {
+                        "label": "Zakazano"
+                    },
+                    "hotwateronly": {
+                        "label": "Samo vruća voda"
+                    },
+                    "iterativeReservation": {
+                        "label": "Iterativna rezervacija"
+                    },
+                    "autochangeover": {
+                        "label": "Automatsko prebacivanje"
+                    },
+                    "frostguard": {
+                        "label": "Zaštita od mraza"
+                    },
+                    "southernaway": {
+                        "label": "Okrenut prema jugu"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Podržani načini rada termostata",
+            "description": "If set, determines which thermostat modes are user-selectable options.",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "setThermostatMode": {
+            "label": "setThermostatMode",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatski"
+                        },
+                        "furnace": {
+                            "label": "Peć"
+                        },
+                        "eco": {
+                            "label": "Eko"
+                        },
+                        "rush hour": {
+                            "label": "Udarni termin"
+                        },
+                        "rushhour": {
+                            "label": "Udarni termin"
+                        },
+                        "asleep": {
+                            "label": "Spavanje"
+                        },
+                        "dryair": {
+                            "label": "Suhi zrak"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "24hourReservation": {
+                            "label": "24-satna rezervacija"
+                        },
+                        "veryhot": {
+                            "label": "Jako vruće"
+                        },
+                        "in": {
+                            "label": "Ulazno"
+                        },
+                        "autocool": {
+                            "label": "Automatsko hlađenje"
+                        },
+                        "warm": {
+                            "label": "Toplo"
+                        },
+                        "antifreezing": {
+                            "label": "Sprečavanje smrzavanja"
+                        },
+                        "fanonly": {
+                            "label": "Samo ventilator"
+                        },
+                        "lukewarm": {
+                            "label": "Mlako"
+                        },
+                        "heat": {
+                            "label": "Zagrij"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automatsko prebacivanje je aktivno"
+                        },
+                        "autowithreset": {
+                            "label": "Automatski s ponovnim postavljanjem"
+                        },
+                        "away": {
+                            "label": "Odsutno"
+                        },
+                        "precooling": {
+                            "label": "Prethodno hlađenje"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Vlažan zrak"
+                        },
+                        "hot": {
+                            "label": "Vruće"
+                        },
+                        "manual": {
+                            "label": "Ručno"
+                        },
+                        "ondol": {
+                            "label": "Podno grijanje"
+                        },
+                        "out": {
+                            "label": "Izlazno"
+                        },
+                        "energysavecool": {
+                            "label": "Energetski štedljivo hlađenje"
+                        },
+                        "autoheat": {
+                            "label": "Automatsko grijanje"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "emergencyheat": {
+                            "label": "Hitno grijanje"
+                        },
+                        "heatingoff": {
+                            "label": "Grijanje isključeno"
+                        },
+                        "bath": {
+                            "label": "Kada"
+                        },
+                        "on": {
+                            "label": "Uključeno"
+                        },
+                        "autowitheco": {
+                            "label": "Automatski s ekološkim načinom"
+                        },
+                        "resume": {
+                            "label": "Nastavi"
+                        },
+                        "emergency heat": {
+                            "label": "Hitno grijanje"
+                        },
+                        "custom": {
+                            "label": "Prilagođeno"
+                        },
+                        "dayoff": {
+                            "label": "Slobodan dan"
+                        },
+                        "cool": {
+                            "label": "Ohladi"
+                        },
+                        "energysaveheat": {
+                            "label": "Energetski štedljivo grijanje"
+                        },
+                        "off": {
+                            "label": "Isključeno"
+                        },
+                        "comfort": {
+                            "label": "Udobnost"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "schedule": {
+                            "label": "Zakazano"
+                        },
+                        "hotwateronly": {
+                            "label": "Samo vruća voda"
+                        },
+                        "iterativeReservation": {
+                            "label": "Iterativna rezervacija"
+                        },
+                        "autochangeover": {
+                            "label": "Automatsko prebacivanje"
+                        },
+                        "frostguard": {
+                            "label": "Zaštita od mraza"
+                        },
+                        "southernaway": {
+                            "label": "Okrenut prema jugu"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        }
+    }
+}

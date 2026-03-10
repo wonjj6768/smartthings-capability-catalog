@@ -1,0 +1,83 @@
+{
+    "tag": "nl",
+    "label": "Ventilatorstand luchtzuiveraar",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Ventilatorstand luchtzuiveraar",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Slapen"
+                    },
+                    "auto": {
+                        "label": "Automatisch"
+                    },
+                    "high": {
+                        "label": "Hoog"
+                    },
+                    "low": {
+                        "label": "Laag"
+                    },
+                    "windFree": {
+                        "label": "Windvrij"
+                    },
+                    "medium": {
+                        "label": "Gemiddeld"
+                    },
+                    "quiet": {
+                        "label": "Stil"
+                    },
+                    "off": {
+                        "label": "Uit"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Slapen"
+                        },
+                        "high": {
+                            "label": "Hoog"
+                        },
+                        "auto": {
+                            "label": "Automatisch"
+                        },
+                        "windFree": {
+                            "label": "Windvrij"
+                        },
+                        "low": {
+                            "label": "Laag"
+                        },
+                        "medium": {
+                            "label": "Gemiddeld"
+                        },
+                        "quiet": {
+                            "label": "Stil"
+                        },
+                        "off": {
+                            "label": "Uit"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

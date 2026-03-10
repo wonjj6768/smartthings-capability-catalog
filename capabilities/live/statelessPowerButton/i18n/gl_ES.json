@@ -1,0 +1,32 @@
+{
+    "tag": "gl-ES",
+    "label": "Alimentación",
+    "description": "Allows for the control of a device with a stateless power button",
+    "attributes": {
+        "availablePowerButtons": {
+            "label": "Botóns configurados",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "O {{attribute}} de {{device.label}} era {{value}}.",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "powerOn": {
+                            "label": "Activado"
+                        },
+                        "powerOff": {
+                            "label": "Desactivado"
+                        }
+                    },
+                    "description": "The button in availablePowerButtons to send to the device"
+                }
+            }
+        }
+    }
+}

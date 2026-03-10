@@ -1,0 +1,223 @@
+{
+    "id": "healthCheck",
+    "version": 1,
+    "status": "live",
+    "name": "Health Check",
+    "ephemeral": false,
+    "attributes": {
+        "checkInterval": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 604800
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "deviceScheme": {
+                                "type": "string",
+                                "enum": [
+                                    "MIXED",
+                                    "TRACKED",
+                                    "UNTRACKED"
+                                ]
+                            },
+                            "hubHardwareId": {
+                                "type": "string",
+                                "pattern": "^[0-9a-fA-F]{4}$"
+                            },
+                            "protocol": {
+                                "title": "DeviceHealthProtocol",
+                                "type": "string",
+                                "enum": [
+                                    "zigbee",
+                                    "zwave",
+                                    "bluetooth",
+                                    "lan",
+                                    "cloud",
+                                    "unknown",
+                                    "ocf",
+                                    "mqtt"
+                                ]
+                            },
+                            "offlinePingable": {
+                                "type": "string",
+                                "enum": [
+                                    "0",
+                                    "1"
+                                ]
+                            },
+                            "badProperty": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "s"
+                        ],
+                        "default": "s"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "DeviceWatch-DeviceStatus": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "online",
+                            "offline"
+                        ]
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "deviceScheme": {
+                                "type": "string",
+                                "enum": [
+                                    "MIXED",
+                                    "TRACKED",
+                                    "UNTRACKED"
+                                ]
+                            },
+                            "badProperty": {
+                                "type": "string"
+                            },
+                            "reason": {
+                                "type": "string",
+                                "enum": [
+                                    "INVALID-ACCESS-TOKEN",
+                                    "INTEGRATION-OFFLINE",
+                                    "DEVICE-OFFLINE",
+                                    "DEVICE-DELETED",
+                                    "DEVICE-UNAVAILABLE",
+                                    "DEVICE-UNDISCOVERED"
+                                ]
+                            }
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "actedOnBy": [
+                "ping"
+            ]
+        },
+        "healthStatus": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "online",
+                            "offline"
+                        ]
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "deviceScheme": {
+                                "type": "string",
+                                "enum": [
+                                    "MIXED",
+                                    "TRACKED",
+                                    "UNTRACKED"
+                                ]
+                            },
+                            "badProperty": {
+                                "type": "string"
+                            },
+                            "reason": {
+                                "type": "string",
+                                "enum": [
+                                    "INVALID-ACCESS-TOKEN",
+                                    "INTEGRATION-OFFLINE",
+                                    "DEVICE-OFFLINE",
+                                    "DEVICE-DELETED",
+                                    "DEVICE-UNAVAILABLE",
+                                    "DEVICE-UNDISCOVERED"
+                                ]
+                            }
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "actedOnBy": [
+                "ping"
+            ]
+        },
+        "DeviceWatch-Enroll": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "DeviceHealthEnroll",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "scheme": {
+                                "type": "string",
+                                "enum": [
+                                    "MIXED",
+                                    "TRACKED",
+                                    "UNTRACKED"
+                                ]
+                            },
+                            "protocol": {
+                                "title": "DeviceHealthProtocol",
+                                "type": "string",
+                                "enum": [
+                                    "zigbee",
+                                    "zwave",
+                                    "bluetooth",
+                                    "lan",
+                                    "cloud",
+                                    "unknown",
+                                    "ocf",
+                                    "mqtt"
+                                ]
+                            },
+                            "hubHardwareId": {
+                                "title": "String",
+                                "type": "string",
+                                "maxLength": 255
+                            }
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "arguments": [],
+            "name": "ping"
+        }
+    }
+}

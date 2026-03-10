@@ -1,0 +1,41 @@
+{
+    "tag": "hu",
+    "label": "Véletlen sorrend",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Véletlen sorrend",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Kikapcsolva"
+                    },
+                    "enabled": {
+                        "label": "Bekapcsolva"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Kikapcsolva"
+                        },
+                        "enabled": {
+                            "label": "Bekapcsolva"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

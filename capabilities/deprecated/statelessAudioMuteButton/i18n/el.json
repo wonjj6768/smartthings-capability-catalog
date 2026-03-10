@@ -1,0 +1,29 @@
+{
+    "tag": "el",
+    "label": "Σίγαση",
+    "description": "Allows for the control of a device with a stateless audio mute toggle button",
+    "attributes": {
+        "availableAudioMuteButtons": {
+            "label": "Διαμορφωμένα κουμπιά",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} είναι: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "muteToggle": {
+                            "label": "Σίγαση"
+                        }
+                    },
+                    "description": "The button in availableAudioMuteButtons to send to the device"
+                }
+            }
+        }
+    }
+}

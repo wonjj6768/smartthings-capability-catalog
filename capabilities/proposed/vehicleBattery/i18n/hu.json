@@ -1,0 +1,100 @@
+{
+    "tag": "hu",
+    "label": "Töltéskezelés",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Hátralévő töltési idő",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Akkumulátor",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X-kisütés"
+                    },
+                    "reseveredCharging": {
+                        "label": "Töltés folytatva"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L-töltés"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L-kisütés"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X-töltés"
+                    },
+                    "charging": {
+                        "label": "Töltés"
+                    },
+                    "v2lStop": {
+                        "label": "V2L leállítva"
+                    },
+                    "noCharging": {
+                        "label": "Nem töltődik"
+                    },
+                    "veryFastCharging": {
+                        "label": "Nagyon gyors töltés"
+                    },
+                    "fastCharging": {
+                        "label": "Gyorstöltés"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Töltési pont állapota",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Csatlakoztatva"
+                    },
+                    "disconnected": {
+                        "label": "Leválasztva"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Akkumulátor",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Töltési állapot",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Leállítás"
+                    },
+                    "charging": {
+                        "label": "Töltés"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Töltés indítása",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Töltés leállítása",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

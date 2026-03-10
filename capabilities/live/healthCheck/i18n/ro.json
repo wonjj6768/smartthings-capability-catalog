@@ -1,0 +1,56 @@
+{
+    "tag": "ro",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Intervalul de verificare",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}} sec.",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "Starea de sănătate",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Dispozitiv ceas – starea dispozitivului",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "tag": "ka-GE",
+    "label": "ტურბო",
+    "description": "Allows for the control of the robot cleaner turbo mode.",
+    "attributes": {
+        "robotCleanerTurboMode": {
+            "label": "ტურბო",
+            "description": "Current status of the robot cleaner turbo mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "extraSilence": {
+                        "label": "დამატებითი სიჩუმე"
+                    },
+                    "silence": {
+                        "label": "წყნარი"
+                    },
+                    "off": {
+                        "label": "გამორთული"
+                    },
+                    "on": {
+                        "label": "ჩართული"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerTurboMode": {
+            "label": "setRobotCleanerTurboMode",
+            "description": "Set the robot cleaner turbo mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "extraSilence": {
+                            "label": "დამატებითი სიჩუმე"
+                        },
+                        "silence": {
+                            "label": "წყნარი"
+                        },
+                        "off": {
+                            "label": "გამორთული"
+                        },
+                        "on": {
+                            "label": "ჩართული"
+                        }
+                    },
+                    "description": "Set the robot cleaner movement mode to 'on', 'off', 'silence' or 'extraSilence' mode"
+                }
+            }
+        }
+    }
+}

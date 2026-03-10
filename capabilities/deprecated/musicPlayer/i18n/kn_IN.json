@@ -1,0 +1,157 @@
+{
+    "tag": "kn-IN",
+    "label": "ಮ್ಯೂಸಿಕ್ ಪ್ಲೇಯರ್",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "track description",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "ವಾಲ್ಯೂಮ್",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "ನಿಶ್ಯಬ್ಧ",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "ಅನ್‌ಮ್ಯೂಟ್"
+                    },
+                    "muted": {
+                        "label": "ನಿಶ್ಯಬ್ಧ"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "ಮೀಡಿಯಾ ಟ್ರ್ಯಾಕ್ ನಿಯಂತ್ರಣ",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "status": {
+            "label": "status",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "ಪ್ಲೇ ಮಾಡಿ"
+                    },
+                    "paused": {
+                        "label": "ವಿರಾಮಗೊಳಿಸಿದೆ"
+                    },
+                    "stopped": {
+                        "label": "ನಿಂತಿದೆ"
+                    },
+                    "standby": {
+                        "label": "ಸ್ಟ್ಯಾಂಡ್‌ಬೈ"
+                    },
+                    "stop": {
+                        "label": "ನಿಲ್ಲಿಸಿ"
+                    },
+                    "playing": {
+                        "label": "ಪ್ಲೇ ಮಾಡುತ್ತಿದೆ"
+                    },
+                    "pause": {
+                        "label": "ವಿರಾಮ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "ಪ್ಲೇ ಮಾಡಿ",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "ನಿಲ್ಲಿಸಿ",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "ಹಿಂದೆ",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "ಮುಂದೆ",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "ನಿಶ್ಯಬ್ಧ",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "ಅನ್‌ಮ್ಯೂಟ್",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "ವಿರಾಮ",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

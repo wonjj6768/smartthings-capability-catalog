@@ -1,0 +1,41 @@
+{
+    "tag": "hu",
+    "label": "Töltési állapot",
+    "description": "The current status of battery charging",
+    "attributes": {
+        "supportedChargingStates": {
+            "label": "Supported charging states",
+            "description": "The list of charging states that the device supports. Optional, defaults to all states if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Töltési állapot",
+            "description": "The current charging state of the device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Nincs kész"
+                    },
+                    "other": {
+                        "label": "Egyéb"
+                    },
+                    "discharging": {
+                        "label": "Kisütés"
+                    },
+                    "charging": {
+                        "label": "Töltés"
+                    },
+                    "fullyCharged": {
+                        "label": "Teljesen feltöltve"
+                    },
+                    "error": {
+                        "label": "Nem elérhető"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,50 @@
+{
+    "tag": "zh-CN",
+    "label": "闹钟类型",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "闹钟类型",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是：{{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "声响"
+                    },
+                    "strobe": {
+                        "label": "闪光"
+                    },
+                    "off": {
+                        "label": "关"
+                    },
+                    "both": {
+                        "label": "声响和闪光"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "声响",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "闪光",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "关",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "声响和闪光",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

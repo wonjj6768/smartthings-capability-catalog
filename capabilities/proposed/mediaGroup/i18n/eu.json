@@ -1,0 +1,100 @@
+{
+    "tag": "eu",
+    "label": "Media Group",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "groupMute",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "unmuted"
+                    },
+                    "muted": {
+                        "label": "muted"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Talde kontrolagailuaren identifikazioa",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Taldekatutako identifikazioa",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Taldearen bolumena",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}}: %{{value}}",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Taldearen funtzioa",
+            "description": "Current role in the group",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Taldekatu gabe"
+                    },
+                    "auxilary": {
+                        "label": "Bigarren mailakoa"
+                    },
+                    "primary": {
+                        "label": "Nagusia"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Isilarazita",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Taldearen bolumena",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Audioa aktibatuta",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

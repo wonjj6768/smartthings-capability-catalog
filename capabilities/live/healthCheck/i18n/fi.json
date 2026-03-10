@@ -1,0 +1,56 @@
+{
+    "tag": "fi",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Tarkistusten aikaväli",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}} s",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "Kunto",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Laitteen kello ja laitteen tila",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

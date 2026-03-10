@@ -1,0 +1,58 @@
+{
+    "id": "activityLightingMode",
+    "version": 1,
+    "status": "live",
+    "name": "Activity Lighting Mode",
+    "ephemeral": false,
+    "attributes": {
+        "lightingMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "reading",
+                            "writing",
+                            "computer",
+                            "night",
+                            "sleepPreparation",
+                            "day",
+                            "cozy",
+                            "soft"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setLightingMode"
+        }
+    },
+    "commands": {
+        "setLightingMode": {
+            "arguments": [
+                {
+                    "name": "lightingMode",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "reading",
+                            "writing",
+                            "computer",
+                            "night",
+                            "sleepPreparation",
+                            "day",
+                            "cozy",
+                            "soft"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setLightingMode"
+        }
+    }
+}

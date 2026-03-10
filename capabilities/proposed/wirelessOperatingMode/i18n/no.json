@@ -1,0 +1,40 @@
+{
+    "tag": "no",
+    "label": "Wireless Operating Mode",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "trådløs driftsmodus",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "La {{attribute}} di {{device.label}} era {{value}}.",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "etter behov"
+                    },
+                    "alwaysOn": {
+                        "label": "alltid på"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "When needed"
+                        },
+                        "alwaysOn": {
+                            "label": "Always on"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

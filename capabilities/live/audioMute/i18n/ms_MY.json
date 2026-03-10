@@ -1,0 +1,44 @@
+{
+    "tag": "ms-MY",
+    "label": "Bisukan audio",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Bisukan audio",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Dinyahbisu"
+                    },
+                    "muted": {
+                        "label": "Dibisukan"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Bunyi dimatikan",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Bunyi dihidupkan",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "tag": "ca",
+    "label": "Mode de funcionament sense fil",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Mode de funcionament sense fil",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "Si és necessari"
+                    },
+                    "alwaysOn": {
+                        "label": "Sempre activat"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "Si és necessari"
+                        },
+                        "alwaysOn": {
+                            "label": "Sempre activat"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

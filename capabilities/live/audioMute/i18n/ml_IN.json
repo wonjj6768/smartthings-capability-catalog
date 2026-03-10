@@ -1,0 +1,44 @@
+{
+    "tag": "ml-IN",
+    "label": "ഓഡിയോ നിശബ്ദമാക്കൽ",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "ഓഡിയോ നിശബ്ദമാക്കൽ",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "അണ്‍‌മ്യൂട്ട് ചെയ്തു"
+                    },
+                    "muted": {
+                        "label": "നിശബ്ദമാക്കി"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "ശബ്ദം ഓഫ്",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "ശബ്ദം ഓൺ",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

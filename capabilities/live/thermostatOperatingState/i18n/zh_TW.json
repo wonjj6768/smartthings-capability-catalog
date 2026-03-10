@@ -1,0 +1,44 @@
+{
+    "tag": "zh-TW",
+    "label": "狀態",
+    "description": "Gives the ability to see the current state that the thermostat is operating in",
+    "attributes": {
+        "supportedThermostatOperatingStates": {
+            "label": "Supported thermostat operating states",
+            "description": "The list of thermostat operating states that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "狀態",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是：{{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "待機"
+                    },
+                    "pending heat": {
+                        "label": "待升溫"
+                    },
+                    "vent economizer": {
+                        "label": "通風節熱器"
+                    },
+                    "cooling": {
+                        "label": "降溫"
+                    },
+                    "pending cool": {
+                        "label": "待降溫"
+                    },
+                    "fan only": {
+                        "label": "僅風扇"
+                    },
+                    "heating": {
+                        "label": "升溫"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

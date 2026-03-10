@@ -1,0 +1,116 @@
+{
+    "tag": "tg",
+    "label": "Мошини зарфшӯӣ",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Вазъияти дастгоҳ",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Беҳаракат"
+                    },
+                    "run": {
+                        "label": "Шустушӯ"
+                    },
+                    "pause": {
+                        "label": "Таваққуф дода шуд"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Мошини зарфшӯӣ",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI обгардон"
+                    },
+                    "weightSensing": {
+                        "label": "Вазн чен карда мешавад"
+                    },
+                    "wash": {
+                        "label": "Шустушӯ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Пешгирии чинзанӣ"
+                    },
+                    "delayWash": {
+                        "label": "Охири таъхир"
+                    },
+                    "none": {
+                        "label": "Ҳеҷ"
+                    },
+                    "airWash": {
+                        "label": "Шустушӯ бо ҳаво"
+                    },
+                    "aIWash": {
+                        "label": "AI шустушӯ"
+                    },
+                    "drying": {
+                        "label": "Хушк мекунад"
+                    },
+                    "spin": {
+                        "label": "Тобдиҳӣ"
+                    },
+                    "aISpin": {
+                        "label": "AI даврзанонӣ"
+                    },
+                    "cooling": {
+                        "label": "Хунук мешавад"
+                    },
+                    "preWash": {
+                        "label": "Шустушӯи пешакӣ"
+                    },
+                    "finish": {
+                        "label": "Анҷом ёфт"
+                    },
+                    "rinse": {
+                        "label": "Қатрон кардан"
+                    },
+                    "freezeProtection": {
+                        "label": "Муҳофизат аз яхшавӣ"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Беҳаракат"
+                        },
+                        "run": {
+                            "label": "Шустушӯ"
+                        },
+                        "pause": {
+                            "label": "Таваққуф дода шуд"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

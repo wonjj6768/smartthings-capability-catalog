@@ -1,0 +1,41 @@
+{
+    "tag": "km-KH",
+    "label": "Media Playback Button",
+    "description": "Allows for the control of a media playback device with stateless action buttons",
+    "attributes": {
+        "availableMediaPlaybackButtons": {
+            "label": "configured buttons",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "play": {
+                            "label": "ចាក់"
+                        },
+                        "rewind": {
+                            "label": "ខារ​ថយក្រោយ"
+                        },
+                        "stop": {
+                            "label": "ឈប់"
+                        },
+                        "fastForward": {
+                            "label": "ខារ​លឿន​ទៅ​មុខ"
+                        },
+                        "pause": {
+                            "label": "ផ្អាក"
+                        }
+                    },
+                    "description": "The button in availableMediaPlaybackButtons to send to the device"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "id": "airConditionerMode",
+    "version": 1,
+    "status": "live",
+    "name": "Air Conditioner Mode",
+    "ephemeral": false,
+    "attributes": {
+        "airConditionerMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setAirConditionerMode"
+        },
+        "supportedAcModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "availableAcModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirConditionerMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setAirConditionerMode"
+        }
+    }
+}

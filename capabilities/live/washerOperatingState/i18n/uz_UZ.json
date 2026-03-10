@@ -1,0 +1,116 @@
+{
+    "tag": "uz-UZ",
+    "label": "Kir yuvish mashinasi",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Qurilma holati",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "To‘xtatildi"
+                    },
+                    "run": {
+                        "label": "Yuvish"
+                    },
+                    "pause": {
+                        "label": "To‘xtatib qo‘yilgan"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Kir yuvish mashinasi",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI orqali chayqash"
+                    },
+                    "weightSensing": {
+                        "label": "Vaznni tekshirish"
+                    },
+                    "wash": {
+                        "label": "Yuvish"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Ajin tushmasligi uchun"
+                    },
+                    "delayWash": {
+                        "label": "Yakunni kechiktirish"
+                    },
+                    "none": {
+                        "label": "Yo‘q"
+                    },
+                    "airWash": {
+                        "label": "Havo purkash"
+                    },
+                    "aIWash": {
+                        "label": "AI orqali yuvish"
+                    },
+                    "drying": {
+                        "label": "Quritish"
+                    },
+                    "spin": {
+                        "label": "Aylantirish"
+                    },
+                    "aISpin": {
+                        "label": "AI orqali siqish"
+                    },
+                    "cooling": {
+                        "label": "Sovitish"
+                    },
+                    "preWash": {
+                        "label": "Dastlabki yuvish"
+                    },
+                    "finish": {
+                        "label": "Yakunlandi"
+                    },
+                    "rinse": {
+                        "label": "Chayish"
+                    },
+                    "freezeProtection": {
+                        "label": "Muzlashdan himoya"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "To‘xtatildi"
+                        },
+                        "run": {
+                            "label": "Yuvish"
+                        },
+                        "pause": {
+                            "label": "To‘xtatib qo‘yilgan"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

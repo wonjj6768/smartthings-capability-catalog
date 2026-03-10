@@ -1,0 +1,108 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{fanDirection.value}}",
+                "alternatives": [
+                    {
+                        "key": "summerMode",
+                        "value": "{{i18n.attributes.fanDirection.i18n.value.summerMode.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "winterMode",
+                        "value": "{{i18n.attributes.fanDirection.i18n.value.winterMode.label}}",
+                        "type": "active"
+                    }
+                ]
+            }
+        ],
+        "actions": [],
+        "panelItems": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "alternatives": [
+                        {
+                            "key": "summerMode",
+                            "value": "{{i18n.commands.summerMode.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "winterMode",
+                            "value": "{{i18n.commands.winterMode.label}}",
+                            "type": "active"
+                        }
+                    ]
+                },
+                "state": {
+                    "value": "fanDirection.value",
+                    "valueType": "string",
+                    "alternatives": [
+                        {
+                            "key": "summerMode",
+                            "value": "{{i18n.attributes.fanDirection.i18n.value.summerMode.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "winterMode",
+                            "value": "{{i18n.attributes.fanDirection.i18n.value.winterMode.label}}",
+                            "type": "active"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "summerMode",
+                            "value": "{{i18n.attributes.fanDirection.i18n.value.summerMode.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "winterMode",
+                            "value": "{{i18n.attributes.fanDirection.i18n.value.winterMode.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "value": "fanDirection.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "summerMode",
+                            "value": "{{i18n.commands.summerMode.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "winterMode",
+                            "value": "{{i18n.commands.winterMode.label}}",
+                            "type": "active"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "id": "fanDirection",
+    "version": 1
+}

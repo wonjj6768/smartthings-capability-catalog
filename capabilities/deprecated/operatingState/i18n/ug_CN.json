@@ -1,0 +1,65 @@
+{
+    "tag": "ug-CN",
+    "label": "ئۈسكۈنە ھالىتى",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "machineState": {
+            "label": "ئۈسكۈنە ھالىتى",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "正在运行"
+                    },
+                    "paused": {
+                        "label": "تورمۇزلاندى"
+                    },
+                    "ready": {
+                        "label": "تەييار"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "States supported by the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "running"
+                    },
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "ready": {
+                        "label": "ready"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "正在运行"
+                        },
+                        "paused": {
+                            "label": "تورمۇزلاندى"
+                        },
+                        "ready": {
+                            "label": "تەييار"
+                        }
+                    },
+                    "description": "Set the machine to this state"
+                }
+            }
+        }
+    }
+}

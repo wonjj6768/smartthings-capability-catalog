@@ -1,0 +1,32 @@
+{
+    "tag": "pa-IN",
+    "label": "ਪੇੱਟ ਫੀਡਰ",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "ਪੇੱਟ ਫੀਡਰ",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "ਚਾਲੂ"
+                    },
+                    "feeding": {
+                        "label": "ਖਿਲਾਉਣਾ"
+                    },
+                    "error": {
+                        "label": "ਕੁਝ ਗੜਬੜ ਹੋ ਗਈ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "ਖਿਲਾਉਣਾ",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

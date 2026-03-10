@@ -1,0 +1,157 @@
+{
+    "tag": "pl-SP",
+    "label": "Player muzyki",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "Opis utworu",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "Głośność",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "Dej blank ciszyj",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Wyłōncz ściszynie"
+                    },
+                    "muted": {
+                        "label": "Dej blank ciszyj"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "Kerowanie śpiywkami multimedialnymi",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: zaktualizowano",
+            "i18n": {}
+        },
+        "status": {
+            "label": "status",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "Puść"
+                    },
+                    "paused": {
+                        "label": "Sztopniynte"
+                    },
+                    "stopped": {
+                        "label": "Sztopniynto"
+                    },
+                    "standby": {
+                        "label": "Tryb wachowaniŏ"
+                    },
+                    "stop": {
+                        "label": "Sztopnij"
+                    },
+                    "playing": {
+                        "label": "Puszczaniy"
+                    },
+                    "pause": {
+                        "label": "Pauzuj"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Puść",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Sztopnij",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Piyrwyjszy",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Dalszy",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Dej blank ciszyj",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Wyłōncz ściszynie",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Pauzuj",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

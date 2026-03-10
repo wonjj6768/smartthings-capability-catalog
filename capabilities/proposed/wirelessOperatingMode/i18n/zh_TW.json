@@ -1,0 +1,40 @@
+{
+    "tag": "zh-TW",
+    "label": "無線操作模式",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "無線操作模式",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "必要時"
+                    },
+                    "alwaysOn": {
+                        "label": "永遠開啟"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "必要時"
+                        },
+                        "alwaysOn": {
+                            "label": "永遠開啟"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

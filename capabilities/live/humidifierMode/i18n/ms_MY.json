@@ -1,0 +1,53 @@
+{
+    "tag": "ms-MY",
+    "label": "Mod pelembap",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Mod pelembap",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "high": {
+                        "label": "Tinggi"
+                    },
+                    "low": {
+                        "label": "Rendah"
+                    },
+                    "medium": {
+                        "label": "Sederhana"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "high": {
+                            "label": "Tinggi"
+                        },
+                        "low": {
+                            "label": "Rendah"
+                        },
+                        "medium": {
+                            "label": "Sederhana"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

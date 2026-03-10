@@ -1,0 +1,100 @@
+{
+    "tag": "sk",
+    "label": "Spravovanie nabíjania",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Zostávajúca doba nabíjania",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Batéria",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Vybíjanie V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Rezervované nabíjanie"
+                    },
+                    "v2lCharging": {
+                        "label": "Nabíjanie V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Vybíjanie V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Nabíjanie V2X"
+                    },
+                    "charging": {
+                        "label": "Nabíjanie"
+                    },
+                    "v2lStop": {
+                        "label": "V2L zastavené"
+                    },
+                    "noCharging": {
+                        "label": "Nenabíja sa"
+                    },
+                    "veryFastCharging": {
+                        "label": "Veľmi rýchle nabíjanie"
+                    },
+                    "fastCharging": {
+                        "label": "Rýchle nabíjanie"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Stav nabíjacieho bodu",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Pripojené"
+                    },
+                    "disconnected": {
+                        "label": "Odpojené"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Batéria",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Zastaviť"
+                    },
+                    "charging": {
+                        "label": "Nabíjanie"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Spustiť nabíjanie",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Zastaviť nabíjanie",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

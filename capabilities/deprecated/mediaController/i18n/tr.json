@@ -1,0 +1,31 @@
+{
+    "tag": "tr",
+    "label": "Media Controller",
+    "description": "Allows for the control of a media controller device",
+    "attributes": {
+        "currentActivity": {
+            "label": "geçerli etkinlik",
+            "description": "The currently active activity on the media controller",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "activities": {
+            "label": "etkinlikler",
+            "description": "A list of all of the configured activities on the media controller",
+            "displayTemplate": "{{device.label}} için {{attribute}} güncellendi",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "startActivity": {
+            "label": "startActivity",
+            "description": "Start an activity",
+            "arguments": {
+                "activityId": {
+                    "i18n": {},
+                    "description": "The identification number of the activity to start"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "tag": "lt",
+    "label": "Belaidžio valdymo režimas",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Belaidžio valdymo režimas",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "Prireikus"
+                    },
+                    "alwaysOn": {
+                        "label": "Visada įjungta"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "Prireikus"
+                        },
+                        "alwaysOn": {
+                            "label": "Visada įjungta"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

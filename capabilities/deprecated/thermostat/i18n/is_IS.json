@@ -1,0 +1,461 @@
+{
+    "tag": "is-IS",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Stilla hitastig",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Hitastig upphitunar",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Hitastig kælingar",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Staða",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Í bið"
+                    },
+                    "pending heat": {
+                        "label": "Upphitun í bið"
+                    },
+                    "vent economizer": {
+                        "label": "Forhitari fyrir loftop"
+                    },
+                    "cooling": {
+                        "label": "Kæling"
+                    },
+                    "pending cool": {
+                        "label": "Kæling í bið"
+                    },
+                    "fan only": {
+                        "label": "Eingöngu vifta"
+                    },
+                    "heating": {
+                        "label": "Miðstöðvarhitun"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Viftustilling",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Áætlun"
+                    },
+                    "auto": {
+                        "label": "Sjálfvirkt"
+                    },
+                    "circulate": {
+                        "label": "Hringrás"
+                    },
+                    "on": {
+                        "label": "Kveikt"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Stilling fyrir hitastilli",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Hiti"
+                    },
+                    "autowithreset": {
+                        "label": "Sjálfvirk stilling með endurstillingu"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Sjálfvirk skipting virk"
+                    },
+                    "auto": {
+                        "label": "Sjálfvirkt"
+                    },
+                    "away": {
+                        "label": "Fjarverandi"
+                    },
+                    "furnace": {
+                        "label": "Ofn"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Rakt loft"
+                    },
+                    "manual": {
+                        "label": "Handvirkt"
+                    },
+                    "out": {
+                        "label": "Úti"
+                    },
+                    "eco": {
+                        "label": "Sparnaður"
+                    },
+                    "energysavecool": {
+                        "label": "Kæling með orkusparnaði"
+                    },
+                    "autoheat": {
+                        "label": "Sjálfvirk hitun"
+                    },
+                    "rush hour": {
+                        "label": "Álagstími"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Sofandi"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Slökkt á hitun"
+                    },
+                    "dryair": {
+                        "label": "Þurrt loft"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Sjálfvirk stilling með orkusparnaði"
+                    },
+                    "resume": {
+                        "label": "Halda áfram"
+                    },
+                    "emergency heat": {
+                        "label": "Neyðarhiti"
+                    },
+                    "in": {
+                        "label": "Inni"
+                    },
+                    "cool": {
+                        "label": "Svalt"
+                    },
+                    "custom": {
+                        "label": "Sérstilla"
+                    },
+                    "dayoff": {
+                        "label": "Frídagur"
+                    },
+                    "energysaveheat": {
+                        "label": "Hitun með orkusparnaði"
+                    },
+                    "off": {
+                        "label": "Slökkt"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Sjálfvirk kæling"
+                    },
+                    "schedule": {
+                        "label": "Á áætlun"
+                    },
+                    "fanonly": {
+                        "label": "Eingöngu vifta"
+                    },
+                    "autochangeover": {
+                        "label": "Sjálfvirk skipting"
+                    },
+                    "frostguard": {
+                        "label": "Frostvörn"
+                    },
+                    "southernaway": {
+                        "label": "Suðrænt loftslag (fjarverandi)"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Studdar hitastillisstillingar",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Viftustilling",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Áætlun"
+                        },
+                        "auto": {
+                            "label": "Sjálfvirkt"
+                        },
+                        "circulate": {
+                            "label": "Hringrás"
+                        },
+                        "on": {
+                            "label": "Kveikt"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Hitastig kælingar",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Hitastig upphitunar",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Stilling",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Hiti"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Sjálfvirk skipting virk"
+                        },
+                        "autowithreset": {
+                            "label": "Sjálfvirk stilling með endurstillingu"
+                        },
+                        "auto": {
+                            "label": "Sjálfvirkt"
+                        },
+                        "away": {
+                            "label": "Fjarverandi"
+                        },
+                        "furnace": {
+                            "label": "Ofn"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Rakt loft"
+                        },
+                        "manual": {
+                            "label": "Handvirkt"
+                        },
+                        "out": {
+                            "label": "Úti"
+                        },
+                        "eco": {
+                            "label": "Sparnaður"
+                        },
+                        "energysavecool": {
+                            "label": "Kæling með orkusparnaði"
+                        },
+                        "autoheat": {
+                            "label": "Sjálfvirk hitun"
+                        },
+                        "rush hour": {
+                            "label": "Álagstími"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Álagstími"
+                        },
+                        "asleep": {
+                            "label": "Sofandi"
+                        },
+                        "emergencyheat": {
+                            "label": "Neyðarhiti"
+                        },
+                        "heatingoff": {
+                            "label": "Slökkt á hitun"
+                        },
+                        "dryair": {
+                            "label": "Þurrt loft"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Sjálfvirk stilling með orkusparnaði"
+                        },
+                        "resume": {
+                            "label": "Halda áfram"
+                        },
+                        "emergency heat": {
+                            "label": "Neyðarhiti"
+                        },
+                        "in": {
+                            "label": "Inni"
+                        },
+                        "cool": {
+                            "label": "Svalt"
+                        },
+                        "dayoff": {
+                            "label": "Frídagur"
+                        },
+                        "custom": {
+                            "label": "Sérstilla"
+                        },
+                        "energysaveheat": {
+                            "label": "Hitun með orkusparnaði"
+                        },
+                        "off": {
+                            "label": "Slökkt"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Sjálfvirk kæling"
+                        },
+                        "schedule": {
+                            "label": "Á áætlun"
+                        },
+                        "hotwateronly": {
+                            "label": "Aðeins heitt vatn"
+                        },
+                        "antifreezing": {
+                            "label": "Frostvörn"
+                        },
+                        "fanonly": {
+                            "label": "Eingöngu vifta"
+                        },
+                        "autochangeover": {
+                            "label": "Sjálfvirk skipting"
+                        },
+                        "frostguard": {
+                            "label": "Frostvörn"
+                        },
+                        "southernaway": {
+                            "label": "Suðrænt loftslag (fjarverandi)"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

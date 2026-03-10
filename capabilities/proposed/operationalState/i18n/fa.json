@@ -1,0 +1,71 @@
+{
+    "tag": "fa",
+    "label": "وضعیت",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "وضعیت",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "در حال اجرا"
+                    },
+                    "stopped": {
+                        "label": "متوقف"
+                    },
+                    "paused": {
+                        "label": "توقف موقت"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "انجام نشد"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "شروع نشد"
+                    },
+                    "standby": {
+                        "label": "آماده به‌کار"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "عملکرد انجام نشد"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "ادامه",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "توقف",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "شروع",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "مکث",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

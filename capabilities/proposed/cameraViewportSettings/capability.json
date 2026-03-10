@@ -1,0 +1,183 @@
+{
+    "id": "cameraViewportSettings",
+    "version": 1,
+    "status": "proposed",
+    "name": "Camera Viewport Settings",
+    "ephemeral": false,
+    "attributes": {
+        "videoSensorParameters": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "width": {
+                                "type": "integer"
+                            },
+                            "height": {
+                                "type": "integer"
+                            },
+                            "maxFPS": {
+                                "type": "integer"
+                            }
+                        },
+                        "required": [
+                            "width",
+                            "height",
+                            "maxFPS"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "minViewportResolution": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "VideoResolution",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "width": {
+                                "type": "integer"
+                            },
+                            "height": {
+                                "type": "integer"
+                            },
+                            "fps": {
+                                "type": "integer"
+                            }
+                        },
+                        "required": [
+                            "width",
+                            "height"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "defaultViewport": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "Viewport",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "upperLeftVertex": {
+                                "title": "CartesianCoordinate",
+                                "type": "object",
+                                "additionalProperties": false,
+                                "properties": {
+                                    "x": {
+                                        "type": "integer"
+                                    },
+                                    "y": {
+                                        "type": "integer"
+                                    }
+                                },
+                                "required": [
+                                    "x",
+                                    "y"
+                                ]
+                            },
+                            "lowerRightVertex": {
+                                "title": "CartesianCoordinate",
+                                "type": "object",
+                                "additionalProperties": false,
+                                "properties": {
+                                    "x": {
+                                        "type": "integer"
+                                    },
+                                    "y": {
+                                        "type": "integer"
+                                    }
+                                },
+                                "required": [
+                                    "x",
+                                    "y"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "upperLeftVertex",
+                            "lowerRightVertex"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setDefaultViewport"
+        }
+    },
+    "commands": {
+        "setDefaultViewport": {
+            "name": "setDefaultViewport",
+            "arguments": [
+                {
+                    "name": "viewport",
+                    "schema": {
+                        "title": "Viewport",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "upperLeftVertex": {
+                                "title": "CartesianCoordinate",
+                                "type": "object",
+                                "additionalProperties": false,
+                                "properties": {
+                                    "x": {
+                                        "type": "integer"
+                                    },
+                                    "y": {
+                                        "type": "integer"
+                                    }
+                                },
+                                "required": [
+                                    "x",
+                                    "y"
+                                ]
+                            },
+                            "lowerRightVertex": {
+                                "title": "CartesianCoordinate",
+                                "type": "object",
+                                "additionalProperties": false,
+                                "properties": {
+                                    "x": {
+                                        "type": "integer"
+                                    },
+                                    "y": {
+                                        "type": "integer"
+                                    }
+                                },
+                                "required": [
+                                    "x",
+                                    "y"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "upperLeftVertex",
+                            "lowerRightVertex"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

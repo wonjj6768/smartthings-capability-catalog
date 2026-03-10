@@ -1,0 +1,116 @@
+{
+    "tag": "ne-NP",
+    "label": "वाशर",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "यन्त्रको स्थिति",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "रोकिएको छ"
+                    },
+                    "run": {
+                        "label": "धुने"
+                    },
+                    "pause": {
+                        "label": "पज गरिएको"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "वाशर",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI रिन्ज"
+                    },
+                    "weightSensing": {
+                        "label": "वजन जाँच्दै"
+                    },
+                    "wash": {
+                        "label": "धुने"
+                    },
+                    "wrinklePrevent": {
+                        "label": "खुम्चिनबाट रोक्ने"
+                    },
+                    "delayWash": {
+                        "label": "विलम्बको अन्त्य"
+                    },
+                    "none": {
+                        "label": "केही छैन"
+                    },
+                    "airWash": {
+                        "label": "एयर वाश"
+                    },
+                    "aIWash": {
+                        "label": "AI वाश"
+                    },
+                    "drying": {
+                        "label": "सुकाउँदै"
+                    },
+                    "spin": {
+                        "label": "घुमाउने"
+                    },
+                    "aISpin": {
+                        "label": "AI स्पिन"
+                    },
+                    "cooling": {
+                        "label": "चिसो पार्दै"
+                    },
+                    "preWash": {
+                        "label": "प्रि-वाशिङ"
+                    },
+                    "finish": {
+                        "label": "काम पूरा भयो"
+                    },
+                    "rinse": {
+                        "label": "पखाल्ने"
+                    },
+                    "freezeProtection": {
+                        "label": "पानी जम्ने समस्याबाट सुरक्षा"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "रोकिएको छ"
+                        },
+                        "run": {
+                            "label": "धुने"
+                        },
+                        "pause": {
+                            "label": "पज गरिएको"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

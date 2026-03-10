@@ -1,0 +1,102 @@
+{
+    "tag": "sl",
+    "label": "Stanje",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "Stanje",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "Posoda za prah je polna"
+                    },
+                    "stopped": {
+                        "label": "Ustavljeno"
+                    },
+                    "paused": {
+                        "label": "Začasno ustavljeno"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Ni bilo mogoče zagnati"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "Lokacije ni bilo mogoče najti"
+                    },
+                    "charging": {
+                        "label": "Polnjenje"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "Krpa manjka"
+                    },
+                    "running": {
+                        "label": "Čiščenje"
+                    },
+                    "seekingCharger": {
+                        "label": "Vračanje"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Ni bilo mogoče dokončati"
+                    },
+                    "commandInvalidInState": {
+                        "label": "Dejanja ni bilo mogoče izvesti"
+                    },
+                    "stuck": {
+                        "label": "Zataknjen"
+                    },
+                    "waterTankEmpty": {
+                        "label": "Rezervoar za vodo je prazen"
+                    },
+                    "waterTankMissing": {
+                        "label": "Rezervoar za vodo manjka"
+                    },
+                    "docked": {
+                        "label": "Povsem napolnjeno"
+                    },
+                    "dustBinMissing": {
+                        "label": "Posoda za prah manjka"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "Pokrov rezervoarja za vodo je odprt"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "Vrni se",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Začni",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Premor",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

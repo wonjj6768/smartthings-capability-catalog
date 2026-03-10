@@ -1,0 +1,104 @@
+{
+    "id": "localMediaStorage",
+    "version": 1,
+    "status": "proposed",
+    "name": "Local Media Storage",
+    "ephemeral": false,
+    "attributes": {
+        "localVideoRecording": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setLocalVideoRecording"
+        },
+        "localSnapshotRecording": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setLocalSnapshotRecording"
+        },
+        "supportedAttributes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "localVideoRecording",
+                                "localSnapshotRecording"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "setLocalVideoRecording": {
+            "name": "setLocalVideoRecording",
+            "arguments": [
+                {
+                    "name": "state",
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                }
+            ]
+        },
+        "setLocalSnapshotRecording": {
+            "name": "setLocalSnapshotRecording",
+            "arguments": [
+                {
+                    "name": "state",
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

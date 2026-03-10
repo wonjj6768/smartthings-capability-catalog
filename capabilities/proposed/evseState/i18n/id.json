@@ -1,0 +1,122 @@
+{
+    "tag": "in",
+    "label": "Keadaan EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Status pasokan EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Pengisian daya diaktifkan"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Pelepasan diaktifkan"
+                    },
+                    "disabledError": {
+                        "label": "Kesalahan"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Kesalahan diagnostik"
+                    },
+                    "disabled": {
+                        "label": "Dinonaktifkan"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Detektor kesalahan",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Suhu berlebih"
+                    },
+                    "emergencyStop": {
+                        "label": "Pemberhentian darurat"
+                    },
+                    "other": {
+                        "label": "Lainnya"
+                    },
+                    "contactWetFailure": {
+                        "label": "Kegagalan kontak basah"
+                    },
+                    "overCurrent": {
+                        "label": "Arus lebih"
+                    },
+                    "powerQuality": {
+                        "label": "Kualitas daya"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Pertukaran langsung/netral"
+                    },
+                    "contactDryFailure": {
+                        "label": "Kegagalan kontak kering"
+                    },
+                    "underVoltage": {
+                        "label": "Dibawah tegangan"
+                    },
+                    "groundFault": {
+                        "label": "Kesalahan dasar"
+                    },
+                    "powerLoss": {
+                        "label": "Kehilangan daya"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV terputus"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Sirkuit pendek pilot"
+                    },
+                    "overVoltage": {
+                        "label": "Tegangan lebih"
+                    },
+                    "noError": {
+                        "label": "Bersih"
+                    },
+                    "meterFailure": {
+                        "label": "Kegagalan pengukur"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Catu daya yang salah"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Status titik pengisian daya",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Mngisi dya"
+                    },
+                    "notPluggedIn": {
+                        "label": "Tersedia"
+                    },
+                    "sessionEnding": {
+                        "label": "Selesai"
+                    },
+                    "fault": {
+                        "label": "Ada kesalahan"
+                    },
+                    "pluggedInDemand": {
+                        "label": "EVSE yang ditangguhkan"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Melepaskan"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "EV yang ditangguhkan"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,50 @@
+{
+    "tag": "as",
+    "label": "এলাৰ্মৰ প্ৰকাৰ",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "এলাৰ্মৰ প্ৰকাৰ",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "চাইৰেন"
+                    },
+                    "strobe": {
+                        "label": "ষ্ট্ৰব"
+                    },
+                    "off": {
+                        "label": "অফ"
+                    },
+                    "both": {
+                        "label": "চাইৰেন আৰু ষ্ট্ৰব"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "চাইৰেন",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "ষ্ট্ৰব",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "অফ",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "চাইৰেন আৰু ষ্ট্ৰব",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

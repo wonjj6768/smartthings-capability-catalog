@@ -1,0 +1,461 @@
+{
+    "tag": "cs",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Rozsah nastavených hodnot termostatu",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Rozsah nastavených hodnot vytápění",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Nastavit teplotu",
+            "description": "The current setpoint value",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Podporované režimy ventilátoru termostatu",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Plán",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo aktualizováno",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Rozsah nastavených hodnot chlazení",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Teplota vytápění",
+            "description": "The current heating setpoint",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Teplota chlazení",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Stav",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Nečinné"
+                    },
+                    "pending heat": {
+                        "label": "Čekání na topení"
+                    },
+                    "vent economizer": {
+                        "label": "Ekonomizér ventilace"
+                    },
+                    "cooling": {
+                        "label": "Chlazení"
+                    },
+                    "pending cool": {
+                        "label": "Čekání na chlazení"
+                    },
+                    "fan only": {
+                        "label": "Pouze ventilátor"
+                    },
+                    "heating": {
+                        "label": "Topení"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Teplota",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Režim ventilátoru",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Plán"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "circulate": {
+                        "label": "Cirkulace"
+                    },
+                    "on": {
+                        "label": "Zapnuto"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Režim termostatu",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Vytápění"
+                    },
+                    "autowithreset": {
+                        "label": "Automaticky s resetem"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automatické přepnutí je aktivní"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "away": {
+                        "label": "Pryč"
+                    },
+                    "furnace": {
+                        "label": "Pec"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Vlhký vzduch"
+                    },
+                    "manual": {
+                        "label": "Ručně"
+                    },
+                    "out": {
+                        "label": "Venku"
+                    },
+                    "eco": {
+                        "label": "Ekonomický"
+                    },
+                    "energysavecool": {
+                        "label": "Úsporné chlazení"
+                    },
+                    "autoheat": {
+                        "label": "Automatické vytápění"
+                    },
+                    "rush hour": {
+                        "label": "Špička"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Usnutí"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Vytápění vypnuto"
+                    },
+                    "dryair": {
+                        "label": "Suchý vzduch"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automaticky s eko"
+                    },
+                    "resume": {
+                        "label": "Pokračovat"
+                    },
+                    "emergency heat": {
+                        "label": "Tísňové vytápění"
+                    },
+                    "in": {
+                        "label": "Uvnitř"
+                    },
+                    "cool": {
+                        "label": "Chlazení"
+                    },
+                    "custom": {
+                        "label": "Vlastní"
+                    },
+                    "dayoff": {
+                        "label": "Volný den"
+                    },
+                    "energysaveheat": {
+                        "label": "Úsporné vytápění"
+                    },
+                    "off": {
+                        "label": "Vypnuto"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Automatické chlazení"
+                    },
+                    "schedule": {
+                        "label": "Naplánované"
+                    },
+                    "fanonly": {
+                        "label": "Pouze ventilátor"
+                    },
+                    "autochangeover": {
+                        "label": "Automatické přepnutí"
+                    },
+                    "frostguard": {
+                        "label": "Ochrana proti zamrznutí"
+                    },
+                    "southernaway": {
+                        "label": "Jižní v nepřítomnosti"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Podporované režimy termostatu",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Režim ventilátoru",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Plán"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "circulate": {
+                            "label": "Cirkulace"
+                        },
+                        "on": {
+                            "label": "Zapnuto"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Teplota chlazení",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Teplota vytápění",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Režim",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Vytápění"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automatické přepnutí je aktivní"
+                        },
+                        "autowithreset": {
+                            "label": "Automaticky s resetem"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "away": {
+                            "label": "Pryč"
+                        },
+                        "furnace": {
+                            "label": "Pec"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Vlhký vzduch"
+                        },
+                        "manual": {
+                            "label": "Ručně"
+                        },
+                        "out": {
+                            "label": "Venku"
+                        },
+                        "eco": {
+                            "label": "Ekonomický"
+                        },
+                        "energysavecool": {
+                            "label": "Úsporné chlazení"
+                        },
+                        "autoheat": {
+                            "label": "Automatické vytápění"
+                        },
+                        "rush hour": {
+                            "label": "Špička"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Špička"
+                        },
+                        "asleep": {
+                            "label": "Usnutí"
+                        },
+                        "emergencyheat": {
+                            "label": "Tísňové vytápění"
+                        },
+                        "heatingoff": {
+                            "label": "Vytápění vypnuto"
+                        },
+                        "dryair": {
+                            "label": "Suchý vzduch"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automaticky s eko"
+                        },
+                        "resume": {
+                            "label": "Pokračovat"
+                        },
+                        "emergency heat": {
+                            "label": "Tísňové vytápění"
+                        },
+                        "in": {
+                            "label": "Uvnitř"
+                        },
+                        "cool": {
+                            "label": "Chlazení"
+                        },
+                        "dayoff": {
+                            "label": "Volný den"
+                        },
+                        "custom": {
+                            "label": "Vlastní"
+                        },
+                        "energysaveheat": {
+                            "label": "Úsporné vytápění"
+                        },
+                        "off": {
+                            "label": "Vypnuto"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automatické chlazení"
+                        },
+                        "schedule": {
+                            "label": "Naplánované"
+                        },
+                        "hotwateronly": {
+                            "label": "Pouze ohřev teplé vody"
+                        },
+                        "antifreezing": {
+                            "label": "Ochrana proti zamrznutí"
+                        },
+                        "fanonly": {
+                            "label": "Pouze ventilátor"
+                        },
+                        "autochangeover": {
+                            "label": "Automatické přepnutí"
+                        },
+                        "frostguard": {
+                            "label": "Ochrana proti zamrznutí"
+                        },
+                        "southernaway": {
+                            "label": "Jižní v nepřítomnosti"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,83 @@
+{
+    "tag": "sq-AL",
+    "label": "Regjimi i ventilatorit të pastruesit të ajrit",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Regjimi i ventilatorit të pastruesit të ajrit",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Gjumë"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "high": {
+                        "label": "I fortë"
+                    },
+                    "low": {
+                        "label": "I dobët"
+                    },
+                    "windFree": {
+                        "label": "Pa rrymë ajri"
+                    },
+                    "medium": {
+                        "label": "Mesatar"
+                    },
+                    "quiet": {
+                        "label": "Qetë"
+                    },
+                    "off": {
+                        "label": "Fikur"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Gjumë"
+                        },
+                        "high": {
+                            "label": "I fortë"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "windFree": {
+                            "label": "Pa rrymë ajri"
+                        },
+                        "low": {
+                            "label": "I dobët"
+                        },
+                        "medium": {
+                            "label": "Mesatar"
+                        },
+                        "quiet": {
+                            "label": "Qetë"
+                        },
+                        "off": {
+                            "label": "Fikur"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

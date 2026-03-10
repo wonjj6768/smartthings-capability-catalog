@@ -1,0 +1,51 @@
+{
+    "id": "languageSetting",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Language Setting",
+    "ephemeral": false,
+    "attributes": {
+        "supportedLanguages": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "language": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                }
+            },
+            "setter": "setLanguage"
+        }
+    },
+    "commands": {
+        "setLanguage": {
+            "arguments": [
+                {
+                    "name": "language",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setLanguage"
+        }
+    }
+}

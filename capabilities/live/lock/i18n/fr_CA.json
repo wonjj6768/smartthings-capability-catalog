@@ -1,0 +1,69 @@
+{
+    "tag": "fr-CA",
+    "label": "État de verrouillage",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "État de verrouillage",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Déverrouillé temporairement"
+                    },
+                    "not fully locked": {
+                        "label": "Pas complètement verrouillé(e)"
+                    },
+                    "unlatched": {
+                        "label": "Déverrouillé"
+                    },
+                    "locked": {
+                        "label": "Verrouillé"
+                    },
+                    "unlocked": {
+                        "label": "Déverrouillé"
+                    },
+                    "unknown": {
+                        "label": "Inconnu"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Déverr.",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Déverrouiller",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Verr.",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

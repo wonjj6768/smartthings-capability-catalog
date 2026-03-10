@@ -1,0 +1,53 @@
+{
+    "tag": "pt-PT",
+    "label": "Modo do humidificador",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Modo do humidificador",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "Miejsce {{device.label}} miało {{attribute}} o wartości {{value}}.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automático"
+                    },
+                    "high": {
+                        "label": "Alto"
+                    },
+                    "low": {
+                        "label": "Fraco"
+                    },
+                    "medium": {
+                        "label": "Médio"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automático"
+                        },
+                        "high": {
+                            "label": "Alto"
+                        },
+                        "low": {
+                            "label": "Fraco"
+                        },
+                        "medium": {
+                            "label": "Médio"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

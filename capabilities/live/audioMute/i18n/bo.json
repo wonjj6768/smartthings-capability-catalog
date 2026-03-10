@@ -1,0 +1,44 @@
+{
+    "tag": "bo",
+    "label": "ཟླ་སྒྲོས་སྒྲ་འཇགས།",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "ཟླ་སྒྲོས་སྒྲ་འཇགས།",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "已取消静音"
+                    },
+                    "muted": {
+                        "label": "སྒྲ་འཇགས་སུ་བཏང་ཟིན།"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Sound off",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Sound on",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

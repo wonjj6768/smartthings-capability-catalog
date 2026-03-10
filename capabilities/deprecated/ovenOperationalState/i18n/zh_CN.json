@@ -1,0 +1,138 @@
+{
+    "tag": "zh-CN",
+    "label": "Oven Operational State",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "完成时间",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "机器状态",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "运行中"
+                    },
+                    "paused": {
+                        "label": "已暂停"
+                    },
+                    "ready": {
+                        "label": "准备就绪"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "进程",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "支持的机器状态",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "运行中"
+                    },
+                    "paused": {
+                        "label": "已暂停"
+                    },
+                    "ready": {
+                        "label": "准备就绪"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "烤箱作业状态",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "清洁"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "预制热"
+                    },
+                    "rinsing": {
+                        "label": "漂洗"
+                    },
+                    "ready": {
+                        "label": "准备就绪"
+                    },
+                    "draining": {
+                        "label": "排水"
+                    },
+                    "cooling": {
+                        "label": "制冷"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "烹饪"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "运行时间",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the oven to this state"
+                }
+            }
+        }
+    }
+}

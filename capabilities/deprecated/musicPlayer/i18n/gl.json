@@ -1,0 +1,157 @@
+{
+    "tag": "gl",
+    "label": "Music Player",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "Descrición da pista",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "Volume",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "Silenciar",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Activar son"
+                    },
+                    "muted": {
+                        "label": "Silenciar"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "Datos da pista",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "Actualizouse {{attribute}} de {{device.label}}",
+            "i18n": {}
+        },
+        "status": {
+            "label": "Estado",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "Reproducir"
+                    },
+                    "paused": {
+                        "label": "En pausa"
+                    },
+                    "stopped": {
+                        "label": "Detido"
+                    },
+                    "standby": {
+                        "label": "En espera"
+                    },
+                    "stop": {
+                        "label": "Parar"
+                    },
+                    "playing": {
+                        "label": "Reproducindo"
+                    },
+                    "pause": {
+                        "label": "Deter"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Reproducir",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Deter",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Anterior",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Seguinte",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Silenciar",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Activar son",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Pausa",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

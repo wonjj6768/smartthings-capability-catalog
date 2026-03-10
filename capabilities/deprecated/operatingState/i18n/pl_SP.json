@@ -1,0 +1,65 @@
+{
+    "tag": "pl-SP",
+    "label": "Stan masziny",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "machineState": {
+            "label": "Stan masziny",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Działa"
+                    },
+                    "paused": {
+                        "label": "Zapauzowane"
+                    },
+                    "ready": {
+                        "label": "Fertich"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "States supported by the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "running"
+                    },
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "ready": {
+                        "label": "ready"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "Działa"
+                        },
+                        "paused": {
+                            "label": "Zapauzowane"
+                        },
+                        "ready": {
+                            "label": "Fertich"
+                        }
+                    },
+                    "description": "Set the machine to this state"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,83 @@
+{
+    "tag": "ta-IN",
+    "label": "இயக்க முறை",
+    "description": "Allows for setting the operation mode on a pump.",
+    "attributes": {
+        "operationMode": {
+            "label": "Operation Mode",
+            "description": "The operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "Normal"
+                    },
+                    "localSetting": {
+                        "label": "localSetting"
+                    },
+                    "maximum": {
+                        "label": "Maximum"
+                    },
+                    "minimum": {
+                        "label": "Minimum"
+                    }
+                }
+            }
+        },
+        "supportedOperationModes": {
+            "label": "supported operation modes",
+            "description": "Supported operation modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "currentOperationMode": {
+            "label": "இயக்க முறை",
+            "description": "The current effective operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "சாதாரண"
+                    },
+                    "localSetting": {
+                        "label": "உள்ளகம்"
+                    },
+                    "maximum": {
+                        "label": "அதிகபட்சம்"
+                    },
+                    "minimum": {
+                        "label": "குறைந்தபட்சம்"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setOperationMode": {
+            "label": "setOperationMode",
+            "description": "Set the operation mode",
+            "arguments": {
+                "operationMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "சாதாரண"
+                        },
+                        "localSetting": {
+                            "label": "உள்ளகம்"
+                        },
+                        "maximum": {
+                            "label": "அதிகபட்சம்"
+                        },
+                        "minimum": {
+                            "label": "குறைந்தபட்சம்"
+                        },
+                        "local": {
+                            "label": "உள்ளகம்"
+                        }
+                    },
+                    "description": "The operation mode to set the device to"
+                }
+            }
+        }
+    }
+}

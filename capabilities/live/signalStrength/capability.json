@@ -1,0 +1,49 @@
+{
+    "id": "signalStrength",
+    "version": 1,
+    "status": "live",
+    "name": "Signal Strength",
+    "ephemeral": false,
+    "attributes": {
+        "lqi": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 255
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "rssi": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "number",
+                        "minimum": -200,
+                        "maximum": 0
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "dBm"
+                        ],
+                        "default": "dBm"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

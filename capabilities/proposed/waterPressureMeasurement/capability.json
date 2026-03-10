@@ -1,0 +1,54 @@
+{
+    "id": "waterPressureMeasurement",
+    "version": 1,
+    "status": "proposed",
+    "name": "Water Pressure Measurement",
+    "ephemeral": false,
+    "attributes": {
+        "pressure": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "number",
+                        "minimum": 0
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "psi",
+                            "kPa",
+                            "bar"
+                        ],
+                        "default": "psi"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "pressureAlarm": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "low",
+                            "high"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

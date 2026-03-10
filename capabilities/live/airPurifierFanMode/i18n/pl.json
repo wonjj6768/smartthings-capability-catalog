@@ -1,0 +1,83 @@
+{
+    "tag": "pl",
+    "label": "Tryb wentylatora oczyszczacza powietrza",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Tryb wentylatora oczyszczacza powietrza",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Zegarek"
+                    },
+                    "auto": {
+                        "label": "Automatycznie"
+                    },
+                    "high": {
+                        "label": "Mocno"
+                    },
+                    "low": {
+                        "label": "Słabo"
+                    },
+                    "windFree": {
+                        "label": "Brak nadmuchu"
+                    },
+                    "medium": {
+                        "label": "Średnio"
+                    },
+                    "quiet": {
+                        "label": "Cicho"
+                    },
+                    "off": {
+                        "label": "Wyłączone"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Zegarek"
+                        },
+                        "high": {
+                            "label": "Mocno"
+                        },
+                        "auto": {
+                            "label": "Automatycznie"
+                        },
+                        "windFree": {
+                            "label": "Brak nadmuchu"
+                        },
+                        "low": {
+                            "label": "Słabo"
+                        },
+                        "medium": {
+                            "label": "Średnio"
+                        },
+                        "quiet": {
+                            "label": "Cicho"
+                        },
+                        "off": {
+                            "label": "Wyłączone"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

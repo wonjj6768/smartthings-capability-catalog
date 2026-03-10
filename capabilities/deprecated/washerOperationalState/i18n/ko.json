@@ -1,0 +1,94 @@
+{
+    "tag": "ko",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "완료 시간",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "기기 상태",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "중지"
+                    },
+                    "run": {
+                        "label": "작동 중"
+                    },
+                    "pause": {
+                        "label": "일시 정지"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "세척기 작동 상태",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "스팀 세척"
+                    },
+                    "weightSensing": {
+                        "label": "무게 감지"
+                    },
+                    "drying": {
+                        "label": "건조"
+                    },
+                    "spin": {
+                        "label": "회전"
+                    },
+                    "cooling": {
+                        "label": "식힘"
+                    },
+                    "preWash": {
+                        "label": "예비 세척"
+                    },
+                    "wash": {
+                        "label": "세척"
+                    },
+                    "wrinklePrevent": {
+                        "label": "주름 방지"
+                    },
+                    "delayWash": {
+                        "label": "지연 세척"
+                    },
+                    "finish": {
+                        "label": "마침"
+                    },
+                    "none": {
+                        "label": "없음"
+                    },
+                    "rinse": {
+                        "label": "헹굼"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "지원되는 기기 상태",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

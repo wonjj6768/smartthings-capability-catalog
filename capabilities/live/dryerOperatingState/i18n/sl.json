@@ -1,0 +1,113 @@
+{
+    "tag": "sl",
+    "label": "Sušilni stroj",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Čas zaključka",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stanje naprave",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Ustavljeno"
+                    },
+                    "run": {
+                        "label": "Sušenje"
+                    },
+                    "pause": {
+                        "label": "Začasno ustavljeno"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Podprto stanje naprave",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Sušilni stroj",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Preverjanje teže"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Preprečevanje gubanja"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Konec zakasnitve"
+                    },
+                    "finished": {
+                        "label": "Končano"
+                    },
+                    "none": {
+                        "label": "Brez"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Sušenje"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Ohlajanje"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Ustavljeno"
+                        },
+                        "run": {
+                            "label": "Sušenje"
+                        },
+                        "pause": {
+                            "label": "Začasno ustavljeno"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

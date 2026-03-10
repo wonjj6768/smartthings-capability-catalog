@@ -1,0 +1,116 @@
+{
+    "tag": "kn-IN",
+    "label": "ವಾಶರ್",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ಸಾಧನ ಸ್ಥಿತಿ",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "ನಿಂತಿದೆ"
+                    },
+                    "run": {
+                        "label": "ವಾಶ್"
+                    },
+                    "pause": {
+                        "label": "ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "ವಾಶರ್",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI ರಿನ್ಸ್"
+                    },
+                    "weightSensing": {
+                        "label": "ತೂಕ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತಿದೆ"
+                    },
+                    "wash": {
+                        "label": "ವಾಶ್"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ಸುಕ್ಕು ತಡೆಗಟ್ಟುವುದು"
+                    },
+                    "delayWash": {
+                        "label": "ವಿಳಂಬ ಅಂತ್ಯ"
+                    },
+                    "none": {
+                        "label": "ಯಾವುದೂ ಇಲ್ಲ"
+                    },
+                    "airWash": {
+                        "label": "ಏರ್ ವಾಶ್"
+                    },
+                    "aIWash": {
+                        "label": "AI ವಾಶ್"
+                    },
+                    "drying": {
+                        "label": "ಶುಷ್ಕ"
+                    },
+                    "spin": {
+                        "label": "ತಿರುಗು"
+                    },
+                    "aISpin": {
+                        "label": "AI ಸ್ಪಿನ್"
+                    },
+                    "cooling": {
+                        "label": "ತಣ್ಣಗಾಗುತ್ತಿದೆ"
+                    },
+                    "preWash": {
+                        "label": "ಪ್ರೀ-ವಾಶಿಂಗ್"
+                    },
+                    "finish": {
+                        "label": "ಮುಕ್ತಾಯಗೊಂಡಿದೆ"
+                    },
+                    "rinse": {
+                        "label": "ನೆನೆಸಿ"
+                    },
+                    "freezeProtection": {
+                        "label": "ಫ್ರೀಜ್ ರಕ್ಷಣೆ"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ನಿಂತಿದೆ"
+                        },
+                        "run": {
+                            "label": "ವಾಶ್"
+                        },
+                        "pause": {
+                            "label": "ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

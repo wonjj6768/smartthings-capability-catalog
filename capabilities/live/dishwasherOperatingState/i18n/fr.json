@@ -1,0 +1,107 @@
+{
+    "tag": "fr",
+    "label": "Lave-vaisselle",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Heure de fin",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Statut de l'appareil",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Prêt"
+                    },
+                    "run": {
+                        "label": "En marche"
+                    },
+                    "pause": {
+                        "label": "En pause"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Statut de machine pris en charge",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Lave-vaisselle",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Trempage"
+                    },
+                    "drying": {
+                        "label": "Séchage"
+                    },
+                    "spin": {
+                        "label": "Essorage"
+                    },
+                    "cooling": {
+                        "label": "Refroidissement"
+                    },
+                    "wash": {
+                        "label": "Lavage"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Anti-froissage"
+                    },
+                    "finish": {
+                        "label": "Terminé"
+                    },
+                    "prewash": {
+                        "label": "Prélavage"
+                    },
+                    "airwash": {
+                        "label": "Lavage à l'air"
+                    },
+                    "rinse": {
+                        "label": "Rinçage"
+                    },
+                    "unknown": {
+                        "label": "Inconnu"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Annuler"
+                        },
+                        "run": {
+                            "label": "Lancer"
+                        },
+                        "pause": {
+                            "label": "Pause"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

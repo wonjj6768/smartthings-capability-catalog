@@ -1,0 +1,69 @@
+{
+    "tag": "pl",
+    "label": "Stan blokady",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Stan blokady",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Odblokowano tymczasowo"
+                    },
+                    "not fully locked": {
+                        "label": "Niecałkowicie zablokowane"
+                    },
+                    "unlatched": {
+                        "label": "Otwarto"
+                    },
+                    "locked": {
+                        "label": "Zablokowano"
+                    },
+                    "unlocked": {
+                        "label": "Odblokowano"
+                    },
+                    "unknown": {
+                        "label": "Nieznany"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Otwórz",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Otwórz",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Zablokuj",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

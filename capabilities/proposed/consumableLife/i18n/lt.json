@@ -1,0 +1,44 @@
+{
+    "tag": "lt",
+    "label": "Keičiamosios priemonės keitimas",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Keičiamosios priemonės keitimas",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Filtras"
+                    },
+                    "diffuser": {
+                        "label": "Difuzorius"
+                    },
+                    "desiccant": {
+                        "label": "Džioviklis"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Paskutinio keitimo data",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Atstatyti",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

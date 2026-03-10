@@ -1,0 +1,91 @@
+{
+    "tag": "de",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Zeitpunkt der Fertigstellung",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} von {{device.label}} war: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Maschinenstatus",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} von {{device.label}} war: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Beenden"
+                    },
+                    "run": {
+                        "label": "Ausführen"
+                    },
+                    "pause": {
+                        "label": "Pause"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Status der unterstützten Maschine",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} von {{device.label}} war: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Status der Spülmaschinenaufgabe",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} von {{device.label}} war: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Vortrocknen"
+                    },
+                    "drying": {
+                        "label": "Trocknen"
+                    },
+                    "spin": {
+                        "label": "Drehen"
+                    },
+                    "cooling": {
+                        "label": "Kühlen"
+                    },
+                    "wash": {
+                        "label": "Waschen"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Feinwaschen"
+                    },
+                    "finish": {
+                        "label": "Beenden"
+                    },
+                    "prewash": {
+                        "label": "Vorwaschen"
+                    },
+                    "airwash": {
+                        "label": "Luftwäsche"
+                    },
+                    "rinse": {
+                        "label": "Spülen"
+                    },
+                    "unknown": {
+                        "label": "Unbekannt"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

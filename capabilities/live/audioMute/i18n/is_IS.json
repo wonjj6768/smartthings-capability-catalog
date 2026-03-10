@@ -1,0 +1,44 @@
+{
+    "tag": "is-IS",
+    "label": "Þagga hljóð",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Þagga hljóð",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Kveikt á hljóði"
+                    },
+                    "muted": {
+                        "label": "Þaggað"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Slökkt á hljóði",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Kveikt á hljóði",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

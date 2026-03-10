@@ -1,0 +1,53 @@
+{
+    "tag": "sl",
+    "label": "Način vlažilnika",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Način vlažilnika",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{attribute}} v {{device.label}} ste nastavili na {{value}}.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Samodejno"
+                    },
+                    "high": {
+                        "label": "Visoko"
+                    },
+                    "low": {
+                        "label": "Nizko"
+                    },
+                    "medium": {
+                        "label": "Srednje"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Samodejno"
+                        },
+                        "high": {
+                            "label": "Visoko"
+                        },
+                        "low": {
+                            "label": "Nizko"
+                        },
+                        "medium": {
+                            "label": "Srednje"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

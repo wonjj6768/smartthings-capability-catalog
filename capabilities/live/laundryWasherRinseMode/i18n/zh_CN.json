@@ -1,0 +1,60 @@
+{
+    "tag": "zh-CN",
+    "label": "漂洗模式",
+    "description": "Allows for the control of the laundry washer rinse mode.",
+    "attributes": {
+        "rinseMode": {
+            "label": "漂洗模式",
+            "description": "Mode representing the number of rinse cycles performed by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "正常"
+                    },
+                    "max": {
+                        "label": "最大值"
+                    },
+                    "extra": {
+                        "label": "额外"
+                    },
+                    "none": {
+                        "label": "无"
+                    }
+                }
+            }
+        },
+        "supportedRinseModes": {
+            "label": "supported rinse modes",
+            "description": "Rinse modes supported by the laundry washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRinseMode": {
+            "label": "setRinseMode",
+            "description": "Set the laundry washer rinse mode",
+            "arguments": {
+                "rinseMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "正常"
+                        },
+                        "max": {
+                            "label": "最大值"
+                        },
+                        "extra": {
+                            "label": "额外"
+                        },
+                        "none": {
+                            "label": "无"
+                        }
+                    },
+                    "label": "Rinse Mode",
+                    "description": "Set the laundry washer rinse mode to rinse, none, normal, extra or max"
+                }
+            }
+        }
+    }
+}

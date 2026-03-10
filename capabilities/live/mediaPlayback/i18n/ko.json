@@ -1,0 +1,77 @@
+{
+    "tag": "ko",
+    "label": "미디어 재생",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "지원되는 재생 명령",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{device.label}}의 {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "미디어 재생",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "일시중지"
+                    },
+                    "stopped": {
+                        "label": "중지"
+                    },
+                    "rewinding": {
+                        "label": "되감기"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "재생"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "재생",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "중지",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "되감기",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "빨리감기",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "일시중지",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

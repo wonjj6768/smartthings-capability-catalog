@@ -1,0 +1,50 @@
+{
+    "id": "windowShadeLevel",
+    "version": 1,
+    "status": "live",
+    "name": "Window Shade Level",
+    "ephemeral": false,
+    "attributes": {
+        "shadeLevel": {
+            "schema": {
+                "title": "IntegerPercent",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "%"
+                        ],
+                        "default": "%"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setShadeLevel"
+        }
+    },
+    "commands": {
+        "setShadeLevel": {
+            "arguments": [
+                {
+                    "name": "shadeLevel",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setShadeLevel"
+        }
+    }
+}

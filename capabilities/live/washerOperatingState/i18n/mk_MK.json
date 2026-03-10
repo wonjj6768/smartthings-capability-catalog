@@ -1,0 +1,116 @@
+{
+    "tag": "mk-MK",
+    "label": "Машина за перење алишта",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Состојба на уредот",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Запрено"
+                    },
+                    "run": {
+                        "label": "Миење"
+                    },
+                    "pause": {
+                        "label": "Паузирано"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Машина за перење алишта",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Миење со напредна интелигенција"
+                    },
+                    "weightSensing": {
+                        "label": "Проверка на тежината"
+                    },
+                    "wash": {
+                        "label": "Миење"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Спречување на гужвање"
+                    },
+                    "delayWash": {
+                        "label": "Крај на одложување"
+                    },
+                    "none": {
+                        "label": "Нема"
+                    },
+                    "airWash": {
+                        "label": "Воздушно миење"
+                    },
+                    "aIWash": {
+                        "label": "Перење со напредна интелигенција"
+                    },
+                    "drying": {
+                        "label": "Сушење"
+                    },
+                    "spin": {
+                        "label": "Центрифуга"
+                    },
+                    "aISpin": {
+                        "label": "Центрифугирање со напредна интелигенција"
+                    },
+                    "cooling": {
+                        "label": "Ладење"
+                    },
+                    "preWash": {
+                        "label": "Предмиење"
+                    },
+                    "finish": {
+                        "label": "Завршено"
+                    },
+                    "rinse": {
+                        "label": "Исплакнете"
+                    },
+                    "freezeProtection": {
+                        "label": "Замрзни ја заштитата"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Запрено"
+                        },
+                        "run": {
+                            "label": "Миење"
+                        },
+                        "pause": {
+                            "label": "Паузирано"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

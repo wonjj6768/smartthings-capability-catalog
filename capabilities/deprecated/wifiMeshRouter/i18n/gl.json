@@ -1,0 +1,95 @@
+{
+    "tag": "gl",
+    "label": "Wifi Mesh Router",
+    "description": "Allows for basic control of a mesh router",
+    "attributes": {
+        "disconnectedRouterCount": {
+            "label": "Cómputo de router desconectado",
+            "description": "A numeric representation of the quantity of disconnected routers in the mesh network",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "wifiGuestNetworkStatus": {
+            "label": "Estado de rede invitada Wi-Fi",
+            "description": "The current state of the guest network.  Possible values are \"enabled\", \"disabled\", and \"not configured\"",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "disabled"
+                    },
+                    "not configured": {
+                        "label": "not configured"
+                    },
+                    "enabled": {
+                        "label": "enabled"
+                    }
+                }
+            }
+        },
+        "connectedRouterCount": {
+            "label": "Cómputo de router conectado",
+            "description": "A numeric representation of the quantity of connected routers in the mesh network",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "connectedDeviceCount": {
+            "label": "Cómputo de dispositivo conectado",
+            "description": "A numeric representation of the quantity of connected WiFi devices in the network",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "wifiNetworkName": {
+            "label": "Nome de rede Wi-Fi",
+            "description": "A string representation of the primary WiFi network name",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "wifiGuestNetworkName": {
+            "label": "Nome de rede invitada Wi-Fi",
+            "description": "A string representation of the guest WiFi network name",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "wifiNetworkStatus": {
+            "label": "Estado de rede Wi-Fi",
+            "description": "The current state of the primary network.  Possible values are \"enabled\", \"disabled\", and \"not configured\"",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "disabled"
+                    },
+                    "not configured": {
+                        "label": "not configured"
+                    },
+                    "enabled": {
+                        "label": "enabled"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "enableWifiGuestNetwork": {
+            "label": "enableWifiGuestNetwork",
+            "description": "Enable the guest WiFi network",
+            "arguments": {}
+        },
+        "disableWifiNetwork": {
+            "label": "disableWifiNetwork",
+            "description": "Disable the primary WiFi network",
+            "arguments": {}
+        },
+        "enableWifiNetwork": {
+            "label": "enableWifiNetwork",
+            "description": "Enable the primary WiFi network",
+            "arguments": {}
+        },
+        "disableWifiGuestNetwork": {
+            "label": "disableWifiGuestNetwork",
+            "description": "Disable the guest WiFi network",
+            "arguments": {}
+        }
+    }
+}

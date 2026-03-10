@@ -1,0 +1,116 @@
+{
+    "tag": "my-MM",
+    "label": "အဝတ်လျှော်စက်",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ကိရိယာ အခြေအနေ",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "ရပ်ထားသည်"
+                    },
+                    "run": {
+                        "label": "ဆေးကြောရန်"
+                    },
+                    "pause": {
+                        "label": "ခဏရပ်ထားသည်"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "အဝတ်လျှော်စက်",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI ရေဆေး"
+                    },
+                    "weightSensing": {
+                        "label": "အလေးချိန်စစ်ဆေးခြင်း"
+                    },
+                    "wash": {
+                        "label": "ဆေးကြောရန်"
+                    },
+                    "wrinklePrevent": {
+                        "label": "အရေးအကြောင်း ကာကွယ်ခြင်း"
+                    },
+                    "delayWash": {
+                        "label": "သတ်မှတ်ထားချိန်တွင် ပြီးဆုံးစေခြင်း"
+                    },
+                    "none": {
+                        "label": "ဘာမျှမရှိပါ"
+                    },
+                    "airWash": {
+                        "label": "လေသလပ်ခံခြင်း"
+                    },
+                    "aIWash": {
+                        "label": "AI လျှော်"
+                    },
+                    "drying": {
+                        "label": "အခြောက်ခံနေသည်"
+                    },
+                    "spin": {
+                        "label": "လှည့်ပါ"
+                    },
+                    "aISpin": {
+                        "label": "AI လှည့်"
+                    },
+                    "cooling": {
+                        "label": "အအေးခံနေသည်"
+                    },
+                    "preWash": {
+                        "label": "အကြို-လျှော်ဖွပ်ခြင်း"
+                    },
+                    "finish": {
+                        "label": "ပြီးပါပြီ"
+                    },
+                    "rinse": {
+                        "label": "ရေဆေးရန်"
+                    },
+                    "freezeProtection": {
+                        "label": "ရေခဲခြင်းမှ ကာကွယ်ပေးမှု"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ရပ်ထားသည်"
+                        },
+                        "run": {
+                            "label": "ဆေးကြောရန်"
+                        },
+                        "pause": {
+                            "label": "ခဏရပ်ထားသည်"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

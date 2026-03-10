@@ -1,0 +1,45 @@
+{
+    "id": "statelessPowerButton",
+    "version": 1,
+    "status": "live",
+    "name": "Stateless Power Button",
+    "ephemeral": false,
+    "attributes": {
+        "availablePowerButtons": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "powerOn",
+                                "powerOff"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setButton": {
+            "arguments": [
+                {
+                    "name": "button",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "powerOn",
+                            "powerOff"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setButton"
+        }
+    }
+}

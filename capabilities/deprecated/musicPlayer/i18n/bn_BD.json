@@ -1,0 +1,157 @@
+{
+    "tag": "bn-BD",
+    "label": "মিউজিক প্লেয়ার",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "ট্র্যাকের বিবরণ",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "ভলিউম",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "মৌন",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "নীরবমুক্ত"
+                    },
+                    "muted": {
+                        "label": "মৌন"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "মিডিয়া ট্র্যাক নিয়ন্ত্রণ",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{device.label}} এর {{attribute}} আপডেট করা হয়েছিল",
+            "i18n": {}
+        },
+        "status": {
+            "label": "status",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "চালু"
+                    },
+                    "paused": {
+                        "label": "বিরতি"
+                    },
+                    "stopped": {
+                        "label": "থেমে গেছে"
+                    },
+                    "standby": {
+                        "label": "স্ট্যান্ডবাই"
+                    },
+                    "stop": {
+                        "label": "বন্ধ"
+                    },
+                    "playing": {
+                        "label": "প্লে করা হচ্ছে"
+                    },
+                    "pause": {
+                        "label": "বিরতি"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "চালু",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "বন্ধ",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "পূর্ববর্তী",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "পরবর্তী",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "মৌন",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "নীরবমুক্ত",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "বিরতি",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

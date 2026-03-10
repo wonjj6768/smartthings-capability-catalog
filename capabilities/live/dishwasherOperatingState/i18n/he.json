@@ -1,0 +1,107 @@
+{
+    "tag": "iw",
+    "label": "מדיח כלים",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "סטטוס המכשיר",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "מוכן"
+                    },
+                    "run": {
+                        "label": "מופעל"
+                    },
+                    "pause": {
+                        "label": "מושהה"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "מדיח כלים",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "בתהליכי ייבוש"
+                    },
+                    "spin": {
+                        "label": "סחיטה"
+                    },
+                    "cooling": {
+                        "label": "בתהליכי התקררות"
+                    },
+                    "wash": {
+                        "label": "בתהליכי כיבוס"
+                    },
+                    "wrinklePrevent": {
+                        "label": "מניעת קימוט"
+                    },
+                    "finish": {
+                        "label": "הסתיים"
+                    },
+                    "prewash": {
+                        "label": "טרום-רחיצה"
+                    },
+                    "airwash": {
+                        "label": "ניקוי יבש"
+                    },
+                    "rinse": {
+                        "label": "שטיפה"
+                    },
+                    "unknown": {
+                        "label": "לא ידוע"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ביטול"
+                        },
+                        "run": {
+                            "label": "התחל"
+                        },
+                        "pause": {
+                            "label": "השהה"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

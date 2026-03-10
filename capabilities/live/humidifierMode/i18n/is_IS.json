@@ -1,0 +1,53 @@
+{
+    "tag": "is-IS",
+    "label": "Stilling rakatækis",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Stilling rakatækis",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Sjálfvirkt"
+                    },
+                    "high": {
+                        "label": "Hátt"
+                    },
+                    "low": {
+                        "label": "Lágt"
+                    },
+                    "medium": {
+                        "label": "Miðlungs"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Sjálfvirkt"
+                        },
+                        "high": {
+                            "label": "Hátt"
+                        },
+                        "low": {
+                            "label": "Lágt"
+                        },
+                        "medium": {
+                            "label": "Miðlungs"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

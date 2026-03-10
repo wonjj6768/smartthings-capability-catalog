@@ -1,0 +1,116 @@
+{
+    "tag": "nl",
+    "label": "Wasmachine",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Voltooiingstijd",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Apparaatstatus",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Gestopt"
+                    },
+                    "run": {
+                        "label": "Wassen"
+                    },
+                    "pause": {
+                        "label": "Onderbroken"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Wasmachine",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI spoelen"
+                    },
+                    "weightSensing": {
+                        "label": "Gewicht controleren"
+                    },
+                    "wash": {
+                        "label": "Wassen"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Kreukels voorkomen"
+                    },
+                    "delayWash": {
+                        "label": "Einde uitstellen"
+                    },
+                    "none": {
+                        "label": "Geen"
+                    },
+                    "airWash": {
+                        "label": "Luchtwassysteem"
+                    },
+                    "aIWash": {
+                        "label": "AI wassen"
+                    },
+                    "drying": {
+                        "label": "Drogen"
+                    },
+                    "spin": {
+                        "label": "Centrifugeren"
+                    },
+                    "aISpin": {
+                        "label": "AI centrifugeren"
+                    },
+                    "cooling": {
+                        "label": "Afkoelen"
+                    },
+                    "preWash": {
+                        "label": "Voorwas"
+                    },
+                    "finish": {
+                        "label": "Voltooid"
+                    },
+                    "rinse": {
+                        "label": "Spoelen"
+                    },
+                    "freezeProtection": {
+                        "label": "Vorstbescherming"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Ondersteunde machinestatus",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Gestopt"
+                        },
+                        "run": {
+                            "label": "Wassen"
+                        },
+                        "pause": {
+                            "label": "Onderbroken"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

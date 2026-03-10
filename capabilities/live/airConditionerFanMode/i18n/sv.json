@@ -1,0 +1,149 @@
+{
+    "tag": "sv",
+    "label": "Vindstyrka",
+    "description": "Maintains and sets the state of an air conditioner's fan",
+    "attributes": {
+        "fanMode": {
+            "label": "Vindstyrka",
+            "description": "The current mode of the fan",
+            "displayTemplate": "El {{attribute}} de {{device.label}} era {{value}}.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "max": {
+                        "label": "max"
+                    },
+                    "turbo": {
+                        "label": "turbo"
+                    },
+                    "medium": {
+                        "label": "Medel"
+                    },
+                    "off": {
+                        "label": "Av"
+                    },
+                    "smart": {
+                        "label": "smart"
+                    },
+                    "sleep": {
+                        "label": "sleep"
+                    },
+                    "1": {
+                        "label": "1"
+                    },
+                    "2": {
+                        "label": "2"
+                    },
+                    "high": {
+                        "label": "Hög"
+                    },
+                    "3": {
+                        "label": "3"
+                    },
+                    "4": {
+                        "label": "4"
+                    },
+                    "windfree": {
+                        "label": "Utan blåst"
+                    },
+                    "low": {
+                        "label": "Låg"
+                    },
+                    "5": {
+                        "label": "5"
+                    },
+                    "quite": {
+                        "label": "quite"
+                    },
+                    "quiet": {
+                        "label": "Tyst"
+                    },
+                    "pet": {
+                        "label": "pet"
+                    }
+                }
+            }
+        },
+        "supportedAcFanModes": {
+            "label": "supportedAcFanModes",
+            "description": "The complete list of air conditioner fan modes that are fully supported by a given device\n",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "availableAcFanModes": {
+            "label": "available ac fan modes",
+            "description": "The currently available air conditioner fan modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableAcFanModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "Vindstyrka",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "max": {
+                            "label": "max"
+                        },
+                        "turbo": {
+                            "label": "turbo"
+                        },
+                        "medium": {
+                            "label": "Medel"
+                        },
+                        "smart": {
+                            "label": "smart"
+                        },
+                        "off": {
+                            "label": "Av"
+                        },
+                        "sleep": {
+                            "label": "sleep"
+                        },
+                        "1": {
+                            "label": "1"
+                        },
+                        "2": {
+                            "label": "2"
+                        },
+                        "high": {
+                            "label": "Hög"
+                        },
+                        "3": {
+                            "label": "3"
+                        },
+                        "windfree": {
+                            "label": "Utan blåst"
+                        },
+                        "4": {
+                            "label": "4"
+                        },
+                        "low": {
+                            "label": "Låg"
+                        },
+                        "5": {
+                            "label": "5"
+                        },
+                        "quite": {
+                            "label": "quite"
+                        },
+                        "quiet": {
+                            "label": "Tyst"
+                        },
+                        "pet": {
+                            "label": "pet"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

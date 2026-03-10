@@ -1,0 +1,47 @@
+{
+    "tag": "lt",
+    "label": "Režimas",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Režimas",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Stiprus"
+                    },
+                    "regular": {
+                        "label": "Vidutinis"
+                    },
+                    "lowHeat": {
+                        "label": "Žemas"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Stiprus"
+                        },
+                        "lowHeat": {
+                            "label": "Žemas"
+                        },
+                        "regular": {
+                            "label": "Vidutinis"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

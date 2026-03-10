@@ -1,0 +1,44 @@
+{
+    "tag": "vi",
+    "label": "Tắt âm thanh",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Tắt âm thanh",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Đã bật âm"
+                    },
+                    "muted": {
+                        "label": "Đã tắt âm"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Tắt âm thanh",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Bật âm thanh",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

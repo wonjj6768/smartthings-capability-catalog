@@ -1,0 +1,116 @@
+{
+    "tag": "eu",
+    "label": "Washer Operating State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Osatze ordua",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Makinaren egoera",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Gelditu"
+                    },
+                    "run": {
+                        "label": "Exekutatu"
+                    },
+                    "pause": {
+                        "label": "Pausatu"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Garbigailuaren lanaren egoera",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "aIRinse"
+                    },
+                    "weightSensing": {
+                        "label": "Pisua neurtzea"
+                    },
+                    "wash": {
+                        "label": "Garbitu"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Galarazi zimurrak"
+                    },
+                    "delayWash": {
+                        "label": "Garbiketa atzeratua"
+                    },
+                    "none": {
+                        "label": "Bat ere ez"
+                    },
+                    "airWash": {
+                        "label": "Aire bidezko garbiketa"
+                    },
+                    "aIWash": {
+                        "label": "aIWash"
+                    },
+                    "drying": {
+                        "label": "Lehortzen"
+                    },
+                    "spin": {
+                        "label": "Zentrifugatu"
+                    },
+                    "aISpin": {
+                        "label": "aISpin"
+                    },
+                    "cooling": {
+                        "label": "Hozten"
+                    },
+                    "preWash": {
+                        "label": "Aurregarbitu"
+                    },
+                    "finish": {
+                        "label": "Amaitu"
+                    },
+                    "rinse": {
+                        "label": "Kendu xaboia"
+                    },
+                    "freezeProtection": {
+                        "label": "Izoztearen aurkako babesa"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Makina bateragarriaren egoera",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Gelditu da"
+                        },
+                        "run": {
+                            "label": "Garbitzen"
+                        },
+                        "pause": {
+                            "label": "Pausatuta"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

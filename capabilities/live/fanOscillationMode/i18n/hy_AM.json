@@ -1,0 +1,152 @@
+{
+    "tag": "hy-AM",
+    "label": "Օդափոխիչի տատանում",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "Օդափոխիչի տատանում",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Բոլորը"
+                    },
+                    "individual": {
+                        "label": "Անհատական"
+                    },
+                    "indirect": {
+                        "label": "Անուղղակի"
+                    },
+                    "wide": {
+                        "label": "Լայն"
+                    },
+                    "direct": {
+                        "label": "Ուղիղ"
+                    },
+                    "mid": {
+                        "label": "Միջին"
+                    },
+                    "vertical": {
+                        "label": "Ուղղաձիգ"
+                    },
+                    "off": {
+                        "label": "Անջատել"
+                    },
+                    "horizontal": {
+                        "label": "Հորիզոն."
+                    },
+                    "fixedLeft": {
+                        "label": "Ձախ"
+                    },
+                    "swing": {
+                        "label": "Տարուբերում"
+                    },
+                    "rightZone": {
+                        "label": "Աջ գոտի"
+                    },
+                    "far": {
+                        "label": "Երկար"
+                    },
+                    "spot": {
+                        "label": "Կետ"
+                    },
+                    "fixedRight": {
+                        "label": "Աջ"
+                    },
+                    "fixedCenter": {
+                        "label": "Կենտրոն"
+                    },
+                    "fixed": {
+                        "label": "Սևեռուն"
+                    },
+                    "leftZone": {
+                        "label": "Ձախ գոտի"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Բոլորը"
+                        },
+                        "wide": {
+                            "label": "Լայն"
+                        },
+                        "individual": {
+                            "label": "Անհատական"
+                        },
+                        "indirect": {
+                            "label": "Անուղղակի"
+                        },
+                        "direct": {
+                            "label": "Ուղիղ"
+                        },
+                        "vertcal": {
+                            "label": "Ուղղաձիգ"
+                        },
+                        "mid": {
+                            "label": "Միջին"
+                        },
+                        "vertical": {
+                            "label": "Ուղղաձիգ"
+                        },
+                        "off": {
+                            "label": "Անջատել"
+                        },
+                        "fixedLeft": {
+                            "label": "Ձախ"
+                        },
+                        "horizontal": {
+                            "label": "Հորիզոն."
+                        },
+                        "swing": {
+                            "label": "Տարուբերում"
+                        },
+                        "rightZone": {
+                            "label": "Աջ գոտի"
+                        },
+                        "far": {
+                            "label": "Երկար"
+                        },
+                        "spot": {
+                            "label": "Կետ"
+                        },
+                        "fixedRight": {
+                            "label": "Աջ"
+                        },
+                        "fixedCenter": {
+                            "label": "Կենտրոն"
+                        },
+                        "fixed": {
+                            "label": "Սևեռուն"
+                        },
+                        "leftZone": {
+                            "label": "Ձախ գոտի"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

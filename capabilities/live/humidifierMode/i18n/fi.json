@@ -1,0 +1,53 @@
+{
+    "tag": "fi",
+    "label": "Ilmankostuttimen tila",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Ilmankostuttimen tila",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}}, {{attribute}} oli {{value}}.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automaattinen"
+                    },
+                    "high": {
+                        "label": "Korkea"
+                    },
+                    "low": {
+                        "label": "Matala"
+                    },
+                    "medium": {
+                        "label": "Normaali"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automaattinen"
+                        },
+                        "high": {
+                            "label": "Korkea"
+                        },
+                        "low": {
+                            "label": "Matala"
+                        },
+                        "medium": {
+                            "label": "Normaali"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

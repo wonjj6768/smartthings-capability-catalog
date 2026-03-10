@@ -1,0 +1,461 @@
+{
+    "tag": "ar",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "نطاق قيمة ضبط الثرموستات",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "نطاق قيمة ضبط التسخين",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "ضبط درجة الحرارة",
+            "description": "The current setpoint value",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "الأوضاع المدعومة لمروحة الثرموستات",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "الجدول",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "تم تحديث {{attribute}} لـ {{device.label}}",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "نطاق قيمة ضبط التبريد",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "حرارة التسجين",
+            "description": "The current heating setpoint",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "حرارة التبريد",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "الحالة",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "السكون"
+                    },
+                    "pending heat": {
+                        "label": "بانتظار التسخين"
+                    },
+                    "vent economizer": {
+                        "label": "موفّر التهوية"
+                    },
+                    "cooling": {
+                        "label": "التبريد"
+                    },
+                    "pending cool": {
+                        "label": "بانتظار التبريد"
+                    },
+                    "fan only": {
+                        "label": "المروحة فقط"
+                    },
+                    "heating": {
+                        "label": "التدفئة"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "درجة الحرارة",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "وضع المروحة",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "الجدول"
+                    },
+                    "auto": {
+                        "label": "تلقائي"
+                    },
+                    "circulate": {
+                        "label": "تدوير"
+                    },
+                    "on": {
+                        "label": "قيد التشغيل"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "وضع الثرموستات",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "دافئ"
+                    },
+                    "autowithreset": {
+                        "label": "تلقائي مع إعادة ضبط"
+                    },
+                    "autochangeoveractive": {
+                        "label": "التحول التلقائي نشط"
+                    },
+                    "auto": {
+                        "label": "تلقائي"
+                    },
+                    "away": {
+                        "label": "خارج المنزل"
+                    },
+                    "furnace": {
+                        "label": "فرن"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "هواء رطب"
+                    },
+                    "manual": {
+                        "label": "يدوي"
+                    },
+                    "out": {
+                        "label": "خارج"
+                    },
+                    "eco": {
+                        "label": "وضع توفير الوقود"
+                    },
+                    "energysavecool": {
+                        "label": "التبريد مع توفير الطاقة"
+                    },
+                    "autoheat": {
+                        "label": "التدفئة التلقائية"
+                    },
+                    "rush hour": {
+                        "label": "ساعة الذروة"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "نائم"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "إيقاف التسخين"
+                    },
+                    "dryair": {
+                        "label": "هواء جاف"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "تلقائي مع الوضع الاقتصادي"
+                    },
+                    "resume": {
+                        "label": "الإستئناف"
+                    },
+                    "emergency heat": {
+                        "label": "حرارة الطوارئ"
+                    },
+                    "in": {
+                        "label": "داخل"
+                    },
+                    "cool": {
+                        "label": "بارد"
+                    },
+                    "custom": {
+                        "label": "ضبط مخصص"
+                    },
+                    "dayoff": {
+                        "label": "يوم العطلة"
+                    },
+                    "energysaveheat": {
+                        "label": "التدفئة مع توفير الطاقة"
+                    },
+                    "off": {
+                        "label": "إيقاف التشغيل"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "التبريد التلقائي"
+                    },
+                    "schedule": {
+                        "label": "مجدول"
+                    },
+                    "fanonly": {
+                        "label": "المروحة فقط"
+                    },
+                    "autochangeover": {
+                        "label": "التحول التلقائي"
+                    },
+                    "frostguard": {
+                        "label": "واقي من الصقيع"
+                    },
+                    "southernaway": {
+                        "label": "الجنوب بعيداً"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "أوضاع الثرموستات المدعومة",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "وضع المروحة",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "الجدول"
+                        },
+                        "auto": {
+                            "label": "تلقائي"
+                        },
+                        "circulate": {
+                            "label": "تدوير"
+                        },
+                        "on": {
+                            "label": "قيد التشغيل"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "حرارة التبريد",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "حرارة التسجين",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "الوضع",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "دافئ"
+                        },
+                        "autochangeoveractive": {
+                            "label": "التحول التلقائي نشط"
+                        },
+                        "autowithreset": {
+                            "label": "تلقائي مع إعادة ضبط"
+                        },
+                        "auto": {
+                            "label": "تلقائي"
+                        },
+                        "away": {
+                            "label": "خارج المنزل"
+                        },
+                        "furnace": {
+                            "label": "فرن"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "هواء رطب"
+                        },
+                        "manual": {
+                            "label": "يدوي"
+                        },
+                        "out": {
+                            "label": "خارج"
+                        },
+                        "eco": {
+                            "label": "وضع توفير الوقود"
+                        },
+                        "energysavecool": {
+                            "label": "التبريد مع توفير الطاقة"
+                        },
+                        "autoheat": {
+                            "label": "التدفئة التلقائية"
+                        },
+                        "rush hour": {
+                            "label": "ساعة الذروة"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "ساعة الذروة"
+                        },
+                        "asleep": {
+                            "label": "نائم"
+                        },
+                        "emergencyheat": {
+                            "label": "حرارة الطوارئ"
+                        },
+                        "heatingoff": {
+                            "label": "إيقاف التسخين"
+                        },
+                        "dryair": {
+                            "label": "هواء جاف"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "تلقائي مع الوضع الاقتصادي"
+                        },
+                        "resume": {
+                            "label": "الإستئناف"
+                        },
+                        "emergency heat": {
+                            "label": "حرارة الطوارئ"
+                        },
+                        "in": {
+                            "label": "داخل"
+                        },
+                        "cool": {
+                            "label": "بارد"
+                        },
+                        "dayoff": {
+                            "label": "يوم العطلة"
+                        },
+                        "custom": {
+                            "label": "ضبط مخصص"
+                        },
+                        "energysaveheat": {
+                            "label": "التدفئة مع توفير الطاقة"
+                        },
+                        "off": {
+                            "label": "إيقاف التشغيل"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "التبريد التلقائي"
+                        },
+                        "schedule": {
+                            "label": "مجدول"
+                        },
+                        "hotwateronly": {
+                            "label": "الماء الساخن فقط"
+                        },
+                        "antifreezing": {
+                            "label": "مضاد للتجميد"
+                        },
+                        "fanonly": {
+                            "label": "المروحة فقط"
+                        },
+                        "autochangeover": {
+                            "label": "التحول التلقائي"
+                        },
+                        "frostguard": {
+                            "label": "واقي من الصقيع"
+                        },
+                        "southernaway": {
+                            "label": "الجنوب بعيداً"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

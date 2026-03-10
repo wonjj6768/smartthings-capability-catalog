@@ -1,0 +1,100 @@
+{
+    "tag": "pt-PT",
+    "label": "Grupo de altifalantes",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Silenciar grupo",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Som ativado"
+                    },
+                    "muted": {
+                        "label": "Silenciado"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Identificação do controlador de grupo",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Identificação agrupada",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Volume de grupo",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}} %",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Grupo de altifalantes",
+            "description": "Current role in the group",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Desagrupado"
+                    },
+                    "auxilary": {
+                        "label": "Altifalante secundário"
+                    },
+                    "primary": {
+                        "label": "Altifalante principal"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Silenciado",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Volume de grupo",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Som ativado",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

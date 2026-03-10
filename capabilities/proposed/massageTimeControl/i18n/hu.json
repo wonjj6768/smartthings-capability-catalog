@@ -1,0 +1,52 @@
+{
+    "tag": "hu",
+    "label": "Masszázs",
+    "attributes": {
+        "completionTime": {
+            "label": "Idő",
+            "description": "The completion time of the massage.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "supportedSetTimes": {
+            "label": "Supported Set Times",
+            "description": "The list of supported set times that can be used to control the massage time in minutes.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setTime": {
+            "label": "Idő",
+            "description": "Set the massage time for motion bed.",
+            "arguments": {
+                "massageTime": {
+                    "i18n": {
+                        "0": {
+                            "label": "Ki"
+                        },
+                        "60": {
+                            "label": "1 óra"
+                        },
+                        "50": {
+                            "label": "50 perc"
+                        },
+                        "40": {
+                            "label": "40 perc"
+                        },
+                        "30": {
+                            "label": "30 perc"
+                        },
+                        "20": {
+                            "label": "20 perc"
+                        },
+                        "10": {
+                            "label": "10 perc"
+                        }
+                    },
+                    "description": "The desired massage time in minutes."
+                }
+            }
+        }
+    }
+}

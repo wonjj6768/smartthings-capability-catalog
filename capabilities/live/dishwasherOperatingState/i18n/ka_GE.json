@@ -1,0 +1,107 @@
+{
+    "tag": "ka-GE",
+    "label": "ჭურჭლის სარეცხი",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "მოწყობილობის სტატუსი",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "მზადაა"
+                    },
+                    "run": {
+                        "label": "მუშაობს"
+                    },
+                    "pause": {
+                        "label": "დაპაუზდა"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "ჭურჭლის სარეცხი",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "გაშრობა"
+                    },
+                    "spin": {
+                        "label": "ტრიალი"
+                    },
+                    "cooling": {
+                        "label": "გაგრილება"
+                    },
+                    "wash": {
+                        "label": "რეცხვა"
+                    },
+                    "wrinklePrevent": {
+                        "label": "დაჭმუჭვნის აცილება"
+                    },
+                    "finish": {
+                        "label": "დასრულდა"
+                    },
+                    "prewash": {
+                        "label": "წინასწარი რეცხვა"
+                    },
+                    "airwash": {
+                        "label": "ჰაერით რეცხვა"
+                    },
+                    "rinse": {
+                        "label": "გავლება"
+                    },
+                    "unknown": {
+                        "label": "უცნობი"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "გაუქმება"
+                        },
+                        "run": {
+                            "label": "დაწყება"
+                        },
+                        "pause": {
+                            "label": "პაუზა"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

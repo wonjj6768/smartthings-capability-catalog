@@ -1,0 +1,152 @@
+{
+    "tag": "hi",
+    "label": "पंखें की हवा फेंकने की दिशा",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "पंखें की हवा फेंकने की दिशा",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "सभी"
+                    },
+                    "individual": {
+                        "label": "व्यक्तिगत"
+                    },
+                    "indirect": {
+                        "label": "अप्रत्यक्ष"
+                    },
+                    "wide": {
+                        "label": "वाइड"
+                    },
+                    "direct": {
+                        "label": "प्रत्यक्ष"
+                    },
+                    "mid": {
+                        "label": "मध्यम"
+                    },
+                    "vertical": {
+                        "label": "वर्टिकल"
+                    },
+                    "off": {
+                        "label": "बंद"
+                    },
+                    "horizontal": {
+                        "label": "हॉरिजॉन्टल"
+                    },
+                    "fixedLeft": {
+                        "label": "बाएँ"
+                    },
+                    "swing": {
+                        "label": "स्विंग"
+                    },
+                    "rightZone": {
+                        "label": "दायाँ जोन"
+                    },
+                    "far": {
+                        "label": "लंबा"
+                    },
+                    "spot": {
+                        "label": "स्पॉट"
+                    },
+                    "fixedRight": {
+                        "label": "दाएँ"
+                    },
+                    "fixedCenter": {
+                        "label": "केंद्र"
+                    },
+                    "fixed": {
+                        "label": "निश्चित"
+                    },
+                    "leftZone": {
+                        "label": "बायाँ जोन"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "सभी"
+                        },
+                        "wide": {
+                            "label": "वाइड"
+                        },
+                        "individual": {
+                            "label": "व्यक्तिगत"
+                        },
+                        "indirect": {
+                            "label": "अप्रत्यक्ष"
+                        },
+                        "direct": {
+                            "label": "प्रत्यक्ष"
+                        },
+                        "vertcal": {
+                            "label": "लंबवत"
+                        },
+                        "mid": {
+                            "label": "मध्यम"
+                        },
+                        "vertical": {
+                            "label": "वर्टिकल"
+                        },
+                        "off": {
+                            "label": "बंद"
+                        },
+                        "fixedLeft": {
+                            "label": "बाएँ"
+                        },
+                        "horizontal": {
+                            "label": "हॉरिजॉन्टल"
+                        },
+                        "swing": {
+                            "label": "स्विंग"
+                        },
+                        "rightZone": {
+                            "label": "दायाँ जोन"
+                        },
+                        "far": {
+                            "label": "लंबा"
+                        },
+                        "spot": {
+                            "label": "स्पॉट"
+                        },
+                        "fixedRight": {
+                            "label": "दाएँ"
+                        },
+                        "fixedCenter": {
+                            "label": "केंद्र"
+                        },
+                        "fixed": {
+                            "label": "निश्चित"
+                        },
+                        "leftZone": {
+                            "label": "बायाँ जोन"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

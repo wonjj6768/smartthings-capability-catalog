@@ -1,0 +1,44 @@
+{
+    "tag": "lv",
+    "label": "Lietojamā materiāla nomaiņa",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Lietojamā materiāla nomaiņa",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Filtrs"
+                    },
+                    "diffuser": {
+                        "label": "Smidzinātājs"
+                    },
+                    "desiccant": {
+                        "label": "Desikants"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Pēdējās nomaiņas datums",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Atiestatīt",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

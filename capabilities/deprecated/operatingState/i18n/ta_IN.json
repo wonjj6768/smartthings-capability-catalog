@@ -1,0 +1,65 @@
+{
+    "tag": "ta-IN",
+    "label": "சாதன நிலை",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "machineState": {
+            "label": "சாதன நிலை",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "இயங்குதல்"
+                    },
+                    "paused": {
+                        "label": "இடைநிறுத்தப்பட்டது"
+                    },
+                    "ready": {
+                        "label": "தயார்"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "States supported by the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "running"
+                    },
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "ready": {
+                        "label": "ready"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "இயங்குதல்"
+                        },
+                        "paused": {
+                            "label": "இடைநிறுத்தப்பட்டது"
+                        },
+                        "ready": {
+                            "label": "தயார்"
+                        }
+                    },
+                    "description": "Set the machine to this state"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "id": "massageOperating",
+    "version": 1,
+    "status": "proposed",
+    "name": "Massage Operating",
+    "ephemeral": false,
+    "attributes": {
+        "massageState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "stop": {
+            "arguments": [],
+            "name": "stop"
+        },
+        "start": {
+            "arguments": [],
+            "name": "start"
+        }
+    }
+}

@@ -1,0 +1,95 @@
+{
+    "tag": "ru",
+    "label": "Движения",
+    "description": "Allows for the control of the robot cleaner movement.",
+    "attributes": {
+        "robotCleanerMovement": {
+            "label": "Движения",
+            "description": "Current status of the robot cleaner movement",
+            "displayTemplate": "{{attribute}} {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "Очистка"
+                    },
+                    "washingMop": {
+                        "label": "Washing mop"
+                    },
+                    "idle": {
+                        "label": "Ожидание"
+                    },
+                    "powerOff": {
+                        "label": "Выкл"
+                    },
+                    "charging": {
+                        "label": "Зарядка"
+                    },
+                    "alarm": {
+                        "label": "Ошибка"
+                    },
+                    "reserve": {
+                        "label": "По графику"
+                    },
+                    "homing": {
+                        "label": "Возврат в док-станцию"
+                    },
+                    "after": {
+                        "label": "Зарядка перед очисткой"
+                    },
+                    "point": {
+                        "label": "Очистка заданной зоны"
+                    },
+                    "pause": {
+                        "label": "Пауза"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerMovement": {
+            "label": "setRobotCleanerMovement",
+            "description": "Set the robot cleaner movement",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "cleaning": {
+                            "label": "Очистка"
+                        },
+                        "washingMop": {
+                            "label": "Washing mop"
+                        },
+                        "idle": {
+                            "label": "Ожидание"
+                        },
+                        "powerOff": {
+                            "label": "Выкл"
+                        },
+                        "alarm": {
+                            "label": "Ошибка"
+                        },
+                        "charging": {
+                            "label": "Зарядка"
+                        },
+                        "reserve": {
+                            "label": "По графику"
+                        },
+                        "after": {
+                            "label": "Зарядка перед очисткой"
+                        },
+                        "homing": {
+                            "label": "Возврат в док-станцию"
+                        },
+                        "pause": {
+                            "label": "Пауза"
+                        },
+                        "point": {
+                            "label": "Очистка заданной зоны"
+                        }
+                    },
+                    "description": "Set the robot cleaner movement mode, to \"homing\""
+                }
+            }
+        }
+    }
+}

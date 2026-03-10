@@ -1,0 +1,113 @@
+{
+    "tag": "pt-PT",
+    "label": "Máquina de secar",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Hora de conclusão",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Estado do dispositivo",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Parado"
+                    },
+                    "run": {
+                        "label": "Secagem"
+                    },
+                    "pause": {
+                        "label": "Em pausa"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Estados de máquina suportados",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Máquina de secar",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Verificar peso"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Antirrugas"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Programação antecipada"
+                    },
+                    "finished": {
+                        "label": "Terminado"
+                    },
+                    "none": {
+                        "label": "Nenhuma"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Secagem"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Arrefecimento"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Parado"
+                        },
+                        "run": {
+                            "label": "Secagem"
+                        },
+                        "pause": {
+                            "label": "Em pausa"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

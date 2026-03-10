@@ -1,0 +1,100 @@
+{
+    "tag": "pl",
+    "label": "Zarządzanie ładowaniem",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Pozostały czas ładowania",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Bateria",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Rozładowywanie za pomocą V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Zaplanowane ładowanie"
+                    },
+                    "v2lCharging": {
+                        "label": "Ładowanie za pomocą V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Rozładowywanie za pomocą V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Ładowanie za pomocą V2X"
+                    },
+                    "charging": {
+                        "label": "Ładowanie"
+                    },
+                    "v2lStop": {
+                        "label": "Zatrzymano V2L"
+                    },
+                    "noCharging": {
+                        "label": "Brak ładowania"
+                    },
+                    "veryFastCharging": {
+                        "label": "Bardzo szybkie ładowanie"
+                    },
+                    "fastCharging": {
+                        "label": "Szybkie ładowanie"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Stan punktu ładowania",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Połączono"
+                    },
+                    "disconnected": {
+                        "label": "Rozłączono"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Bateria",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Stan ładowania",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Zatrzymaj"
+                    },
+                    "charging": {
+                        "label": "Ładowanie"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Rozpocznij ładowanie",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Zatrzymaj ładowanie",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

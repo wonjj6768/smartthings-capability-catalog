@@ -1,0 +1,461 @@
+{
+    "tag": "eu",
+    "label": "Thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Termostato puntuaren tartea",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Berotze puntuaren tartea",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Termostato puntua",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}}{{unit}} zen",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Onartzen diren termostatoaren haizagailu moduak",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Programatu",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} eguneratu da",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Hozte puntuaren tartea",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Berotzeko tenperatura",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}}{{unit}} zen",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Hozteko tenperatura",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}}{{unit}} zen",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Termostatoaren egoera",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Inaktibo"
+                    },
+                    "pending heat": {
+                        "label": "Berotzeko zain"
+                    },
+                    "vent economizer": {
+                        "label": "Aurrezlea"
+                    },
+                    "cooling": {
+                        "label": "Hozten"
+                    },
+                    "pending cool": {
+                        "label": "Hozteko zain"
+                    },
+                    "fan only": {
+                        "label": "Haizagailua soilik"
+                    },
+                    "heating": {
+                        "label": "Berotzen"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Tenperatura",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}}{{unit}} zen",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Termostatoaren haizagailu modua",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Jarraitu programazioari"
+                    },
+                    "auto": {
+                        "label": "Automatikoa"
+                    },
+                    "circulate": {
+                        "label": "Hedatu"
+                    },
+                    "on": {
+                        "label": "Piztuta"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Termostato modua",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Beroa"
+                    },
+                    "autowithreset": {
+                        "label": "autowithreset"
+                    },
+                    "autochangeoveractive": {
+                        "label": "autochangeoveractive"
+                    },
+                    "auto": {
+                        "label": "Automatikoa"
+                    },
+                    "away": {
+                        "label": "away"
+                    },
+                    "furnace": {
+                        "label": "furnace"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "auxiliaryemergencyheat"
+                    },
+                    "moistair": {
+                        "label": "moistair"
+                    },
+                    "manual": {
+                        "label": "manual"
+                    },
+                    "out": {
+                        "label": "out"
+                    },
+                    "eco": {
+                        "label": "Ekologikoa"
+                    },
+                    "energysavecool": {
+                        "label": "energysavecool"
+                    },
+                    "autoheat": {
+                        "label": "autoheat"
+                    },
+                    "rush hour": {
+                        "label": "rush hour"
+                    },
+                    "auxheatonly": {
+                        "label": "auxheatonly"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "asleep"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "heatingoff"
+                    },
+                    "dryair": {
+                        "label": "dryair"
+                    },
+                    "emergencyheatactive": {
+                        "label": "emergencyheatactive"
+                    },
+                    "autowitheco": {
+                        "label": "autowitheco"
+                    },
+                    "resume": {
+                        "label": "resume"
+                    },
+                    "emergency heat": {
+                        "label": "Larrialdia"
+                    },
+                    "in": {
+                        "label": "in"
+                    },
+                    "cool": {
+                        "label": "Hotza"
+                    },
+                    "custom": {
+                        "label": "custom"
+                    },
+                    "dayoff": {
+                        "label": "dayoff"
+                    },
+                    "energysaveheat": {
+                        "label": "energysaveheat"
+                    },
+                    "off": {
+                        "label": "Itzalita"
+                    },
+                    "home": {
+                        "label": "home"
+                    },
+                    "autocool": {
+                        "label": "autocool"
+                    },
+                    "schedule": {
+                        "label": "schedule"
+                    },
+                    "fanonly": {
+                        "label": "fanonly"
+                    },
+                    "autochangeover": {
+                        "label": "autochangeover"
+                    },
+                    "frostguard": {
+                        "label": "frostguard"
+                    },
+                    "southernaway": {
+                        "label": "southernaway"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Onartzen diren termostato moduak",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Haizagailu modua",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Programatu"
+                        },
+                        "auto": {
+                            "label": "Automatikoa"
+                        },
+                        "circulate": {
+                            "label": "Hedatu"
+                        },
+                        "on": {
+                            "label": "Aktibatuta"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Hozteko tenperatura",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Berotzeko tenperatura",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Modua",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Beroa"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Aldaketa automatikoa aktibo"
+                        },
+                        "autowithreset": {
+                            "label": "Automatikoa (berrezartzea)"
+                        },
+                        "auto": {
+                            "label": "Automatikoa"
+                        },
+                        "away": {
+                            "label": "Etxetik kanpo"
+                        },
+                        "furnace": {
+                            "label": "Galdara"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Aire hezea"
+                        },
+                        "manual": {
+                            "label": "Eskuzkoa"
+                        },
+                        "out": {
+                            "label": "Kanpoan"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "Energia aurreztuta hoztea"
+                        },
+                        "autoheat": {
+                            "label": "Berotze automatikoa"
+                        },
+                        "rush hour": {
+                            "label": "Puntako ordua"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Puntako ordua"
+                        },
+                        "asleep": {
+                            "label": "Lo"
+                        },
+                        "emergencyheat": {
+                            "label": "Larrialdi berokuntza"
+                        },
+                        "heatingoff": {
+                            "label": "Berotze modua desaktibatuta"
+                        },
+                        "dryair": {
+                            "label": "Aire lehorra"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automatikoa (eko)"
+                        },
+                        "resume": {
+                            "label": "Berrabiarazi"
+                        },
+                        "emergency heat": {
+                            "label": "Larrialdi berokuntza"
+                        },
+                        "in": {
+                            "label": "Barruan"
+                        },
+                        "cool": {
+                            "label": "Hotza"
+                        },
+                        "dayoff": {
+                            "label": "Egun librea"
+                        },
+                        "custom": {
+                            "label": "Pertsonalizatua"
+                        },
+                        "energysaveheat": {
+                            "label": "Energia aurreztuta berotzea"
+                        },
+                        "off": {
+                            "label": "Desaktibatuta"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Hozte automatikoa"
+                        },
+                        "schedule": {
+                            "label": "Programatuta"
+                        },
+                        "hotwateronly": {
+                            "label": "Ur beroa soilik"
+                        },
+                        "antifreezing": {
+                            "label": "Izotz-kontrakoa"
+                        },
+                        "fanonly": {
+                            "label": "Haizagailua soilik"
+                        },
+                        "autochangeover": {
+                            "label": "Aldaketa automatikoa"
+                        },
+                        "frostguard": {
+                            "label": "Izotz aurkakoa"
+                        },
+                        "southernaway": {
+                            "label": "Hegoaldekoa (kanpoan)"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

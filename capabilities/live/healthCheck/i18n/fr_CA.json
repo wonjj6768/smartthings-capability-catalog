@@ -1,0 +1,56 @@
+{
+    "tag": "fr-CA",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Vérifier l’intervalle",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}} sec.",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "État de santé",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Hors ligne"
+                    },
+                    "online": {
+                        "label": "En ligne"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Surveillance de l’appareil et état de l’appareil",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{attribute}} de {{device.label}} était : {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Hors ligne"
+                    },
+                    "online": {
+                        "label": "En ligne"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "id": "humidifierMode",
+    "version": 1,
+    "status": "live",
+    "name": "Humidifier Mode",
+    "ephemeral": false,
+    "attributes": {
+        "humidifierMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "HumidifierMode",
+                        "type": "string",
+                        "enum": [
+                            "auto",
+                            "low",
+                            "medium",
+                            "high"
+                        ]
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "arguments": [
+                {
+                    "name": "humidifierMode",
+                    "schema": {
+                        "title": "HumidifierMode",
+                        "type": "string",
+                        "enum": [
+                            "auto",
+                            "low",
+                            "medium",
+                            "high"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setHumidifierMode"
+        }
+    }
+}

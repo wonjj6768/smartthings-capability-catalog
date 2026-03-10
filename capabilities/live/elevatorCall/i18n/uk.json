@@ -1,0 +1,32 @@
+{
+    "tag": "uk",
+    "label": "Стан ліфта",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "Стан ліфта",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "Викликано"
+                    },
+                    "standby": {
+                        "label": "Не викликано"
+                    },
+                    "unknown": {
+                        "label": "Невідомо"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Викликати",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

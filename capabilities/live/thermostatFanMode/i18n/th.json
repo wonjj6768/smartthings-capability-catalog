@@ -1,0 +1,74 @@
+{
+    "tag": "th",
+    "label": "โหมดพัดลมตัวควบคุมอุณหภูมิ",
+    "description": "Set the current mode of the thermostat fan.",
+    "attributes": {
+        "thermostatFanMode": {
+            "label": "โหมดพัดลมตัวควบคุมอุณหภูมิ",
+            "description": "The current mode of the fan controlled by the thermostat",
+            "displayTemplate": "{{attribute}} ของ {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "ตั้งเวลาไว้"
+                    },
+                    "auto": {
+                        "label": "อัตโนมัติ"
+                    },
+                    "circulate": {
+                        "label": "หมุนวน"
+                    },
+                    "on": {
+                        "label": "เปิด"
+                    }
+                }
+            }
+        },
+        "supportedThermostatFanModes": {
+            "label": "โหมดพัดลมควบคุมอุณหภูมิที่รองรับ",
+            "description": "If set, determines which fan modes are user-selectable options.",
+            "displayTemplate": "{{attribute}} ของ {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "setThermostatFanMode",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "ตั้งเวลาไว้"
+                        },
+                        "auto": {
+                            "label": "อัตโนมัติ"
+                        },
+                        "circulate": {
+                            "label": "หมุนวน"
+                        },
+                        "on": {
+                            "label": "เปิด"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        }
+    }
+}

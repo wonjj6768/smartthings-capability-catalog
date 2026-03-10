@@ -1,0 +1,122 @@
+{
+    "tag": "hr",
+    "label": "Stanje EVSE-a",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Stanje napajanja EV-a",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Punjenje omogućeno"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Pražnjenje omogućeno"
+                    },
+                    "disabledError": {
+                        "label": "Pogreška"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Greška u dijagnostici"
+                    },
+                    "disabled": {
+                        "label": "Isključeno"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Očitavač grešaka",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Pregrijavanje"
+                    },
+                    "emergencyStop": {
+                        "label": "Prisilno zaustavljanje"
+                    },
+                    "other": {
+                        "label": "Ostalo"
+                    },
+                    "contactWetFailure": {
+                        "label": "Pogreška mokrog kontakta"
+                    },
+                    "overCurrent": {
+                        "label": "Prejaka struja"
+                    },
+                    "powerQuality": {
+                        "label": "Kvaliteta električne energije"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Zamjena pod naponom / neutralna"
+                    },
+                    "contactDryFailure": {
+                        "label": "Pogreška suhog kontakta"
+                    },
+                    "underVoltage": {
+                        "label": "Premala voltaža"
+                    },
+                    "groundFault": {
+                        "label": "Pogreška uzemljenja"
+                    },
+                    "powerLoss": {
+                        "label": "Gubitak električne energije"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV odspojen"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Kratki spoj pilota"
+                    },
+                    "overVoltage": {
+                        "label": "Prekomjerna voltaža"
+                    },
+                    "noError": {
+                        "label": "Čisto"
+                    },
+                    "meterFailure": {
+                        "label": "Pogreška mjerača"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Pogrešno napajanje"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Stanje ulaza za punjenje",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Punjenje"
+                    },
+                    "notPluggedIn": {
+                        "label": "Dostupno"
+                    },
+                    "sessionEnding": {
+                        "label": "Završeno"
+                    },
+                    "fault": {
+                        "label": "Pogreška"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Obustavljen EVSE"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Pražnjenje"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Obustavljen EV"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

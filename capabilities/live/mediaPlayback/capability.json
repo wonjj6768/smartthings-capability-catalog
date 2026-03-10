@@ -1,0 +1,114 @@
+{
+    "id": "mediaPlayback",
+    "version": 1,
+    "status": "live",
+    "name": "Media Playback",
+    "ephemeral": false,
+    "attributes": {
+        "playbackStatus": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "paused",
+                            "playing",
+                            "stopped",
+                            "fast forwarding",
+                            "rewinding",
+                            "buffering"
+                        ]
+                    }
+                }
+            },
+            "setter": "setPlaybackStatus",
+            "enumCommands": [
+                {
+                    "command": "play",
+                    "value": "playing"
+                },
+                {
+                    "command": "pause",
+                    "value": "paused"
+                },
+                {
+                    "command": "stop",
+                    "value": "stopped"
+                },
+                {
+                    "command": "fastForward",
+                    "value": "fast forwarding"
+                },
+                {
+                    "command": "rewind",
+                    "value": "rewinding"
+                }
+            ]
+        },
+        "supportedPlaybackCommands": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "MediaPlaybackCommands",
+                            "type": "string",
+                            "enum": [
+                                "pause",
+                                "play",
+                                "stop",
+                                "fastForward",
+                                "rewind"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackStatus": {
+            "arguments": [
+                {
+                    "name": "status",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "paused",
+                            "playing",
+                            "stopped",
+                            "fast forwarding",
+                            "rewinding"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setPlaybackStatus"
+        },
+        "play": {
+            "arguments": [],
+            "name": "play"
+        },
+        "pause": {
+            "arguments": [],
+            "name": "pause"
+        },
+        "stop": {
+            "arguments": [],
+            "name": "stop"
+        },
+        "fastForward": {
+            "arguments": [],
+            "name": "fastForward"
+        },
+        "rewind": {
+            "arguments": [],
+            "name": "rewind"
+        }
+    }
+}

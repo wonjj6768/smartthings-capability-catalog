@@ -1,0 +1,44 @@
+{
+    "tag": "ja",
+    "label": "状態",
+    "description": "Gives the ability to see the current state that the thermostat is operating in",
+    "attributes": {
+        "supportedThermostatOperatingStates": {
+            "label": "Supported thermostat operating states",
+            "description": "The list of thermostat operating states that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "状態",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "非稼働"
+                    },
+                    "pending heat": {
+                        "label": "暖房を待機中"
+                    },
+                    "vent economizer": {
+                        "label": "通気エコノマイザー"
+                    },
+                    "cooling": {
+                        "label": "冷房"
+                    },
+                    "pending cool": {
+                        "label": "冷房を待機中"
+                    },
+                    "fan only": {
+                        "label": "送風のみ"
+                    },
+                    "heating": {
+                        "label": "暖房"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

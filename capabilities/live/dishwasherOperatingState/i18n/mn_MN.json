@@ -1,0 +1,107 @@
+{
+    "tag": "mn-MN",
+    "label": "Аяга таваг угаагч",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Төхөөрөмжийн төлөв",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Бэлэн"
+                    },
+                    "run": {
+                        "label": "Ажиллаж байна"
+                    },
+                    "pause": {
+                        "label": "Түр зогсоосон"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Аяга таваг угаагч",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "Хатаах"
+                    },
+                    "spin": {
+                        "label": "Эргэх"
+                    },
+                    "cooling": {
+                        "label": "Хөргөх"
+                    },
+                    "wash": {
+                        "label": "Угаах"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Үрчлээнээс сэргийлэх"
+                    },
+                    "finish": {
+                        "label": "Дуусгасан"
+                    },
+                    "prewash": {
+                        "label": "Урьдчилан угаах"
+                    },
+                    "airwash": {
+                        "label": "Агаар цэвэршүүлэх"
+                    },
+                    "rinse": {
+                        "label": "Зайлуур"
+                    },
+                    "unknown": {
+                        "label": "Үл мэдэгдэх"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Цуцлах"
+                        },
+                        "run": {
+                            "label": "Эхлэх"
+                        },
+                        "pause": {
+                            "label": "Түр зогс"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "tag": "en",
+    "label": "Astronomical Data",
+    "description": "Generates data and events for local sunrise and sunset",
+    "attributes": {
+        "sunrise": {
+            "label": "sunrise",
+            "description": "Event generated at sunrise",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "true": {
+                        "label": "true"
+                    }
+                }
+            }
+        },
+        "sunsetTime": {
+            "label": "sunset time",
+            "description": "Date/time of the next sunset",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "sunset": {
+            "label": "sunset",
+            "description": "Event generated at sunset",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "true": {
+                        "label": "true"
+                    }
+                }
+            }
+        },
+        "sunriseTime": {
+            "label": "sunrise time",
+            "description": "Date/time of the next sunrise",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "sendEvent(sunriseTime)": {
+            "label": "sendEvent(sunriseTime)",
+            "arguments": {}
+        },
+        "sendEvent(sunrise)": {
+            "label": "sendEvent(sunrise)",
+            "arguments": {}
+        },
+        "sendEvent(sunset)": {
+            "label": "sendEvent(sunset)",
+            "arguments": {}
+        },
+        "sendEvent(sunsetTime)": {
+            "label": "sendEvent(sunsetTime)",
+            "arguments": {}
+        }
+    }
+}

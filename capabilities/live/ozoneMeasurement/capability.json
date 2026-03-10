@@ -1,0 +1,33 @@
+{
+    "id": "ozoneMeasurement",
+    "version": 1,
+    "status": "live",
+    "name": "Ozone Measurement",
+    "ephemeral": false,
+    "attributes": {
+        "ozone": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "ppm"
+                        ],
+                        "default": "ppm"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,461 @@
+{
+    "tag": "nl",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Instelbereik thermostaat",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Instelbereik verwarming",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Temperatuur instellen",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Ondersteunde ventilatorstanden thermostaat",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Planning",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{attribute}} van {{device.label}} is bijgewerkt",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Instelbereik koeling",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Verwarmingstemperatuur",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Koeltemperatuur",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Staat",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Niet in gebruik"
+                    },
+                    "pending heat": {
+                        "label": "Wachten op verwarmen"
+                    },
+                    "vent economizer": {
+                        "label": "Ventilatiespaarstand"
+                    },
+                    "cooling": {
+                        "label": "Koelen"
+                    },
+                    "pending cool": {
+                        "label": "Wachten op koelen"
+                    },
+                    "fan only": {
+                        "label": "Alleen ventilator"
+                    },
+                    "heating": {
+                        "label": "Verwarmen"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Temperatuur",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Ventilatorstand",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Planning"
+                    },
+                    "auto": {
+                        "label": "Automatisch"
+                    },
+                    "circulate": {
+                        "label": "Circuleren"
+                    },
+                    "on": {
+                        "label": "Aan"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Thermostaatstand",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Verwarmen"
+                    },
+                    "autowithreset": {
+                        "label": "Automatisch met resetten"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automatisch overschakelen actief"
+                    },
+                    "auto": {
+                        "label": "Automatisch"
+                    },
+                    "away": {
+                        "label": "Afwezig"
+                    },
+                    "furnace": {
+                        "label": "Verwarmingsketel"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Vochtige lucht"
+                    },
+                    "manual": {
+                        "label": "Handmatig"
+                    },
+                    "out": {
+                        "label": "Uit"
+                    },
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "energysavecool": {
+                        "label": "Energiebesparing koelen"
+                    },
+                    "autoheat": {
+                        "label": "Automatisch verwarmen"
+                    },
+                    "rush hour": {
+                        "label": "Spitsuur"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "In slaap"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Verwarmen uit"
+                    },
+                    "dryair": {
+                        "label": "Droge lucht"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automatische ecostand"
+                    },
+                    "resume": {
+                        "label": "Hervatten"
+                    },
+                    "emergency heat": {
+                        "label": "Noodverwarming"
+                    },
+                    "in": {
+                        "label": "In"
+                    },
+                    "cool": {
+                        "label": "Koelen"
+                    },
+                    "custom": {
+                        "label": "Aangepast"
+                    },
+                    "dayoff": {
+                        "label": "Vrije dag"
+                    },
+                    "energysaveheat": {
+                        "label": "Energiebesparing verwarmen"
+                    },
+                    "off": {
+                        "label": "Uit"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Automatisch koelen"
+                    },
+                    "schedule": {
+                        "label": "Gepland"
+                    },
+                    "fanonly": {
+                        "label": "Alleen ventilator"
+                    },
+                    "autochangeover": {
+                        "label": "Automatisch overschakelen"
+                    },
+                    "frostguard": {
+                        "label": "Vorstbescherming"
+                    },
+                    "southernaway": {
+                        "label": "Zuidelijk weg"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Ondersteunde thermostaatstanden",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Ventilatorstand",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Planning"
+                        },
+                        "auto": {
+                            "label": "Automatisch"
+                        },
+                        "circulate": {
+                            "label": "Circuleren"
+                        },
+                        "on": {
+                            "label": "Aan"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Koeltemperatuur",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Verwarmingstemperatuur",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Stand",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Verwarmen"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automatisch overschakelen actief"
+                        },
+                        "autowithreset": {
+                            "label": "Automatisch met resetten"
+                        },
+                        "auto": {
+                            "label": "Automatisch"
+                        },
+                        "away": {
+                            "label": "Afwezig"
+                        },
+                        "furnace": {
+                            "label": "Verwarmingsketel"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Vochtige lucht"
+                        },
+                        "manual": {
+                            "label": "Handmatig"
+                        },
+                        "out": {
+                            "label": "Uit"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "Energiebesparing koelen"
+                        },
+                        "autoheat": {
+                            "label": "Automatisch verwarmen"
+                        },
+                        "rush hour": {
+                            "label": "Spitsuur"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Spitsuur"
+                        },
+                        "asleep": {
+                            "label": "In slaap"
+                        },
+                        "emergencyheat": {
+                            "label": "Noodverwarming"
+                        },
+                        "heatingoff": {
+                            "label": "Verwarmen uit"
+                        },
+                        "dryair": {
+                            "label": "Droge lucht"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automatische ecostand"
+                        },
+                        "resume": {
+                            "label": "Hervatten"
+                        },
+                        "emergency heat": {
+                            "label": "Noodverwarming"
+                        },
+                        "in": {
+                            "label": "In"
+                        },
+                        "cool": {
+                            "label": "Koelen"
+                        },
+                        "dayoff": {
+                            "label": "Vrije dag"
+                        },
+                        "custom": {
+                            "label": "Aangepast"
+                        },
+                        "energysaveheat": {
+                            "label": "Energiebesparing verwarmen"
+                        },
+                        "off": {
+                            "label": "Uit"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automatisch koelen"
+                        },
+                        "schedule": {
+                            "label": "Gepland"
+                        },
+                        "hotwateronly": {
+                            "label": "Alleen warm water"
+                        },
+                        "antifreezing": {
+                            "label": "Vorstbescherming"
+                        },
+                        "fanonly": {
+                            "label": "Alleen ventilator"
+                        },
+                        "autochangeover": {
+                            "label": "Automatisch overschakelen"
+                        },
+                        "frostguard": {
+                            "label": "Vorstbescherming"
+                        },
+                        "southernaway": {
+                            "label": "Zuidelijk weg"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

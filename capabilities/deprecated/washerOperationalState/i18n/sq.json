@@ -1,0 +1,94 @@
+{
+    "tag": "sq",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Koha e kompletimit",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Statusi i makinës",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Ndal"
+                    },
+                    "run": {
+                        "label": "Në punë"
+                    },
+                    "pause": {
+                        "label": "Pauzë"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Statusi i ciklit të makinës larëse",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "Larje me ajër"
+                    },
+                    "weightSensing": {
+                        "label": "Sensori i peshës"
+                    },
+                    "drying": {
+                        "label": "Duke tharë"
+                    },
+                    "spin": {
+                        "label": "Centrifugë"
+                    },
+                    "cooling": {
+                        "label": "Duke freskuar"
+                    },
+                    "preWash": {
+                        "label": "Paralarje"
+                    },
+                    "wash": {
+                        "label": "Larje"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Parandalim i rrudhave"
+                    },
+                    "delayWash": {
+                        "label": "Larje e vonuar"
+                    },
+                    "finish": {
+                        "label": "Mbarim"
+                    },
+                    "none": {
+                        "label": "Asnjë"
+                    },
+                    "rinse": {
+                        "label": "Shpëlarje"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Statusi i makinës së mbështetur",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

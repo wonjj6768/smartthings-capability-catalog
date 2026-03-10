@@ -1,0 +1,102 @@
+{
+    "tag": "hy-AM",
+    "label": "Կարգավիճակ",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "Կարգավիճակ",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "Փոշեհավաքարանը լիքն է"
+                    },
+                    "stopped": {
+                        "label": "Կանգնեցված է"
+                    },
+                    "paused": {
+                        "label": "Ընդմիջված"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Չհաջողվեց սկսել"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "Չհաջողվեց գտնել տեղը"
+                    },
+                    "charging": {
+                        "label": "Լիցքավորում"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "Հատակամաքրիչը բացակայում է"
+                    },
+                    "running": {
+                        "label": "Մաքրում"
+                    },
+                    "seekingCharger": {
+                        "label": "Վերադարձ"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Չհաջողվեց ավարտել"
+                    },
+                    "commandInvalidInState": {
+                        "label": "Չհաջողվեց կատարել գործողությունը"
+                    },
+                    "stuck": {
+                        "label": "Լռված"
+                    },
+                    "waterTankEmpty": {
+                        "label": "Ջրի բաքը դատարկ է"
+                    },
+                    "waterTankMissing": {
+                        "label": "Ջրի բաքը բացակայում է"
+                    },
+                    "docked": {
+                        "label": "Լրիվ լիցքավորվել է"
+                    },
+                    "dustBinMissing": {
+                        "label": "Փոշեհավաքարանը բացակայում է"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "Ջրի բաքի կափարիչը բաց է"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "Վերադառնալ",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Սկսել",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Դադար",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

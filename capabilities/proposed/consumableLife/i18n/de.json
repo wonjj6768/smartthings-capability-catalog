@@ -1,0 +1,44 @@
+{
+    "tag": "de",
+    "label": "Verbrauchsartikelaustausch",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Verbrauchsartikelaustausch",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Filtern"
+                    },
+                    "diffuser": {
+                        "label": "Diffusor"
+                    },
+                    "desiccant": {
+                        "label": "Trocknungsmittel"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Letztes Austauschdatum",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Zurücksetzen",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

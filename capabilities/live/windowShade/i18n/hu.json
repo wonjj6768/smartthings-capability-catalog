@@ -1,0 +1,71 @@
+{
+    "tag": "hu",
+    "label": "Roló",
+    "description": "Allows for the control of the window shade.",
+    "attributes": {
+        "supportedWindowShadeCommands": {
+            "label": "supportedWindowShadeCommands",
+            "description": "Window shade commands supported by this instance of Window Shade",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {
+                "value": {
+                    "close": {
+                        "label": "close"
+                    },
+                    "open": {
+                        "label": "open"
+                    },
+                    "pause": {
+                        "label": "pause"
+                    }
+                }
+            }
+        },
+        "windowShade": {
+            "label": "Roló",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "closing": {
+                        "label": "Zárás…"
+                    },
+                    "partially open": {
+                        "label": "Nem teljesen nyitva"
+                    },
+                    "closed": {
+                        "label": "Zárva"
+                    },
+                    "opening": {
+                        "label": "Nyitás…"
+                    },
+                    "open": {
+                        "label": "Nyitva"
+                    },
+                    "unknown": {
+                        "label": "Ismeretlen"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "close": {
+            "label": "Bezárás",
+            "description": "Close the window shade",
+            "arguments": {}
+        },
+        "open": {
+            "label": "Nyitva",
+            "description": "Open the window shade",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Szünet",
+            "description": "Pause opening or closing the window shade",
+            "arguments": {}
+        }
+    }
+}

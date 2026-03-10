@@ -1,0 +1,47 @@
+{
+    "tag": "it",
+    "label": "Ripeti",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "Ripeti",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Tutto"
+                    },
+                    "one": {
+                        "label": "Uno"
+                    },
+                    "off": {
+                        "label": "Non attivo"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Tutto"
+                        },
+                        "one": {
+                            "label": "Uno"
+                        },
+                        "off": {
+                            "label": "Non attivo"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,461 @@
+{
+    "tag": "vi",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Đặt nhiệt độ",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Nhiệt độ sưởi ấm",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Nhiệt độ làm mát",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Trạng thái",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Nghỉ"
+                    },
+                    "pending heat": {
+                        "label": "Chờ sưởi"
+                    },
+                    "vent economizer": {
+                        "label": "Thông gió tiết kiệm"
+                    },
+                    "cooling": {
+                        "label": "Làm mát"
+                    },
+                    "pending cool": {
+                        "label": "Chờ làm mát"
+                    },
+                    "fan only": {
+                        "label": "Chỉ quạt"
+                    },
+                    "heating": {
+                        "label": "Sưởi"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Chế độ quạt",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Lịch biểu"
+                    },
+                    "auto": {
+                        "label": "Tự động"
+                    },
+                    "circulate": {
+                        "label": "Xoay"
+                    },
+                    "on": {
+                        "label": "Bật"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Chế độ Bộ điều nhiệt",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Sưởi ấm"
+                    },
+                    "autowithreset": {
+                        "label": "Tự động với chế độ đặt lại"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Tự động thay đổi đang hoạt động"
+                    },
+                    "auto": {
+                        "label": "Tự động"
+                    },
+                    "away": {
+                        "label": "Đi vắng"
+                    },
+                    "furnace": {
+                        "label": "Lò sưởi"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Không khí ẩm"
+                    },
+                    "manual": {
+                        "label": "Thủ công"
+                    },
+                    "out": {
+                        "label": "Ra"
+                    },
+                    "eco": {
+                        "label": "Sinh thái"
+                    },
+                    "energysavecool": {
+                        "label": "Làm mát tiết kiệm năng lượng"
+                    },
+                    "autoheat": {
+                        "label": "Tự động làm nóng"
+                    },
+                    "rush hour": {
+                        "label": "Giờ cao điểm"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Ngủ"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Tắt làm nóng"
+                    },
+                    "dryair": {
+                        "label": "Không khí khô"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Tự động với chế độ tiết kiệm"
+                    },
+                    "resume": {
+                        "label": "Tiếp tục"
+                    },
+                    "emergency heat": {
+                        "label": "Sưởi khẩn cấp"
+                    },
+                    "in": {
+                        "label": "Vào"
+                    },
+                    "cool": {
+                        "label": "Làm mát"
+                    },
+                    "custom": {
+                        "label": "Tùy chọn"
+                    },
+                    "dayoff": {
+                        "label": "Ngày nghỉ"
+                    },
+                    "energysaveheat": {
+                        "label": "Làm nóng tiết kiệm năng lượng"
+                    },
+                    "off": {
+                        "label": "Tắt"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Tự động làm mát"
+                    },
+                    "schedule": {
+                        "label": "Đã lên lịch"
+                    },
+                    "fanonly": {
+                        "label": "Chỉ quạt"
+                    },
+                    "autochangeover": {
+                        "label": "Tự động thay đổi"
+                    },
+                    "frostguard": {
+                        "label": "Bảo vệ chống đông"
+                    },
+                    "southernaway": {
+                        "label": "Phía Nam xa xôi"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Các chế độ điều nhiệt được hỗ trợ",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Chế độ quạt",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Lịch biểu"
+                        },
+                        "auto": {
+                            "label": "Tự động"
+                        },
+                        "circulate": {
+                            "label": "Xoay"
+                        },
+                        "on": {
+                            "label": "Bật"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Nhiệt độ làm mát",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Nhiệt độ sưởi ấm",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Chế độ",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Sưởi ấm"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Tự động thay đổi đang hoạt động"
+                        },
+                        "autowithreset": {
+                            "label": "Tự động với chế độ đặt lại"
+                        },
+                        "auto": {
+                            "label": "Tự động"
+                        },
+                        "away": {
+                            "label": "Đi vắng"
+                        },
+                        "furnace": {
+                            "label": "Lò sưởi"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Không khí ẩm"
+                        },
+                        "manual": {
+                            "label": "Thủ công"
+                        },
+                        "out": {
+                            "label": "Ra"
+                        },
+                        "eco": {
+                            "label": "Sinh thái"
+                        },
+                        "energysavecool": {
+                            "label": "Làm mát tiết kiệm năng lượng"
+                        },
+                        "autoheat": {
+                            "label": "Tự động làm nóng"
+                        },
+                        "rush hour": {
+                            "label": "Giờ cao điểm"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Giờ cao điểm"
+                        },
+                        "asleep": {
+                            "label": "Ngủ"
+                        },
+                        "emergencyheat": {
+                            "label": "Sưởi khẩn cấp"
+                        },
+                        "heatingoff": {
+                            "label": "Tắt làm nóng"
+                        },
+                        "dryair": {
+                            "label": "Không khí khô"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Tự động với chế độ tiết kiệm"
+                        },
+                        "resume": {
+                            "label": "Tiếp tục"
+                        },
+                        "emergency heat": {
+                            "label": "Sưởi khẩn cấp"
+                        },
+                        "in": {
+                            "label": "Vào"
+                        },
+                        "cool": {
+                            "label": "Làm mát"
+                        },
+                        "dayoff": {
+                            "label": "Ngày nghỉ"
+                        },
+                        "custom": {
+                            "label": "Tùy chọn"
+                        },
+                        "energysaveheat": {
+                            "label": "Làm nóng tiết kiệm năng lượng"
+                        },
+                        "off": {
+                            "label": "Tắt"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Tự động làm mát"
+                        },
+                        "schedule": {
+                            "label": "Đã lên lịch"
+                        },
+                        "hotwateronly": {
+                            "label": "Chỉ nước nóng"
+                        },
+                        "antifreezing": {
+                            "label": "Chống đóng băng"
+                        },
+                        "fanonly": {
+                            "label": "Chỉ quạt"
+                        },
+                        "autochangeover": {
+                            "label": "Tự động thay đổi"
+                        },
+                        "frostguard": {
+                            "label": "Bảo vệ chống đông"
+                        },
+                        "southernaway": {
+                            "label": "Phía Nam xa xôi"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

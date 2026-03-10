@@ -1,0 +1,71 @@
+{
+    "tag": "bo",
+    "label": "གནས་སྟངས།",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "གནས་སྟངས།",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "正在运行"
+                    },
+                    "stopped": {
+                        "label": "མཚམས་བཞག་ཟིན།"
+                    },
+                    "paused": {
+                        "label": "已暂停"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "无法完成"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "无法启动"
+                    },
+                    "standby": {
+                        "label": "སྒུགས་སྡོད།"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "无法执行操作"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "མུ་མཐུད།",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "མཚམས་འཇོག",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "མགོ་རྩོམ།",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "བར་མཚམས་འཇོག",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

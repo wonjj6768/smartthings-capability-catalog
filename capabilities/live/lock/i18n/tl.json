@@ -1,0 +1,69 @@
+{
+    "tag": "tl",
+    "label": "I-lock ang estado",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "I-lock ang estado",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Pansamantalang naka-unlock"
+                    },
+                    "not fully locked": {
+                        "label": "Hindi ganap na naka-lock"
+                    },
+                    "unlatched": {
+                        "label": "Naka-unlatch"
+                    },
+                    "locked": {
+                        "label": "Naka-lock"
+                    },
+                    "unlocked": {
+                        "label": "Naka-unlock"
+                    },
+                    "unknown": {
+                        "label": "Hindi kilala"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "I-unlock",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "I-unlatch",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "I-lock",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,122 @@
+{
+    "tag": "ca",
+    "label": "Estat de l'ECVE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Estat de subministrament de vehicles elèctrics",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Càrrega activada"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Descàrrega activada"
+                    },
+                    "disabledError": {
+                        "label": "Error"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Error de diagnòstic"
+                    },
+                    "disabled": {
+                        "label": "Desactivat"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Detector d'errors",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Temperatura excessiva"
+                    },
+                    "emergencyStop": {
+                        "label": "Parada d'emergència"
+                    },
+                    "other": {
+                        "label": "Altres"
+                    },
+                    "contactWetFailure": {
+                        "label": "Error de contacte humit"
+                    },
+                    "overCurrent": {
+                        "label": "Sobrecorrent"
+                    },
+                    "powerQuality": {
+                        "label": "Qualitat de l'electricitat"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Canvi en connexió/neutre"
+                    },
+                    "contactDryFailure": {
+                        "label": "Error de contacte sec"
+                    },
+                    "underVoltage": {
+                        "label": "Tensió insuficient"
+                    },
+                    "groundFault": {
+                        "label": "Error de connexió a terra"
+                    },
+                    "powerLoss": {
+                        "label": "Pèrdua d'electricitat"
+                    },
+                    "eVDisconnected": {
+                        "label": "VE desconnectat"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Curtcircuit del pilot"
+                    },
+                    "overVoltage": {
+                        "label": "Sobretensió"
+                    },
+                    "noError": {
+                        "label": "Clar"
+                    },
+                    "meterFailure": {
+                        "label": "Error del comptador"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Font d'alimentació incorrecta"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Estat del punt de càrrega",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Carregant"
+                    },
+                    "notPluggedIn": {
+                        "label": "Disponible"
+                    },
+                    "sessionEnding": {
+                        "label": "Finalitzat"
+                    },
+                    "fault": {
+                        "label": "Error"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Estació de càrrega de vehicles elèctrics (ECVE) suspesa"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Descarregant"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "VE suspès"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

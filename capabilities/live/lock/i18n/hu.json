@@ -1,0 +1,69 @@
+{
+    "tag": "hu",
+    "label": "Zárolási állapot",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Zárolási állapot",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Ideiglenesen kinyitva"
+                    },
+                    "not fully locked": {
+                        "label": "Nincs teljesen lezárva"
+                    },
+                    "unlatched": {
+                        "label": "Nyitva"
+                    },
+                    "locked": {
+                        "label": "Zárolva"
+                    },
+                    "unlocked": {
+                        "label": "Feloldva"
+                    },
+                    "unknown": {
+                        "label": "Ismeretlen"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Feloldás",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Nyitás",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Zárolás",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

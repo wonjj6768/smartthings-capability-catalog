@@ -1,0 +1,71 @@
+{
+    "tag": "lo-LA",
+    "label": "ສະຖານະ",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "ສະຖານະ",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ແລ່ນຢູ່"
+                    },
+                    "stopped": {
+                        "label": "ຢຸດແລ້ວ"
+                    },
+                    "paused": {
+                        "label": "ຢຸດຊົ່ວຄາວແລ້ວ"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "ບໍ່ສາມາດເຮັດສຳເລັດໄດ້"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ບໍ່ສາມາດເລີ່ມຕົ້ນໄດ້"
+                    },
+                    "standby": {
+                        "label": "ກຽມພ້ອມ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "ບໍ່ສາມາດດຳເນີນການກະທຳໄດ້"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "ເລີ່ມຕໍ່",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ຢຸດ",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ເລີ່ມຕົ້ນ",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "ຢຸດຊົ່ວຄາວ",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

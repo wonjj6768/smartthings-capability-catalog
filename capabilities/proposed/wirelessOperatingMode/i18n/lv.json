@@ -1,0 +1,40 @@
+{
+    "tag": "lv",
+    "label": "Bezvadu darbības režīms",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Bezvadu darbības režīms",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "Kad nepieciešams"
+                    },
+                    "alwaysOn": {
+                        "label": "Vienmēr ieslēgts"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "Kad nepieciešams"
+                        },
+                        "alwaysOn": {
+                            "label": "Vienmēr ieslēgts"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

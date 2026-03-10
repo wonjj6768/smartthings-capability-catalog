@@ -1,0 +1,107 @@
+{
+    "tag": "lt",
+    "label": "Indaplovė",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Įrenginio būsena",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Paruošta"
+                    },
+                    "run": {
+                        "label": "Veikia"
+                    },
+                    "pause": {
+                        "label": "Pristabdyta"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Indaplovė",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "Džiovinimas"
+                    },
+                    "spin": {
+                        "label": "Sukti"
+                    },
+                    "cooling": {
+                        "label": "Vėsta"
+                    },
+                    "wash": {
+                        "label": "Skalbimas"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Apsauga nuo glamžymosi"
+                    },
+                    "finish": {
+                        "label": "Baigta"
+                    },
+                    "prewash": {
+                        "label": "Mirkymas"
+                    },
+                    "airwash": {
+                        "label": "Air Wash"
+                    },
+                    "rinse": {
+                        "label": "Skalauti"
+                    },
+                    "unknown": {
+                        "label": "Nežinoma"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Atšaukti"
+                        },
+                        "run": {
+                            "label": "Paleisti"
+                        },
+                        "pause": {
+                            "label": "Pristabdyti"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

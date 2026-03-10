@@ -1,0 +1,44 @@
+{
+    "tag": "ko",
+    "label": "오디오 소리 끄기",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "오디오 소리 끄기",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}}의 {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "소리 켜짐"
+                    },
+                    "muted": {
+                        "label": "소리 꺼짐"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "소리 끄기",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "소리 켜기",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

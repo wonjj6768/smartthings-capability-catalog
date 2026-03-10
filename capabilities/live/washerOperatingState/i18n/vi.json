@@ -1,0 +1,116 @@
+{
+    "tag": "vi",
+    "label": "Máy giặt",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Trạng thái thiết bị",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Đã dừng"
+                    },
+                    "run": {
+                        "label": "Giặt"
+                    },
+                    "pause": {
+                        "label": "Tạm dừng"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Máy giặt",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Xả AI"
+                    },
+                    "weightSensing": {
+                        "label": "Đang kiểm tra cân nặng"
+                    },
+                    "wash": {
+                        "label": "Giặt"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Chống nhăn"
+                    },
+                    "delayWash": {
+                        "label": "Kết thúc trì hoãn"
+                    },
+                    "none": {
+                        "label": "Không có"
+                    },
+                    "airWash": {
+                        "label": "Giặt bằng khí nóng"
+                    },
+                    "aIWash": {
+                        "label": "Giặt AI"
+                    },
+                    "drying": {
+                        "label": "Đang sấy"
+                    },
+                    "spin": {
+                        "label": "Vắt"
+                    },
+                    "aISpin": {
+                        "label": "Vắt AI"
+                    },
+                    "cooling": {
+                        "label": "Đang hạ nhiệt"
+                    },
+                    "preWash": {
+                        "label": "Trước khi giặt"
+                    },
+                    "finish": {
+                        "label": "Hoàn tất"
+                    },
+                    "rinse": {
+                        "label": "Xả"
+                    },
+                    "freezeProtection": {
+                        "label": "Chống đóng băng"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Đã dừng"
+                        },
+                        "run": {
+                            "label": "Giặt"
+                        },
+                        "pause": {
+                            "label": "Tạm dừng"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

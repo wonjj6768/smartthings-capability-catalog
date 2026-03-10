@@ -1,0 +1,53 @@
+{
+    "tag": "ta-IN",
+    "label": "காற்றின் முறை",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "காற்றின் முறை",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "உறக்கத்திற்கு ஏற்ற காற்று"
+                    },
+                    "noWind": {
+                        "label": "ஆஃப்"
+                    },
+                    "naturalWind": {
+                        "label": "இயற்கை காற்று"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "உறக்கத்திற்கு ஏற்ற காற்று"
+                        },
+                        "noWind": {
+                            "label": "ஆஃப்"
+                        },
+                        "naturalWind": {
+                            "label": "இயற்கை காற்று"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

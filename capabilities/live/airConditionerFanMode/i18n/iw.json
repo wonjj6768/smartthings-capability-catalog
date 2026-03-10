@@ -1,0 +1,149 @@
+{
+    "tag": "iw",
+    "label": "מצב מאוורר מזגן",
+    "description": "Maintains and sets the state of an air conditioner's fan",
+    "attributes": {
+        "fanMode": {
+            "label": "מצב מאוורר מזגן",
+            "description": "The current mode of the fan",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "אוטומטי"
+                    },
+                    "max": {
+                        "label": "MAX"
+                    },
+                    "turbo": {
+                        "label": "Turbo"
+                    },
+                    "medium": {
+                        "label": "בינונית"
+                    },
+                    "off": {
+                        "label": "כבוי"
+                    },
+                    "smart": {
+                        "label": "Smart"
+                    },
+                    "sleep": {
+                        "label": "Sleep"
+                    },
+                    "1": {
+                        "label": "1"
+                    },
+                    "2": {
+                        "label": "2"
+                    },
+                    "high": {
+                        "label": "גבוהה"
+                    },
+                    "3": {
+                        "label": "3"
+                    },
+                    "4": {
+                        "label": "4"
+                    },
+                    "windfree": {
+                        "label": "ללא רוח"
+                    },
+                    "low": {
+                        "label": "נמוכה"
+                    },
+                    "5": {
+                        "label": "5"
+                    },
+                    "quite": {
+                        "label": "quite"
+                    },
+                    "quiet": {
+                        "label": "שקט"
+                    },
+                    "pet": {
+                        "label": "pet"
+                    }
+                }
+            }
+        },
+        "supportedAcFanModes": {
+            "label": "supported ac fan modes",
+            "description": "The complete list of air conditioner fan modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableAcFanModes": {
+            "label": "available ac fan modes",
+            "description": "The currently available air conditioner fan modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableAcFanModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "מצב מאוורר מזגן",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "אוטומטי"
+                        },
+                        "max": {
+                            "label": "MAX"
+                        },
+                        "turbo": {
+                            "label": "Turbo"
+                        },
+                        "medium": {
+                            "label": "בינונית"
+                        },
+                        "smart": {
+                            "label": "Smart"
+                        },
+                        "off": {
+                            "label": "כבוי"
+                        },
+                        "sleep": {
+                            "label": "Sleep"
+                        },
+                        "1": {
+                            "label": "1"
+                        },
+                        "2": {
+                            "label": "2"
+                        },
+                        "high": {
+                            "label": "גבוהה"
+                        },
+                        "3": {
+                            "label": "3"
+                        },
+                        "windfree": {
+                            "label": "ללא רוח"
+                        },
+                        "4": {
+                            "label": "4"
+                        },
+                        "low": {
+                            "label": "נמוכה"
+                        },
+                        "5": {
+                            "label": "5"
+                        },
+                        "quite": {
+                            "label": "quite"
+                        },
+                        "quiet": {
+                            "label": "שקט"
+                        },
+                        "pet": {
+                            "label": "pet"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

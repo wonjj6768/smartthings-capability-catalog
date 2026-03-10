@@ -1,0 +1,60 @@
+{
+    "tag": "mr-IN",
+    "label": "स्वच्छ धुण्याचा मोड",
+    "description": "Allows for the control of the laundry washer rinse mode.",
+    "attributes": {
+        "rinseMode": {
+            "label": "स्वच्छ धुण्याचा मोड",
+            "description": "Mode representing the number of rinse cycles performed by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "सामान्‍य"
+                    },
+                    "max": {
+                        "label": "कमाल"
+                    },
+                    "extra": {
+                        "label": "अतिरिक्‍त"
+                    },
+                    "none": {
+                        "label": "काहीही नाही"
+                    }
+                }
+            }
+        },
+        "supportedRinseModes": {
+            "label": "supported rinse modes",
+            "description": "Rinse modes supported by the laundry washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRinseMode": {
+            "label": "setRinseMode",
+            "description": "Set the laundry washer rinse mode",
+            "arguments": {
+                "rinseMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "सामान्‍य"
+                        },
+                        "max": {
+                            "label": "कमाल"
+                        },
+                        "extra": {
+                            "label": "अतिरिक्‍त"
+                        },
+                        "none": {
+                            "label": "काहीही नाही"
+                        }
+                    },
+                    "label": "Rinse Mode",
+                    "description": "Set the laundry washer rinse mode to rinse, none, normal, extra or max"
+                }
+            }
+        }
+    }
+}

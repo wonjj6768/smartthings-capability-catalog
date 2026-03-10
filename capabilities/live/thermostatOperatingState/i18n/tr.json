@@ -1,0 +1,44 @@
+{
+    "tag": "tr",
+    "label": "Ülke",
+    "description": "Gives the ability to see the current state that the thermostat is operating in",
+    "attributes": {
+        "supportedThermostatOperatingStates": {
+            "label": "Supported thermostat operating states",
+            "description": "The list of thermostat operating states that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Ülke",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} için {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Boşta"
+                    },
+                    "pending heat": {
+                        "label": "Beklemede, sıcak"
+                    },
+                    "vent economizer": {
+                        "label": "Hava ekonomizörü"
+                    },
+                    "cooling": {
+                        "label": "Soğuyor"
+                    },
+                    "pending cool": {
+                        "label": "Beklemede, soğuk"
+                    },
+                    "fan only": {
+                        "label": "Sadece fan"
+                    },
+                    "heating": {
+                        "label": "Isınıyor"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

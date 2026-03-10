@@ -1,0 +1,107 @@
+{
+    "tag": "in",
+    "label": "Pencuci piring",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Status perangkat",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Siap"
+                    },
+                    "run": {
+                        "label": "Berjalan"
+                    },
+                    "pause": {
+                        "label": "Dijeda"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Pencuci piring",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "Mengeringkan"
+                    },
+                    "spin": {
+                        "label": "Putar"
+                    },
+                    "cooling": {
+                        "label": "Mendinginkan"
+                    },
+                    "wash": {
+                        "label": "Cuci"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Pencegah Kerut"
+                    },
+                    "finish": {
+                        "label": "Selesai"
+                    },
+                    "prewash": {
+                        "label": "Pra-cuci"
+                    },
+                    "airwash": {
+                        "label": "Air Wash"
+                    },
+                    "rinse": {
+                        "label": "Bilas"
+                    },
+                    "unknown": {
+                        "label": "Tidak diketahui"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Batal"
+                        },
+                        "run": {
+                            "label": "Mulai"
+                        },
+                        "pause": {
+                            "label": "Jeda"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

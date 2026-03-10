@@ -1,0 +1,41 @@
+{
+    "tag": "vi",
+    "label": "Trộn bài",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Trộn bài",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Tắt"
+                    },
+                    "enabled": {
+                        "label": "Bật"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Tắt"
+                        },
+                        "enabled": {
+                            "label": "Bật"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

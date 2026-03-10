@@ -1,0 +1,50 @@
+{
+    "tag": "lo-LA",
+    "label": "ປະເພດໂມງປຸກ",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "ປະເພດໂມງປຸກ",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "ຫວໍ"
+                    },
+                    "strobe": {
+                        "label": "ໄຟມິບແມບ"
+                    },
+                    "off": {
+                        "label": "ປິດ"
+                    },
+                    "both": {
+                        "label": "ຫວໍ ແລະ ມິບແມບ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "ຫວໍ",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "ໄຟມິບແມບ",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "ປິດ",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "ຫວໍ ແລະ ມິບແມບ",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

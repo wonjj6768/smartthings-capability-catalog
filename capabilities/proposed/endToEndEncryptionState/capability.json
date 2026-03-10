@@ -1,0 +1,57 @@
+{
+    "id": "endToEndEncryptionState",
+    "version": 1,
+    "status": "proposed",
+    "name": "End to End Encryption State",
+    "ephemeral": false,
+    "attributes": {
+        "enabled": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setEnabled"
+        }
+    },
+    "commands": {
+        "setEnabled": {
+            "name": "setEnabled",
+            "arguments": [
+                {
+                    "name": "state",
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "clientId",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ]
+        }
+    }
+}

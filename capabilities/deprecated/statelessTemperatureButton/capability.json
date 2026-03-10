@@ -1,0 +1,45 @@
+{
+    "id": "statelessTemperatureButton",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Stateless Temperature Button",
+    "ephemeral": false,
+    "attributes": {
+        "availableTemperatureButtons": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "temperatureUp",
+                                "temperatureDown"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setButton": {
+            "arguments": [
+                {
+                    "name": "button",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "temperatureUp",
+                            "temperatureDown"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setButton"
+        }
+    }
+}

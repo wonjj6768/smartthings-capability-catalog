@@ -1,0 +1,122 @@
+{
+    "tag": "sv",
+    "label": "EVSE-status",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Strömförsörjningsstatus för elbil",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Laddning aktiverad"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Urladdning aktiverad"
+                    },
+                    "disabledError": {
+                        "label": "Fel"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Diagnostikfel"
+                    },
+                    "disabled": {
+                        "label": "Inaktiverat"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Felidentifiering",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "För hög temperatur"
+                    },
+                    "emergencyStop": {
+                        "label": "Nödstopp"
+                    },
+                    "other": {
+                        "label": "Övrigt"
+                    },
+                    "contactWetFailure": {
+                        "label": "Fel på våt kontakt"
+                    },
+                    "overCurrent": {
+                        "label": "Överström"
+                    },
+                    "powerQuality": {
+                        "label": "Effektkvalitet"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Växla live/neutralt"
+                    },
+                    "contactDryFailure": {
+                        "label": "Fel på torr kontakt"
+                    },
+                    "underVoltage": {
+                        "label": "Underspänning"
+                    },
+                    "groundFault": {
+                        "label": "Jordfel"
+                    },
+                    "powerLoss": {
+                        "label": "Strömavbrott"
+                    },
+                    "eVDisconnected": {
+                        "label": "Elbil har kopplats från"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Kortslutning av pilotsignal"
+                    },
+                    "overVoltage": {
+                        "label": "Överspänning"
+                    },
+                    "noError": {
+                        "label": "Rensa"
+                    },
+                    "meterFailure": {
+                        "label": "Mätningsfel"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Fel strömförsörjning"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Status för laddningspunkt",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Laddning"
+                    },
+                    "notPluggedIn": {
+                        "label": "Tillgängligt"
+                    },
+                    "sessionEnding": {
+                        "label": "Klar"
+                    },
+                    "fault": {
+                        "label": "Felaktig"
+                    },
+                    "pluggedInDemand": {
+                        "label": "EVSE spärrad"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Urladdning"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "EV spärrad"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

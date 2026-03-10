@@ -1,0 +1,122 @@
+{
+    "tag": "nl",
+    "label": "Status van connector",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Voedingsstatus elektrisch voertuig",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Opladen ingeschakeld"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Ontladen ingeschakeld"
+                    },
+                    "disabledError": {
+                        "label": "Fout"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Diagnosefout"
+                    },
+                    "disabled": {
+                        "label": "Uitgeschakeld"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Foutdetectie",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Te hoge temperatuur"
+                    },
+                    "emergencyStop": {
+                        "label": "Noodstop"
+                    },
+                    "other": {
+                        "label": "Overige"
+                    },
+                    "contactWetFailure": {
+                        "label": "Fout nat contact"
+                    },
+                    "overCurrent": {
+                        "label": "Te hoge stroomsterkte"
+                    },
+                    "powerQuality": {
+                        "label": "Voedingskwaliteit"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Live/neutraal wisselen"
+                    },
+                    "contactDryFailure": {
+                        "label": "Fout droog contact"
+                    },
+                    "underVoltage": {
+                        "label": "Te lage spanning"
+                    },
+                    "groundFault": {
+                        "label": "Fout aarding"
+                    },
+                    "powerLoss": {
+                        "label": "Energieverlies"
+                    },
+                    "eVDisconnected": {
+                        "label": "Verbinding met elektrisch voertuig verbroken"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Kortsluiting geleider"
+                    },
+                    "overVoltage": {
+                        "label": "Te hoge spanning"
+                    },
+                    "noError": {
+                        "label": "Helder"
+                    },
+                    "meterFailure": {
+                        "label": "Meterfout"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Verkeerde voedingskabel"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Status oplaadpunt",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Opladen"
+                    },
+                    "notPluggedIn": {
+                        "label": "Beschikbaar"
+                    },
+                    "sessionEnding": {
+                        "label": "Voltooid"
+                    },
+                    "fault": {
+                        "label": "Storing"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Connector buiten werking"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Ontladen"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Elektrisch voertuig buiten werking"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

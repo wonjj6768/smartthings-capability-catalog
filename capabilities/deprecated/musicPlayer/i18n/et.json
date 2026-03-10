@@ -1,0 +1,157 @@
+{
+    "tag": "et",
+    "label": "Music Player",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "loo kirjeldus",
+            "description": "Description of the current playing track",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "helitugevus",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "vaigista",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "vaigistus tühistatud"
+                    },
+                    "muted": {
+                        "label": "vaigistus"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "loo andmeid",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} värskendati",
+            "i18n": {}
+        },
+        "status": {
+            "label": "olek",
+            "description": "State of the music player as a string",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "esitamisel"
+                    },
+                    "paused": {
+                        "label": "Peatatud"
+                    },
+                    "stopped": {
+                        "label": "Lõpetatud"
+                    },
+                    "standby": {
+                        "label": "Ooterežiim"
+                    },
+                    "stop": {
+                        "label": "peatatud"
+                    },
+                    "playing": {
+                        "label": "Esitamine"
+                    },
+                    "pause": {
+                        "label": "pausil"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Esita",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Peata",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Eelmine",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Edasi",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Vaigista",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Tühista vaigistus",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Peata",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

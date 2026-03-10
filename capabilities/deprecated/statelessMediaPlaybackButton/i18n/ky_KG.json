@@ -1,0 +1,41 @@
+{
+    "tag": "ky-KG",
+    "label": "Media Playback Button",
+    "description": "Allows for the control of a media playback device with stateless action buttons",
+    "attributes": {
+        "availableMediaPlaybackButtons": {
+            "label": "configured buttons",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "play": {
+                            "label": "Ойнотуу"
+                        },
+                        "rewind": {
+                            "label": "Артка түрүү"
+                        },
+                        "stop": {
+                            "label": "Токтоо"
+                        },
+                        "fastForward": {
+                            "label": "Алдыга түрүү"
+                        },
+                        "pause": {
+                            "label": "Тынытуу"
+                        }
+                    },
+                    "description": "The button in availableMediaPlaybackButtons to send to the device"
+                }
+            }
+        }
+    }
+}

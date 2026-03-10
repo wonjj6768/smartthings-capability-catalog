@@ -1,0 +1,119 @@
+{
+    "tag": "eu-ES",
+    "label": "Kontrol modua",
+    "description": "Allows to view the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "Kontrol modua",
+            "description": "The current effective control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Etengabeko tenperatura"
+                    },
+                    "constantFlow": {
+                        "label": "Etengabeko fluxua"
+                    },
+                    "automatic": {
+                        "label": "Automatikoa"
+                    },
+                    "constantSpeed": {
+                        "label": "Etengabeko abiadura"
+                    },
+                    "constantPressure": {
+                        "label": "Etengabeko presioa"
+                    },
+                    "proportionalPressure": {
+                        "label": "Presio automatikoa"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "Etengabeko tenperatura"
+                        },
+                        "constantFlow": {
+                            "label": "Etengabeko fluxua"
+                        },
+                        "automatic": {
+                            "label": "Automatikoa"
+                        },
+                        "constantPressure": {
+                            "label": "Etengabeko presioa"
+                        },
+                        "proportionalPressure": {
+                            "label": "Presio automatikoa"
+                        },
+                        "constantSpeed": {
+                            "label": "Etengabeko abiadura"
+                        }
+                    },
+                    "description": "The control mode to set the device to"
+                }
+            }
+        }
+    }
+}

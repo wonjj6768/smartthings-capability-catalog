@@ -1,0 +1,122 @@
+{
+    "tag": "uk",
+    "label": "Стан EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Стан джерела живлення електромобіля",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Заряджання активовано"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Розряджання активовано"
+                    },
+                    "disabledError": {
+                        "label": "Помилка"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Помилка діагностики"
+                    },
+                    "disabled": {
+                        "label": "Вимкнено"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Детектор пошкоджень",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Надмірне нагрівання"
+                    },
+                    "emergencyStop": {
+                        "label": "Аварійна зупинка"
+                    },
+                    "other": {
+                        "label": "Інше"
+                    },
+                    "contactWetFailure": {
+                        "label": "Збій контакту, що пропускає струм"
+                    },
+                    "overCurrent": {
+                        "label": "Перевищення сили струму"
+                    },
+                    "powerQuality": {
+                        "label": "Якість електроживлення"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Дріт під напругою і нейтраль поміняно місцями"
+                    },
+                    "contactDryFailure": {
+                        "label": "Збій контакту без току"
+                    },
+                    "underVoltage": {
+                        "label": "Знижена напруга"
+                    },
+                    "groundFault": {
+                        "label": "Помилка заземлення"
+                    },
+                    "powerLoss": {
+                        "label": "Втрата потужності"
+                    },
+                    "eVDisconnected": {
+                        "label": "Електромобіль відключено"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Коротке замикання контрольного дроту"
+                    },
+                    "overVoltage": {
+                        "label": "Перенапруга"
+                    },
+                    "noError": {
+                        "label": "Не виявлено"
+                    },
+                    "meterFailure": {
+                        "label": "Помилка лічильника"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Несумісне джерело живлення"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Стан станції заряджання",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Заряджання"
+                    },
+                    "notPluggedIn": {
+                        "label": "Доступно"
+                    },
+                    "sessionEnding": {
+                        "label": "Завершено"
+                    },
+                    "fault": {
+                        "label": "Збій"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Електрозаправка: призупинено"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Розряджання"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Електромобіль: призупинено"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

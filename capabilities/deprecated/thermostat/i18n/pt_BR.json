@@ -1,0 +1,461 @@
+{
+    "tag": "pt-BR",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Intervalo de ponto de ajuste do termostato",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Intervalo de ponto de ajuste de aquecimento",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Definir temperatura",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Modos de ventilador do termostato aceitos",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Agenda",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{attribute}} de {{device.label}} foi atualizado(a)",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Intervalo de ponto de ajuste de refrigeração",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Temperatura de aquecimento",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Temperatura de arrefecimento",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Estado",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Inativo"
+                    },
+                    "pending heat": {
+                        "label": "Aquecimento pendente"
+                    },
+                    "vent economizer": {
+                        "label": "Economizador de ventilação"
+                    },
+                    "cooling": {
+                        "label": "Arrefecendo"
+                    },
+                    "pending cool": {
+                        "label": "Arrefecimento pendente"
+                    },
+                    "fan only": {
+                        "label": "Apenas ventilador"
+                    },
+                    "heating": {
+                        "label": "Aquecendo"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Temperatura",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Modo de ventilador",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Agendar"
+                    },
+                    "auto": {
+                        "label": "Automático"
+                    },
+                    "circulate": {
+                        "label": "Circular"
+                    },
+                    "on": {
+                        "label": "Ativado"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Modo do termostato",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Calor"
+                    },
+                    "autowithreset": {
+                        "label": "Automático com Restaurar"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Mudança automática ativada"
+                    },
+                    "auto": {
+                        "label": "Automático"
+                    },
+                    "away": {
+                        "label": "Ausente"
+                    },
+                    "furnace": {
+                        "label": "Caldeira"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Ar úmido"
+                    },
+                    "manual": {
+                        "label": "Manual"
+                    },
+                    "out": {
+                        "label": "Exterior"
+                    },
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "energysavecool": {
+                        "label": "Refrigeração com economia de energia"
+                    },
+                    "autoheat": {
+                        "label": "Aquecimento automático"
+                    },
+                    "rush hour": {
+                        "label": "Horário de pico"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Adormecido"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Aquecimento desativado"
+                    },
+                    "dryair": {
+                        "label": "Ar seco"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automático com Eco"
+                    },
+                    "resume": {
+                        "label": "Retomar"
+                    },
+                    "emergency heat": {
+                        "label": "Aquecimento de emergência"
+                    },
+                    "in": {
+                        "label": "Interior"
+                    },
+                    "cool": {
+                        "label": "Frio"
+                    },
+                    "custom": {
+                        "label": "Personalizar"
+                    },
+                    "dayoff": {
+                        "label": "Folga"
+                    },
+                    "energysaveheat": {
+                        "label": "Aquecimento com economia de energia"
+                    },
+                    "off": {
+                        "label": "Desativado"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Refrigeração automática"
+                    },
+                    "schedule": {
+                        "label": "Agendado"
+                    },
+                    "fanonly": {
+                        "label": "Somente ventilação"
+                    },
+                    "autochangeover": {
+                        "label": "Mudança automática"
+                    },
+                    "frostguard": {
+                        "label": "Proteção contra gelo"
+                    },
+                    "southernaway": {
+                        "label": "Southern away"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Modos de termostato suportados",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Modo de ventilador",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Agendar"
+                        },
+                        "auto": {
+                            "label": "Automático"
+                        },
+                        "circulate": {
+                            "label": "Circular"
+                        },
+                        "on": {
+                            "label": "Ativado"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Temperatura de arrefecimento",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Temperatura de aquecimento",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Modo",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Calor"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Mudança automática ativada"
+                        },
+                        "autowithreset": {
+                            "label": "Automático com Restaurar"
+                        },
+                        "auto": {
+                            "label": "Automático"
+                        },
+                        "away": {
+                            "label": "Ausente"
+                        },
+                        "furnace": {
+                            "label": "Caldeira"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Ar úmido"
+                        },
+                        "manual": {
+                            "label": "Manual"
+                        },
+                        "out": {
+                            "label": "Exterior"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "Refrigeração com economia de energia"
+                        },
+                        "autoheat": {
+                            "label": "Aquecimento automático"
+                        },
+                        "rush hour": {
+                            "label": "Horário de pico"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Horário de pico"
+                        },
+                        "asleep": {
+                            "label": "Adormecido"
+                        },
+                        "emergencyheat": {
+                            "label": "Aquecimento de emergência"
+                        },
+                        "heatingoff": {
+                            "label": "Aquecimento desativado"
+                        },
+                        "dryair": {
+                            "label": "Ar seco"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automático com Eco"
+                        },
+                        "resume": {
+                            "label": "Retomar"
+                        },
+                        "emergency heat": {
+                            "label": "Aquecimento de emergência"
+                        },
+                        "in": {
+                            "label": "Interior"
+                        },
+                        "cool": {
+                            "label": "Frio"
+                        },
+                        "dayoff": {
+                            "label": "Folga"
+                        },
+                        "custom": {
+                            "label": "Personalizar"
+                        },
+                        "energysaveheat": {
+                            "label": "Aquecimento com economia de energia"
+                        },
+                        "off": {
+                            "label": "Desativado"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Refrigeração automática"
+                        },
+                        "schedule": {
+                            "label": "Agendado"
+                        },
+                        "hotwateronly": {
+                            "label": "Apenas água quente"
+                        },
+                        "antifreezing": {
+                            "label": "Anticongelamento"
+                        },
+                        "fanonly": {
+                            "label": "Somente ventilação"
+                        },
+                        "autochangeover": {
+                            "label": "Mudança automática"
+                        },
+                        "frostguard": {
+                            "label": "Proteção contra gelo"
+                        },
+                        "southernaway": {
+                            "label": "Southern away"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

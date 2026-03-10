@@ -1,0 +1,107 @@
+{
+    "tag": "ro",
+    "label": "Mașină de spălat vase",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Timpul de finalizare",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stare dispozitiv",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Pregătit"
+                    },
+                    "run": {
+                        "label": "În funcțiune"
+                    },
+                    "pause": {
+                        "label": "Întreruptă"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Starea mașinii acceptate",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Mașină de spălat vase",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Scurgere prealabilă"
+                    },
+                    "drying": {
+                        "label": "Uscare"
+                    },
+                    "spin": {
+                        "label": "Centrifugare"
+                    },
+                    "cooling": {
+                        "label": "Răcire"
+                    },
+                    "wash": {
+                        "label": "Spălare"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Prevenire șifonare"
+                    },
+                    "finish": {
+                        "label": "Finalizat"
+                    },
+                    "prewash": {
+                        "label": "Prespălare"
+                    },
+                    "airwash": {
+                        "label": "Spălare cu jet de aer"
+                    },
+                    "rinse": {
+                        "label": "Clătire"
+                    },
+                    "unknown": {
+                        "label": "Necunoscut"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Anulare"
+                        },
+                        "run": {
+                            "label": "Pornire"
+                        },
+                        "pause": {
+                            "label": "Întrerupere"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

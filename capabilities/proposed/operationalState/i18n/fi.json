@@ -1,0 +1,71 @@
+{
+    "tag": "fi",
+    "label": "Tila",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Tila",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Käynnissä"
+                    },
+                    "stopped": {
+                        "label": "Pysäytetty"
+                    },
+                    "paused": {
+                        "label": "Keskeytetty"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Suorittaminen epäonnistui"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Käynnistäminen epäonnistui"
+                    },
+                    "standby": {
+                        "label": "Valmiustila"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Toiminnon suorittaminen epäonnistui"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Jatka",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Lopeta",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Aloita",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Tauko",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

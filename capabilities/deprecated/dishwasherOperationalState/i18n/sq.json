@@ -1,0 +1,91 @@
+{
+    "tag": "sq",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Koha e kompletimit",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Statusi i makinës",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Ndal"
+                    },
+                    "run": {
+                        "label": "Në punë"
+                    },
+                    "pause": {
+                        "label": "Pauzë"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Statusi i makinës së mbështetur",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Statusi i ciklit të enëlarëses",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Paratharje"
+                    },
+                    "drying": {
+                        "label": "Duke tharë"
+                    },
+                    "spin": {
+                        "label": "Centrifugë"
+                    },
+                    "cooling": {
+                        "label": "Duke freskuar"
+                    },
+                    "wash": {
+                        "label": "Larje"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Parandalim i rrudhave"
+                    },
+                    "finish": {
+                        "label": "Mbarim"
+                    },
+                    "prewash": {
+                        "label": "Paralarje"
+                    },
+                    "airwash": {
+                        "label": "Larje me ajër"
+                    },
+                    "rinse": {
+                        "label": "Shpëlarje"
+                    },
+                    "unknown": {
+                        "label": "Nuk dihet"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

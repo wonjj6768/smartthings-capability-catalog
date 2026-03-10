@@ -1,0 +1,152 @@
+{
+    "tag": "mr-IN",
+    "label": "फॅन ओसीलेशन",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "फॅन ओसीलेशन",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "सर्व"
+                    },
+                    "individual": {
+                        "label": "वैयक्तिक"
+                    },
+                    "indirect": {
+                        "label": "अप्रत्यक्ष"
+                    },
+                    "wide": {
+                        "label": "रुंद"
+                    },
+                    "direct": {
+                        "label": "थेट"
+                    },
+                    "mid": {
+                        "label": "मध्य"
+                    },
+                    "vertical": {
+                        "label": "उभे"
+                    },
+                    "off": {
+                        "label": "बंद"
+                    },
+                    "horizontal": {
+                        "label": "समांतर"
+                    },
+                    "fixedLeft": {
+                        "label": "डावे"
+                    },
+                    "swing": {
+                        "label": "स्विंग"
+                    },
+                    "rightZone": {
+                        "label": "उजवा झोन"
+                    },
+                    "far": {
+                        "label": "दीर्घ"
+                    },
+                    "spot": {
+                        "label": "ठिकाण"
+                    },
+                    "fixedRight": {
+                        "label": "उजवे"
+                    },
+                    "fixedCenter": {
+                        "label": "केंद्र"
+                    },
+                    "fixed": {
+                        "label": "निश्चित केलेले"
+                    },
+                    "leftZone": {
+                        "label": "डावा झोन"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "सर्व"
+                        },
+                        "wide": {
+                            "label": "रुंद"
+                        },
+                        "individual": {
+                            "label": "वैयक्तिक"
+                        },
+                        "indirect": {
+                            "label": "अप्रत्यक्ष"
+                        },
+                        "direct": {
+                            "label": "थेट"
+                        },
+                        "vertcal": {
+                            "label": "उभे"
+                        },
+                        "mid": {
+                            "label": "मध्य"
+                        },
+                        "vertical": {
+                            "label": "उभे"
+                        },
+                        "off": {
+                            "label": "बंद"
+                        },
+                        "fixedLeft": {
+                            "label": "डावे"
+                        },
+                        "horizontal": {
+                            "label": "समांतर"
+                        },
+                        "swing": {
+                            "label": "स्विंग"
+                        },
+                        "rightZone": {
+                            "label": "उजवा झोन"
+                        },
+                        "far": {
+                            "label": "दीर्घ"
+                        },
+                        "spot": {
+                            "label": "ठिकाण"
+                        },
+                        "fixedRight": {
+                            "label": "उजवे"
+                        },
+                        "fixedCenter": {
+                            "label": "केंद्र"
+                        },
+                        "fixed": {
+                            "label": "निश्चित केलेले"
+                        },
+                        "leftZone": {
+                            "label": "डावा झोन"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

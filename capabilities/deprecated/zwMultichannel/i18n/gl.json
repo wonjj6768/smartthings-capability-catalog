@@ -1,0 +1,45 @@
+{
+    "tag": "gl",
+    "label": "Zw Multichannel",
+    "description": "Allows for the control of the Zw Multichannel.",
+    "attributes": {
+        "epEvent": {
+            "label": "Evento de punto final",
+            "description": "The event description at the endpoint",
+            "displayTemplate": "{{attribute}} de {{device.label}} é: {{value}}",
+            "i18n": {}
+        },
+        "epInfo": {
+            "label": "Información de punto final",
+            "description": "The endpoint information",
+            "displayTemplate": "{{attribute}} de {{device.label}} é: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "enableEpEvents": {
+            "label": "enableEpEvents",
+            "description": "Enable the endpoint Events",
+            "arguments": {
+                "enabledEndpoints": {
+                    "i18n": {},
+                    "description": "The endpoints to be enabled"
+                }
+            }
+        },
+        "epCmd": {
+            "label": "epCmd",
+            "description": "The command for the endpoint",
+            "arguments": {
+                "endpoint": {
+                    "i18n": {},
+                    "description": "The name of the endpoint"
+                },
+                "commands": {
+                    "i18n": {},
+                    "description": "The command to be sent to the endpoint"
+                }
+            }
+        }
+    }
+}

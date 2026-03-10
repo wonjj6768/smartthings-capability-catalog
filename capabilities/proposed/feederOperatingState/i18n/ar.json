@@ -1,0 +1,32 @@
+{
+    "tag": "ar",
+    "label": "جهاز تغذية الحيوانات الأليفة",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "جهاز تغذية الحيوانات الأليفة",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "قيد التشغيل"
+                    },
+                    "feeding": {
+                        "label": "تناول الطعام"
+                    },
+                    "error": {
+                        "label": "حدث خطأ ما"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "تناول الطعام",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

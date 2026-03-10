@@ -1,0 +1,41 @@
+{
+    "tag": "it",
+    "label": "Riproduzione casuale",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Riproduzione casuale",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Spento"
+                    },
+                    "enabled": {
+                        "label": "Acceso"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Spento"
+                        },
+                        "enabled": {
+                            "label": "Acceso"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

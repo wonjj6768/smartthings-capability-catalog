@@ -1,0 +1,150 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{mute.value}}",
+                "alternatives": [
+                    {
+                        "key": "muted",
+                        "value": "{{i18n.attributes.mute.i18n.value.muted.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "unmuted",
+                        "value": "{{i18n.attributes.mute.i18n.value.unmuted.label}}",
+                        "type": "inactive"
+                    }
+                ]
+            }
+        ],
+        "actions": [
+            {
+                "displayType": "switch",
+                "switch": {
+                    "command": {
+                        "on": "mute",
+                        "off": "unmute"
+                    },
+                    "state": {
+                        "value": "mute.value",
+                        "on": "muted",
+                        "off": "unmuted",
+                        "valueType": "string"
+                    }
+                }
+            }
+        ],
+        "panelItems": [
+            {
+                "label": "___PO_CODE_CAPABILITY.SMARTTHINGS.AUDIOMUTE_DEFAULT_DC_UN_MUTE",
+                "displayType": "pushButton",
+                "pushButton": {
+                    "command": "mute",
+                    "iconUrl": "icon://unmute",
+                    "availableSizes": [
+                        "1x1",
+                        "2x1",
+                        "3x1",
+                        "4x1",
+                        "1/3x1",
+                        "2x2"
+                    ]
+                }
+            },
+            {
+                "label": "___PO_CODE_CAPABILITY.SMARTTHINGS.AUDIOMUTE_DEFAULT_DC_MUTE",
+                "displayType": "pushButton",
+                "pushButton": {
+                    "command": "unmute",
+                    "iconUrl": "icon://mute",
+                    "availableSizes": [
+                        "1x1",
+                        "2x1",
+                        "3x1",
+                        "4x1",
+                        "1/3x1",
+                        "2x2"
+                    ]
+                }
+            }
+        ]
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "toggleSwitch",
+            "toggleSwitch": {
+                "command": {
+                    "on": "mute",
+                    "off": "unmute"
+                },
+                "state": {
+                    "value": "mute.value",
+                    "valueType": "string",
+                    "on": "muted",
+                    "off": "unmuted",
+                    "label": "{{mute.value}}",
+                    "alternatives": [
+                        {
+                            "key": "muted",
+                            "value": "{{i18n.attributes.mute.i18n.value.muted.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "unmuted",
+                            "value": "{{i18n.attributes.mute.i18n.value.unmuted.label}}",
+                            "type": "inactive"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "muted",
+                            "value": "{{i18n.attributes.mute.i18n.value.muted.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "unmuted",
+                            "value": "{{i18n.attributes.mute.i18n.value.unmuted.label}}",
+                            "type": "inactive"
+                        }
+                    ],
+                    "value": "mute.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "mute",
+                            "value": "{{i18n.commands.mute.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "unmute",
+                            "value": "{{i18n.commands.unmute.label}}",
+                            "type": "inactive"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "id": "audioMute",
+    "version": 1
+}

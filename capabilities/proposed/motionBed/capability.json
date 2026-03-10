@@ -1,0 +1,149 @@
+{
+    "id": "motionBed",
+    "version": 1,
+    "status": "proposed",
+    "name": "Motion Bed",
+    "ephemeral": false,
+    "attributes": {
+        "mode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "preset1",
+                            "preset2",
+                            "zeroG",
+                            "flat",
+                            "tv",
+                            "reading",
+                            "antiSnore",
+                            "noMode"
+                        ]
+                    }
+                }
+            }
+        },
+        "supportedModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "preset1",
+                                "preset2",
+                                "zeroG",
+                                "flat",
+                                "tv",
+                                "reading",
+                                "antiSnore"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "supportedMotionPositions": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "headUp",
+                                "headDown",
+                                "footUp",
+                                "footDown",
+                                "elevationUp",
+                                "elevationDown"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "statelessMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "boolean"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "preset1",
+                            "preset2",
+                            "zeroG",
+                            "flat",
+                            "tv",
+                            "reading",
+                            "antiSnore"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setMode"
+        },
+        "start": {
+            "arguments": [
+                {
+                    "name": "position",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "headUp",
+                            "headDown",
+                            "footUp",
+                            "footDown",
+                            "elevationUp",
+                            "elevationDown"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "start"
+        },
+        "stop": {
+            "arguments": [
+                {
+                    "name": "position",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "headUp",
+                            "headDown",
+                            "footUp",
+                            "footDown",
+                            "elevationUp",
+                            "elevationDown"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "stop"
+        }
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "id": "airPurifierFanMode",
+    "version": 1,
+    "status": "live",
+    "name": "Air Purifier Fan Mode",
+    "ephemeral": false,
+    "attributes": {
+        "airPurifierFanMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "AirPurifierFanMode",
+                        "type": "string",
+                        "enum": [
+                            "auto",
+                            "sleep",
+                            "low",
+                            "medium",
+                            "high",
+                            "quiet",
+                            "windFree",
+                            "off"
+                        ]
+                    }
+                }
+            },
+            "setter": "setAirPurifierFanMode"
+        },
+        "supportedAirPurifierFanModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "AirPurifierFanMode",
+                            "type": "string",
+                            "enum": [
+                                "auto",
+                                "sleep",
+                                "low",
+                                "medium",
+                                "high",
+                                "quiet",
+                                "windFree",
+                                "off"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "arguments": [
+                {
+                    "name": "airPurifierFanMode",
+                    "schema": {
+                        "title": "AirPurifierFanMode",
+                        "type": "string",
+                        "enum": [
+                            "auto",
+                            "sleep",
+                            "low",
+                            "medium",
+                            "high",
+                            "quiet",
+                            "windFree",
+                            "off"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setAirPurifierFanMode"
+        }
+    }
+}

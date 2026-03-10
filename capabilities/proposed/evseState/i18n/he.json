@@ -1,0 +1,122 @@
+{
+    "tag": "iw",
+    "label": "מצב EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "מצב אספקת EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "הטעינה מופעלת"
+                    },
+                    "dischargingEnabled": {
+                        "label": "הפריקה מופעלת"
+                    },
+                    "disabledError": {
+                        "label": "שגיאה"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "שגיאת אבחון"
+                    },
+                    "disabled": {
+                        "label": "מושבת‬"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "מזהה תקלות",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "טמפרטורת-יתר"
+                    },
+                    "emergencyStop": {
+                        "label": "עצירת חירום"
+                    },
+                    "other": {
+                        "label": "אחרים"
+                    },
+                    "contactWetFailure": {
+                        "label": "כשל מגע רטוב"
+                    },
+                    "overCurrent": {
+                        "label": "זרם-יתר"
+                    },
+                    "powerQuality": {
+                        "label": "איכות הספק"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "החלפה בזמן אמת/נייטרלית"
+                    },
+                    "contactDryFailure": {
+                        "label": "כשל מגע יבש"
+                    },
+                    "underVoltage": {
+                        "label": "תת-מתח"
+                    },
+                    "groundFault": {
+                        "label": "כשל בהארקה"
+                    },
+                    "powerLoss": {
+                        "label": "אובדן הספק"
+                    },
+                    "eVDisconnected": {
+                        "label": "‏EV מנותק"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "קצר חשמלי פיילוט"
+                    },
+                    "overVoltage": {
+                        "label": "מתח-יתר"
+                    },
+                    "noError": {
+                        "label": "נקי"
+                    },
+                    "meterFailure": {
+                        "label": "כשל במונה"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "אספקת הספק שגוי"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "מצב נקודת טעינה",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "טעינה"
+                    },
+                    "notPluggedIn": {
+                        "label": "זמין"
+                    },
+                    "sessionEnding": {
+                        "label": "הסתיים"
+                    },
+                    "fault": {
+                        "label": "אירעה תקלה"
+                    },
+                    "pluggedInDemand": {
+                        "label": "‏EVSE מושעה"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "פורק"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "‏EV מושעה"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

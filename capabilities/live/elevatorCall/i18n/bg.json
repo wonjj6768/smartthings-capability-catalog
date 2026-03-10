@@ -1,0 +1,32 @@
+{
+    "tag": "bg",
+    "label": "Състояние на асансьора",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "Състояние на асансьора",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "Извикан"
+                    },
+                    "standby": {
+                        "label": "Не е повикан"
+                    },
+                    "unknown": {
+                        "label": "Неизвестно"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Извикване",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

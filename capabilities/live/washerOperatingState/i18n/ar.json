@@ -1,0 +1,116 @@
+{
+    "tag": "ar",
+    "label": "غسالة",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "وقت الاكتمال",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "حالة الجهاز",
+            "description": "Current status of the washer",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "تم الإيقاف"
+                    },
+                    "run": {
+                        "label": "غسيل"
+                    },
+                    "pause": {
+                        "label": "تم الإيقاف مؤقتاً"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "غسالة",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "الشطف بالذكاء الاصطناعي"
+                    },
+                    "weightSensing": {
+                        "label": "التحقق من الوزن"
+                    },
+                    "wash": {
+                        "label": "غسيل"
+                    },
+                    "wrinklePrevent": {
+                        "label": "تجنّب التجعّد"
+                    },
+                    "delayWash": {
+                        "label": "تأخير وقت الإنهاء"
+                    },
+                    "none": {
+                        "label": "لا شىء"
+                    },
+                    "airWash": {
+                        "label": "الغسيل بالهواء"
+                    },
+                    "aIWash": {
+                        "label": "الغسل بالذكاء الاصطناعي"
+                    },
+                    "drying": {
+                        "label": "التجفيف"
+                    },
+                    "spin": {
+                        "label": "العصر"
+                    },
+                    "aISpin": {
+                        "label": "التدوير بالذكاء الاصطناعي"
+                    },
+                    "cooling": {
+                        "label": "التبريد"
+                    },
+                    "preWash": {
+                        "label": "دورة ما قبل الغسيل"
+                    },
+                    "finish": {
+                        "label": "تم الإنهاء"
+                    },
+                    "rinse": {
+                        "label": "التشطيف"
+                    },
+                    "freezeProtection": {
+                        "label": "حماية من التجميد"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "حالات الآلة المدعومة",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "تم الإيقاف"
+                        },
+                        "run": {
+                            "label": "غسيل"
+                        },
+                        "pause": {
+                            "label": "تم الإيقاف مؤقتاً"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

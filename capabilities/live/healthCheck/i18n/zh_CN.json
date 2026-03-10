@@ -1,0 +1,56 @@
+{
+    "tag": "zh-CN",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "检查间隔",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}s",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "健康状态",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "脱机"
+                    },
+                    "online": {
+                        "label": "联机"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "设备观察 - 设备状态",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "脱机"
+                    },
+                    "online": {
+                        "label": "联机"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

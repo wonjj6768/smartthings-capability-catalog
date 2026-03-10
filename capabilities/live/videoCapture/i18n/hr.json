@@ -1,0 +1,39 @@
+{
+    "tag": "hr",
+    "label": "Snimi",
+    "description": "Allows for the control of the video capture.",
+    "attributes": {
+        "stream": {
+            "label": "Prijenos",
+            "description": "Video stream details",
+            "displayTemplate": "Aktualiziran je {{attribute}} uređaja {{device.label}}",
+            "i18n": {}
+        },
+        "clip": {
+            "label": "Isječak",
+            "description": "Video clip details",
+            "displayTemplate": "Aktualiziran je {{attribute}} uređaja {{device.label}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "capture": {
+            "label": "Snimi",
+            "description": "Set the video capture schedule",
+            "arguments": {
+                "captureTime": {
+                    "i18n": {},
+                    "description": "Video capture time, in ISO 8601 format"
+                },
+                "startTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should start"
+                },
+                "endTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should end"
+                }
+            }
+        }
+    }
+}

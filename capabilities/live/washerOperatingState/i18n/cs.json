@@ -1,0 +1,116 @@
+{
+    "tag": "cs",
+    "label": "Pračka",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Čas dokončení",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stav zařízení",
+            "description": "Current status of the washer",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Zastaveno"
+                    },
+                    "run": {
+                        "label": "Praní"
+                    },
+                    "pause": {
+                        "label": "Pozastaveno"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Pračka",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Máchání pomocí AI"
+                    },
+                    "weightSensing": {
+                        "label": "Kontrola hmotnosti"
+                    },
+                    "wash": {
+                        "label": "Praní"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Prevence pomačkání"
+                    },
+                    "delayWash": {
+                        "label": "Oddálení konce"
+                    },
+                    "none": {
+                        "label": "Žádný"
+                    },
+                    "airWash": {
+                        "label": "Vzduchové praní"
+                    },
+                    "aIWash": {
+                        "label": "Praní pomocí AI"
+                    },
+                    "drying": {
+                        "label": "Sušení"
+                    },
+                    "spin": {
+                        "label": "Ždímání"
+                    },
+                    "aISpin": {
+                        "label": "Ždímání pomocí AI"
+                    },
+                    "cooling": {
+                        "label": "Ochlazování"
+                    },
+                    "preWash": {
+                        "label": "Předpírka"
+                    },
+                    "finish": {
+                        "label": "Dokončeno"
+                    },
+                    "rinse": {
+                        "label": "Vypláchnutí"
+                    },
+                    "freezeProtection": {
+                        "label": "Ochrana proti zamrznutí"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Podporovaný stav stroje",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Zastaveno"
+                        },
+                        "run": {
+                            "label": "Praní"
+                        },
+                        "pause": {
+                            "label": "Pozastaveno"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

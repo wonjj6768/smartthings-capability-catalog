@@ -1,0 +1,41 @@
+{
+    "tag": "eu-ES",
+    "label": "Ausazko ordena",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Ausazko ordena",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Desaktibatuta"
+                    },
+                    "enabled": {
+                        "label": "Aktibatuta"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Desaktibatuta"
+                        },
+                        "enabled": {
+                            "label": "Aktibatuta"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

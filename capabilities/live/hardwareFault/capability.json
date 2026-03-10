@@ -1,0 +1,28 @@
+{
+    "id": "hardwareFault",
+    "version": 1,
+    "status": "live",
+    "name": "Hardware Fault",
+    "ephemeral": false,
+    "attributes": {
+        "hardwareFault": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "clear",
+                            "detected"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

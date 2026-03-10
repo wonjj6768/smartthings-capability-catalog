@@ -1,0 +1,116 @@
+{
+    "tag": "ta-IN",
+    "label": "துலக்கி",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "சாதன நிலை",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "நிறுத்தப்பட்டது"
+                    },
+                    "run": {
+                        "label": "வாஷ்"
+                    },
+                    "pause": {
+                        "label": "இடை நிறுத்தப்பட்டுள்ளது"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "துலக்கி",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI துவைத்தல்"
+                    },
+                    "weightSensing": {
+                        "label": "எடையைச் சரிபார்க்கிறது"
+                    },
+                    "wash": {
+                        "label": "வாஷ்"
+                    },
+                    "wrinklePrevent": {
+                        "label": "சுருக்கத் தடுப்பான்"
+                    },
+                    "delayWash": {
+                        "label": "தாமதமாக முடிக்கவும்"
+                    },
+                    "none": {
+                        "label": "ஏதுமில்லை"
+                    },
+                    "airWash": {
+                        "label": "ஏர் வாஷ்"
+                    },
+                    "aIWash": {
+                        "label": "AI கழுவுதல்"
+                    },
+                    "drying": {
+                        "label": "உலர்கிறது"
+                    },
+                    "spin": {
+                        "label": "சுழற்சி"
+                    },
+                    "aISpin": {
+                        "label": "AI சுழற்றுதல்"
+                    },
+                    "cooling": {
+                        "label": "குளிர்விக்கிறது"
+                    },
+                    "preWash": {
+                        "label": "முன்னதாக துவைத்தல்"
+                    },
+                    "finish": {
+                        "label": "முடிந்தது"
+                    },
+                    "rinse": {
+                        "label": "கழுவு"
+                    },
+                    "freezeProtection": {
+                        "label": "உறைபனி பாதுகாப்பு"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "நிறுத்தப்பட்டது"
+                        },
+                        "run": {
+                            "label": "வாஷ்"
+                        },
+                        "pause": {
+                            "label": "இடை நிறுத்தப்பட்டுள்ளது"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

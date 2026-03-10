@@ -1,0 +1,113 @@
+{
+    "tag": "ro",
+    "label": "Uscător",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Timpul de finalizare",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stare dispozitiv",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Oprit"
+                    },
+                    "run": {
+                        "label": "Uscare"
+                    },
+                    "pause": {
+                        "label": "Întrerupt"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Starea mașinii acceptate",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Uscător",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Verificare greutate"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Prevenire șifonare"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Întârziere sfârșit"
+                    },
+                    "finished": {
+                        "label": "Finalizat"
+                    },
+                    "none": {
+                        "label": "Niciuna"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Uscare"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Răcire"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Oprit"
+                        },
+                        "run": {
+                            "label": "Uscare"
+                        },
+                        "pause": {
+                            "label": "Întrerupt"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

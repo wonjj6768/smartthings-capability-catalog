@@ -1,0 +1,56 @@
+{
+    "tag": "ko",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "간격 확인",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}초",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "접속 상태",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "오프라인"
+                    },
+                    "online": {
+                        "label": "온라인"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "기기 감시 - 기기 상태",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "오프라인"
+                    },
+                    "online": {
+                        "label": "온라인"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "id": "thermostatSchedule",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Thermostat Schedule",
+    "ephemeral": false,
+    "attributes": {
+        "schedule": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                }
+            },
+            "setter": "setSchedule"
+        }
+    },
+    "commands": {
+        "setSchedule": {
+            "arguments": [
+                {
+                    "schema": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    },
+                    "name": "schedule",
+                    "optional": false
+                }
+            ],
+            "name": "setSchedule"
+        }
+    }
+}

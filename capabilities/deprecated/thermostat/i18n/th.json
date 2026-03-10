@@ -1,0 +1,461 @@
+{
+    "tag": "th",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "ช่วงค่าตัวควบคุมความร้อนที่กำหนด",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "ช่วงค่าความร้อนที่กำหนด",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "ตั้งค่าอุณหภูมิ",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{attribute}}{{device.label}} เท่ากับ {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "โหมดพัดลมควบคุมอุณหภูมิที่รองรับ",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} คือ {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "กำหนดการ",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{attribute}}{{device.label}} ได้รับการอัพเดทแล้ว",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "ช่วงค่าความเย็นที่กำหนด",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{attribute}} {{device.label}} เท่ากับ {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "เพิ่มอุณหภูมิ",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}}{{device.label}} เท่ากับ {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "ลดอุณหภูมิ",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}}{{device.label}} เท่ากับ {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "สถานะ",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}}{{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "ปกติ"
+                    },
+                    "pending heat": {
+                        "label": "รอทำความร้อน"
+                    },
+                    "vent economizer": {
+                        "label": "ตัวประหยัดพลังงานช่องลม"
+                    },
+                    "cooling": {
+                        "label": "การทำความเย็น"
+                    },
+                    "pending cool": {
+                        "label": "รอทำความเย็น"
+                    },
+                    "fan only": {
+                        "label": "พัดลมเท่านั้น"
+                    },
+                    "heating": {
+                        "label": "การทำความร้อน"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "อุณหภูมิ",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} เท่ากับ {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "โหมดพัดลม",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "ตั้งเวลาไว้"
+                    },
+                    "auto": {
+                        "label": "อัตโนมัติ"
+                    },
+                    "circulate": {
+                        "label": "หมุนวน"
+                    },
+                    "on": {
+                        "label": "เปิด"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "โหมดตัวควบคุมอุณหภูมิ",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "ร้อน"
+                    },
+                    "autowithreset": {
+                        "label": "อัตโนมัติพร้อมรีเซ็ท"
+                    },
+                    "autochangeoveractive": {
+                        "label": "เปลี่ยนอัตโนมัติแบบแอคทีฟ"
+                    },
+                    "auto": {
+                        "label": "อัตโนมัติ"
+                    },
+                    "away": {
+                        "label": "ไม่อยู่"
+                    },
+                    "furnace": {
+                        "label": "เตา"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "อากาศชื้น"
+                    },
+                    "manual": {
+                        "label": "เลือก​เอง"
+                    },
+                    "out": {
+                        "label": "ออก"
+                    },
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "energysavecool": {
+                        "label": "ทำความเย็นแบบประหยัดพลังงาน"
+                    },
+                    "autoheat": {
+                        "label": "ทำความร้อนอัตโนมัติ"
+                    },
+                    "rush hour": {
+                        "label": "ชั่วโมงเร่งด่วน"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "หลับอยู่"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "ปิดการทำความร้อน"
+                    },
+                    "dryair": {
+                        "label": "อากาศแห้ง"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "อัตโนมัติพร้อมประหยัด"
+                    },
+                    "resume": {
+                        "label": "กลับ"
+                    },
+                    "emergency heat": {
+                        "label": "ความร้อนฉุกเฉิน"
+                    },
+                    "in": {
+                        "label": "เข้า"
+                    },
+                    "cool": {
+                        "label": "เย็น"
+                    },
+                    "custom": {
+                        "label": "กำหนด​เอง"
+                    },
+                    "dayoff": {
+                        "label": "วันหยุด"
+                    },
+                    "energysaveheat": {
+                        "label": "ทำความร้อนแบบประหยัดพลังงาน"
+                    },
+                    "off": {
+                        "label": "ปิด"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "ทำความเย็นอัตโนมัติ"
+                    },
+                    "schedule": {
+                        "label": "ที่กำหนดเวลาไว้"
+                    },
+                    "fanonly": {
+                        "label": "พัดลมเท่านั้น"
+                    },
+                    "autochangeover": {
+                        "label": "เปลี่ยนอัตโนมัติ"
+                    },
+                    "frostguard": {
+                        "label": "ป้องกันการจับตัวเป็นน้ำแข็ง"
+                    },
+                    "southernaway": {
+                        "label": "Southern away"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "โหมดตัวควบคุมอุณหภูมิที่รองรับ",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} คือ {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "โหมดพัดลม",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "ตั้งเวลาไว้"
+                        },
+                        "auto": {
+                            "label": "อัตโนมัติ"
+                        },
+                        "circulate": {
+                            "label": "หมุนวน"
+                        },
+                        "on": {
+                            "label": "เปิด"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "ลดอุณหภูมิ",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "เพิ่มอุณหภูมิ",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "โหมด",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "ร้อน"
+                        },
+                        "autochangeoveractive": {
+                            "label": "เปลี่ยนอัตโนมัติแบบแอคทีฟ"
+                        },
+                        "autowithreset": {
+                            "label": "อัตโนมัติพร้อมรีเซ็ท"
+                        },
+                        "auto": {
+                            "label": "อัตโนมัติ"
+                        },
+                        "away": {
+                            "label": "ไม่อยู่"
+                        },
+                        "furnace": {
+                            "label": "เตา"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "อากาศชื้น"
+                        },
+                        "manual": {
+                            "label": "เลือก​เอง"
+                        },
+                        "out": {
+                            "label": "ออก"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "ทำความเย็นแบบประหยัดพลังงาน"
+                        },
+                        "autoheat": {
+                            "label": "ทำความร้อนอัตโนมัติ"
+                        },
+                        "rush hour": {
+                            "label": "ชั่วโมงเร่งด่วน"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "ชั่วโมงเร่งด่วน"
+                        },
+                        "asleep": {
+                            "label": "หลับอยู่"
+                        },
+                        "emergencyheat": {
+                            "label": "ความร้อนฉุกเฉิน"
+                        },
+                        "heatingoff": {
+                            "label": "ปิดการทำความร้อน"
+                        },
+                        "dryair": {
+                            "label": "อากาศแห้ง"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "อัตโนมัติพร้อมประหยัด"
+                        },
+                        "resume": {
+                            "label": "กลับ"
+                        },
+                        "emergency heat": {
+                            "label": "ความร้อนฉุกเฉิน"
+                        },
+                        "in": {
+                            "label": "เข้า"
+                        },
+                        "cool": {
+                            "label": "เย็น"
+                        },
+                        "dayoff": {
+                            "label": "วันหยุด"
+                        },
+                        "custom": {
+                            "label": "กำหนด​เอง"
+                        },
+                        "energysaveheat": {
+                            "label": "ทำความร้อนแบบประหยัดพลังงาน"
+                        },
+                        "off": {
+                            "label": "ปิด"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "ทำความเย็นอัตโนมัติ"
+                        },
+                        "schedule": {
+                            "label": "ที่กำหนดเวลาไว้"
+                        },
+                        "hotwateronly": {
+                            "label": "น้ำร้อนเท่านั้น"
+                        },
+                        "antifreezing": {
+                            "label": "ป้องกันการเป็นน้ำแข็ง"
+                        },
+                        "fanonly": {
+                            "label": "พัดลมเท่านั้น"
+                        },
+                        "autochangeover": {
+                            "label": "เปลี่ยนอัตโนมัติ"
+                        },
+                        "frostguard": {
+                            "label": "ป้องกันการจับตัวเป็นน้ำแข็ง"
+                        },
+                        "southernaway": {
+                            "label": "Southern away"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

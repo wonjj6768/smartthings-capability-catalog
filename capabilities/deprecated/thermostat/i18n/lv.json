@@ -1,0 +1,461 @@
+{
+    "tag": "lv",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Iestatīt temperatūru",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Apsildes temperatūra",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Dzesēšanas temperatūra",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Štats",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Gaidstāve"
+                    },
+                    "pending heat": {
+                        "label": "Gaidošs, apsilde"
+                    },
+                    "vent economizer": {
+                        "label": "Ventilācijas ekonomaizers"
+                    },
+                    "cooling": {
+                        "label": "Dzesēšana"
+                    },
+                    "pending cool": {
+                        "label": "Gaidošs, dzesēšana"
+                    },
+                    "fan only": {
+                        "label": "Tikai ventilators"
+                    },
+                    "heating": {
+                        "label": "Apsilde"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Ventilatora režīms",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Ieplānot"
+                    },
+                    "auto": {
+                        "label": "Automātiski"
+                    },
+                    "circulate": {
+                        "label": "Cirkulācija"
+                    },
+                    "on": {
+                        "label": "Ieslēgts"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Termostata režīms",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Karsts"
+                    },
+                    "autowithreset": {
+                        "label": "Automātiski ar atiestatīšanu"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automātiska pārslēgšana aktīva"
+                    },
+                    "auto": {
+                        "label": "Automātiski"
+                    },
+                    "away": {
+                        "label": "Prombūtnē"
+                    },
+                    "furnace": {
+                        "label": "Krāsns"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Mitrs gaiss"
+                    },
+                    "manual": {
+                        "label": "Manuāli"
+                    },
+                    "out": {
+                        "label": "Ārā"
+                    },
+                    "eco": {
+                        "label": "Ekoloģiskais"
+                    },
+                    "energysavecool": {
+                        "label": "Enerģiju taupoša dzesēšana"
+                    },
+                    "autoheat": {
+                        "label": "Automātiska apsilde"
+                    },
+                    "rush hour": {
+                        "label": "Maksimumstunda"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Aizmidzis"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Izslēgta apsilde"
+                    },
+                    "dryair": {
+                        "label": "Sauss gaiss"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automātiski ar ekonomiju"
+                    },
+                    "resume": {
+                        "label": "Atsākt"
+                    },
+                    "emergency heat": {
+                        "label": "Ārkārtas sildīšana"
+                    },
+                    "in": {
+                        "label": "Iekštelpās"
+                    },
+                    "cool": {
+                        "label": "Vēss"
+                    },
+                    "custom": {
+                        "label": "Pielāgot"
+                    },
+                    "dayoff": {
+                        "label": "Brīvdiena"
+                    },
+                    "energysaveheat": {
+                        "label": "Enerģiju taupoša apsilde"
+                    },
+                    "off": {
+                        "label": "Izslēgts"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Automātiska dzesēšana"
+                    },
+                    "schedule": {
+                        "label": "Ieplānots"
+                    },
+                    "fanonly": {
+                        "label": "Tikai ventilators"
+                    },
+                    "autochangeover": {
+                        "label": "Automātiska pārslēgšana"
+                    },
+                    "frostguard": {
+                        "label": "Salaizsardzība"
+                    },
+                    "southernaway": {
+                        "label": "Dienvidi, prombūtnē"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Atbalstītie termostata režīmi",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Ventilatora režīms",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Ieplānot"
+                        },
+                        "auto": {
+                            "label": "Automātiski"
+                        },
+                        "circulate": {
+                            "label": "Cirkulācija"
+                        },
+                        "on": {
+                            "label": "Ieslēgts"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Dzesēšanas temperatūra",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Apsildes temperatūra",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Režīms",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Karsts"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automātiska pārslēgšana aktīva"
+                        },
+                        "autowithreset": {
+                            "label": "Automātiski ar atiestatīšanu"
+                        },
+                        "auto": {
+                            "label": "Automātiski"
+                        },
+                        "away": {
+                            "label": "Prombūtnē"
+                        },
+                        "furnace": {
+                            "label": "Krāsns"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Mitrs gaiss"
+                        },
+                        "manual": {
+                            "label": "Manuāli"
+                        },
+                        "out": {
+                            "label": "Ārā"
+                        },
+                        "eco": {
+                            "label": "Ekoloģiskais"
+                        },
+                        "energysavecool": {
+                            "label": "Enerģiju taupoša dzesēšana"
+                        },
+                        "autoheat": {
+                            "label": "Automātiska apsilde"
+                        },
+                        "rush hour": {
+                            "label": "Maksimumstunda"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Maksimumstunda"
+                        },
+                        "asleep": {
+                            "label": "Aizmidzis"
+                        },
+                        "emergencyheat": {
+                            "label": "Ārkārtas sildīšana"
+                        },
+                        "heatingoff": {
+                            "label": "Izslēgta apsilde"
+                        },
+                        "dryair": {
+                            "label": "Sauss gaiss"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automātiski ar ekonomiju"
+                        },
+                        "resume": {
+                            "label": "Atsākt"
+                        },
+                        "emergency heat": {
+                            "label": "Ārkārtas sildīšana"
+                        },
+                        "in": {
+                            "label": "Iekštelpās"
+                        },
+                        "cool": {
+                            "label": "Vēss"
+                        },
+                        "dayoff": {
+                            "label": "Brīvdiena"
+                        },
+                        "custom": {
+                            "label": "Pielāgot"
+                        },
+                        "energysaveheat": {
+                            "label": "Enerģiju taupoša apsilde"
+                        },
+                        "off": {
+                            "label": "Izslēgts"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automātiska dzesēšana"
+                        },
+                        "schedule": {
+                            "label": "Ieplānots"
+                        },
+                        "hotwateronly": {
+                            "label": "Tikai karsts ūdens"
+                        },
+                        "antifreezing": {
+                            "label": "Pretaizsalšana"
+                        },
+                        "fanonly": {
+                            "label": "Tikai ventilators"
+                        },
+                        "autochangeover": {
+                            "label": "Automātiska pārslēgšana"
+                        },
+                        "frostguard": {
+                            "label": "Salaizsardzība"
+                        },
+                        "southernaway": {
+                            "label": "Dienvidi, prombūtnē"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

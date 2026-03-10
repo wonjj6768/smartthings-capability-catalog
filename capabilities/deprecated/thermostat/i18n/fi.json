@@ -1,0 +1,461 @@
+{
+    "tag": "fi",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Termostaatin asetuspistealue",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Lämmityksen asetuspistealue",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Aseta lämpötila",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Tuetut termostaatin tuulettimen tilat",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Ohjelma",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}}, {{attribute}} päivitettiin",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Jäähdytyksen asetuspistealue",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Lämmityslämpötila",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Jäähtymislämpötila",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Tila",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Vapaana"
+                    },
+                    "pending heat": {
+                        "label": "Odottaa lämpenemistä"
+                    },
+                    "vent economizer": {
+                        "label": "Venttiilin esilämmitin"
+                    },
+                    "cooling": {
+                        "label": "Jäähtyy"
+                    },
+                    "pending cool": {
+                        "label": "Odottaa jäähtymistä"
+                    },
+                    "fan only": {
+                        "label": "Vain tuuletin"
+                    },
+                    "heating": {
+                        "label": "Lämpenee"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Lämpötila",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Tuulettimen tila",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Ajoita"
+                    },
+                    "auto": {
+                        "label": "Automaattinen"
+                    },
+                    "circulate": {
+                        "label": "Kierrätys"
+                    },
+                    "on": {
+                        "label": "Käytössä"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Termostaattitila",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Kuuma"
+                    },
+                    "autowithreset": {
+                        "label": "Automaattinen nollauksella"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automaattinen vaihto käytössä"
+                    },
+                    "auto": {
+                        "label": "Automaattinen"
+                    },
+                    "away": {
+                        "label": "Poissa"
+                    },
+                    "furnace": {
+                        "label": "Uuni"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Kostea ilma"
+                    },
+                    "manual": {
+                        "label": "Manuaalinen"
+                    },
+                    "out": {
+                        "label": "Ulkona"
+                    },
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "energysavecool": {
+                        "label": "Virransäästö jäähdytys"
+                    },
+                    "autoheat": {
+                        "label": "Automaattinen lämmitys"
+                    },
+                    "rush hour": {
+                        "label": "Ruuhka-aika"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Unessa"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Lämmitys poistettu käytöstä"
+                    },
+                    "dryair": {
+                        "label": "Kuiva ilma"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automaattinen virransäästöllä"
+                    },
+                    "resume": {
+                        "label": "Jatka"
+                    },
+                    "emergency heat": {
+                        "label": "Hätälämmitys"
+                    },
+                    "in": {
+                        "label": "Sisällä"
+                    },
+                    "cool": {
+                        "label": "Viileä"
+                    },
+                    "custom": {
+                        "label": "Mukautettu"
+                    },
+                    "dayoff": {
+                        "label": "Vapaapäivä"
+                    },
+                    "energysaveheat": {
+                        "label": "Virransäästö lämmitys"
+                    },
+                    "off": {
+                        "label": "Ei käytössä"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Automaattinen jäähdytys"
+                    },
+                    "schedule": {
+                        "label": "Ajoitettu"
+                    },
+                    "fanonly": {
+                        "label": "Vain tuuletin"
+                    },
+                    "autochangeover": {
+                        "label": "Automaattinen vaihto"
+                    },
+                    "frostguard": {
+                        "label": "Pakkassuoja"
+                    },
+                    "southernaway": {
+                        "label": "Eteläinen poissa"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Tuetut termostaatin tilat",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Tuulettimen tila",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Ajoita"
+                        },
+                        "auto": {
+                            "label": "Automaattinen"
+                        },
+                        "circulate": {
+                            "label": "Kierrätys"
+                        },
+                        "on": {
+                            "label": "Käytössä"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Jäähtymislämpötila",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Lämmityslämpötila",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Tila",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Kuuma"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automaattinen vaihto käytössä"
+                        },
+                        "autowithreset": {
+                            "label": "Automaattinen nollauksella"
+                        },
+                        "auto": {
+                            "label": "Automaattinen"
+                        },
+                        "away": {
+                            "label": "Poissa"
+                        },
+                        "furnace": {
+                            "label": "Uuni"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Kostea ilma"
+                        },
+                        "manual": {
+                            "label": "Manuaalinen"
+                        },
+                        "out": {
+                            "label": "Ulkona"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "Virransäästö jäähdytys"
+                        },
+                        "autoheat": {
+                            "label": "Automaattinen lämmitys"
+                        },
+                        "rush hour": {
+                            "label": "Ruuhka-aika"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Ruuhka-aika"
+                        },
+                        "asleep": {
+                            "label": "Unessa"
+                        },
+                        "emergencyheat": {
+                            "label": "Hätälämmitys"
+                        },
+                        "heatingoff": {
+                            "label": "Lämmitys poistettu käytöstä"
+                        },
+                        "dryair": {
+                            "label": "Kuiva ilma"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automaattinen virransäästöllä"
+                        },
+                        "resume": {
+                            "label": "Jatka"
+                        },
+                        "emergency heat": {
+                            "label": "Hätälämmitys"
+                        },
+                        "in": {
+                            "label": "Sisällä"
+                        },
+                        "cool": {
+                            "label": "Viileä"
+                        },
+                        "dayoff": {
+                            "label": "Vapaapäivä"
+                        },
+                        "custom": {
+                            "label": "Mukautettu"
+                        },
+                        "energysaveheat": {
+                            "label": "Virransäästö lämmitys"
+                        },
+                        "off": {
+                            "label": "Ei käytössä"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automaattinen jäähdytys"
+                        },
+                        "schedule": {
+                            "label": "Ajoitettu"
+                        },
+                        "hotwateronly": {
+                            "label": "Vain kuuma vesi"
+                        },
+                        "antifreezing": {
+                            "label": "Jäätymisenesto"
+                        },
+                        "fanonly": {
+                            "label": "Vain tuuletin"
+                        },
+                        "autochangeover": {
+                            "label": "Automaattinen vaihto"
+                        },
+                        "frostguard": {
+                            "label": "Pakkassuoja"
+                        },
+                        "southernaway": {
+                            "label": "Eteläinen poissa"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

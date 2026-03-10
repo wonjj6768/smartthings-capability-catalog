@@ -1,0 +1,50 @@
+{
+    "tag": "ro",
+    "label": "Tip de alarmă",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Tip de alarmă",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} este: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirenă"
+                    },
+                    "strobe": {
+                        "label": "Stroboscopică"
+                    },
+                    "off": {
+                        "label": "Oprit"
+                    },
+                    "both": {
+                        "label": "Sirenă și alarmă strobosc."
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirenă",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Stroboscopică",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Oprit",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirenă și alarmă strobosc.",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

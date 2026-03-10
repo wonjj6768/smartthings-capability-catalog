@@ -1,0 +1,83 @@
+{
+    "tag": "is-IS",
+    "label": "Lofthreinsistilling viftu",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Lofthreinsistilling viftu",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Hvíldarstaða"
+                    },
+                    "auto": {
+                        "label": "Sjálfvirkt"
+                    },
+                    "high": {
+                        "label": "Hátt"
+                    },
+                    "low": {
+                        "label": "Lágt"
+                    },
+                    "windFree": {
+                        "label": "Án blásturs"
+                    },
+                    "medium": {
+                        "label": "Miðlungs"
+                    },
+                    "quiet": {
+                        "label": "Hljóðlátt"
+                    },
+                    "off": {
+                        "label": "Slökkt"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Hvíldarstaða"
+                        },
+                        "high": {
+                            "label": "Hátt"
+                        },
+                        "auto": {
+                            "label": "Sjálfvirkt"
+                        },
+                        "windFree": {
+                            "label": "Án blásturs"
+                        },
+                        "low": {
+                            "label": "Lágt"
+                        },
+                        "medium": {
+                            "label": "Miðlungs"
+                        },
+                        "quiet": {
+                            "label": "Hljóðlátt"
+                        },
+                        "off": {
+                            "label": "Slökkt"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

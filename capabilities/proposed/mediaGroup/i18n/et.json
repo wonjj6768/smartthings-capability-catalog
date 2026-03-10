@@ -1,0 +1,100 @@
+{
+    "tag": "et",
+    "label": "Media Group",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "groupMute",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "unmuted"
+                    },
+                    "muted": {
+                        "label": "muted"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "rühma kontrolleri tuvastamine",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "rühma tuvastamine",
+            "description": "An identifier for the group",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "rühma helitugevus",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} seadmes {{device.label}}: {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "rühma roll",
+            "description": "Current role in the group",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "rühmitamata"
+                    },
+                    "auxilary": {
+                        "label": "abistav"
+                    },
+                    "primary": {
+                        "label": "esmane"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Vaigistatud",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Rühma helitugevus",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Vaigistamata",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

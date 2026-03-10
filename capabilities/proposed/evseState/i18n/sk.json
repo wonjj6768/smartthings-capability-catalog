@@ -1,0 +1,122 @@
+{
+    "tag": "sk",
+    "label": "Stav EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Stav nabíjania EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Nabíjanie povolené"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Vybíjanie povolené"
+                    },
+                    "disabledError": {
+                        "label": "Chyba"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Chyba diagnostiky"
+                    },
+                    "disabled": {
+                        "label": "Deaktivované"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Detektor porúch",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Nadmerná teplota"
+                    },
+                    "emergencyStop": {
+                        "label": "Núdzové zastavenie"
+                    },
+                    "other": {
+                        "label": "Iné"
+                    },
+                    "contactWetFailure": {
+                        "label": "Porucha rozopnutia kontaktu"
+                    },
+                    "overCurrent": {
+                        "label": "Nadprúd"
+                    },
+                    "powerQuality": {
+                        "label": "Kvalita napájania"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Zamenený fázový/neutrálny vodič"
+                    },
+                    "contactDryFailure": {
+                        "label": "Porucha zopnutia kontaktu"
+                    },
+                    "underVoltage": {
+                        "label": "Podpätie"
+                    },
+                    "groundFault": {
+                        "label": "Porucha uzemnenia"
+                    },
+                    "powerLoss": {
+                        "label": "Strata napájania"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV odpojené"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Skrat pilotného signálu"
+                    },
+                    "overVoltage": {
+                        "label": "Prepätie"
+                    },
+                    "noError": {
+                        "label": "Čisté"
+                    },
+                    "meterFailure": {
+                        "label": "Porucha merača"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Nesprávny zdroja napájania"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Stav nabíjacieho bodu",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Nabíja sa"
+                    },
+                    "notPluggedIn": {
+                        "label": "K dispozícii"
+                    },
+                    "sessionEnding": {
+                        "label": "Dokončené"
+                    },
+                    "fault": {
+                        "label": "Porucha"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Pozastavené EVSE"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Vybíjanie"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Pozastavené EV"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

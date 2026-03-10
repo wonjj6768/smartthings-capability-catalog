@@ -1,0 +1,83 @@
+{
+    "tag": "ug-CN",
+    "label": "ھاۋا تازىلىغۇچنىڭ چاقپەلەك ھالىتى",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "ھاۋا تازىلىغۇچنىڭ چاقپەلەك ھالىتى",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "ئۇخلاش"
+                    },
+                    "auto": {
+                        "label": "ئۆزلۈكىدىن"
+                    },
+                    "high": {
+                        "label": "يۇقىرى"
+                    },
+                    "low": {
+                        "label": "تۆۋەن"
+                    },
+                    "windFree": {
+                        "label": "شامالسىز"
+                    },
+                    "medium": {
+                        "label": "ئارا"
+                    },
+                    "quiet": {
+                        "label": "تىنچ"
+                    },
+                    "off": {
+                        "label": "ئېتىك"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "ئۇخلاش"
+                        },
+                        "high": {
+                            "label": "يۇقىرى"
+                        },
+                        "auto": {
+                            "label": "ئۆزلۈكىدىن"
+                        },
+                        "windFree": {
+                            "label": "شامالسىز"
+                        },
+                        "low": {
+                            "label": "تۆۋەن"
+                        },
+                        "medium": {
+                            "label": "ئارا"
+                        },
+                        "quiet": {
+                            "label": "تىنچ"
+                        },
+                        "off": {
+                            "label": "ئېتىك"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,152 @@
+{
+    "tag": "ml-IN",
+    "label": "ഫാൻ ആന്ദോളനം",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "ഫാൻ ആന്ദോളനം",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "എല്ലാം"
+                    },
+                    "individual": {
+                        "label": "വ്യക്തി"
+                    },
+                    "indirect": {
+                        "label": "ഇൻഡയറക്റ്റ്"
+                    },
+                    "wide": {
+                        "label": "വീതിയുള്ളത്"
+                    },
+                    "direct": {
+                        "label": "ഡയറക്റ്റ്"
+                    },
+                    "mid": {
+                        "label": "മധ്യമം"
+                    },
+                    "vertical": {
+                        "label": "ലംബമായത്"
+                    },
+                    "off": {
+                        "label": "ഓഫ്"
+                    },
+                    "horizontal": {
+                        "label": "തിരശ്ചീനമായത്"
+                    },
+                    "fixedLeft": {
+                        "label": "ഇടത്"
+                    },
+                    "swing": {
+                        "label": "സ്വിംഗ്"
+                    },
+                    "rightZone": {
+                        "label": "വലത് മേഖല"
+                    },
+                    "far": {
+                        "label": "നീണ്ടത്"
+                    },
+                    "spot": {
+                        "label": "സ്പോട്ട്"
+                    },
+                    "fixedRight": {
+                        "label": "വലത്"
+                    },
+                    "fixedCenter": {
+                        "label": "മധ്യം"
+                    },
+                    "fixed": {
+                        "label": "പരിഹരിച്ചു"
+                    },
+                    "leftZone": {
+                        "label": "ഇടത് മേഖല"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "എല്ലാം"
+                        },
+                        "wide": {
+                            "label": "വീതിയുള്ളത്"
+                        },
+                        "individual": {
+                            "label": "വ്യക്തി"
+                        },
+                        "indirect": {
+                            "label": "ഇൻഡയറക്റ്റ്"
+                        },
+                        "direct": {
+                            "label": "ഡയറക്റ്റ്"
+                        },
+                        "vertcal": {
+                            "label": "ലംബമായത്"
+                        },
+                        "mid": {
+                            "label": "മധ്യമം"
+                        },
+                        "vertical": {
+                            "label": "ലംബമായത്"
+                        },
+                        "off": {
+                            "label": "ഓഫ്"
+                        },
+                        "fixedLeft": {
+                            "label": "ഇടത്"
+                        },
+                        "horizontal": {
+                            "label": "തിരശ്ചീനമായത്"
+                        },
+                        "swing": {
+                            "label": "സ്വിംഗ്"
+                        },
+                        "rightZone": {
+                            "label": "വലത് മേഖല"
+                        },
+                        "far": {
+                            "label": "നീണ്ടത്"
+                        },
+                        "spot": {
+                            "label": "സ്പോട്ട്"
+                        },
+                        "fixedRight": {
+                            "label": "വലത്"
+                        },
+                        "fixedCenter": {
+                            "label": "മധ്യം"
+                        },
+                        "fixed": {
+                            "label": "പരിഹരിച്ചു"
+                        },
+                        "leftZone": {
+                            "label": "ഇടത് മേഖല"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

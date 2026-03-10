@@ -1,0 +1,100 @@
+{
+    "tag": "vi",
+    "label": "Quản lý sạc",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Thời gian sạc còn lại",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Pin",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Đang xả V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Sạc dự phòng"
+                    },
+                    "v2lCharging": {
+                        "label": "Đang sạc V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Đang xả V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Đang sạc V2X"
+                    },
+                    "charging": {
+                        "label": "Đang sạc"
+                    },
+                    "v2lStop": {
+                        "label": "Đã dừng V2L"
+                    },
+                    "noCharging": {
+                        "label": "Đang không sạc"
+                    },
+                    "veryFastCharging": {
+                        "label": "Sạc rất nhanh"
+                    },
+                    "fastCharging": {
+                        "label": "Sạc nhanh"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Trạng thái của điểm sạc",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Đã kết nối"
+                    },
+                    "disconnected": {
+                        "label": "Đã ngắt kết nối"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Pin",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Trạng thái sạc",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Dừng"
+                    },
+                    "charging": {
+                        "label": "Đang sạc"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Bắt đầu sạc",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Dừng sạc",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

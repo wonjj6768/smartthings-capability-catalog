@@ -1,0 +1,102 @@
+{
+    "tag": "vi",
+    "label": "Trạng thái",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "Trạng thái",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "Hộp bụi đã đầy"
+                    },
+                    "stopped": {
+                        "label": "Đã dừng"
+                    },
+                    "paused": {
+                        "label": "Đã tạm dừng"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Không thể khởi động"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "Không thể tìm vị trí"
+                    },
+                    "charging": {
+                        "label": "Đang sạc"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "Đang thiếu miếng lau"
+                    },
+                    "running": {
+                        "label": "Đang dọn"
+                    },
+                    "seekingCharger": {
+                        "label": "Trở về"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Không thể hoàn tất"
+                    },
+                    "commandInvalidInState": {
+                        "label": "Không thể thực hiện hành động"
+                    },
+                    "stuck": {
+                        "label": "Mắc kẹt"
+                    },
+                    "waterTankEmpty": {
+                        "label": "Ngăn chứa nước rỗng"
+                    },
+                    "waterTankMissing": {
+                        "label": "Đang thiếu ngăn chứa nước"
+                    },
+                    "docked": {
+                        "label": "Đã sạc đầy"
+                    },
+                    "dustBinMissing": {
+                        "label": "Đang thiếu hộp bụi"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "Nắp ngăn chứa nước đang mở"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "Trở lại",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Bắt đầu",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Tạm dừng",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

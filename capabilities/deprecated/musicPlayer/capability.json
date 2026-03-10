@@ -1,0 +1,209 @@
+{
+    "id": "musicPlayer",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Music Player",
+    "ephemeral": false,
+    "attributes": {
+        "level": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                }
+            },
+            "setter": "setLevel"
+        },
+        "mute": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "MuteState",
+                        "type": "string",
+                        "enum": [
+                            "muted",
+                            "unmuted"
+                        ]
+                    }
+                }
+            },
+            "enumCommands": [
+                {
+                    "command": "mute",
+                    "value": "muted"
+                },
+                {
+                    "command": "unmute",
+                    "value": "unmuted"
+                }
+            ]
+        },
+        "status": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            },
+            "actedOnBy": [
+                "nextTrack",
+                "pause",
+                "play",
+                "playTrack",
+                "previousTrack",
+                "restoreTrack",
+                "resumeTrack",
+                "setTrack",
+                "stop"
+            ]
+        },
+        "trackData": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                }
+            },
+            "actedOnBy": [
+                "nextTrack",
+                "pause",
+                "play",
+                "playTrack",
+                "previousTrack",
+                "restoreTrack",
+                "resumeTrack",
+                "setTrack",
+                "stop"
+            ]
+        },
+        "trackDescription": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "mute": {
+            "arguments": [],
+            "name": "mute"
+        },
+        "nextTrack": {
+            "arguments": [],
+            "name": "nextTrack"
+        },
+        "pause": {
+            "arguments": [],
+            "name": "pause"
+        },
+        "play": {
+            "arguments": [],
+            "name": "play"
+        },
+        "playTrack": {
+            "arguments": [
+                {
+                    "name": "trackToPlay",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "playTrack"
+        },
+        "previousTrack": {
+            "arguments": [],
+            "name": "previousTrack"
+        },
+        "restoreTrack": {
+            "arguments": [
+                {
+                    "name": "trackToRestore",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "restoreTrack"
+        },
+        "resumeTrack": {
+            "arguments": [
+                {
+                    "name": "trackToResume",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "resumeTrack"
+        },
+        "setLevel": {
+            "arguments": [
+                {
+                    "name": "level",
+                    "schema": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setLevel"
+        },
+        "setTrack": {
+            "arguments": [
+                {
+                    "name": "trackToSet",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setTrack"
+        },
+        "stop": {
+            "arguments": [],
+            "name": "stop"
+        },
+        "unmute": {
+            "arguments": [],
+            "name": "unmute"
+        }
+    }
+}

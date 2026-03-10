@@ -1,0 +1,50 @@
+{
+    "tag": "ga",
+    "label": "Cineál aláraim",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Cineál aláraim",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Bonnán"
+                    },
+                    "strobe": {
+                        "label": "Strób"
+                    },
+                    "off": {
+                        "label": "As"
+                    },
+                    "both": {
+                        "label": "Bonnán agus strób"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Bonnán",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Strób",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "As",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Bonnán agus strób",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

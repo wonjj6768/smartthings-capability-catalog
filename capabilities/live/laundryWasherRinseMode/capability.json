@@ -1,0 +1,76 @@
+{
+    "id": "laundryWasherRinseMode",
+    "version": 1,
+    "status": "live",
+    "name": "Laundry Washer Rinse Mode",
+    "ephemeral": false,
+    "attributes": {
+        "rinseMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "RinseMode",
+                        "type": "string",
+                        "enum": [
+                            "none",
+                            "normal",
+                            "extra",
+                            "max"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setRinseMode"
+        },
+        "supportedRinseModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "RinseMode",
+                            "type": "string",
+                            "enum": [
+                                "none",
+                                "normal",
+                                "extra",
+                                "max"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "setRinseMode": {
+            "arguments": [
+                {
+                    "name": "rinseMode",
+                    "schema": {
+                        "title": "RinseMode",
+                        "type": "string",
+                        "enum": [
+                            "none",
+                            "normal",
+                            "extra",
+                            "max"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setRinseMode"
+        }
+    }
+}

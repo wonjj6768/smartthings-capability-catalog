@@ -1,0 +1,35 @@
+{
+    "tag": "en",
+    "label": "Alarm System Arm Only",
+    "description": "Allows for the control of the alarm system arm only.",
+    "attributes": {
+        "alarmSystemStatus": {
+            "label": "alarm system status",
+            "description": "The current status of the alarm system, away, 'off', or stay",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "away": {
+                        "label": "away"
+                    },
+                    "off": {
+                        "label": "off"
+                    },
+                    "stay": {
+                        "label": "stay"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "sendEvent(alarmSystemStatus,away)": {
+            "label": "sendEvent(alarmSystemStatus,away)",
+            "arguments": {}
+        },
+        "sendEvent(alarmSystemStatus,stay)": {
+            "label": "sendEvent(alarmSystemStatus,stay)",
+            "arguments": {}
+        }
+    }
+}

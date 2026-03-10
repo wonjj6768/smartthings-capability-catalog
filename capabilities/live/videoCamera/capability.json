@@ -1,0 +1,112 @@
+{
+    "id": "videoCamera",
+    "version": 1,
+    "status": "live",
+    "name": "Video Camera",
+    "ephemeral": false,
+    "attributes": {
+        "camera": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on",
+                            "restarting",
+                            "unavailable"
+                        ]
+                    }
+                }
+            },
+            "enumCommands": [
+                {
+                    "command": "on",
+                    "value": "on"
+                },
+                {
+                    "command": "off",
+                    "value": "off"
+                }
+            ]
+        },
+        "mute": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "MuteState",
+                        "type": "string",
+                        "enum": [
+                            "muted",
+                            "unmuted"
+                        ]
+                    }
+                }
+            },
+            "enumCommands": [
+                {
+                    "command": "mute",
+                    "value": "muted"
+                },
+                {
+                    "command": "unmute",
+                    "value": "unmuted"
+                }
+            ]
+        },
+        "settings": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "statusMessage": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "flip": {
+            "arguments": [],
+            "name": "flip"
+        },
+        "mute": {
+            "arguments": [],
+            "name": "mute"
+        },
+        "off": {
+            "arguments": [],
+            "name": "off"
+        },
+        "on": {
+            "arguments": [],
+            "name": "on"
+        },
+        "unmute": {
+            "arguments": [],
+            "name": "unmute"
+        }
+    }
+}

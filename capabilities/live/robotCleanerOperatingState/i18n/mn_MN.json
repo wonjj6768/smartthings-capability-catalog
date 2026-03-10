@@ -1,0 +1,102 @@
+{
+    "tag": "mn-MN",
+    "label": "Төлөв",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "Төлөв",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "Хогийн сав дүүрэн"
+                    },
+                    "stopped": {
+                        "label": "Зогссон"
+                    },
+                    "paused": {
+                        "label": "Түр зогсоосон"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Эхлүүлж чадсангүй"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "Таны байршлыг олохгүй байна"
+                    },
+                    "charging": {
+                        "label": "Цэнэглэх"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "Шүүр алга"
+                    },
+                    "running": {
+                        "label": "Цэврлж б.н"
+                    },
+                    "seekingCharger": {
+                        "label": "Буцааж бна"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Гүйцээж чадсангүй"
+                    },
+                    "commandInvalidInState": {
+                        "label": "Үйлдэл хийж чадсангүй"
+                    },
+                    "stuck": {
+                        "label": "Гацсан"
+                    },
+                    "waterTankEmpty": {
+                        "label": "Усны сав хоосон"
+                    },
+                    "waterTankMissing": {
+                        "label": "Усны сав алга"
+                    },
+                    "docked": {
+                        "label": "Бүрэн цэнэглэгдсэн"
+                    },
+                    "dustBinMissing": {
+                        "label": "Хогийн сав алга"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "Усны савны таг нээлттэй"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "Буцаах",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Эхлэх",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Түр зогс",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

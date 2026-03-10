@@ -1,0 +1,102 @@
+{
+    "tag": "ko",
+    "label": "상태",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "상태",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "먼지통 꽉 참"
+                    },
+                    "stopped": {
+                        "label": "중지됨"
+                    },
+                    "paused": {
+                        "label": "일시중지됨"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "시작할 수 없음"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "위치정보를 찾을 수 없음"
+                    },
+                    "charging": {
+                        "label": "충전 중"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "물걸레 없음"
+                    },
+                    "running": {
+                        "label": "청소 중"
+                    },
+                    "seekingCharger": {
+                        "label": "충전 복귀 중"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "완료할 수 없음"
+                    },
+                    "commandInvalidInState": {
+                        "label": "실행할 수 없음"
+                    },
+                    "stuck": {
+                        "label": "끼임"
+                    },
+                    "waterTankEmpty": {
+                        "label": "물통 물 없음"
+                    },
+                    "waterTankMissing": {
+                        "label": "물통 없음"
+                    },
+                    "docked": {
+                        "label": "충전 완료"
+                    },
+                    "dustBinMissing": {
+                        "label": "먼지통 없음"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "물통 뚜껑 열림"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "복귀",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "시작",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "일시정지",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

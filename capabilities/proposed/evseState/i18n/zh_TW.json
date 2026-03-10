@@ -1,0 +1,122 @@
+{
+    "tag": "zh-TW",
+    "label": "電動車供電設備狀態",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "電動車供電狀態",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "已啟用充電"
+                    },
+                    "dischargingEnabled": {
+                        "label": "已啟用放電"
+                    },
+                    "disabledError": {
+                        "label": "錯誤"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "診斷錯誤"
+                    },
+                    "disabled": {
+                        "label": "已停用"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "錯誤偵測",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "溫度過高"
+                    },
+                    "emergencyStop": {
+                        "label": "緊急停止"
+                    },
+                    "other": {
+                        "label": "其他"
+                    },
+                    "contactWetFailure": {
+                        "label": "濕接點錯誤"
+                    },
+                    "overCurrent": {
+                        "label": "電流過高"
+                    },
+                    "powerQuality": {
+                        "label": "電力品質"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "火線/中性線錯接"
+                    },
+                    "contactDryFailure": {
+                        "label": "乾接點錯誤"
+                    },
+                    "underVoltage": {
+                        "label": "電壓過低"
+                    },
+                    "groundFault": {
+                        "label": "接地錯誤"
+                    },
+                    "powerLoss": {
+                        "label": "斷電"
+                    },
+                    "eVDisconnected": {
+                        "label": "電動車中斷連接"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "操控短路"
+                    },
+                    "overVoltage": {
+                        "label": "電壓過高"
+                    },
+                    "noError": {
+                        "label": "乾淨"
+                    },
+                    "meterFailure": {
+                        "label": "電度錶錯誤"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "電源錯誤"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "充電樁狀態",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "充電中"
+                    },
+                    "notPluggedIn": {
+                        "label": "可用"
+                    },
+                    "sessionEnding": {
+                        "label": "已完成"
+                    },
+                    "fault": {
+                        "label": "錯誤"
+                    },
+                    "pluggedInDemand": {
+                        "label": "電動車供電設備停止充電"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "正在放電"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "電動車停止充電"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

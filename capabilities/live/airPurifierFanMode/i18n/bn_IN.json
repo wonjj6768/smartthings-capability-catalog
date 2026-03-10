@@ -1,0 +1,83 @@
+{
+    "tag": "bn-IN",
+    "label": "বাতাস পরিশোধকের পাখা মোড",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "বাতাস পরিশোধকের পাখা মোড",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "নিষ্ক্রিয়"
+                    },
+                    "auto": {
+                        "label": "স্বতঃ"
+                    },
+                    "high": {
+                        "label": "বেশি"
+                    },
+                    "low": {
+                        "label": "কম"
+                    },
+                    "windFree": {
+                        "label": "বাতাস মুক্ত"
+                    },
+                    "medium": {
+                        "label": "মাঝারি"
+                    },
+                    "quiet": {
+                        "label": "স্থির"
+                    },
+                    "off": {
+                        "label": "বন্ধ করুন"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "নিষ্ক্রিয়"
+                        },
+                        "high": {
+                            "label": "বেশি"
+                        },
+                        "auto": {
+                            "label": "স্বতঃ"
+                        },
+                        "windFree": {
+                            "label": "বাতাস মুক্ত"
+                        },
+                        "low": {
+                            "label": "কম"
+                        },
+                        "medium": {
+                            "label": "মাঝারি"
+                        },
+                        "quiet": {
+                            "label": "স্থির"
+                        },
+                        "off": {
+                            "label": "বন্ধ করুন"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

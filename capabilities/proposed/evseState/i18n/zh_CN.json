@@ -1,0 +1,122 @@
+{
+    "tag": "zh-CN",
+    "label": "EVSE 状态",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "电动汽车供电状态",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "已启用充电"
+                    },
+                    "dischargingEnabled": {
+                        "label": "已启用放电"
+                    },
+                    "disabledError": {
+                        "label": "错误"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "诊断错误"
+                    },
+                    "disabled": {
+                        "label": "已禁用"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "故障检测器",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "温度过高"
+                    },
+                    "emergencyStop": {
+                        "label": "紧急停止"
+                    },
+                    "other": {
+                        "label": "其他"
+                    },
+                    "contactWetFailure": {
+                        "label": "触点潮湿故障"
+                    },
+                    "overCurrent": {
+                        "label": "电流过高"
+                    },
+                    "powerQuality": {
+                        "label": "电能质量"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "火线/中性线错接"
+                    },
+                    "contactDryFailure": {
+                        "label": "触点干燥故障"
+                    },
+                    "underVoltage": {
+                        "label": "电压不足"
+                    },
+                    "groundFault": {
+                        "label": "接地故障"
+                    },
+                    "powerLoss": {
+                        "label": "功率损耗"
+                    },
+                    "eVDisconnected": {
+                        "label": "EV 已断开"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "先导信号短路"
+                    },
+                    "overVoltage": {
+                        "label": "电压过高"
+                    },
+                    "noError": {
+                        "label": "清除"
+                    },
+                    "meterFailure": {
+                        "label": "测量仪故障"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "电源故障"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "充电点状态",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "充电"
+                    },
+                    "notPluggedIn": {
+                        "label": "可用"
+                    },
+                    "sessionEnding": {
+                        "label": "已完成"
+                    },
+                    "fault": {
+                        "label": "发生故障"
+                    },
+                    "pluggedInDemand": {
+                        "label": "已暂停使用的电动汽车供电设备"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "正在放电"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "已暂停使用的电动汽车"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

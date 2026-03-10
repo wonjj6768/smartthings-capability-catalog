@@ -1,0 +1,100 @@
+{
+    "tag": "ur-PK",
+    "label": "چارج مینیجمنٹ",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "چارجنگ کا باقی وقت",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "بیٹری",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "‏V2X ڈسچارج ہو رہا ہے"
+                    },
+                    "reseveredCharging": {
+                        "label": "ریزرو کردہ چارجنگ"
+                    },
+                    "v2lCharging": {
+                        "label": "‏V2L چارج ہو رہا ہے"
+                    },
+                    "v2lDischarge": {
+                        "label": "‏V2L ڈسچارج ہو رہا ہے"
+                    },
+                    "v2xCharging": {
+                        "label": "‏V2X چارج ہو رہا ہے"
+                    },
+                    "charging": {
+                        "label": "چارج ہورہا ہے"
+                    },
+                    "v2lStop": {
+                        "label": "‏V2L رک گیا"
+                    },
+                    "noCharging": {
+                        "label": "چارج نہیں ہو رہا ہے"
+                    },
+                    "veryFastCharging": {
+                        "label": "بہت تیز چارج ہو رہا ہے"
+                    },
+                    "fastCharging": {
+                        "label": "تیز چارج ہو رہا ہے"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "چارجنگ پوائنٹ کی حالت",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "مربوط ہوگیا"
+                    },
+                    "disconnected": {
+                        "label": "منقطع ہوگیا"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "بیٹری",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "روکیں"
+                    },
+                    "charging": {
+                        "label": "چارج ہورہا ہے"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "چارج کرنا شروع کریں",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "چارج کرنا بند کریں",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

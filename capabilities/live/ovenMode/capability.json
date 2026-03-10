@@ -1,0 +1,148 @@
+{
+    "id": "ovenMode",
+    "version": 1,
+    "status": "live",
+    "name": "Oven Mode",
+    "ephemeral": false,
+    "attributes": {
+        "ovenMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "OvenMode",
+                        "type": "string",
+                        "enum": [
+                            "heating",
+                            "grill",
+                            "warming",
+                            "defrosting",
+                            "Conventional",
+                            "Bake",
+                            "BottomHeat",
+                            "ConvectionBake",
+                            "ConvectionRoast",
+                            "Broil",
+                            "ConvectionBroil",
+                            "SteamCook",
+                            "SteamBake",
+                            "SteamRoast",
+                            "SteamBottomHeatplusConvection",
+                            "Microwave",
+                            "MWplusGrill",
+                            "MWplusConvection",
+                            "MWplusHotBlast",
+                            "MWplusHotBlast2",
+                            "SlimMiddle",
+                            "SlimStrong",
+                            "SlowCook",
+                            "Proof",
+                            "Dehydrate",
+                            "Others",
+                            "StrongSteam",
+                            "Descale",
+                            "Rinse"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setOvenMode"
+        },
+        "supportedOvenModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "OvenMode",
+                            "type": "string",
+                            "enum": [
+                                "heating",
+                                "grill",
+                                "warming",
+                                "defrosting",
+                                "Conventional",
+                                "Bake",
+                                "BottomHeat",
+                                "ConvectionBake",
+                                "ConvectionRoast",
+                                "Broil",
+                                "ConvectionBroil",
+                                "SteamCook",
+                                "SteamBake",
+                                "SteamRoast",
+                                "SteamBottomHeatplusConvection",
+                                "Microwave",
+                                "MWplusGrill",
+                                "MWplusConvection",
+                                "MWplusHotBlast",
+                                "MWplusHotBlast2",
+                                "SlimMiddle",
+                                "SlimStrong",
+                                "SlowCook",
+                                "Proof",
+                                "Dehydrate",
+                                "Others",
+                                "StrongSteam",
+                                "Descale",
+                                "Rinse"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setOvenMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "title": "OvenMode",
+                        "type": "string",
+                        "enum": [
+                            "heating",
+                            "grill",
+                            "warming",
+                            "defrosting",
+                            "Conventional",
+                            "Bake",
+                            "BottomHeat",
+                            "ConvectionBake",
+                            "ConvectionRoast",
+                            "Broil",
+                            "ConvectionBroil",
+                            "SteamCook",
+                            "SteamBake",
+                            "SteamRoast",
+                            "SteamBottomHeatplusConvection",
+                            "Microwave",
+                            "MWplusGrill",
+                            "MWplusConvection",
+                            "MWplusHotBlast",
+                            "MWplusHotBlast2",
+                            "SlimMiddle",
+                            "SlimStrong",
+                            "SlowCook",
+                            "Proof",
+                            "Dehydrate",
+                            "Others",
+                            "StrongSteam",
+                            "Descale",
+                            "Rinse"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setOvenMode"
+        }
+    }
+}

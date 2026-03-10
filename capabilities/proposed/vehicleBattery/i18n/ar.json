@@ -1,0 +1,100 @@
+{
+    "tag": "ar",
+    "label": "إدارة الشحن",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "وقت الشحن المتبقي",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "البطارية",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "تفريغ الشحن V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "الشحن المحجوز قيد الإنجاز"
+                    },
+                    "v2lCharging": {
+                        "label": "الشحن V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "تفريغ الشحن V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "الشحن V2X"
+                    },
+                    "charging": {
+                        "label": "الشحن"
+                    },
+                    "v2lStop": {
+                        "label": "تم إيقاف V2L"
+                    },
+                    "noCharging": {
+                        "label": "ليس قيد الشحن"
+                    },
+                    "veryFastCharging": {
+                        "label": "الشحن السريع للغاية"
+                    },
+                    "fastCharging": {
+                        "label": "الشحن السريع"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "حالة نقطة الشحن",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "تم الاتصال"
+                    },
+                    "disconnected": {
+                        "label": "تم قطع الاتصال"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "البطارية",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "حالة الشحن",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "إيقاف"
+                    },
+                    "charging": {
+                        "label": "الشحن"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "بدء الشحن",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "إيقاف الشحن",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

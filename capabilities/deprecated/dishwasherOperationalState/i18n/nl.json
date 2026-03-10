@@ -1,0 +1,91 @@
+{
+    "tag": "nl",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Voltooiingstijd",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Machinestatus",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stoppen"
+                    },
+                    "run": {
+                        "label": "Uitvoeren"
+                    },
+                    "pause": {
+                        "label": "Pauzeren"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Ondersteunde machinestatus",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Taakstatus vaatwasser",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Voorpompen"
+                    },
+                    "drying": {
+                        "label": "Drogen"
+                    },
+                    "spin": {
+                        "label": "Centrifugeren"
+                    },
+                    "cooling": {
+                        "label": "Koelen"
+                    },
+                    "wash": {
+                        "label": "Wassen"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Kreukherstellend"
+                    },
+                    "finish": {
+                        "label": "Voltooien"
+                    },
+                    "prewash": {
+                        "label": "Voorspoelen"
+                    },
+                    "airwash": {
+                        "label": "Luchtwassen"
+                    },
+                    "rinse": {
+                        "label": "Spoelen"
+                    },
+                    "unknown": {
+                        "label": "Onbekend"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

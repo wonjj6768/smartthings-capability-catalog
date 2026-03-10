@@ -1,0 +1,122 @@
+{
+    "tag": "th",
+    "label": "สถานะ EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "สถานะการจ่าย EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "เปิดใช้งานการชาร์จแล้ว"
+                    },
+                    "dischargingEnabled": {
+                        "label": "เปิดใช้งานการคายประจุแล้ว"
+                    },
+                    "disabledError": {
+                        "label": "ข้อผิดพลาด"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "ข้อผิดพลาดในการวินิจฉัย"
+                    },
+                    "disabled": {
+                        "label": "ปิดใช้งานแล้ว"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "ตัวตรวจจับความผิดพลาด",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "อุณหภูมิสูงเกิน"
+                    },
+                    "emergencyStop": {
+                        "label": "การหยุดฉุกเฉิน"
+                    },
+                    "other": {
+                        "label": "อื่นๆ"
+                    },
+                    "contactWetFailure": {
+                        "label": "ข้อล้มเหลวเนื่องจากหน้าสัมผัสมีการจ่ายไฟ"
+                    },
+                    "overCurrent": {
+                        "label": "กระแสไฟสูงเกิน"
+                    },
+                    "powerQuality": {
+                        "label": "คุณภาพพลังงาน"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "สลับระหว่างสด/เป็นกลาง"
+                    },
+                    "contactDryFailure": {
+                        "label": "ข้อล้มเหลวเนื่องจากหน้าสัมผัสไม่มีการจ่ายไฟ"
+                    },
+                    "underVoltage": {
+                        "label": "แรงดันไฟฟ้าต่ำเกิน"
+                    },
+                    "groundFault": {
+                        "label": "กราวด์บกพร่อง"
+                    },
+                    "powerLoss": {
+                        "label": "สูญเสียพลังงาน"
+                    },
+                    "eVDisconnected": {
+                        "label": "ตัดการเชื่อมต่อ EV แล้ว"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "ระบบนำร่องลัดวงจร"
+                    },
+                    "overVoltage": {
+                        "label": "แรงดันไฟฟ้าสูงเกิน"
+                    },
+                    "noError": {
+                        "label": "ปลอดโปร่ง"
+                    },
+                    "meterFailure": {
+                        "label": "มิเตอร์ล้มเหลว"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "อุปกรณ์จ่ายไฟไม่ถูกต้อง"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "สถานะจุดการชาร์จ",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "กำลังชาร์จ"
+                    },
+                    "notPluggedIn": {
+                        "label": "ที่พร้อมใช้งาน"
+                    },
+                    "sessionEnding": {
+                        "label": "เสร็จสิ้น"
+                    },
+                    "fault": {
+                        "label": "มีข้อบกพร่อง"
+                    },
+                    "pluggedInDemand": {
+                        "label": "ระงับ EVSE แล้ว"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "การคายประจุ"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "ระงับ EV แล้ว"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

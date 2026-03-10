@@ -1,0 +1,94 @@
+{
+    "tag": "nl",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Voltooiingstijd",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Machinestatus",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stoppen"
+                    },
+                    "run": {
+                        "label": "Uitvoeren"
+                    },
+                    "pause": {
+                        "label": "Pauzeren"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Taakstatus wasmachine",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "Luchtwassen"
+                    },
+                    "weightSensing": {
+                        "label": "Gewichtbepaling"
+                    },
+                    "drying": {
+                        "label": "Drogen"
+                    },
+                    "spin": {
+                        "label": "Centrifugeren"
+                    },
+                    "cooling": {
+                        "label": "Koelen"
+                    },
+                    "preWash": {
+                        "label": "Voorspoelen"
+                    },
+                    "wash": {
+                        "label": "Wassen"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Kreukherstellend"
+                    },
+                    "delayWash": {
+                        "label": "Vertraging wassen"
+                    },
+                    "finish": {
+                        "label": "Voltooien"
+                    },
+                    "none": {
+                        "label": "Geen"
+                    },
+                    "rinse": {
+                        "label": "Spoelen"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Ondersteunde machinestatus",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

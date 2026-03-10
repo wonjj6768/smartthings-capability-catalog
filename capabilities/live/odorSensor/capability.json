@@ -1,0 +1,26 @@
+{
+    "id": "odorSensor",
+    "version": 1,
+    "status": "live",
+    "name": "Odor Sensor",
+    "ephemeral": false,
+    "attributes": {
+        "odorLevel": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

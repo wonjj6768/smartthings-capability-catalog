@@ -1,0 +1,81 @@
+{
+    "tag": "el",
+    "label": "Ταχεία ψύξη",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "Απόψυξη",
+            "description": "Status of the defrost",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} είναι: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "Ταχεία μείωση θερμοκρασίας",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} είναι: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "Ταχεία ψύξη",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} είναι: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "Ταχεία ψύξη",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "Ταχεία ψύξη",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Ανενεργό"
+                        },
+                        "on": {
+                            "label": "Ενεργό"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

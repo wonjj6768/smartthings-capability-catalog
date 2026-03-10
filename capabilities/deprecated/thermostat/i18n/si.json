@@ -1,0 +1,461 @@
+{
+    "tag": "si",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "උෂ්ණත්වය පිහිටුවීම",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "තාපන උෂ්ණත්වය",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "සිසිලන උෂ්ණත්වය",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "ජනපදය",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "අකර්මන්‍ය"
+                    },
+                    "pending heat": {
+                        "label": "තාපය පොරොත්තුයි"
+                    },
+                    "vent economizer": {
+                        "label": "වෙන්ට් පිරිමසිනය"
+                    },
+                    "cooling": {
+                        "label": "සිසිලනය"
+                    },
+                    "pending cool": {
+                        "label": "සිසිලස පොරොත්තුයි"
+                    },
+                    "fan only": {
+                        "label": "පංකාව පමණි"
+                    },
+                    "heating": {
+                        "label": "තාපනය"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "පංකා ප්‍රකාරය",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "කාර්ය සටහන"
+                    },
+                    "auto": {
+                        "label": "ස්වයං"
+                    },
+                    "circulate": {
+                        "label": "චක්‍රලය"
+                    },
+                    "on": {
+                        "label": "ක්‍රියාත්මකයි"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "උෂ්ණත්ව පාලක ප්‍රකාරය",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "තාපය"
+                    },
+                    "autowithreset": {
+                        "label": "යළි සැකසීම සමග ස්වයං"
+                    },
+                    "autochangeoveractive": {
+                        "label": "ස්වයං මාරු කිරීම සක්‍රියයි"
+                    },
+                    "auto": {
+                        "label": "ස්වයං"
+                    },
+                    "away": {
+                        "label": "බැහැර"
+                    },
+                    "furnace": {
+                        "label": "ඌෂ්මකය"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "තෙත් වාතය"
+                    },
+                    "manual": {
+                        "label": "හසිතීයව"
+                    },
+                    "out": {
+                        "label": "පිටතට"
+                    },
+                    "eco": {
+                        "label": "පරිසර හිතකාමී"
+                    },
+                    "energysavecool": {
+                        "label": "බලශක්ති ඉතිරි කිරීමේ සිසිලනය"
+                    },
+                    "autoheat": {
+                        "label": "ස්වයං තාපය"
+                    },
+                    "rush hour": {
+                        "label": "කඩිනම් වේලාව"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "නිඳි"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "තාපනය ක්‍රියාවිරහිතයි"
+                    },
+                    "dryair": {
+                        "label": "වියළි වාතය"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "පරිසර සමග ස්වයං"
+                    },
+                    "resume": {
+                        "label": "නැවත අරඹන්න"
+                    },
+                    "emergency heat": {
+                        "label": "හදිසි තාපය"
+                    },
+                    "in": {
+                        "label": "තුළට"
+                    },
+                    "cool": {
+                        "label": "සීත"
+                    },
+                    "custom": {
+                        "label": "අභිමත"
+                    },
+                    "dayoff": {
+                        "label": "නිවාඩු දිනය"
+                    },
+                    "energysaveheat": {
+                        "label": "බලශක්ති ඉතිරි කිරීමේ තාපය"
+                    },
+                    "off": {
+                        "label": "ක්‍රියා විරහිතයි"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "ස්වයං සිසිලනය"
+                    },
+                    "schedule": {
+                        "label": "සැලසුම් කළ"
+                    },
+                    "fanonly": {
+                        "label": "පංකාව පමණි"
+                    },
+                    "autochangeover": {
+                        "label": "ස්වයං මාරු කිරීම"
+                    },
+                    "frostguard": {
+                        "label": "මිදුණු පිනි ආරක්ෂකයා"
+                    },
+                    "southernaway": {
+                        "label": "දකුණට ඈතින්"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "සහාය දක්වන උෂ්ණත්ව පාලක ප්‍රකාර",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "පංකා ප්‍රකාරය",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "කාර්ය සටහන"
+                        },
+                        "auto": {
+                            "label": "ස්වයං"
+                        },
+                        "circulate": {
+                            "label": "චක්‍රලය"
+                        },
+                        "on": {
+                            "label": "ක්‍රියාත්මකයි"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "සිසිලන උෂ්ණත්වය",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "තාපන උෂ්ණත්වය",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "ප්‍රකාරය",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "තාපය"
+                        },
+                        "autochangeoveractive": {
+                            "label": "ස්වයං මාරු කිරීම සක්‍රියයි"
+                        },
+                        "autowithreset": {
+                            "label": "යළි සැකසීම සමග ස්වයං"
+                        },
+                        "auto": {
+                            "label": "ස්වයං"
+                        },
+                        "away": {
+                            "label": "බැහැර"
+                        },
+                        "furnace": {
+                            "label": "ඌෂ්මකය"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "තෙත් වාතය"
+                        },
+                        "manual": {
+                            "label": "හසිතීයව"
+                        },
+                        "out": {
+                            "label": "පිටතට"
+                        },
+                        "eco": {
+                            "label": "පරිසර හිතකාමී"
+                        },
+                        "energysavecool": {
+                            "label": "බලශක්ති ඉතිරි කිරීමේ සිසිලනය"
+                        },
+                        "autoheat": {
+                            "label": "ස්වයං තාපය"
+                        },
+                        "rush hour": {
+                            "label": "කඩිනම් වේලාව"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "කඩිනම් වේලාව"
+                        },
+                        "asleep": {
+                            "label": "නිඳි"
+                        },
+                        "emergencyheat": {
+                            "label": "හදිසි තාපය"
+                        },
+                        "heatingoff": {
+                            "label": "තාපනය ක්‍රියාවිරහිතයි"
+                        },
+                        "dryair": {
+                            "label": "වියළි වාතය"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "පරිසර සමග ස්වයං"
+                        },
+                        "resume": {
+                            "label": "නැවත අරඹන්න"
+                        },
+                        "emergency heat": {
+                            "label": "හදිසි තාපය"
+                        },
+                        "in": {
+                            "label": "තුළට"
+                        },
+                        "cool": {
+                            "label": "සීත"
+                        },
+                        "dayoff": {
+                            "label": "නිවාඩු දිනය"
+                        },
+                        "custom": {
+                            "label": "අභිමත"
+                        },
+                        "energysaveheat": {
+                            "label": "බලශක්ති ඉතිරි කිරීමේ තාපය"
+                        },
+                        "off": {
+                            "label": "ක්‍රියා විරහිතයි"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "ස්වයං සිසිලනය"
+                        },
+                        "schedule": {
+                            "label": "සැලසුම් කළ"
+                        },
+                        "hotwateronly": {
+                            "label": "උණු වතුර පමණි"
+                        },
+                        "antifreezing": {
+                            "label": "ප්‍රති-ශීත කිරීම"
+                        },
+                        "fanonly": {
+                            "label": "පංකාව පමණි"
+                        },
+                        "autochangeover": {
+                            "label": "ස්වයං මාරු කිරීම"
+                        },
+                        "frostguard": {
+                            "label": "මිදුණු පිනි ආරක්ෂකයා"
+                        },
+                        "southernaway": {
+                            "label": "දකුණට ඈතින්"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

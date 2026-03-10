@@ -1,0 +1,149 @@
+{
+    "tag": "ko",
+    "label": "바람 세기",
+    "description": "Maintains and sets the state of an air conditioner's fan",
+    "attributes": {
+        "fanMode": {
+            "label": "바람 세기",
+            "description": "The current mode of the fan",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "자동"
+                    },
+                    "max": {
+                        "label": "강풍"
+                    },
+                    "turbo": {
+                        "label": "터보풍"
+                    },
+                    "medium": {
+                        "label": "보통"
+                    },
+                    "off": {
+                        "label": "꺼짐"
+                    },
+                    "smart": {
+                        "label": "스마트"
+                    },
+                    "sleep": {
+                        "label": "취침"
+                    },
+                    "1": {
+                        "label": "1"
+                    },
+                    "2": {
+                        "label": "2"
+                    },
+                    "high": {
+                        "label": "빠름"
+                    },
+                    "3": {
+                        "label": "3"
+                    },
+                    "4": {
+                        "label": "4"
+                    },
+                    "windfree": {
+                        "label": "무풍"
+                    },
+                    "low": {
+                        "label": "느림"
+                    },
+                    "5": {
+                        "label": "5"
+                    },
+                    "quite": {
+                        "label": "quite"
+                    },
+                    "quiet": {
+                        "label": "정음"
+                    },
+                    "pet": {
+                        "label": "펫"
+                    }
+                }
+            }
+        },
+        "supportedAcFanModes": {
+            "label": "supportedAcFanModes",
+            "description": "The complete list of air conditioner fan modes that are fully supported by a given device\n",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "availableAcFanModes": {
+            "label": "available ac fan modes",
+            "description": "The currently available air conditioner fan modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableAcFanModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "바람 세기",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "자동"
+                        },
+                        "max": {
+                            "label": "강풍"
+                        },
+                        "turbo": {
+                            "label": "터보풍"
+                        },
+                        "medium": {
+                            "label": "보통"
+                        },
+                        "smart": {
+                            "label": "스마트"
+                        },
+                        "off": {
+                            "label": "꺼짐"
+                        },
+                        "sleep": {
+                            "label": "취침"
+                        },
+                        "1": {
+                            "label": "1"
+                        },
+                        "2": {
+                            "label": "2"
+                        },
+                        "high": {
+                            "label": "빠름"
+                        },
+                        "3": {
+                            "label": "3"
+                        },
+                        "windfree": {
+                            "label": "무풍"
+                        },
+                        "4": {
+                            "label": "4"
+                        },
+                        "low": {
+                            "label": "느림"
+                        },
+                        "5": {
+                            "label": "5"
+                        },
+                        "quite": {
+                            "label": "quite"
+                        },
+                        "quiet": {
+                            "label": "정음"
+                        },
+                        "pet": {
+                            "label": "펫"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

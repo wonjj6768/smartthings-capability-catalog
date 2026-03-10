@@ -1,0 +1,54 @@
+{
+    "tag": "sl",
+    "label": "Robot za dostavo",
+    "attributes": {
+        "robotState": {
+            "label": "Robot za dostavo",
+            "description": "The current status of the delivery robot",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "using": {
+                        "label": "V uporabi"
+                    },
+                    "called": {
+                        "label": "Poklicano"
+                    },
+                    "available": {
+                        "label": "Čakanje na dostavo"
+                    },
+                    "callFailed": {
+                        "label": "Stika z robotom ni bilo mogoče vzpostaviti"
+                    },
+                    "error": {
+                        "label": "Napaka"
+                    }
+                }
+            }
+        },
+        "supportedRobotStates": {
+            "label": "Supported delivery robot states",
+            "description": "The list of supported delivery robot states",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedRobotCommands": {
+            "label": "Supported delivery robot commands",
+            "description": "The list of supported delivery robot commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Pokliči",
+            "description": "Call a delivery robot",
+            "arguments": {}
+        },
+        "cancel": {
+            "label": "Preklicano",
+            "description": "Cancel a delivery robot call",
+            "arguments": {}
+        }
+    }
+}

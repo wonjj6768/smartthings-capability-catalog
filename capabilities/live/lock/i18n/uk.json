@@ -1,0 +1,69 @@
+{
+    "tag": "uk",
+    "label": "Стан блокування",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Стан блокування",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Тимчасово розблоковано"
+                    },
+                    "not fully locked": {
+                        "label": "Закритий неповністю"
+                    },
+                    "unlatched": {
+                        "label": "Відкрито"
+                    },
+                    "locked": {
+                        "label": "Заблоковано"
+                    },
+                    "unlocked": {
+                        "label": "Розблоковано"
+                    },
+                    "unknown": {
+                        "label": "Невідомо"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Розблок.",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Відкрити",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Блок.",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,244 @@
+{
+    "id": "samsungTV",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Samsung TV",
+    "ephemeral": false,
+    "attributes": {
+        "messageButton": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                }
+            }
+        },
+        "mute": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "muted",
+                            "unknown",
+                            "unmuted"
+                        ]
+                    }
+                }
+            },
+            "enumCommands": [
+                {
+                    "command": "mute",
+                    "value": "muted"
+                },
+                {
+                    "command": "unmute",
+                    "value": "unmuted"
+                }
+            ]
+        },
+        "pictureMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "dynamic",
+                            "movie",
+                            "standard",
+                            "unknown"
+                        ]
+                    }
+                }
+            },
+            "setter": "setPictureMode"
+        },
+        "soundMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "clear voice",
+                            "movie",
+                            "music",
+                            "standard",
+                            "unknown"
+                        ]
+                    }
+                }
+            },
+            "setter": "setSoundMode"
+        },
+        "switch": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "SwitchState",
+                        "type": "string",
+                        "enum": [
+                            "on",
+                            "off"
+                        ]
+                    }
+                }
+            },
+            "enumCommands": [
+                {
+                    "command": "on",
+                    "value": "on"
+                },
+                {
+                    "command": "off",
+                    "value": "off"
+                }
+            ]
+        },
+        "volume": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                }
+            },
+            "setter": "setVolume",
+            "actedOnBy": [
+                "volumeUp",
+                "volumeDown"
+            ]
+        }
+    },
+    "commands": {
+        "mute": {
+            "arguments": [],
+            "name": "mute"
+        },
+        "off": {
+            "arguments": [],
+            "name": "off"
+        },
+        "on": {
+            "arguments": [],
+            "name": "on"
+        },
+        "setPictureMode": {
+            "arguments": [
+                {
+                    "name": "pictureMode",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "dynamic",
+                            "movie",
+                            "standard"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setPictureMode"
+        },
+        "setSoundMode": {
+            "arguments": [
+                {
+                    "name": "soundMode",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "clear voice",
+                            "movie",
+                            "music",
+                            "standard"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setSoundMode"
+        },
+        "setVolume": {
+            "arguments": [
+                {
+                    "name": "volume",
+                    "schema": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setVolume"
+        },
+        "showMessage": {
+            "arguments": [
+                {
+                    "name": "1",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "2",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "3",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "4",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "showMessage"
+        },
+        "unmute": {
+            "arguments": [],
+            "name": "unmute"
+        },
+        "volumeDown": {
+            "arguments": [],
+            "name": "volumeDown"
+        },
+        "volumeUp": {
+            "arguments": [],
+            "name": "volumeUp"
+        }
+    }
+}

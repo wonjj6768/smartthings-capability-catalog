@@ -1,0 +1,176 @@
+{
+    "id": "lockUsers",
+    "version": 1,
+    "status": "proposed",
+    "name": "Lock Users",
+    "ephemeral": false,
+    "attributes": {
+        "users": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "userIndex": {
+                                    "type": "integer",
+                                    "minimum": 1
+                                },
+                                "userType": {
+                                    "title": "LockUserType",
+                                    "type": "string",
+                                    "enum": [
+                                        "adminMember",
+                                        "controlOnlyMember",
+                                        "guest"
+                                    ]
+                                },
+                                "userName": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "userIndex",
+                                "userType"
+                            ]
+                        }
+                    }
+                },
+                "sensitive": true
+            }
+        },
+        "commandResult": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "commandName": {
+                                "type": "string",
+                                "enum": [
+                                    "addUser",
+                                    "updateUser",
+                                    "deleteUser",
+                                    "deleteAllUsers"
+                                ]
+                            },
+                            "userIndex": {
+                                "type": "integer"
+                            },
+                            "statusCode": {
+                                "type": "string",
+                                "enum": [
+                                    "success",
+                                    "failure",
+                                    "occupied",
+                                    "invalidCommand",
+                                    "resourceExhausted",
+                                    "busy"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "commandName",
+                            "statusCode"
+                        ]
+                    }
+                }
+            }
+        },
+        "totalUsersSupported": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "addUser": {
+            "name": "addUser",
+            "arguments": [
+                {
+                    "name": "userName",
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 64
+                    }
+                },
+                {
+                    "name": "userType",
+                    "schema": {
+                        "title": "LockUserType",
+                        "type": "string",
+                        "enum": [
+                            "adminMember",
+                            "controlOnlyMember",
+                            "guest"
+                        ]
+                    }
+                }
+            ]
+        },
+        "updateUser": {
+            "name": "updateUser",
+            "arguments": [
+                {
+                    "name": "userIndex",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 1
+                    }
+                },
+                {
+                    "name": "userName",
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 64
+                    }
+                },
+                {
+                    "name": "userType",
+                    "schema": {
+                        "title": "LockUserType",
+                        "type": "string",
+                        "enum": [
+                            "adminMember",
+                            "controlOnlyMember",
+                            "guest"
+                        ]
+                    }
+                }
+            ]
+        },
+        "deleteUser": {
+            "name": "deleteUser",
+            "arguments": [
+                {
+                    "name": "userIndex",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 1
+                    }
+                }
+            ]
+        },
+        "deleteAllUsers": {
+            "name": "deleteAllUsers",
+            "arguments": []
+        }
+    }
+}

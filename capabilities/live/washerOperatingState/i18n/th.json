@@ -1,0 +1,116 @@
+{
+    "tag": "th",
+    "label": "เครื่องซักล้าง",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "ระยะเวลาที่เสร็จสิ้น",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "สถานะของอุปกรณ์",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "หยุดแล้ว"
+                    },
+                    "run": {
+                        "label": "ซัก"
+                    },
+                    "pause": {
+                        "label": "พักแล้ว"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "เครื่องซักล้าง",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI ช่วยล้าง"
+                    },
+                    "weightSensing": {
+                        "label": "กำลังตรวจสอบน้ำหนัก"
+                    },
+                    "wash": {
+                        "label": "ซัก"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ป้องกันการยับ"
+                    },
+                    "delayWash": {
+                        "label": "เลื่อนเวลาสิ้นสุด"
+                    },
+                    "none": {
+                        "label": "ไม่มี"
+                    },
+                    "airWash": {
+                        "label": "ซักเครื่องเปล่า"
+                    },
+                    "aIWash": {
+                        "label": "AI ช่วยซัก"
+                    },
+                    "drying": {
+                        "label": "กำลังอบแห้ง"
+                    },
+                    "spin": {
+                        "label": "ปั่น"
+                    },
+                    "aISpin": {
+                        "label": "AI ช่วยปั่น"
+                    },
+                    "cooling": {
+                        "label": "กำลังปล่อยให้เย็น"
+                    },
+                    "preWash": {
+                        "label": "ก่อนการซัก"
+                    },
+                    "finish": {
+                        "label": "เสร็จสิ้น"
+                    },
+                    "rinse": {
+                        "label": "ล้างน้ำ"
+                    },
+                    "freezeProtection": {
+                        "label": "ป้องกันการเกิดน้ำแข็ง"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "สถานะเครื่องที่รองรับ",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "หยุดแล้ว"
+                        },
+                        "run": {
+                            "label": "ซัก"
+                        },
+                        "pause": {
+                            "label": "พักแล้ว"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

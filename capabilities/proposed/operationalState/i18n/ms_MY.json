@@ -1,0 +1,71 @@
+{
+    "tag": "ms-MY",
+    "label": "Status",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Status",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Berlari"
+                    },
+                    "stopped": {
+                        "label": "Dihentikan"
+                    },
+                    "paused": {
+                        "label": "Dijeda"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Tidak dapat selesaikan"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Tidak dapat bermula"
+                    },
+                    "standby": {
+                        "label": "Tunggu sedia"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Tidak dapat mengambil tindakan"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Teruskan",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Hentikan",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Mula",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Jeda",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

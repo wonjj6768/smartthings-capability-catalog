@@ -1,0 +1,131 @@
+{
+    "id": "soundDetection",
+    "version": 1,
+    "status": "live",
+    "name": "Sound Detection",
+    "ephemeral": false,
+    "attributes": {
+        "soundDetectionState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "enableSoundDetection",
+                    "value": "enabled"
+                },
+                {
+                    "command": "disableSoundDetection",
+                    "value": "disabled"
+                }
+            ]
+        },
+        "soundDetected": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "DetectedSoundType",
+                        "type": "string",
+                        "enum": [
+                            "noSound",
+                            "babyCrying",
+                            "glassBreaking",
+                            "fireAlarm",
+                            "applianceAlarm",
+                            "emergencyAlarm",
+                            "screaming",
+                            "dogBarking",
+                            "dogGrowling",
+                            "dogHowling",
+                            "catMeowing",
+                            "catPurring",
+                            "doorKnocking",
+                            "doorbell",
+                            "faucetRunning",
+                            "hairDrying",
+                            "kettleBoiling",
+                            "siren",
+                            "fingerSnapping",
+                            "clapping",
+                            "coughing",
+                            "speech",
+                            "snoring"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedSoundTypes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "DetectedSoundType",
+                            "type": "string",
+                            "enum": [
+                                "noSound",
+                                "babyCrying",
+                                "glassBreaking",
+                                "fireAlarm",
+                                "applianceAlarm",
+                                "emergencyAlarm",
+                                "screaming",
+                                "dogBarking",
+                                "dogGrowling",
+                                "dogHowling",
+                                "catMeowing",
+                                "catPurring",
+                                "doorKnocking",
+                                "doorbell",
+                                "faucetRunning",
+                                "hairDrying",
+                                "kettleBoiling",
+                                "siren",
+                                "fingerSnapping",
+                                "clapping",
+                                "coughing",
+                                "speech",
+                                "snoring"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "enableSoundDetection": {
+            "arguments": [],
+            "name": "enableSoundDetection"
+        },
+        "disableSoundDetection": {
+            "arguments": [],
+            "name": "disableSoundDetection"
+        }
+    }
+}

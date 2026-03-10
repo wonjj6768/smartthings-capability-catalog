@@ -1,0 +1,83 @@
+{
+    "tag": "ko-KR",
+    "label": "공기청정기 팬 모드",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "공기청정기 팬 모드",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "절전"
+                    },
+                    "auto": {
+                        "label": "자동풍"
+                    },
+                    "high": {
+                        "label": "강풍"
+                    },
+                    "low": {
+                        "label": "미풍"
+                    },
+                    "windFree": {
+                        "label": "무풍"
+                    },
+                    "medium": {
+                        "label": "약풍"
+                    },
+                    "quiet": {
+                        "label": "정음"
+                    },
+                    "off": {
+                        "label": "꺼짐"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "절전"
+                        },
+                        "high": {
+                            "label": "강풍"
+                        },
+                        "auto": {
+                            "label": "자동풍"
+                        },
+                        "windFree": {
+                            "label": "무풍"
+                        },
+                        "low": {
+                            "label": "미풍"
+                        },
+                        "medium": {
+                            "label": "약풍"
+                        },
+                        "quiet": {
+                            "label": "정음"
+                        },
+                        "off": {
+                            "label": "꺼짐"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

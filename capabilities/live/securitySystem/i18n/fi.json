@@ -1,0 +1,75 @@
+{
+    "tag": "fi",
+    "label": "Suojaustila",
+    "description": "Allows for the control of a security system",
+    "attributes": {
+        "sensorStatus": {
+            "label": "Sensor Status",
+            "description": "Array of sensors that are open or otherwise not functional, requiring a bypass to arm the system",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "ready": {
+                        "label": "Ready"
+                    },
+                    "bypassedNotReady": {
+                        "label": "Bypassed / Not Ready"
+                    }
+                }
+            }
+        },
+        "alarm": {
+            "label": "Hälytys",
+            "description": "[DEPRECATED] The reference to the device that most recently generated an event to trigger an alarm",
+            "displayTemplate": "{{device.label}}, {{attribute}} on: {{value}}",
+            "i18n": {}
+        },
+        "supportedSecuritySystemCommands": {
+            "label": "supported security system commands",
+            "description": "The complete list of security system commands that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "securitySystemStatus": {
+            "label": "Suojaustila",
+            "description": "The current arming status of the security system",
+            "displayTemplate": "{{device.label}}, {{attribute}} on: {{value}}",
+            "i18n": {
+                "value": {
+                    "disarmed": {
+                        "label": "Pois päältä"
+                    },
+                    "armedStay": {
+                        "label": "Päällä (kotona)"
+                    },
+                    "armedAway": {
+                        "label": "Päällä (poissa kotoa)"
+                    }
+                }
+            }
+        },
+        "supportedSecuritySystemStatuses": {
+            "label": "supported security system statuses",
+            "description": "The complete list of security system statuses that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "armStay": {
+            "label": "Päällä (kotona)",
+            "description": "Set the security system to ``armedStay``",
+            "arguments": {}
+        },
+        "disarm": {
+            "label": "Pois päältä",
+            "description": "Set the security system to ``disarmed``",
+            "arguments": {}
+        },
+        "armAway": {
+            "label": "Päällä (poissa kotoa)",
+            "description": "Set the security system to ``armedAway``",
+            "arguments": {}
+        }
+    }
+}

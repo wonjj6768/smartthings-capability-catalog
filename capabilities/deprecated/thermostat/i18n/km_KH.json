@@ -1,0 +1,461 @@
+{
+    "tag": "km-KH",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "កំណត់​សីតុណ្ហភាព",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "សីតុណ្ហភាព​កម្ដៅ",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "សីតុណ្ហភាព​ធ្វើ​ឲ្យ​ត្រជាក់",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "លក្ខណៈ",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "ស្ងៀម"
+                    },
+                    "pending heat": {
+                        "label": "កំពុង​រង់ចាំ​ឡើង​កម្ដៅ"
+                    },
+                    "vent economizer": {
+                        "label": "សន្សំសំចៃ​ខ្យល់"
+                    },
+                    "cooling": {
+                        "label": "ចុះត្រជាក់"
+                    },
+                    "pending cool": {
+                        "label": "កំពុង​រង់ចាំ​ឲ្យ​ចុះត្រជាក់"
+                    },
+                    "fan only": {
+                        "label": "កង្ហារ​ប៉ុណ្ណោះ"
+                    },
+                    "heating": {
+                        "label": "ឡើង​កម្ដៅ"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "ទម្រង់​កង្ហារ",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "កាលវិភាគ"
+                    },
+                    "auto": {
+                        "label": "ស្វ័យប្រវត្តិ"
+                    },
+                    "circulate": {
+                        "label": "វិល​ជុំវិញ"
+                    },
+                    "on": {
+                        "label": "បើក"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "ទម្រង់​ទែម៉ូស្តាត",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "កម្ដៅ"
+                    },
+                    "autowithreset": {
+                        "label": "ស្វ័យប្រវត្តិ​ជាមួយ​ការកំណត់​ឡើងវិញ"
+                    },
+                    "autochangeoveractive": {
+                        "label": "ប្ដូរ​ស្វ័យប្រវត្តិ​សកម្ម"
+                    },
+                    "auto": {
+                        "label": "ស្វ័យប្រវត្តិ"
+                    },
+                    "away": {
+                        "label": "នៅ​ឆ្ងាយ"
+                    },
+                    "furnace": {
+                        "label": "ចង្ក្រាន​កម្ដៅ"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "ខ្យល់​សើម"
+                    },
+                    "manual": {
+                        "label": "ដោយ​ដៃ"
+                    },
+                    "out": {
+                        "label": "ក្រៅ"
+                    },
+                    "eco": {
+                        "label": "អេកូ"
+                    },
+                    "energysavecool": {
+                        "label": "ធ្វើឲ្យត្រជាក់​ដោយ​សំចៃ​ថាមពល"
+                    },
+                    "autoheat": {
+                        "label": "កម្ដៅ​ស្វ័យប្រវត្តិ"
+                    },
+                    "rush hour": {
+                        "label": "ម៉ោង​មមាញឹក"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "គេងលក់"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "បាន​បិទ​ការកម្ដៅ"
+                    },
+                    "dryair": {
+                        "label": "ខ្យល់​ស្ងួត"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "ស្វ័យប្រវត្តិ​ជាមួយ​អេកូ"
+                    },
+                    "resume": {
+                        "label": "ចាប់​ផ្ដើម​បន្ត"
+                    },
+                    "emergency heat": {
+                        "label": "កម្ដៅ​អាសន្ន"
+                    },
+                    "in": {
+                        "label": "ក្នុង"
+                    },
+                    "cool": {
+                        "label": "ត្រជាក់"
+                    },
+                    "custom": {
+                        "label": "តាម​បំណង"
+                    },
+                    "dayoff": {
+                        "label": "ថ្ងៃ​ឈប់"
+                    },
+                    "energysaveheat": {
+                        "label": "កម្ដៅ​ដោយ​សំចៃ​ថាមពល"
+                    },
+                    "off": {
+                        "label": "បិទ"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "ធ្វើឲ្យត្រជាក់​ស្វ័យប្រវត្តិ"
+                    },
+                    "schedule": {
+                        "label": "បាន​រៀបកាលវិភាគ"
+                    },
+                    "fanonly": {
+                        "label": "កង្ហារ​ប៉ុណ្ណោះ"
+                    },
+                    "autochangeover": {
+                        "label": "ប្ដូរ​ស្វ័យប្រវត្តិ"
+                    },
+                    "frostguard": {
+                        "label": "គ្រឿងការពារ​កំណក"
+                    },
+                    "southernaway": {
+                        "label": "ខាងត្បូង​ផុត"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "ទម្រង់​ទែម៉ូស្តាត​ដែល​បាន​គាំទ្រ",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "ទម្រង់​កង្ហារ",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "កាលវិភាគ"
+                        },
+                        "auto": {
+                            "label": "ស្វ័យប្រវត្តិ"
+                        },
+                        "circulate": {
+                            "label": "វិល​ជុំវិញ"
+                        },
+                        "on": {
+                            "label": "បើក"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "សីតុណ្ហភាព​ធ្វើ​ឲ្យ​ត្រជាក់",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "សីតុណ្ហភាព​កម្ដៅ",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "ទម្រង់",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "កម្ដៅ"
+                        },
+                        "autochangeoveractive": {
+                            "label": "ប្ដូរ​ស្វ័យប្រវត្តិ​សកម្ម"
+                        },
+                        "autowithreset": {
+                            "label": "ស្វ័យប្រវត្តិ​ជាមួយ​ការកំណត់​ឡើងវិញ"
+                        },
+                        "auto": {
+                            "label": "ស្វ័យប្រវត្តិ"
+                        },
+                        "away": {
+                            "label": "នៅ​ឆ្ងាយ"
+                        },
+                        "furnace": {
+                            "label": "ចង្ក្រាន​កម្ដៅ"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "ខ្យល់​សើម"
+                        },
+                        "manual": {
+                            "label": "ដោយ​ដៃ"
+                        },
+                        "out": {
+                            "label": "ក្រៅ"
+                        },
+                        "eco": {
+                            "label": "អេកូ"
+                        },
+                        "energysavecool": {
+                            "label": "ធ្វើឲ្យត្រជាក់​ដោយ​សំចៃ​ថាមពល"
+                        },
+                        "autoheat": {
+                            "label": "កម្ដៅ​ស្វ័យប្រវត្តិ"
+                        },
+                        "rush hour": {
+                            "label": "ម៉ោង​មមាញឹក"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "ម៉ោង​មមាញឹក"
+                        },
+                        "asleep": {
+                            "label": "គេងលក់"
+                        },
+                        "emergencyheat": {
+                            "label": "កម្ដៅ​អាសន្ន"
+                        },
+                        "heatingoff": {
+                            "label": "បាន​បិទ​ការកម្ដៅ"
+                        },
+                        "dryair": {
+                            "label": "ខ្យល់​ស្ងួត"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "ស្វ័យប្រវត្តិ​ជាមួយ​អេកូ"
+                        },
+                        "resume": {
+                            "label": "ចាប់​ផ្ដើម​បន្ត"
+                        },
+                        "emergency heat": {
+                            "label": "កម្ដៅ​អាសន្ន"
+                        },
+                        "in": {
+                            "label": "ក្នុង"
+                        },
+                        "cool": {
+                            "label": "ត្រជាក់"
+                        },
+                        "dayoff": {
+                            "label": "ថ្ងៃ​ឈប់"
+                        },
+                        "custom": {
+                            "label": "តាម​បំណង"
+                        },
+                        "energysaveheat": {
+                            "label": "កម្ដៅ​ដោយ​សំចៃ​ថាមពល"
+                        },
+                        "off": {
+                            "label": "បិទ"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "ធ្វើឲ្យត្រជាក់​ស្វ័យប្រវត្តិ"
+                        },
+                        "schedule": {
+                            "label": "បាន​រៀបកាលវិភាគ"
+                        },
+                        "hotwateronly": {
+                            "label": "ទឹក​ក្ដៅ​ប៉ុណ្ណោះ"
+                        },
+                        "antifreezing": {
+                            "label": "ប្រឆាំង​កំណក"
+                        },
+                        "fanonly": {
+                            "label": "កង្ហារ​ប៉ុណ្ណោះ"
+                        },
+                        "autochangeover": {
+                            "label": "ប្ដូរ​ស្វ័យប្រវត្តិ"
+                        },
+                        "frostguard": {
+                            "label": "គ្រឿងការពារ​កំណក"
+                        },
+                        "southernaway": {
+                            "label": "ខាងត្បូង​ផុត"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

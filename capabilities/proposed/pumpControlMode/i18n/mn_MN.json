@@ -1,0 +1,119 @@
+{
+    "tag": "mn-MN",
+    "label": "Хяналтын горим",
+    "description": "Allows to view the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "Хяналтын горим",
+            "description": "The current effective control mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Тогтмол температур"
+                    },
+                    "constantFlow": {
+                        "label": "Тогтмол урсгал"
+                    },
+                    "automatic": {
+                        "label": "Автомат"
+                    },
+                    "constantSpeed": {
+                        "label": "Тогтмол хурд"
+                    },
+                    "constantPressure": {
+                        "label": "Тогтмол даралт"
+                    },
+                    "proportionalPressure": {
+                        "label": "Автомат даралт"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "Тогтмол температур"
+                        },
+                        "constantFlow": {
+                            "label": "Тогтмол урсгал"
+                        },
+                        "automatic": {
+                            "label": "Автомат"
+                        },
+                        "constantPressure": {
+                            "label": "Тогтмол даралт"
+                        },
+                        "proportionalPressure": {
+                            "label": "Автомат даралт"
+                        },
+                        "constantSpeed": {
+                            "label": "Тогтмол хурд"
+                        }
+                    },
+                    "description": "The control mode to set the device to"
+                }
+            }
+        }
+    }
+}

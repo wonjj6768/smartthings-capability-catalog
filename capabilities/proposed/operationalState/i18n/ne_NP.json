@@ -1,0 +1,71 @@
+{
+    "tag": "ne-NP",
+    "label": "स्‍थिति",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "स्‍थिति",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "चलिरहेको छ"
+                    },
+                    "stopped": {
+                        "label": "रोकियो"
+                    },
+                    "paused": {
+                        "label": "पज गरियो"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "काम पूरा गर्न सकिएन"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "सुरु गर्न सकिएन"
+                    },
+                    "standby": {
+                        "label": "स्ट्यान्डबाइ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "कार्य गर्न सकिएन"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "पुनःसुरु",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "रोक्नुहोस्",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "सुरु गर्नुहोस्",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "पज गर्नुहोस्",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

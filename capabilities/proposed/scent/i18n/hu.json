@@ -1,0 +1,31 @@
+{
+    "tag": "hu",
+    "label": "Illatok",
+    "description": "Allows for the control of the intensity attribute of a scent",
+    "attributes": {
+        "scentName": {
+            "label": "név",
+            "description": "A string that represents the name of the scent",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}} {{value}} volt.",
+            "i18n": {}
+        },
+        "scentIntensity": {
+            "label": "intenzitás",
+            "description": "A number that represents the current scent intensity, usually ``0-100`` in percent",
+            "displayTemplate": "{{device.label}} – {{attribute}}: {{value}}%",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setScentIntensity": {
+            "label": "setScentIntensity",
+            "description": "Set the intensity to the given value",
+            "arguments": {
+                "intensity": {
+                    "i18n": {},
+                    "description": "The intensity value, usually ``0-100`` in percent"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "tag": "it",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Intervallo di verifica",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}} sec.",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "Stato integrità",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Orologio dispositivo e stato dispositivo",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Offline"
+                    },
+                    "online": {
+                        "label": "Online"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

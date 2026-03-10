@@ -1,0 +1,69 @@
+{
+    "tag": "sv",
+    "label": "Låsstatus",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Låsstatus",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Tillfälligt upplåst"
+                    },
+                    "not fully locked": {
+                        "label": "Inte helt låst"
+                    },
+                    "unlatched": {
+                        "label": "Upplåst"
+                    },
+                    "locked": {
+                        "label": "Låst"
+                    },
+                    "unlocked": {
+                        "label": "Upplåst"
+                    },
+                    "unknown": {
+                        "label": "Okänt"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Lås upp",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Lås upp",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Lås",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

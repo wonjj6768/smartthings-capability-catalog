@@ -1,0 +1,53 @@
+{
+    "tag": "or",
+    "label": "ହ୍ୟୁମିଡିଫାୟର୍ ମୋଡ୍",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "ହ୍ୟୁମିଡିଫାୟର୍ ମୋଡ୍",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ଅଟୋ"
+                    },
+                    "high": {
+                        "label": "ଅଧିକ"
+                    },
+                    "low": {
+                        "label": "କମ"
+                    },
+                    "medium": {
+                        "label": "ମଧ୍ୟମ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ଅଟୋ"
+                        },
+                        "high": {
+                            "label": "ଅଧିକ"
+                        },
+                        "low": {
+                            "label": "କମ"
+                        },
+                        "medium": {
+                            "label": "ମଧ୍ୟମ"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

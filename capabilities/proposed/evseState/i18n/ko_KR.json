@@ -1,0 +1,122 @@
+{
+    "tag": "ko-KR",
+    "label": "EVSE 상태",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "전기차 전원 상태",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "충전 가능함"
+                    },
+                    "dischargingEnabled": {
+                        "label": "방전 가능함"
+                    },
+                    "disabledError": {
+                        "label": "오류"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "진단 오류"
+                    },
+                    "disabled": {
+                        "label": "사용할 수 없음"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "오류 감지기",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "내부 온도 높음"
+                    },
+                    "emergencyStop": {
+                        "label": "비상 정지"
+                    },
+                    "other": {
+                        "label": "기타"
+                    },
+                    "contactWetFailure": {
+                        "label": "유전원 접점 실패"
+                    },
+                    "overCurrent": {
+                        "label": "과전류"
+                    },
+                    "powerQuality": {
+                        "label": "전력 품질"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "활선/중성선 뒤바뀜"
+                    },
+                    "contactDryFailure": {
+                        "label": "무전원 접점 실패"
+                    },
+                    "underVoltage": {
+                        "label": "저전압"
+                    },
+                    "groundFault": {
+                        "label": "누전"
+                    },
+                    "powerLoss": {
+                        "label": "전력 손실"
+                    },
+                    "eVDisconnected": {
+                        "label": "케이블 분리됨"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "합선"
+                    },
+                    "overVoltage": {
+                        "label": "과전압"
+                    },
+                    "noError": {
+                        "label": "정상"
+                    },
+                    "meterFailure": {
+                        "label": "측정 불가"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "공급 전원 오류"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "충전기 상태",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "충전 중"
+                    },
+                    "notPluggedIn": {
+                        "label": "사용 가능"
+                    },
+                    "sessionEnding": {
+                        "label": "종료"
+                    },
+                    "fault": {
+                        "label": "오류 상태"
+                    },
+                    "pluggedInDemand": {
+                        "label": "충전기 일시 중단됨"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "방전 중"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "전기차 일시 중단됨"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,41 @@
+{
+    "tag": "zh-CN",
+    "label": "充电状态",
+    "description": "The current status of battery charging",
+    "attributes": {
+        "supportedChargingStates": {
+            "label": "Supported charging states",
+            "description": "The list of charging states that the device supports. Optional, defaults to all states if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "充电状态",
+            "description": "The current charging state of the device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "未就绪"
+                    },
+                    "other": {
+                        "label": "其他"
+                    },
+                    "discharging": {
+                        "label": "正在放电"
+                    },
+                    "charging": {
+                        "label": "充电"
+                    },
+                    "fullyCharged": {
+                        "label": "充电完成"
+                    },
+                    "error": {
+                        "label": "不可用"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

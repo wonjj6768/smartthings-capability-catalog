@@ -1,0 +1,41 @@
+{
+    "tag": "fi",
+    "label": "Sekoitus",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Sekoitus",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Ei käytössä"
+                    },
+                    "enabled": {
+                        "label": "Käytössä"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Ei käytössä"
+                        },
+                        "enabled": {
+                            "label": "Käytössä"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

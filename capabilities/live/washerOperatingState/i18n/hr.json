@@ -1,0 +1,116 @@
+{
+    "tag": "hr",
+    "label": "Perilica",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Vrijeme pranja",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Status uređaja",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Zaustavljeno"
+                    },
+                    "run": {
+                        "label": "Pranje"
+                    },
+                    "pause": {
+                        "label": "Pauzirano"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Perilica",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI ispiranje"
+                    },
+                    "weightSensing": {
+                        "label": "Provjera težine"
+                    },
+                    "wash": {
+                        "label": "Pranje"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Sprečavanje gužvanja"
+                    },
+                    "delayWash": {
+                        "label": "Odgodite završetak"
+                    },
+                    "none": {
+                        "label": "Ništa"
+                    },
+                    "airWash": {
+                        "label": "Zračno pranje"
+                    },
+                    "aIWash": {
+                        "label": "AI pranje"
+                    },
+                    "drying": {
+                        "label": "Sušenje"
+                    },
+                    "spin": {
+                        "label": "Centrifugiranje"
+                    },
+                    "aISpin": {
+                        "label": "AI centrifuga"
+                    },
+                    "cooling": {
+                        "label": "Hlađenje"
+                    },
+                    "preWash": {
+                        "label": "Pretpranje"
+                    },
+                    "finish": {
+                        "label": "Završeno"
+                    },
+                    "rinse": {
+                        "label": "Ispiranje"
+                    },
+                    "freezeProtection": {
+                        "label": "Zaštita od smrzavanja"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Podržan status perilice",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Zaustavljeno"
+                        },
+                        "run": {
+                            "label": "Pranje"
+                        },
+                        "pause": {
+                            "label": "Pauzirano"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

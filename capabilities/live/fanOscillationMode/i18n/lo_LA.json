@@ -1,0 +1,152 @@
+{
+    "tag": "lo-LA",
+    "label": "ການສ່າຍໄປມາຂອງພັດລົມ",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "ການສ່າຍໄປມາຂອງພັດລົມ",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "ທັງໝົດ"
+                    },
+                    "individual": {
+                        "label": "ບຸກຄົນ"
+                    },
+                    "indirect": {
+                        "label": "ທາງອ້ອມ"
+                    },
+                    "wide": {
+                        "label": "ກວ້າງ"
+                    },
+                    "direct": {
+                        "label": "ໂດຍກົງ"
+                    },
+                    "mid": {
+                        "label": "ປານກາງ"
+                    },
+                    "vertical": {
+                        "label": "ລວງຕັ້ງ"
+                    },
+                    "off": {
+                        "label": "ປິດ"
+                    },
+                    "horizontal": {
+                        "label": "ລວງນອນ"
+                    },
+                    "fixedLeft": {
+                        "label": "ເບື້ອງຊ້າຍ"
+                    },
+                    "swing": {
+                        "label": "ແກວ່ງ"
+                    },
+                    "rightZone": {
+                        "label": "ໂຊນຂວາ"
+                    },
+                    "far": {
+                        "label": "ຍາວ"
+                    },
+                    "spot": {
+                        "label": "ຈຸດ"
+                    },
+                    "fixedRight": {
+                        "label": "ເບື້ອງຂວາ"
+                    },
+                    "fixedCenter": {
+                        "label": "ສູນ"
+                    },
+                    "fixed": {
+                        "label": "ຄົງທີ່"
+                    },
+                    "leftZone": {
+                        "label": "ໂຊນຊ້າຍ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "ທັງໝົດ"
+                        },
+                        "wide": {
+                            "label": "ກວ້າງ"
+                        },
+                        "individual": {
+                            "label": "ບຸກຄົນ"
+                        },
+                        "indirect": {
+                            "label": "ທາງອ້ອມ"
+                        },
+                        "direct": {
+                            "label": "ໂດຍກົງ"
+                        },
+                        "vertcal": {
+                            "label": "ລວງຕັ້ງ"
+                        },
+                        "mid": {
+                            "label": "ປານກາງ"
+                        },
+                        "vertical": {
+                            "label": "ລວງຕັ້ງ"
+                        },
+                        "off": {
+                            "label": "ປິດ"
+                        },
+                        "fixedLeft": {
+                            "label": "ເບື້ອງຊ້າຍ"
+                        },
+                        "horizontal": {
+                            "label": "ລວງນອນ"
+                        },
+                        "swing": {
+                            "label": "ແກວ່ງ"
+                        },
+                        "rightZone": {
+                            "label": "ໂຊນຂວາ"
+                        },
+                        "far": {
+                            "label": "ຍາວ"
+                        },
+                        "spot": {
+                            "label": "ຈຸດ"
+                        },
+                        "fixedRight": {
+                            "label": "ເບື້ອງຂວາ"
+                        },
+                        "fixedCenter": {
+                            "label": "ສູນ"
+                        },
+                        "fixed": {
+                            "label": "ຄົງທີ່"
+                        },
+                        "leftZone": {
+                            "label": "ໂຊນຊ້າຍ"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

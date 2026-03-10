@@ -1,0 +1,40 @@
+{
+    "tag": "th",
+    "label": "เครื่องยนต์",
+    "description": "Allows for the control of a vehicle engine",
+    "attributes": {
+        "engineState": {
+            "label": "เครื่องยนต์",
+            "description": "A string representation of the state of the engine",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ทำงานอยู่"
+                    },
+                    "starting": {
+                        "label": "กำลังเริ่ม"
+                    },
+                    "off": {
+                        "label": "ดับ"
+                    },
+                    "unknown": {
+                        "label": "ไม่ทราบ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startEngine": {
+            "label": "เริ่ม",
+            "description": "Turn the engine on",
+            "arguments": {}
+        },
+        "stopEngine": {
+            "label": "หยุด",
+            "description": "Turn the engine off",
+            "arguments": {}
+        }
+    }
+}

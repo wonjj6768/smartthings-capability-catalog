@@ -1,0 +1,83 @@
+{
+    "tag": "zh-HK",
+    "label": "空氣淨化器風扇模式",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "空氣淨化器風扇模式",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "休眠"
+                    },
+                    "auto": {
+                        "label": "自動"
+                    },
+                    "high": {
+                        "label": "高"
+                    },
+                    "low": {
+                        "label": "低"
+                    },
+                    "windFree": {
+                        "label": "無風"
+                    },
+                    "medium": {
+                        "label": "中等"
+                    },
+                    "quiet": {
+                        "label": "安靜"
+                    },
+                    "off": {
+                        "label": "關閉"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "休眠"
+                        },
+                        "high": {
+                            "label": "高"
+                        },
+                        "auto": {
+                            "label": "自動"
+                        },
+                        "windFree": {
+                            "label": "無風"
+                        },
+                        "low": {
+                            "label": "低"
+                        },
+                        "medium": {
+                            "label": "中等"
+                        },
+                        "quiet": {
+                            "label": "安靜"
+                        },
+                        "off": {
+                            "label": "關閉"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

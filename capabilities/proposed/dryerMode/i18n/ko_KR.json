@@ -1,0 +1,47 @@
+{
+    "tag": "ko-KR",
+    "label": "모드",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "모드",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "고온"
+                    },
+                    "regular": {
+                        "label": "중온"
+                    },
+                    "lowHeat": {
+                        "label": "저온"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "고온"
+                        },
+                        "lowHeat": {
+                            "label": "저온"
+                        },
+                        "regular": {
+                            "label": "중온"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

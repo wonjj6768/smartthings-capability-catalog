@@ -1,0 +1,71 @@
+{
+    "tag": "ru",
+    "label": "Состояние",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Состояние",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Бегу"
+                    },
+                    "stopped": {
+                        "label": "Остановлено"
+                    },
+                    "paused": {
+                        "label": "Пауза"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Проблема с завершением"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Проблема с запуском"
+                    },
+                    "standby": {
+                        "label": "Ожидание"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Не удалось выполнить действие"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Продолж.",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Стоп",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Начать",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Пауза",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

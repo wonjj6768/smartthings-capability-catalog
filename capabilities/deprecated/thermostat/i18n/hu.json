@@ -1,0 +1,461 @@
+{
+    "tag": "hu",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "beállított termosztáthőmérséklet-tartomány",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "beállított fűtési hőmérséklet-tartomány",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Hőmérséklet beállítása",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "támogatott termosztátventilátor-üzemmódok",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "ütemezés",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} – {{attribute}} frissült",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "beállított hűtési hőmérséklet-tartomány",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Fűtési hőmérséklet",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Hűtési hőmérséklet",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Állapot",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Tétlen"
+                    },
+                    "pending heat": {
+                        "label": "Fűtés felfüggesztve"
+                    },
+                    "vent economizer": {
+                        "label": "Energiatakarékos szellőztetés"
+                    },
+                    "cooling": {
+                        "label": "Hűtés"
+                    },
+                    "pending cool": {
+                        "label": "Hűtés felfüggesztve"
+                    },
+                    "fan only": {
+                        "label": "Csak ventilátor"
+                    },
+                    "heating": {
+                        "label": "Fűtés"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "hőmérséklet",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Ventilátor üzemmód",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Ütemezés"
+                    },
+                    "auto": {
+                        "label": "Automatikus"
+                    },
+                    "circulate": {
+                        "label": "Keringetés"
+                    },
+                    "on": {
+                        "label": "Be"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Termosztátüzemmód",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Fűtés"
+                    },
+                    "autowithreset": {
+                        "label": "Automatikus visszaállítással"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automatikus átállás aktív"
+                    },
+                    "auto": {
+                        "label": "Automatikus"
+                    },
+                    "away": {
+                        "label": "Távol"
+                    },
+                    "furnace": {
+                        "label": "Kazán"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Nedves levegő"
+                    },
+                    "manual": {
+                        "label": "Kézi"
+                    },
+                    "out": {
+                        "label": "Ki"
+                    },
+                    "eco": {
+                        "label": "Takarékos"
+                    },
+                    "energysavecool": {
+                        "label": "Energiatakarékos hűtés"
+                    },
+                    "autoheat": {
+                        "label": "Automatikus fűtés"
+                    },
+                    "rush hour": {
+                        "label": "Csúcsfogyasztás"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Alvás"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Fűtés ki"
+                    },
+                    "dryair": {
+                        "label": "Száraz levegő"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automatikus öko móddal"
+                    },
+                    "resume": {
+                        "label": "Folytatás"
+                    },
+                    "emergency heat": {
+                        "label": "Gyorsfűtés"
+                    },
+                    "in": {
+                        "label": "Be"
+                    },
+                    "cool": {
+                        "label": "Hűtés"
+                    },
+                    "custom": {
+                        "label": "Egyedi"
+                    },
+                    "dayoff": {
+                        "label": "Szabadnap"
+                    },
+                    "energysaveheat": {
+                        "label": "Energiatakarékos fűtés"
+                    },
+                    "off": {
+                        "label": "Kikapcsolva"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Automatikus hűtés"
+                    },
+                    "schedule": {
+                        "label": "Ütemezett"
+                    },
+                    "fanonly": {
+                        "label": "Csak ventilátor"
+                    },
+                    "autochangeover": {
+                        "label": "Automatikus átállás"
+                    },
+                    "frostguard": {
+                        "label": "Fagyvédelem"
+                    },
+                    "southernaway": {
+                        "label": "Távol délre"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Támogatott termosztátüzemmódok",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Ventilátor üzemmód",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Ütemezés"
+                        },
+                        "auto": {
+                            "label": "Automatikus"
+                        },
+                        "circulate": {
+                            "label": "Keringetés"
+                        },
+                        "on": {
+                            "label": "Be"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Hűtési hőmérséklet",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Fűtési hőmérséklet",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Üzemmód",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Fűtés"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automatikus átállás aktív"
+                        },
+                        "autowithreset": {
+                            "label": "Automatikus visszaállítással"
+                        },
+                        "auto": {
+                            "label": "Automatikus"
+                        },
+                        "away": {
+                            "label": "Távol"
+                        },
+                        "furnace": {
+                            "label": "Kazán"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Nedves levegő"
+                        },
+                        "manual": {
+                            "label": "Kézi"
+                        },
+                        "out": {
+                            "label": "Ki"
+                        },
+                        "eco": {
+                            "label": "Takarékos"
+                        },
+                        "energysavecool": {
+                            "label": "Energiatakarékos hűtés"
+                        },
+                        "autoheat": {
+                            "label": "Automatikus fűtés"
+                        },
+                        "rush hour": {
+                            "label": "Csúcsfogyasztás"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Csúcsfogyasztás"
+                        },
+                        "asleep": {
+                            "label": "Alvás"
+                        },
+                        "emergencyheat": {
+                            "label": "Gyorsfűtés"
+                        },
+                        "heatingoff": {
+                            "label": "Fűtés ki"
+                        },
+                        "dryair": {
+                            "label": "Száraz levegő"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automatikus öko móddal"
+                        },
+                        "resume": {
+                            "label": "Folytatás"
+                        },
+                        "emergency heat": {
+                            "label": "Gyorsfűtés"
+                        },
+                        "in": {
+                            "label": "Be"
+                        },
+                        "cool": {
+                            "label": "Hűtés"
+                        },
+                        "dayoff": {
+                            "label": "Szabadnap"
+                        },
+                        "custom": {
+                            "label": "Egyedi"
+                        },
+                        "energysaveheat": {
+                            "label": "Energiatakarékos fűtés"
+                        },
+                        "off": {
+                            "label": "Kikapcsolva"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automatikus hűtés"
+                        },
+                        "schedule": {
+                            "label": "Ütemezett"
+                        },
+                        "hotwateronly": {
+                            "label": "Csak meleg víz"
+                        },
+                        "antifreezing": {
+                            "label": "Fagyvédelem"
+                        },
+                        "fanonly": {
+                            "label": "Csak ventilátor"
+                        },
+                        "autochangeover": {
+                            "label": "Automatikus átállás"
+                        },
+                        "frostguard": {
+                            "label": "Fagyvédelem"
+                        },
+                        "southernaway": {
+                            "label": "Távol délre"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

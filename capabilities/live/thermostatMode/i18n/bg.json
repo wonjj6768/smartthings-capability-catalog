@@ -1,0 +1,369 @@
+{
+    "tag": "bg",
+    "label": "Режим на термостата",
+    "description": "Set the current mode of the thermostat.",
+    "attributes": {
+        "thermostatMode": {
+            "label": "Режим на термостата",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} на {{device.label}} е: {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Автоматично"
+                    },
+                    "furnace": {
+                        "label": "Пещ"
+                    },
+                    "eco": {
+                        "label": "Екологичен"
+                    },
+                    "rush hour": {
+                        "label": "Rush Hour"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Заспал/а"
+                    },
+                    "dryair": {
+                        "label": "Сух въздух"
+                    },
+                    "radiatingfloorandhotair": {
+                        "label": "radiatingfloorandhotair"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "24hourReservation": {
+                        "label": "24-часова резервация"
+                    },
+                    "veryhot": {
+                        "label": "Много горещо"
+                    },
+                    "in": {
+                        "label": "Вътре"
+                    },
+                    "coolingfloorandcoldair": {
+                        "label": "coolingfloorandcoldair"
+                    },
+                    "autocool": {
+                        "label": "Автоматично охлаждане"
+                    },
+                    "warm": {
+                        "label": "Топло"
+                    },
+                    "antifreezing": {
+                        "label": "Против замръзване"
+                    },
+                    "fanonly": {
+                        "label": "Само вентилатор"
+                    },
+                    "lukewarm": {
+                        "label": "Леко топло"
+                    },
+                    "heat": {
+                        "label": "Горещо"
+                    },
+                    "autowithreset": {
+                        "label": "Автоматично с нулиране"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Активно автоматично превключване"
+                    },
+                    "away": {
+                        "label": "Навън"
+                    },
+                    "precooling": {
+                        "label": "Предварително охлаждане"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Влажен въздух"
+                    },
+                    "manual": {
+                        "label": "Ръчно"
+                    },
+                    "hot": {
+                        "label": "Горещо"
+                    },
+                    "ondol": {
+                        "label": "Ondol"
+                    },
+                    "out": {
+                        "label": "Вън"
+                    },
+                    "energysavecool": {
+                        "label": "Енергоспестяващо охлаждане"
+                    },
+                    "autoheat": {
+                        "label": "Автоматично отопление"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Изключено отопление"
+                    },
+                    "radiatingfloor": {
+                        "label": "radiatingfloor"
+                    },
+                    "bath": {
+                        "label": "Баня"
+                    },
+                    "autowitheco": {
+                        "label": "Автоматично екологично"
+                    },
+                    "on": {
+                        "label": "Включено"
+                    },
+                    "resume": {
+                        "label": "Поднови"
+                    },
+                    "emergency heat": {
+                        "label": "Emergency Heat"
+                    },
+                    "cool": {
+                        "label": "Хладно"
+                    },
+                    "custom": {
+                        "label": "По избор"
+                    },
+                    "dayoff": {
+                        "label": "Почивен ден"
+                    },
+                    "energysaveheat": {
+                        "label": "Енергоспестяващо отопление"
+                    },
+                    "comfort": {
+                        "label": "Комфорт"
+                    },
+                    "off": {
+                        "label": "Изключено"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "schedule": {
+                        "label": "Насрочено"
+                    },
+                    "hotwateronly": {
+                        "label": "Само гореща вода"
+                    },
+                    "iterativeReservation": {
+                        "label": "Повтаряща се резервация"
+                    },
+                    "autochangeover": {
+                        "label": "Автоматично превключване"
+                    },
+                    "frostguard": {
+                        "label": "Защита срещу замръзване"
+                    },
+                    "southernaway": {
+                        "label": "Южни райони при отсъствие"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Поддържани режими на термостата",
+            "description": "If set, determines which thermostat modes are user-selectable options.",
+            "displayTemplate": "{{attribute}} на {{device.label}} е: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "setThermostatMode": {
+            "label": "setThermostatMode",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Автоматично"
+                        },
+                        "furnace": {
+                            "label": "Пещ"
+                        },
+                        "eco": {
+                            "label": "Екологичен"
+                        },
+                        "rush hour": {
+                            "label": "Час пик"
+                        },
+                        "rushhour": {
+                            "label": "Час пик"
+                        },
+                        "asleep": {
+                            "label": "Заспал/а"
+                        },
+                        "dryair": {
+                            "label": "Сух въздух"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "24hourReservation": {
+                            "label": "24-часова резервация"
+                        },
+                        "veryhot": {
+                            "label": "Много горещо"
+                        },
+                        "in": {
+                            "label": "Вътре"
+                        },
+                        "autocool": {
+                            "label": "Автоматично охлаждане"
+                        },
+                        "warm": {
+                            "label": "Топло"
+                        },
+                        "antifreezing": {
+                            "label": "Против замръзване"
+                        },
+                        "fanonly": {
+                            "label": "Само вентилатор"
+                        },
+                        "lukewarm": {
+                            "label": "Леко топло"
+                        },
+                        "heat": {
+                            "label": "Горещо"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Активно автоматично превключване"
+                        },
+                        "autowithreset": {
+                            "label": "Автоматично с нулиране"
+                        },
+                        "away": {
+                            "label": "Навън"
+                        },
+                        "precooling": {
+                            "label": "Предварително охлаждане"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Влажен въздух"
+                        },
+                        "hot": {
+                            "label": "Горещо"
+                        },
+                        "manual": {
+                            "label": "Ръчно"
+                        },
+                        "ondol": {
+                            "label": "Ondol"
+                        },
+                        "out": {
+                            "label": "Вън"
+                        },
+                        "energysavecool": {
+                            "label": "Енергоспестяващо охлаждане"
+                        },
+                        "autoheat": {
+                            "label": "Автоматично отопление"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "emergencyheat": {
+                            "label": "Спешно отопление"
+                        },
+                        "heatingoff": {
+                            "label": "Изключено отопление"
+                        },
+                        "bath": {
+                            "label": "Баня"
+                        },
+                        "on": {
+                            "label": "Включено"
+                        },
+                        "autowitheco": {
+                            "label": "Автоматично екологично"
+                        },
+                        "resume": {
+                            "label": "Поднови"
+                        },
+                        "emergency heat": {
+                            "label": "Спешно отопление"
+                        },
+                        "custom": {
+                            "label": "По избор"
+                        },
+                        "dayoff": {
+                            "label": "Почивен ден"
+                        },
+                        "cool": {
+                            "label": "Хладно"
+                        },
+                        "energysaveheat": {
+                            "label": "Енергоспестяващо отопление"
+                        },
+                        "off": {
+                            "label": "Изключено"
+                        },
+                        "comfort": {
+                            "label": "Комфорт"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "schedule": {
+                            "label": "Насрочено"
+                        },
+                        "hotwateronly": {
+                            "label": "Само гореща вода"
+                        },
+                        "iterativeReservation": {
+                            "label": "Повтаряща се резервация"
+                        },
+                        "autochangeover": {
+                            "label": "Автоматично превключване"
+                        },
+                        "frostguard": {
+                            "label": "Защита срещу замръзване"
+                        },
+                        "southernaway": {
+                            "label": "Южни райони при отсъствие"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        }
+    }
+}

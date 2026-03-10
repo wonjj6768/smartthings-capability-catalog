@@ -1,0 +1,94 @@
+{
+    "tag": "sk",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Čas dokončenia",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stav zariadenia",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Zastaviť"
+                    },
+                    "run": {
+                        "label": "Spustiť"
+                    },
+                    "pause": {
+                        "label": "Pozastaviť"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Stav úlohy umývačky riadu",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "Vzduchové pranie"
+                    },
+                    "weightSensing": {
+                        "label": "Snímanie hmotnosti"
+                    },
+                    "drying": {
+                        "label": "Sušenie"
+                    },
+                    "spin": {
+                        "label": "Odstreďovanie"
+                    },
+                    "cooling": {
+                        "label": "Chladenie"
+                    },
+                    "preWash": {
+                        "label": "Predpierka"
+                    },
+                    "wash": {
+                        "label": "Pranie"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Zabránenie pokrčeniu"
+                    },
+                    "delayWash": {
+                        "label": "Oneskorené pranie"
+                    },
+                    "finish": {
+                        "label": "Dokončiť"
+                    },
+                    "none": {
+                        "label": "Žiadne"
+                    },
+                    "rinse": {
+                        "label": "Plákanie"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Podporovaný stav zariadenia",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

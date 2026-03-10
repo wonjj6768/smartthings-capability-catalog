@@ -1,0 +1,100 @@
+{
+    "tag": "mk-MK",
+    "label": "Управување со полнењето",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Преостанато време на полнење",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Батерија",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Празнење преку V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Резервирано полнење"
+                    },
+                    "v2lCharging": {
+                        "label": "Полнење преку V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Празнење преку V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Полнење преку V2X"
+                    },
+                    "charging": {
+                        "label": "Полнење"
+                    },
+                    "v2lStop": {
+                        "label": "V2L е сопрено"
+                    },
+                    "noCharging": {
+                        "label": "Не се полни"
+                    },
+                    "veryFastCharging": {
+                        "label": "Многу брзо полнење"
+                    },
+                    "fastCharging": {
+                        "label": "Брзо полнење"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Состојба на точката за полнење",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Поврзано"
+                    },
+                    "disconnected": {
+                        "label": "Прекината врска"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Батерија",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Сопри"
+                    },
+                    "charging": {
+                        "label": "Полнење"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Започни полнење",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Сопри полнење",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

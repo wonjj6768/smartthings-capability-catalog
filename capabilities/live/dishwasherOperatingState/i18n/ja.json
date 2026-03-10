@@ -1,0 +1,107 @@
+{
+    "tag": "ja",
+    "label": "食器洗い機",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "デバイスのステータス",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "準備完了"
+                    },
+                    "run": {
+                        "label": "実行中"
+                    },
+                    "pause": {
+                        "label": "一時停止"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "食器洗い機",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "乾燥"
+                    },
+                    "spin": {
+                        "label": "脱水"
+                    },
+                    "cooling": {
+                        "label": "冷却"
+                    },
+                    "wash": {
+                        "label": "洗濯"
+                    },
+                    "wrinklePrevent": {
+                        "label": "しわ防止"
+                    },
+                    "finish": {
+                        "label": "完了"
+                    },
+                    "prewash": {
+                        "label": "下洗い"
+                    },
+                    "airwash": {
+                        "label": "エアウォッシュ"
+                    },
+                    "rinse": {
+                        "label": "すすぎ"
+                    },
+                    "unknown": {
+                        "label": "不明"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ｷｬﾝｾﾙ"
+                        },
+                        "run": {
+                            "label": "スタート"
+                        },
+                        "pause": {
+                            "label": "一時停止"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

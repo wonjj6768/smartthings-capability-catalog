@@ -1,0 +1,53 @@
+{
+    "tag": "my-ZG",
+    "label": "အေနအထား",
+    "description": "Allows for the control of the washer mode.",
+    "attributes": {
+        "washerMode": {
+            "label": "အေနအထား",
+            "description": "The current mode of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "regular": {
+                        "label": "ပံုမွန္"
+                    },
+                    "rinse": {
+                        "label": "ေရေဆးရန္"
+                    },
+                    "heavy": {
+                        "label": "ျပင္းျပင္း"
+                    },
+                    "spinDry": {
+                        "label": "Spin Dry"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWasherMode": {
+            "label": "setWasherMode",
+            "description": "Set the washer mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "regular": {
+                            "label": "ပံုမွန္"
+                        },
+                        "rinse": {
+                            "label": "ေရေဆးရန္"
+                        },
+                        "heavy": {
+                            "label": "ျပင္းျပင္း"
+                        },
+                        "spinDry": {
+                            "label": "Spin Dry"
+                        }
+                    },
+                    "description": "The mode to which washer should be set, either \"regular\" or \"heavy\" or \"rinse\" or \"spinDry\""
+                }
+            }
+        }
+    }
+}

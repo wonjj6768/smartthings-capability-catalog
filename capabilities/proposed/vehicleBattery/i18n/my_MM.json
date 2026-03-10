@@ -1,0 +1,100 @@
+{
+    "tag": "my-MM",
+    "label": "အားသွင်းစီမံမှု",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "လက်ကျန် အားသွင်းချိန်",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "ဘက်ထရီ",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X အားလျှော့ခြင်း"
+                    },
+                    "reseveredCharging": {
+                        "label": "အရံအားသွင်းခြင်း"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L အားသွင်းခြင်း"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L အားလျှော့ခြင်း"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X အားသွင်းခြင်း"
+                    },
+                    "charging": {
+                        "label": "အားသွင်းနေပါသည်"
+                    },
+                    "v2lStop": {
+                        "label": "V2L ရပ်ထားသည်"
+                    },
+                    "noCharging": {
+                        "label": "အားသွင်းမနေပါ"
+                    },
+                    "veryFastCharging": {
+                        "label": "အလွန်မြန်စွာအားသွင်းခြင်း"
+                    },
+                    "fastCharging": {
+                        "label": "အမြန်အားသွင်းခြင်း"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "အားသွင်းအမှတ် အခြေအနေ",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "ချိတ်ဆက်ထားသည်"
+                    },
+                    "disconnected": {
+                        "label": "ချိတ်ဆက်ဖြုတ်ထားသည်"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "ဘက်ထရီ",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "ရပ်တန့်ပါ"
+                    },
+                    "charging": {
+                        "label": "အားသွင်းနေပါသည်"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "အားသွင်းခြင်း စတင်ပါ",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "အားသွင်းခြင်း ရပ်ပါ",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

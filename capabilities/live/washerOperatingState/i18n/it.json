@@ -1,0 +1,116 @@
+{
+    "tag": "it",
+    "label": "Lavatrice",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Tempo di completamento",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stato dispositivo",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Arrestato"
+                    },
+                    "run": {
+                        "label": "Lavaggio"
+                    },
+                    "pause": {
+                        "label": "In pausa"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Lavatrice",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Risciacquo AI"
+                    },
+                    "weightSensing": {
+                        "label": "Verifica del peso"
+                    },
+                    "wash": {
+                        "label": "Lavaggio"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Antipiega"
+                    },
+                    "delayWash": {
+                        "label": "Ritardo fine"
+                    },
+                    "none": {
+                        "label": "Nessuno"
+                    },
+                    "airWash": {
+                        "label": "Air Wash"
+                    },
+                    "aIWash": {
+                        "label": "Lavaggio AI"
+                    },
+                    "drying": {
+                        "label": "Asciugatura"
+                    },
+                    "spin": {
+                        "label": "Centrifuga"
+                    },
+                    "aISpin": {
+                        "label": "Centrifuga AI"
+                    },
+                    "cooling": {
+                        "label": "Raffreddamento"
+                    },
+                    "preWash": {
+                        "label": "Prelavaggio"
+                    },
+                    "finish": {
+                        "label": "Terminato"
+                    },
+                    "rinse": {
+                        "label": "Risciacquo"
+                    },
+                    "freezeProtection": {
+                        "label": "Protezione dal gelo"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Stato macchina supportato",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Arrestato"
+                        },
+                        "run": {
+                            "label": "Lavaggio"
+                        },
+                        "pause": {
+                            "label": "In pausa"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

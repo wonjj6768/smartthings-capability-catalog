@@ -1,0 +1,53 @@
+{
+    "id": "statelessMediaPlaybackButton",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Stateless Media Playback Button",
+    "ephemeral": false,
+    "attributes": {
+        "availableMediaPlaybackButtons": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "MediaPlaybackCommands",
+                            "type": "string",
+                            "enum": [
+                                "pause",
+                                "play",
+                                "stop",
+                                "fastForward",
+                                "rewind"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setButton": {
+            "arguments": [
+                {
+                    "name": "button",
+                    "schema": {
+                        "title": "MediaPlaybackCommands",
+                        "type": "string",
+                        "enum": [
+                            "pause",
+                            "play",
+                            "stop",
+                            "fastForward",
+                            "rewind"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setButton"
+        }
+    }
+}

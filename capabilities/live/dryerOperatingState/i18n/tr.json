@@ -1,0 +1,113 @@
+{
+    "tag": "tr",
+    "label": "Kurutma makinesi",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "tamamlanma zamanı",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Cihaz durumu",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Durduruldu"
+                    },
+                    "run": {
+                        "label": "Kurutuluyor"
+                    },
+                    "pause": {
+                        "label": "Duraklatıldı"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "desteklenen makine durumları",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Kurutma makinesi",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Ağırlık kontrol ediliyor"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Kırışıklık Önleme"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Gecikme sona erdi"
+                    },
+                    "finished": {
+                        "label": "Bitti"
+                    },
+                    "none": {
+                        "label": "Hiçbiri"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Kurutuluyor"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Soğutuluyor"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Durduruldu"
+                        },
+                        "run": {
+                            "label": "Kurutuluyor"
+                        },
+                        "pause": {
+                            "label": "Duraklatıldı"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

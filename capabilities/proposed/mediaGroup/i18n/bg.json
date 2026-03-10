@@ -1,0 +1,100 @@
+{
+    "tag": "bg",
+    "label": "Група високоговорители",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "Заглушаване на група",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Звукът е включен"
+                    },
+                    "muted": {
+                        "label": "Заглушено"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "Идентификация на групов контролер",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "Групирана идентификация",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "Групово увеличаване на звука",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}} %",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "Група високоговорители",
+            "description": "Current role in the group",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "Негрупиран"
+                    },
+                    "auxilary": {
+                        "label": "Вторичен високоговорител"
+                    },
+                    "primary": {
+                        "label": "Главен високоговорител"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "Заглушено",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "Групово увеличаване на звука",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "Звукът е включен",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

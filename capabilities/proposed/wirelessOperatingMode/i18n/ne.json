@@ -1,0 +1,40 @@
+{
+    "tag": "ne",
+    "label": "वायरलेस सञ्चालन मोड",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "वायरलेस सञ्चालन मोड",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "आवश्यक पर्दा"
+                    },
+                    "alwaysOn": {
+                        "label": "सधैँ अन"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "आवश्यक पर्दा"
+                        },
+                        "alwaysOn": {
+                            "label": "सधैँ अन"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

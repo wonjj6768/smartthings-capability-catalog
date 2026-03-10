@@ -1,0 +1,53 @@
+{
+    "tag": "be-BY",
+    "label": "Турба",
+    "description": "Allows for the control of the robot cleaner turbo mode.",
+    "attributes": {
+        "robotCleanerTurboMode": {
+            "label": "Турба",
+            "description": "Current status of the robot cleaner turbo mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "extraSilence": {
+                        "label": "Асабліва ціхі"
+                    },
+                    "silence": {
+                        "label": "Ціха"
+                    },
+                    "off": {
+                        "label": "Выкл."
+                    },
+                    "on": {
+                        "label": "Укл."
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerTurboMode": {
+            "label": "setRobotCleanerTurboMode",
+            "description": "Set the robot cleaner turbo mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "extraSilence": {
+                            "label": "Асабліва ціхі"
+                        },
+                        "silence": {
+                            "label": "Ціха"
+                        },
+                        "off": {
+                            "label": "Выкл."
+                        },
+                        "on": {
+                            "label": "Укл."
+                        }
+                    },
+                    "description": "Set the robot cleaner movement mode to 'on', 'off', 'silence' or 'extraSilence' mode"
+                }
+            }
+        }
+    }
+}

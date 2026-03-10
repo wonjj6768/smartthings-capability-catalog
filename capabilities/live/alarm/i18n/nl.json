@@ -1,0 +1,50 @@
+{
+    "tag": "nl",
+    "label": "Alarmtype",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Alarmtype",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} van {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirene"
+                    },
+                    "strobe": {
+                        "label": "Stroboscoop"
+                    },
+                    "off": {
+                        "label": "Uit"
+                    },
+                    "both": {
+                        "label": "Sirene en stroboscoop"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirene",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Stroboscoop",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Uit",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirene en stroboscoop",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

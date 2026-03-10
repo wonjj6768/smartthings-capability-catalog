@@ -1,0 +1,116 @@
+{
+    "tag": "bn",
+    "label": "Washer Operating State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "সম্পন্ন করার সময়",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "মেশিনের স্ট্যাটাস",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} of {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "বন্ধ"
+                    },
+                    "run": {
+                        "label": "চলমান"
+                    },
+                    "pause": {
+                        "label": "পজ"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "ওয়াশারের কাজের স্ট্যাটাস",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "aIRinse"
+                    },
+                    "weightSensing": {
+                        "label": "ওয়েট সেন্সিং"
+                    },
+                    "wash": {
+                        "label": "ধৌতকরণ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ভাঁজ পড়া এড়ানো"
+                    },
+                    "delayWash": {
+                        "label": "বিলম্বিত ধৌতকরণ"
+                    },
+                    "none": {
+                        "label": "কোনোটিই নয়"
+                    },
+                    "airWash": {
+                        "label": "বাতাস দিয়ে ধোয়া"
+                    },
+                    "aIWash": {
+                        "label": "aIWash"
+                    },
+                    "drying": {
+                        "label": "শুকানো হচ্ছে"
+                    },
+                    "spin": {
+                        "label": "ঘূর্ণন"
+                    },
+                    "aISpin": {
+                        "label": "aISpin"
+                    },
+                    "cooling": {
+                        "label": "ঠাণ্ডা হচ্ছে"
+                    },
+                    "preWash": {
+                        "label": "ধোয়ার আগে"
+                    },
+                    "finish": {
+                        "label": "সমাপ্ত"
+                    },
+                    "rinse": {
+                        "label": "ধোয়া"
+                    },
+                    "freezeProtection": {
+                        "label": "ফ্রিজ হওয়া থেকে সুরক্ষা"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "মেশিনের সমর্থিত স্ট্যাটাস",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "থামানো হয়েছে"
+                        },
+                        "run": {
+                            "label": "ধুয়ে ফেলুন"
+                        },
+                        "pause": {
+                            "label": "বিরাম দেওয়া হয়েছে"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

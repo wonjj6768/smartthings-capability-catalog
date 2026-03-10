@@ -1,0 +1,31 @@
+{
+    "tag": "gl",
+    "label": "Oven Setpoint",
+    "description": "Allows for the control of the oven set point.",
+    "attributes": {
+        "ovenSetpointRange": {
+            "label": "Oven setpoint range",
+            "description": "User Interface constraints on the oven setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "ovenSetpoint": {
+            "label": "Punto de axuste do forno",
+            "description": "Current value of the oven set point",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setOvenSetpoint": {
+            "label": "setOvenSetpoint",
+            "description": "Set the oven set point.",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "Set the oven set point to this number"
+                }
+            }
+        }
+    }
+}

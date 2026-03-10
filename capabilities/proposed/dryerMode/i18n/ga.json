@@ -1,0 +1,47 @@
+{
+    "tag": "ga",
+    "label": "Mód",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Mód",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Ard"
+                    },
+                    "regular": {
+                        "label": "Meánach"
+                    },
+                    "lowHeat": {
+                        "label": "Íseal"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Ard"
+                        },
+                        "lowHeat": {
+                            "label": "Íseal"
+                        },
+                        "regular": {
+                            "label": "Meánach"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

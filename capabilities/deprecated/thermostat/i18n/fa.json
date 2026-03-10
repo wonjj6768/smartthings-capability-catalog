@@ -1,0 +1,461 @@
+{
+    "tag": "fa",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "تنظیم دما",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "دمای گرمایش",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "دمای سرمایش",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "وضعیت",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "آماده به‌کار"
+                    },
+                    "pending heat": {
+                        "label": "درانتظار گرم شدن"
+                    },
+                    "vent economizer": {
+                        "label": "کم‌مصرف‌کننده تهویه"
+                    },
+                    "cooling": {
+                        "label": "سرمایش"
+                    },
+                    "pending cool": {
+                        "label": "درانتظار سردشدن"
+                    },
+                    "fan only": {
+                        "label": "فقط فن"
+                    },
+                    "heating": {
+                        "label": "گرمایش"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "حالت فن",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "برنامه زمانی"
+                    },
+                    "auto": {
+                        "label": "خودکار"
+                    },
+                    "circulate": {
+                        "label": "چرخش"
+                    },
+                    "on": {
+                        "label": "روشن"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "حالت ترموستات",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "گرم"
+                    },
+                    "autowithreset": {
+                        "label": "خودکار با بازنشانی"
+                    },
+                    "autochangeoveractive": {
+                        "label": "تبدیل خودکار فعال است"
+                    },
+                    "auto": {
+                        "label": "خودکار"
+                    },
+                    "away": {
+                        "label": "بیرون از منزل"
+                    },
+                    "furnace": {
+                        "label": "تنور"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "هوای مرطوب"
+                    },
+                    "manual": {
+                        "label": "دستی"
+                    },
+                    "out": {
+                        "label": "خارج"
+                    },
+                    "eco": {
+                        "label": "اکو"
+                    },
+                    "energysavecool": {
+                        "label": "سرمایش با صرفه‌جویی در مصرف انرژی"
+                    },
+                    "autoheat": {
+                        "label": "گرمایش خودکار"
+                    },
+                    "rush hour": {
+                        "label": "ساعت شلوغی"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "خوابیده"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "گرمایش خاموش"
+                    },
+                    "dryair": {
+                        "label": "هوای خشک"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "خودکار با اکو"
+                    },
+                    "resume": {
+                        "label": "ادامه"
+                    },
+                    "emergency heat": {
+                        "label": "حرارت اضطراری"
+                    },
+                    "in": {
+                        "label": "داخل"
+                    },
+                    "cool": {
+                        "label": "خنک"
+                    },
+                    "custom": {
+                        "label": "مخصوص"
+                    },
+                    "dayoff": {
+                        "label": "روز بیکاری"
+                    },
+                    "energysaveheat": {
+                        "label": "گرمایش با صرفه‌جویی در مصرف انرژی"
+                    },
+                    "off": {
+                        "label": "خاموش"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "سرمایش خودکار"
+                    },
+                    "schedule": {
+                        "label": "برنامه‌ریزی‌شده"
+                    },
+                    "fanonly": {
+                        "label": "فقط فن"
+                    },
+                    "autochangeover": {
+                        "label": "تبدیل خودکار"
+                    },
+                    "frostguard": {
+                        "label": "محافظ برفک"
+                    },
+                    "southernaway": {
+                        "label": "جنوبی دور"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "حالت‌های ترموستات پشتیبانی‌شده",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "حالت فن",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "برنامه زمانی"
+                        },
+                        "auto": {
+                            "label": "خودکار"
+                        },
+                        "circulate": {
+                            "label": "چرخش"
+                        },
+                        "on": {
+                            "label": "روشن"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "دمای سرمایش",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "دمای گرمایش",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "حالت",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "گرم"
+                        },
+                        "autochangeoveractive": {
+                            "label": "تبدیل خودکار فعال است"
+                        },
+                        "autowithreset": {
+                            "label": "خودکار با بازنشانی"
+                        },
+                        "auto": {
+                            "label": "خودکار"
+                        },
+                        "away": {
+                            "label": "بیرون از منزل"
+                        },
+                        "furnace": {
+                            "label": "تنور"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "هوای مرطوب"
+                        },
+                        "manual": {
+                            "label": "دستی"
+                        },
+                        "out": {
+                            "label": "خارج"
+                        },
+                        "eco": {
+                            "label": "اکو"
+                        },
+                        "energysavecool": {
+                            "label": "سرمایش با صرفه‌جویی در مصرف انرژی"
+                        },
+                        "autoheat": {
+                            "label": "گرمایش خودکار"
+                        },
+                        "rush hour": {
+                            "label": "ساعت شلوغی"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "ساعت شلوغی"
+                        },
+                        "asleep": {
+                            "label": "خوابیده"
+                        },
+                        "emergencyheat": {
+                            "label": "حرارت اضطراری"
+                        },
+                        "heatingoff": {
+                            "label": "گرمایش خاموش"
+                        },
+                        "dryair": {
+                            "label": "هوای خشک"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "خودکار با اکو"
+                        },
+                        "resume": {
+                            "label": "ادامه"
+                        },
+                        "emergency heat": {
+                            "label": "حرارت اضطراری"
+                        },
+                        "in": {
+                            "label": "داخل"
+                        },
+                        "cool": {
+                            "label": "خنک"
+                        },
+                        "dayoff": {
+                            "label": "روز بیکاری"
+                        },
+                        "custom": {
+                            "label": "مخصوص"
+                        },
+                        "energysaveheat": {
+                            "label": "گرمایش با صرفه‌جویی در مصرف انرژی"
+                        },
+                        "off": {
+                            "label": "خاموش"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "سرمایش خودکار"
+                        },
+                        "schedule": {
+                            "label": "برنامه‌ریزی‌شده"
+                        },
+                        "hotwateronly": {
+                            "label": "فقط آب داغ"
+                        },
+                        "antifreezing": {
+                            "label": "ضد یخ"
+                        },
+                        "fanonly": {
+                            "label": "فقط فن"
+                        },
+                        "autochangeover": {
+                            "label": "تبدیل خودکار"
+                        },
+                        "frostguard": {
+                            "label": "محافظ برفک"
+                        },
+                        "southernaway": {
+                            "label": "جنوبی دور"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

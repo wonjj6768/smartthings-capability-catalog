@@ -1,0 +1,91 @@
+{
+    "tag": "ko",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "완료 시간",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "기기 상태",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "중지"
+                    },
+                    "run": {
+                        "label": "작동 중"
+                    },
+                    "pause": {
+                        "label": "일시 정지"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "지원되는 기기 상태",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "식기세척기 작동 상태",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "예비 배수"
+                    },
+                    "drying": {
+                        "label": "건조"
+                    },
+                    "spin": {
+                        "label": "회전"
+                    },
+                    "cooling": {
+                        "label": "식힘"
+                    },
+                    "wash": {
+                        "label": "세척"
+                    },
+                    "wrinklePrevent": {
+                        "label": "주름 방지"
+                    },
+                    "finish": {
+                        "label": "마침"
+                    },
+                    "prewash": {
+                        "label": "예비 세척"
+                    },
+                    "airwash": {
+                        "label": "스팀 세척"
+                    },
+                    "rinse": {
+                        "label": "헹굼"
+                    },
+                    "unknown": {
+                        "label": "알 수 없음"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

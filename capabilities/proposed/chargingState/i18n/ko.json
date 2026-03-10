@@ -1,0 +1,41 @@
+{
+    "tag": "ko",
+    "label": "충전 상태",
+    "description": "The current status of battery charging",
+    "attributes": {
+        "supportedChargingStates": {
+            "label": "Supported charging states",
+            "description": "The list of charging states that the device supports. Optional, defaults to all states if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "충전 상태",
+            "description": "The current charging state of the device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "준비 안 됨"
+                    },
+                    "other": {
+                        "label": "기타"
+                    },
+                    "discharging": {
+                        "label": "방전 중"
+                    },
+                    "charging": {
+                        "label": "충전 중"
+                    },
+                    "fullyCharged": {
+                        "label": "충전 완료"
+                    },
+                    "error": {
+                        "label": "사용할 수 없음"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,50 @@
+{
+    "tag": "mn-MN",
+    "label": "Сэрүүлгийн төрөл",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Сэрүүлгийн төрөл",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Дуут дохио"
+                    },
+                    "strobe": {
+                        "label": "Прожектор"
+                    },
+                    "off": {
+                        "label": "Унтраах"
+                    },
+                    "both": {
+                        "label": "Дуут дохио ба прожектор"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Дуут дохио",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Прожектор",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Унтраах",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Дуут дохио ба прожектор",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

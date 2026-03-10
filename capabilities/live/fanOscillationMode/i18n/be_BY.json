@@ -1,0 +1,152 @@
+{
+    "tag": "be-BY",
+    "label": "Кручэнне вентылятара",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "Кручэнне вентылятара",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Усе"
+                    },
+                    "individual": {
+                        "label": "Індывідуальны"
+                    },
+                    "indirect": {
+                        "label": "Непрамы"
+                    },
+                    "wide": {
+                        "label": "Шырокі"
+                    },
+                    "direct": {
+                        "label": "Прамы"
+                    },
+                    "mid": {
+                        "label": "Умераны"
+                    },
+                    "vertical": {
+                        "label": "Па вертык"
+                    },
+                    "off": {
+                        "label": "Выкл."
+                    },
+                    "horizontal": {
+                        "label": "Па гарыз"
+                    },
+                    "fixedLeft": {
+                        "label": "Улева"
+                    },
+                    "swing": {
+                        "label": "Калыханне"
+                    },
+                    "rightZone": {
+                        "label": "Правая зона"
+                    },
+                    "far": {
+                        "label": "Доўгі"
+                    },
+                    "spot": {
+                        "label": "Кропкавы"
+                    },
+                    "fixedRight": {
+                        "label": "Управа"
+                    },
+                    "fixedCenter": {
+                        "label": "Па цэнтры"
+                    },
+                    "fixed": {
+                        "label": "Фіксаваны"
+                    },
+                    "leftZone": {
+                        "label": "Левая зона"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Усе"
+                        },
+                        "wide": {
+                            "label": "Шырокі"
+                        },
+                        "individual": {
+                            "label": "Індывідуальны"
+                        },
+                        "indirect": {
+                            "label": "Непрамы"
+                        },
+                        "direct": {
+                            "label": "Прамы"
+                        },
+                        "vertcal": {
+                            "label": "Па вертык"
+                        },
+                        "mid": {
+                            "label": "Умераны"
+                        },
+                        "vertical": {
+                            "label": "Па вертык"
+                        },
+                        "off": {
+                            "label": "Выкл."
+                        },
+                        "fixedLeft": {
+                            "label": "Улева"
+                        },
+                        "horizontal": {
+                            "label": "Па гарыз"
+                        },
+                        "swing": {
+                            "label": "Калыханне"
+                        },
+                        "rightZone": {
+                            "label": "Правая зона"
+                        },
+                        "far": {
+                            "label": "Доўгі"
+                        },
+                        "spot": {
+                            "label": "Кропкавы"
+                        },
+                        "fixedRight": {
+                            "label": "Управа"
+                        },
+                        "fixedCenter": {
+                            "label": "Па цэнтры"
+                        },
+                        "fixed": {
+                            "label": "Фіксаваны"
+                        },
+                        "leftZone": {
+                            "label": "Левая зона"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

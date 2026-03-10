@@ -1,0 +1,100 @@
+{
+    "tag": "eu-ES",
+    "label": "Kargaren kudeaketa",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Kargatzeko geratzen den denbora",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Bateria",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X deskargatzen"
+                    },
+                    "reseveredCharging": {
+                        "label": "Karga erreserbatua"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L kargatzen"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L deskargatzen"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X kargatzen"
+                    },
+                    "charging": {
+                        "label": "Kargatzen"
+                    },
+                    "v2lStop": {
+                        "label": "V2L gelditu da"
+                    },
+                    "noCharging": {
+                        "label": "Ez dago kargatzen"
+                    },
+                    "veryFastCharging": {
+                        "label": "Kargatze oso azkarra"
+                    },
+                    "fastCharging": {
+                        "label": "Kargatze azkarra"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Karga puntuaren egoera",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Konektatuta"
+                    },
+                    "disconnected": {
+                        "label": "Deskonektatuta"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Bateria",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Gelditu"
+                    },
+                    "charging": {
+                        "label": "Kargatzen"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Hasi kargatzen",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Utzi kargatzeari",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

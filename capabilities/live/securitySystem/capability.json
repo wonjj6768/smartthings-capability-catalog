@@ -1,0 +1,175 @@
+{
+    "id": "securitySystem",
+    "version": 1,
+    "status": "live",
+    "name": "Security System",
+    "ephemeral": false,
+    "attributes": {
+        "securitySystemStatus": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "armedAway",
+                            "armedStay",
+                            "disarmed"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "armStay",
+                    "value": "armedStay"
+                },
+                {
+                    "command": "armAway",
+                    "value": "armedAway"
+                },
+                {
+                    "command": "disarm",
+                    "value": "disarmed"
+                }
+            ]
+        },
+        "supportedSecuritySystemStatuses": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "armedAway",
+                                "armedStay",
+                                "disarmed"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "supportedSecuritySystemCommands": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "armAway",
+                                "armStay",
+                                "disarm"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "sensorStatus": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "ready",
+                            "bypassedNotReady"
+                        ]
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "openSensors": {
+                                "type": "array",
+                                "items": {
+                                    "type": "object",
+                                    "additionalProperties": false,
+                                    "properties": {
+                                        "name": {
+                                            "title": "String",
+                                            "type": "string",
+                                            "maxLength": 255
+                                        },
+                                        "status": {
+                                            "type": "string",
+                                            "enum": [
+                                                "open",
+                                                "unlocked",
+                                                "unresponsive",
+                                                "other"
+                                            ]
+                                        },
+                                        "externalId": {
+                                            "title": "String",
+                                            "type": "string",
+                                            "maxLength": 255
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "alarm": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "armStay": {
+            "arguments": [
+                {
+                    "name": "bypassAll",
+                    "schema": {
+                        "type": "boolean"
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "armStay"
+        },
+        "armAway": {
+            "arguments": [
+                {
+                    "name": "bypassAll",
+                    "schema": {
+                        "type": "boolean"
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "armAway"
+        },
+        "disarm": {
+            "arguments": [],
+            "name": "disarm"
+        }
+    }
+}

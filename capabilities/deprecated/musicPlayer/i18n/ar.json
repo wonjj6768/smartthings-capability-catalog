@@ -1,0 +1,157 @@
+{
+    "tag": "ar",
+    "label": "مشغّل الموسيقى",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "وصف المقطع",
+            "description": "Description of the current playing track",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "مستوى الصوت",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "كتم",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "إلغاء كتم الصوت"
+                    },
+                    "muted": {
+                        "label": "كتم"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "التحكم بمقاطع الوسائط",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "تم تحديث {{attribute}} لـ {{device.label}}",
+            "i18n": {}
+        },
+        "status": {
+            "label": "الحالة",
+            "description": "State of the music player as a string",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "تشغيل"
+                    },
+                    "paused": {
+                        "label": "متوقف مؤقتاً"
+                    },
+                    "stopped": {
+                        "label": "تم الإيقاف"
+                    },
+                    "standby": {
+                        "label": "الاستعداد"
+                    },
+                    "stop": {
+                        "label": "إيقاف"
+                    },
+                    "playing": {
+                        "label": "تشغيل"
+                    },
+                    "pause": {
+                        "label": "إيقاف مؤقت"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "تشغيل",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "إيقاف",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "السابقة",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "التالي",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "كتم",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "إلغاء كتم الصوت",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "إيقاف مؤقت",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

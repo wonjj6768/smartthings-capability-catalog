@@ -1,0 +1,40 @@
+{
+    "tag": "fr",
+    "label": "Mode de fonctionnement sans fil",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Mode de fonctionnement sans fil",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{attribute}} de {{device.label}} était {{value}}.",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "Si nécessaire"
+                    },
+                    "alwaysOn": {
+                        "label": "Toujours activé"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "Si nécessaire"
+                        },
+                        "alwaysOn": {
+                            "label": "Toujours activé"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

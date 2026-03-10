@@ -1,0 +1,50 @@
+{
+    "tag": "sr",
+    "label": "Tip alarma",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Tip alarma",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirena"
+                    },
+                    "strobe": {
+                        "label": "Trepćuće svetlo"
+                    },
+                    "off": {
+                        "label": "Isključen"
+                    },
+                    "both": {
+                        "label": "Sirena i trepćuće svetlo"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirena",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Trepćuće svetlo",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Isključen",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirena i trepćuće svetlo",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

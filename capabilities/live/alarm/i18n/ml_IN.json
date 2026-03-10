@@ -1,0 +1,50 @@
+{
+    "tag": "ml-IN",
+    "label": "അലാറം തരം",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "അലാറം തരം",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "സൈറൺ"
+                    },
+                    "strobe": {
+                        "label": "സ്ട്രോബ്"
+                    },
+                    "off": {
+                        "label": "ഓഫ്"
+                    },
+                    "both": {
+                        "label": "സൈറണും സ്ട്രോബും"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "സൈറൺ",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "സ്ട്രോബ്",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "ഓഫ്",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "സൈറണും സ്ട്രോബും",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

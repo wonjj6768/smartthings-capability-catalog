@@ -1,0 +1,71 @@
+{
+    "tag": "eu",
+    "label": "Window Shade",
+    "description": "Allows for the control of the window shade.",
+    "attributes": {
+        "supportedWindowShadeCommands": {
+            "label": "supportedWindowShadeCommands",
+            "description": "Window shade commands supported by this instance of Window Shade",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {
+                "value": {
+                    "close": {
+                        "label": "close"
+                    },
+                    "open": {
+                        "label": "open"
+                    },
+                    "pause": {
+                        "label": "pause"
+                    }
+                }
+            }
+        },
+        "windowShade": {
+            "label": "Leihoaren itzala",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "closing": {
+                        "label": "Ixten…"
+                    },
+                    "partially open": {
+                        "label": "partzialki irekita"
+                    },
+                    "closed": {
+                        "label": "Itxita"
+                    },
+                    "opening": {
+                        "label": "Irekitzen…"
+                    },
+                    "open": {
+                        "label": "Irekita"
+                    },
+                    "unknown": {
+                        "label": "Ezezaguna"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "close": {
+            "label": "Itxi",
+            "description": "Close the window shade",
+            "arguments": {}
+        },
+        "open": {
+            "label": "Ireki",
+            "description": "Open the window shade",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pausatu",
+            "description": "Pause opening or closing the window shade",
+            "arguments": {}
+        }
+    }
+}

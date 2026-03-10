@@ -1,0 +1,152 @@
+{
+    "tag": "hu",
+    "label": "Ventilátor oszcillációja",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "Ventilátor oszcillációja",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Összes"
+                    },
+                    "individual": {
+                        "label": "Egyéni"
+                    },
+                    "indirect": {
+                        "label": "Közvetett"
+                    },
+                    "wide": {
+                        "label": "Széles"
+                    },
+                    "direct": {
+                        "label": "Közvetlen"
+                    },
+                    "mid": {
+                        "label": "Közepes"
+                    },
+                    "vertical": {
+                        "label": "Függőleges"
+                    },
+                    "off": {
+                        "label": "Kikapcsolva"
+                    },
+                    "horizontal": {
+                        "label": "Vízszintes"
+                    },
+                    "fixedLeft": {
+                        "label": "Bal"
+                    },
+                    "swing": {
+                        "label": "Lendítés"
+                    },
+                    "rightZone": {
+                        "label": "Right zone"
+                    },
+                    "far": {
+                        "label": "Hosszú"
+                    },
+                    "spot": {
+                        "label": "Pont"
+                    },
+                    "fixedRight": {
+                        "label": "Jobb"
+                    },
+                    "fixedCenter": {
+                        "label": "Középen"
+                    },
+                    "fixed": {
+                        "label": "Rögzített"
+                    },
+                    "leftZone": {
+                        "label": "Left zone"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Összes"
+                        },
+                        "wide": {
+                            "label": "Széles"
+                        },
+                        "individual": {
+                            "label": "Egyéni"
+                        },
+                        "indirect": {
+                            "label": "Közvetett"
+                        },
+                        "direct": {
+                            "label": "Közvetlen"
+                        },
+                        "vertcal": {
+                            "label": "Függőleges"
+                        },
+                        "mid": {
+                            "label": "Közepes"
+                        },
+                        "vertical": {
+                            "label": "Függőleges"
+                        },
+                        "off": {
+                            "label": "Kikapcsolva"
+                        },
+                        "fixedLeft": {
+                            "label": "Bal"
+                        },
+                        "horizontal": {
+                            "label": "Vízszintes"
+                        },
+                        "swing": {
+                            "label": "Lendítés"
+                        },
+                        "rightZone": {
+                            "label": "Right zone"
+                        },
+                        "far": {
+                            "label": "Hosszú"
+                        },
+                        "spot": {
+                            "label": "Pont"
+                        },
+                        "fixedRight": {
+                            "label": "Jobb"
+                        },
+                        "fixedCenter": {
+                            "label": "Középen"
+                        },
+                        "fixed": {
+                            "label": "Rögzített"
+                        },
+                        "leftZone": {
+                            "label": "Left zone"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

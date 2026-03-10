@@ -1,0 +1,40 @@
+{
+    "tag": "sl",
+    "label": "Brezžični način delovanja",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Brezžični način delovanja",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{attribute}} v {{device.label}} ste nastavili na {{value}}.",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "Po potrebi"
+                    },
+                    "alwaysOn": {
+                        "label": "Vedno vklopljeno"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "Po potrebi"
+                        },
+                        "alwaysOn": {
+                            "label": "Vedno vklopljeno"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

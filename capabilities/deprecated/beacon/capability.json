@@ -1,0 +1,29 @@
+{
+    "id": "beacon",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Beacon",
+    "ephemeral": false,
+    "attributes": {
+        "presence": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "PresenceState",
+                        "type": "string",
+                        "enum": [
+                            "present",
+                            "not present"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

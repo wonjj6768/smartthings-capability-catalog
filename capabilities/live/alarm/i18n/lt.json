@@ -1,0 +1,50 @@
+{
+    "tag": "lt",
+    "label": "Signalo tipas",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Signalo tipas",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirena"
+                    },
+                    "strobe": {
+                        "label": "Šviesos blyksniai"
+                    },
+                    "off": {
+                        "label": "Išjungta"
+                    },
+                    "both": {
+                        "label": "Sirena ir šviesos blyksn."
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirena",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Šviesos blyksniai",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Išjungta",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirena ir šviesos blyksn.",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

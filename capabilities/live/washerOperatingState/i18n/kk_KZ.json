@@ -1,0 +1,116 @@
+{
+    "tag": "kk-KZ",
+    "label": "Кір жуғыш машина",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Құрылғының күйі",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Тоқтатылды"
+                    },
+                    "run": {
+                        "label": "Жуу"
+                    },
+                    "pause": {
+                        "label": "Уақытша тоқтатылды"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Кір жуғыш машина",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Жасанды интеллектпен шаю"
+                    },
+                    "weightSensing": {
+                        "label": "Салмақты тексеру"
+                    },
+                    "wash": {
+                        "label": "Жуу"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Мыжуды болдырмау"
+                    },
+                    "delayWash": {
+                        "label": "Уақытша тоқтату аяқталды"
+                    },
+                    "none": {
+                        "label": "Ешқандай"
+                    },
+                    "airWash": {
+                        "label": "Ауамен үрлеу арқылы жуу"
+                    },
+                    "aIWash": {
+                        "label": "Жасанды интеллектпен жуу"
+                    },
+                    "drying": {
+                        "label": "Кептіру"
+                    },
+                    "spin": {
+                        "label": "Айналдыру"
+                    },
+                    "aISpin": {
+                        "label": "Жасанды интеллектпен айналдыру"
+                    },
+                    "cooling": {
+                        "label": "Салқындату"
+                    },
+                    "preWash": {
+                        "label": "Алдын ала жуу"
+                    },
+                    "finish": {
+                        "label": "Аяқталды"
+                    },
+                    "rinse": {
+                        "label": "Шаю"
+                    },
+                    "freezeProtection": {
+                        "label": "Мұздатудан қорғау"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Тоқтатылды"
+                        },
+                        "run": {
+                            "label": "Жуу"
+                        },
+                        "pause": {
+                            "label": "Уақытша тоқтатылды"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

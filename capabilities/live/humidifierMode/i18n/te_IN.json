@@ -1,0 +1,53 @@
+{
+    "tag": "te-IN",
+    "label": "హ్యూమిడిఫైయర్ మోడ్",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "హ్యూమిడిఫైయర్ మోడ్",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "స్వీయం"
+                    },
+                    "high": {
+                        "label": "ఎక్కువ"
+                    },
+                    "low": {
+                        "label": "తక్కువ"
+                    },
+                    "medium": {
+                        "label": "మధ్యస్థం"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "స్వీయం"
+                        },
+                        "high": {
+                            "label": "ఎక్కువ"
+                        },
+                        "low": {
+                            "label": "తక్కువ"
+                        },
+                        "medium": {
+                            "label": "మధ్యస్థం"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

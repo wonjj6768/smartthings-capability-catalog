@@ -1,0 +1,53 @@
+{
+    "tag": "hu",
+    "label": "Párásító üzemmódja",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Párásító üzemmódja",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}} {{value}} volt.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automatikus"
+                    },
+                    "high": {
+                        "label": "Erős"
+                    },
+                    "low": {
+                        "label": "Gyenge"
+                    },
+                    "medium": {
+                        "label": "Közepes"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatikus"
+                        },
+                        "high": {
+                            "label": "Erős"
+                        },
+                        "low": {
+                            "label": "Gyenge"
+                        },
+                        "medium": {
+                            "label": "Közepes"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

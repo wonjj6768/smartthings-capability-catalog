@@ -1,0 +1,53 @@
+{
+    "tag": "eu",
+    "label": "Humidifier Mode",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "hezegailua",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}}-(r)en {{attribute}} {{value}}-koa zen.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "auto"
+                    },
+                    "high": {
+                        "label": "high"
+                    },
+                    "low": {
+                        "label": "low"
+                    },
+                    "medium": {
+                        "label": "medium"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatikoa"
+                        },
+                        "high": {
+                            "label": "Altua"
+                        },
+                        "low": {
+                            "label": "Baxua"
+                        },
+                        "medium": {
+                            "label": "Ertaina"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

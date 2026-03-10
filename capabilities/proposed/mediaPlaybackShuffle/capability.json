@@ -1,0 +1,46 @@
+{
+    "id": "mediaPlaybackShuffle",
+    "version": 1,
+    "status": "proposed",
+    "name": "Media Playback Shuffle",
+    "ephemeral": false,
+    "attributes": {
+        "playbackShuffle": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "disabled",
+                            "enabled"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setPlaybackShuffle"
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "arguments": [
+                {
+                    "name": "shuffle",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "disabled",
+                            "enabled"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setPlaybackShuffle"
+        }
+    }
+}

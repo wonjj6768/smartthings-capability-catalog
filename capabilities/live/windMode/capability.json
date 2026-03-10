@@ -1,0 +1,73 @@
+{
+    "id": "windMode",
+    "version": 1,
+    "status": "live",
+    "name": "Wind Mode",
+    "ephemeral": false,
+    "attributes": {
+        "windMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "WindMode",
+                        "type": "string",
+                        "enum": [
+                            "noWind",
+                            "sleepWind",
+                            "naturalWind"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "values": [
+                "noWind",
+                "sleepWind",
+                "naturalWind"
+            ]
+        },
+        "supportedWindModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "noWind",
+                                "sleepWind",
+                                "naturalWind"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "arguments": [
+                {
+                    "name": "windMode",
+                    "schema": {
+                        "title": "WindMode",
+                        "type": "string",
+                        "enum": [
+                            "noWind",
+                            "sleepWind",
+                            "naturalWind"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setWindMode"
+        }
+    }
+}

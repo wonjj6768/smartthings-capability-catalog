@@ -1,0 +1,116 @@
+{
+    "tag": "el",
+    "label": "Πλυντήριο",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Χρόνος ολοκλήρωσης",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Κατάσταση συσκευής",
+            "description": "Current status of the washer",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Διακόπηκε"
+                    },
+                    "run": {
+                        "label": "Πλύση"
+                    },
+                    "pause": {
+                        "label": "Σε παύση"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Πλυντήριο",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Ξέβγαλμα AI"
+                    },
+                    "weightSensing": {
+                        "label": "Έλεγχος βάρους"
+                    },
+                    "wash": {
+                        "label": "Πλύση"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Αποφυγή τσαλακώματος"
+                    },
+                    "delayWash": {
+                        "label": "Λήξη καθυστέρησης"
+                    },
+                    "none": {
+                        "label": "Κανένα"
+                    },
+                    "airWash": {
+                        "label": "Πλύση με αέρα"
+                    },
+                    "aIWash": {
+                        "label": "Πλύσιμο AI"
+                    },
+                    "drying": {
+                        "label": "Στέγνωμα"
+                    },
+                    "spin": {
+                        "label": "Στύψιμο"
+                    },
+                    "aISpin": {
+                        "label": "Στύψιμο AI"
+                    },
+                    "cooling": {
+                        "label": "Μείωση θερμοκρασίας"
+                    },
+                    "preWash": {
+                        "label": "Πρόπλυση"
+                    },
+                    "finish": {
+                        "label": "Ολοκληρώθηκε"
+                    },
+                    "rinse": {
+                        "label": "Ξέβγαλμα"
+                    },
+                    "freezeProtection": {
+                        "label": "Προστασία από πάγωμα"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Υποστηριζόμενη κατάσταση μηχανήματος",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Διακόπηκε"
+                        },
+                        "run": {
+                            "label": "Πλύση"
+                        },
+                        "pause": {
+                            "label": "Σε παύση"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

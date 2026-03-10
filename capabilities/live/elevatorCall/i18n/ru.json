@@ -1,0 +1,32 @@
+{
+    "tag": "ru",
+    "label": "Состояние лифта",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "Состояние лифта",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "Вызван"
+                    },
+                    "standby": {
+                        "label": "Не вызван"
+                    },
+                    "unknown": {
+                        "label": "Неизвестно"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Вызвать",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

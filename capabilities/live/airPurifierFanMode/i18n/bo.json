@@ -1,0 +1,83 @@
+{
+    "tag": "bo",
+    "label": "མཁའ་རླུང་གཙང་སྒྱུར་ཆས་རླུང་འཁོར་རྣམ་པ།",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "མཁའ་རླུང་གཙང་སྒྱུར་ཆས་རླུང་འཁོར་རྣམ་པ།",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "མལ་གསོ།"
+                    },
+                    "auto": {
+                        "label": "རང་འགུལ།"
+                    },
+                    "high": {
+                        "label": "མཐོ།"
+                    },
+                    "low": {
+                        "label": "དམའ།"
+                    },
+                    "windFree": {
+                        "label": "རླུང་བུ་མི་འདུག"
+                    },
+                    "medium": {
+                        "label": "འབྲིང་"
+                    },
+                    "quiet": {
+                        "label": "ལྷིང་འཇགས།"
+                    },
+                    "off": {
+                        "label": "ཁ་རྒྱག"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "མལ་གསོ།"
+                        },
+                        "high": {
+                            "label": "མཐོ།"
+                        },
+                        "auto": {
+                            "label": "རང་འགུལ།"
+                        },
+                        "windFree": {
+                            "label": "རླུང་བུ་མི་འདུག"
+                        },
+                        "low": {
+                            "label": "དམའ།"
+                        },
+                        "medium": {
+                            "label": "འབྲིང་"
+                        },
+                        "quiet": {
+                            "label": "ལྷིང་འཇགས།"
+                        },
+                        "off": {
+                            "label": "ཁ་རྒྱག"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

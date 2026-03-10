@@ -1,0 +1,40 @@
+{
+    "tag": "ar",
+    "label": "وضع التشغيل اللاسلكي",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "وضع التشغيل اللاسلكي",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "كان {{attribute}} الخاص بـ {{device.label}}‏ {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "عند الحاجة"
+                    },
+                    "alwaysOn": {
+                        "label": "تشغيل دائم"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "عند الحاجة"
+                        },
+                        "alwaysOn": {
+                            "label": "تشغيل دائم"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

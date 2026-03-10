@@ -1,0 +1,53 @@
+{
+    "tag": "gu-IN",
+    "label": "મોડ",
+    "description": "Allows for the control of the washer mode.",
+    "attributes": {
+        "washerMode": {
+            "label": "મોડ",
+            "description": "The current mode of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "regular": {
+                        "label": "નિયમિત"
+                    },
+                    "rinse": {
+                        "label": "વીંછળવું"
+                    },
+                    "heavy": {
+                        "label": "ભારે"
+                    },
+                    "spinDry": {
+                        "label": "Spin Dry"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWasherMode": {
+            "label": "setWasherMode",
+            "description": "Set the washer mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "regular": {
+                            "label": "નિયમિત"
+                        },
+                        "rinse": {
+                            "label": "વીંછળવું"
+                        },
+                        "heavy": {
+                            "label": "ભારે"
+                        },
+                        "spinDry": {
+                            "label": "Spin Dry"
+                        }
+                    },
+                    "description": "The mode to which washer should be set, either \"regular\" or \"heavy\" or \"rinse\" or \"spinDry\""
+                }
+            }
+        }
+    }
+}

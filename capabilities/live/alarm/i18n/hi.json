@@ -1,0 +1,50 @@
+{
+    "tag": "hi",
+    "label": "अलार्म प्रकार",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "अलार्म प्रकार",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "सायरन"
+                    },
+                    "strobe": {
+                        "label": "स्ट्रोब"
+                    },
+                    "off": {
+                        "label": "बंद"
+                    },
+                    "both": {
+                        "label": "सायरन और स्ट्रॉब"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "सायरन",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "स्ट्रोब",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "बंद",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "सायरन और स्ट्रॉब",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

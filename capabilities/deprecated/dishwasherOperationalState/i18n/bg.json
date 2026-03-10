@@ -1,0 +1,91 @@
+{
+    "tag": "bg",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Час на завършване",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Състояние на машина",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Спиране"
+                    },
+                    "run": {
+                        "label": "Бягане"
+                    },
+                    "pause": {
+                        "label": "Пауза"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Състояние на поддържана машина",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Състояние на задача на миялната машина",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Предварително изцеждане"
+                    },
+                    "drying": {
+                        "label": "Сушене"
+                    },
+                    "spin": {
+                        "label": "Центрофуга"
+                    },
+                    "cooling": {
+                        "label": "Охлаждане"
+                    },
+                    "wash": {
+                        "label": "Пране"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Предотвратяване на намачкване"
+                    },
+                    "finish": {
+                        "label": "Завършване"
+                    },
+                    "prewash": {
+                        "label": "Предпране"
+                    },
+                    "airwash": {
+                        "label": "Въздушно почистване"
+                    },
+                    "rinse": {
+                        "label": "Изплакване"
+                    },
+                    "unknown": {
+                        "label": "Няма информация"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

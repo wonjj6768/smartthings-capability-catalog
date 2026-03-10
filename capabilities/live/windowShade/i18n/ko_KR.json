@@ -1,0 +1,71 @@
+{
+    "tag": "ko-KR",
+    "label": "블라인드",
+    "description": "Allows for the control of the window shade.",
+    "attributes": {
+        "supportedWindowShadeCommands": {
+            "label": "supportedWindowShadeCommands",
+            "description": "Window shade commands supported by this instance of Window Shade",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {
+                "value": {
+                    "close": {
+                        "label": "close"
+                    },
+                    "open": {
+                        "label": "open"
+                    },
+                    "pause": {
+                        "label": "pause"
+                    }
+                }
+            }
+        },
+        "windowShade": {
+            "label": "블라인드",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "closing": {
+                        "label": "닫는 중…"
+                    },
+                    "partially open": {
+                        "label": "일부 열림"
+                    },
+                    "closed": {
+                        "label": "닫힘"
+                    },
+                    "opening": {
+                        "label": "여는 중…"
+                    },
+                    "open": {
+                        "label": "열림"
+                    },
+                    "unknown": {
+                        "label": "알 수 없음"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "close": {
+            "label": "닫기",
+            "description": "Close the window shade",
+            "arguments": {}
+        },
+        "open": {
+            "label": "열림",
+            "description": "Open the window shade",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "일시정지",
+            "description": "Pause opening or closing the window shade",
+            "arguments": {}
+        }
+    }
+}

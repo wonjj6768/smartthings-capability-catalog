@@ -1,0 +1,103 @@
+{
+    "id": "nightVision",
+    "version": 1,
+    "status": "proposed",
+    "name": "Night Vision",
+    "ephemeral": false,
+    "attributes": {
+        "nightVision": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "on",
+                            "off",
+                            "auto"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setNightVision"
+        },
+        "illumination": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "on",
+                            "off",
+                            "auto"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setIllumination"
+        },
+        "supportedAttributes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "illumination"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "setNightVision": {
+            "name": "setNightVision",
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "on",
+                            "off",
+                            "auto"
+                        ]
+                    }
+                }
+            ]
+        },
+        "setIllumination": {
+            "name": "setIllumination",
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "on",
+                            "off",
+                            "auto"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,461 @@
+{
+    "tag": "tk",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Temperatura belle",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Gyzgyn temperatura",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Salkyn temperatura",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Ýagdaý",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Boş dur"
+                    },
+                    "pending heat": {
+                        "label": "Ýylamaga garaşýar"
+                    },
+                    "vent economizer": {
+                        "label": "Wentilýator tygşytlaýjy"
+                    },
+                    "cooling": {
+                        "label": "Sowadyş"
+                    },
+                    "pending cool": {
+                        "label": "Sowamaga garaşýar"
+                    },
+                    "fan only": {
+                        "label": "Diňe wentilýator"
+                    },
+                    "heating": {
+                        "label": "Ýyladyş"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Wentilýator tertibi",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Reje"
+                    },
+                    "auto": {
+                        "label": "Awto"
+                    },
+                    "circulate": {
+                        "label": "Aýla"
+                    },
+                    "on": {
+                        "label": "Açyk"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Termostat tertibi",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Gyzgyn"
+                    },
+                    "autowithreset": {
+                        "label": "Awto-nol ediş"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Awto-çalşyryş işjeň"
+                    },
+                    "auto": {
+                        "label": "Awto"
+                    },
+                    "away": {
+                        "label": "Ýerinde däl"
+                    },
+                    "furnace": {
+                        "label": "Mebel"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Çygly howa"
+                    },
+                    "manual": {
+                        "label": "El arkaly"
+                    },
+                    "out": {
+                        "label": "Daşa"
+                    },
+                    "eco": {
+                        "label": "Eko"
+                    },
+                    "energysavecool": {
+                        "label": "Energiýa tygşytlaýan sowadyş"
+                    },
+                    "autoheat": {
+                        "label": "Awto-ýyladyş"
+                    },
+                    "rush hour": {
+                        "label": "Artdyrma wagty"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Ukyda"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Ýyladyş ýapyk"
+                    },
+                    "dryair": {
+                        "label": "Gurak howa"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Awto-eko"
+                    },
+                    "resume": {
+                        "label": "Dowam etmek"
+                    },
+                    "emergency heat": {
+                        "label": "Gyssagly ýagdaý ýylylygy"
+                    },
+                    "in": {
+                        "label": "Içe"
+                    },
+                    "cool": {
+                        "label": "Salkyn"
+                    },
+                    "custom": {
+                        "label": "Islendik"
+                    },
+                    "dayoff": {
+                        "label": "Dynç gün"
+                    },
+                    "energysaveheat": {
+                        "label": "Energiýa tygşytlaýan ýyladyş"
+                    },
+                    "off": {
+                        "label": "Ýapyk"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Awto-sowadyş"
+                    },
+                    "schedule": {
+                        "label": "Rejelendi"
+                    },
+                    "fanonly": {
+                        "label": "Diňe wentilýator"
+                    },
+                    "autochangeover": {
+                        "label": "Awto-çalşyryş"
+                    },
+                    "frostguard": {
+                        "label": "Doňakçylyk goragy"
+                    },
+                    "southernaway": {
+                        "label": "Günorta sebitler, öýde däl"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Goldanylýan termostat tertipleri",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Wentilýator tertibi",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Reje"
+                        },
+                        "auto": {
+                            "label": "Awto"
+                        },
+                        "circulate": {
+                            "label": "Aýla"
+                        },
+                        "on": {
+                            "label": "Açyk"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Salkyn temperatura",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Gyzgyn temperatura",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Tertip",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Gyzgyn"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Awto-çalşyryş işjeň"
+                        },
+                        "autowithreset": {
+                            "label": "Awto-nol ediş"
+                        },
+                        "auto": {
+                            "label": "Awto"
+                        },
+                        "away": {
+                            "label": "Ýerinde däl"
+                        },
+                        "furnace": {
+                            "label": "Mebel"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Çygly howa"
+                        },
+                        "manual": {
+                            "label": "El arkaly"
+                        },
+                        "out": {
+                            "label": "Daşa"
+                        },
+                        "eco": {
+                            "label": "Eko"
+                        },
+                        "energysavecool": {
+                            "label": "Energiýa tygşytlaýan sowadyş"
+                        },
+                        "autoheat": {
+                            "label": "Awto-ýyladyş"
+                        },
+                        "rush hour": {
+                            "label": "Artdyrma wagty"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Artdyrma wagty"
+                        },
+                        "asleep": {
+                            "label": "Ukyda"
+                        },
+                        "emergencyheat": {
+                            "label": "Gyssagly ýagdaý ýylylygy"
+                        },
+                        "heatingoff": {
+                            "label": "Ýyladyş ýapyk"
+                        },
+                        "dryair": {
+                            "label": "Gurak howa"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Awto-eko"
+                        },
+                        "resume": {
+                            "label": "Dowam etmek"
+                        },
+                        "emergency heat": {
+                            "label": "Gyssagly ýagdaý ýylylygy"
+                        },
+                        "in": {
+                            "label": "Içe"
+                        },
+                        "cool": {
+                            "label": "Salkyn"
+                        },
+                        "dayoff": {
+                            "label": "Dynç gün"
+                        },
+                        "custom": {
+                            "label": "Islendik"
+                        },
+                        "energysaveheat": {
+                            "label": "Energiýa tygşytlaýan ýyladyş"
+                        },
+                        "off": {
+                            "label": "Ýapyk"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Awto-sowadyş"
+                        },
+                        "schedule": {
+                            "label": "Rejelendi"
+                        },
+                        "hotwateronly": {
+                            "label": "Diňe gyzgyn suw"
+                        },
+                        "antifreezing": {
+                            "label": "Doňmakdan goramak"
+                        },
+                        "fanonly": {
+                            "label": "Diňe wentilýator"
+                        },
+                        "autochangeover": {
+                            "label": "Awto-çalşyryş"
+                        },
+                        "frostguard": {
+                            "label": "Doňakçylyk goragy"
+                        },
+                        "southernaway": {
+                            "label": "Günorta sebitler, öýde däl"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

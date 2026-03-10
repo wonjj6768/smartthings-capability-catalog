@@ -1,0 +1,116 @@
+{
+    "tag": "be-BY",
+    "label": "Пральная машына",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Стан прылады",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Спынена"
+                    },
+                    "run": {
+                        "label": "Мыццё"
+                    },
+                    "pause": {
+                        "label": "Прыпынена"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Пральная машына",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Інтэлектуальнае паласканне"
+                    },
+                    "weightSensing": {
+                        "label": "Праверка масы"
+                    },
+                    "wash": {
+                        "label": "Мыццё"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Папярэджанне складак"
+                    },
+                    "delayWash": {
+                        "label": "Адкладзенае завяршэнне"
+                    },
+                    "none": {
+                        "label": "Няма"
+                    },
+                    "airWash": {
+                        "label": "Чыстка паветрам"
+                    },
+                    "aIWash": {
+                        "label": "Інтэлектуальнае мыццё"
+                    },
+                    "drying": {
+                        "label": "Сушка"
+                    },
+                    "spin": {
+                        "label": "Вярчэнне"
+                    },
+                    "aISpin": {
+                        "label": "Інтэлектуальнае выкручванне"
+                    },
+                    "cooling": {
+                        "label": "Астуджваецца"
+                    },
+                    "preWash": {
+                        "label": "Папярэдняе мыццё"
+                    },
+                    "finish": {
+                        "label": "Скончана"
+                    },
+                    "rinse": {
+                        "label": "Паласкаць"
+                    },
+                    "freezeProtection": {
+                        "label": "Абарона ад замярзання"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Спынена"
+                        },
+                        "run": {
+                            "label": "Мыццё"
+                        },
+                        "pause": {
+                            "label": "Прыпынена"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "lv",
+    "label": "Statuss",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Statuss",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Skrien"
+                    },
+                    "stopped": {
+                        "label": "Apturēts"
+                    },
+                    "paused": {
+                        "label": "Pauzēts"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Nevarēja pabeigt"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Nevarēja sākt"
+                    },
+                    "standby": {
+                        "label": "Gaidīšanas režīms"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Nevarēja veikt darbību"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Atsākt",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Beigt",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Sākt",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pauzēt",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

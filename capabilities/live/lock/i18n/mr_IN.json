@@ -1,0 +1,69 @@
+{
+    "tag": "mr-IN",
+    "label": "लॉक स्थिती",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "लॉक स्थिती",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "तात्‍पुरते अनलॉक केलेले"
+                    },
+                    "not fully locked": {
+                        "label": "पूर्णपणे लॉक केलेले नाही"
+                    },
+                    "unlatched": {
+                        "label": "अनलॅच केले"
+                    },
+                    "locked": {
+                        "label": "लॉक केलेले"
+                    },
+                    "unlocked": {
+                        "label": "अनलॉक केले"
+                    },
+                    "unknown": {
+                        "label": "अज्ञात"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "अनलॉक करा",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "अनलॅच करा",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "लॉक करा",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

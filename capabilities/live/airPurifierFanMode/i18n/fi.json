@@ -1,0 +1,83 @@
+{
+    "tag": "fi",
+    "label": "Ilmanpuhdistimen tuuletustila",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Ilmanpuhdistimen tuuletustila",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Lepotila"
+                    },
+                    "auto": {
+                        "label": "Automaattinen"
+                    },
+                    "high": {
+                        "label": "Korkea"
+                    },
+                    "low": {
+                        "label": "Matala"
+                    },
+                    "windFree": {
+                        "label": "Tuuleton"
+                    },
+                    "medium": {
+                        "label": "Normaali"
+                    },
+                    "quiet": {
+                        "label": "Hiljainen"
+                    },
+                    "off": {
+                        "label": "Ei käytössä"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Lepotila"
+                        },
+                        "high": {
+                            "label": "Korkea"
+                        },
+                        "auto": {
+                            "label": "Automaattinen"
+                        },
+                        "windFree": {
+                            "label": "Tuuleton"
+                        },
+                        "low": {
+                            "label": "Matala"
+                        },
+                        "medium": {
+                            "label": "Normaali"
+                        },
+                        "quiet": {
+                            "label": "Hiljainen"
+                        },
+                        "off": {
+                            "label": "Ei käytössä"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "ml-IN",
+    "label": "സ്റ്റാറ്റസ്",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "സ്റ്റാറ്റസ്",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "പ്രവർത്തിക്കുന്നു"
+                    },
+                    "stopped": {
+                        "label": "നിർത്തി"
+                    },
+                    "paused": {
+                        "label": "തൽ‍ക്കാലം നിർ‍ത്തി"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "പൂർത്തിയാക്കാനായില്ല"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ആരംഭിക്കാനായില്ല"
+                    },
+                    "standby": {
+                        "label": "സ്റ്റാൻഡ്ബൈ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "പ്രവൃത്തി നിർവഹിക്കാനായില്ല"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "പുനരാരംഭിക്കുക",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "നിര്‍ത്തുക",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ആരംഭിക്കുക",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "തല്‍ക്കാലം നിർത്തുക",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

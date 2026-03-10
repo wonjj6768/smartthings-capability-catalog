@@ -1,0 +1,461 @@
+{
+    "tag": "bg",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Диапазон за зададена точка на термостата",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Диапазон на зададена точка на затопляне",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Задаване температура",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Поддържани режими на вентилатора на термостата",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "График",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било актуализирано",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Диапазон на зададена точка на охлаждане",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Температура на загряване",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Температура на охлаждане",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Състояние",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Неактивно"
+                    },
+                    "pending heat": {
+                        "label": "Предстоящо загряване"
+                    },
+                    "vent economizer": {
+                        "label": "Икономайзер с клапа"
+                    },
+                    "cooling": {
+                        "label": "Охлаждане"
+                    },
+                    "pending cool": {
+                        "label": "Предстоящо охлаждане"
+                    },
+                    "fan only": {
+                        "label": "Само вентилатор"
+                    },
+                    "heating": {
+                        "label": "Загряване"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Температура",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Режим на вентилатор",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "График"
+                    },
+                    "auto": {
+                        "label": "Автоматично"
+                    },
+                    "circulate": {
+                        "label": "Циркулиране"
+                    },
+                    "on": {
+                        "label": "Включено"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Режим на термостата",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Горещо"
+                    },
+                    "autowithreset": {
+                        "label": "Автоматично с нулиране"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Активно автоматично превключване"
+                    },
+                    "auto": {
+                        "label": "Автоматично"
+                    },
+                    "away": {
+                        "label": "Навън"
+                    },
+                    "furnace": {
+                        "label": "Пещ"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Влажен въздух"
+                    },
+                    "manual": {
+                        "label": "Ръчно"
+                    },
+                    "out": {
+                        "label": "Вън"
+                    },
+                    "eco": {
+                        "label": "Екологичен"
+                    },
+                    "energysavecool": {
+                        "label": "Енергоспестяващо охлаждане"
+                    },
+                    "autoheat": {
+                        "label": "Автоматично отопление"
+                    },
+                    "rush hour": {
+                        "label": "Час пик"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Заспал/а"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Изключено отопление"
+                    },
+                    "dryair": {
+                        "label": "Сух въздух"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Автоматично екологично"
+                    },
+                    "resume": {
+                        "label": "Поднови"
+                    },
+                    "emergency heat": {
+                        "label": "Спешно отопление"
+                    },
+                    "in": {
+                        "label": "Вътре"
+                    },
+                    "cool": {
+                        "label": "Хладно"
+                    },
+                    "custom": {
+                        "label": "По избор"
+                    },
+                    "dayoff": {
+                        "label": "Почивен ден"
+                    },
+                    "energysaveheat": {
+                        "label": "Енергоспестяващо отопление"
+                    },
+                    "off": {
+                        "label": "Изключено"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Автоматично охлаждане"
+                    },
+                    "schedule": {
+                        "label": "Насрочено"
+                    },
+                    "fanonly": {
+                        "label": "Само вентилатор"
+                    },
+                    "autochangeover": {
+                        "label": "Автоматично превключване"
+                    },
+                    "frostguard": {
+                        "label": "Защита срещу замръзване"
+                    },
+                    "southernaway": {
+                        "label": "Южни райони при отсъствие"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Поддържани режими на термостата",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Режим на вентилатор",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "График"
+                        },
+                        "auto": {
+                            "label": "Автоматично"
+                        },
+                        "circulate": {
+                            "label": "Циркулиране"
+                        },
+                        "on": {
+                            "label": "Включено"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Температура на охлаждане",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Температура на загряване",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Режим",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Горещо"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Активно автоматично превключване"
+                        },
+                        "autowithreset": {
+                            "label": "Автоматично с нулиране"
+                        },
+                        "auto": {
+                            "label": "Автоматично"
+                        },
+                        "away": {
+                            "label": "Навън"
+                        },
+                        "furnace": {
+                            "label": "Пещ"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Влажен въздух"
+                        },
+                        "manual": {
+                            "label": "Ръчно"
+                        },
+                        "out": {
+                            "label": "Вън"
+                        },
+                        "eco": {
+                            "label": "Екологичен"
+                        },
+                        "energysavecool": {
+                            "label": "Енергоспестяващо охлаждане"
+                        },
+                        "autoheat": {
+                            "label": "Автоматично отопление"
+                        },
+                        "rush hour": {
+                            "label": "Час пик"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Час пик"
+                        },
+                        "asleep": {
+                            "label": "Заспал/а"
+                        },
+                        "emergencyheat": {
+                            "label": "Спешно отопление"
+                        },
+                        "heatingoff": {
+                            "label": "Изключено отопление"
+                        },
+                        "dryair": {
+                            "label": "Сух въздух"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Автоматично екологично"
+                        },
+                        "resume": {
+                            "label": "Поднови"
+                        },
+                        "emergency heat": {
+                            "label": "Спешно отопление"
+                        },
+                        "in": {
+                            "label": "Вътре"
+                        },
+                        "cool": {
+                            "label": "Хладно"
+                        },
+                        "dayoff": {
+                            "label": "Почивен ден"
+                        },
+                        "custom": {
+                            "label": "По избор"
+                        },
+                        "energysaveheat": {
+                            "label": "Енергоспестяващо отопление"
+                        },
+                        "off": {
+                            "label": "Изключено"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Автоматично охлаждане"
+                        },
+                        "schedule": {
+                            "label": "Насрочено"
+                        },
+                        "hotwateronly": {
+                            "label": "Само гореща вода"
+                        },
+                        "antifreezing": {
+                            "label": "Против замръзване"
+                        },
+                        "fanonly": {
+                            "label": "Само вентилатор"
+                        },
+                        "autochangeover": {
+                            "label": "Автоматично превключване"
+                        },
+                        "frostguard": {
+                            "label": "Защита срещу замръзване"
+                        },
+                        "southernaway": {
+                            "label": "Южни райони при отсъствие"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

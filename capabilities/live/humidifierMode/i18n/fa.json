@@ -1,0 +1,53 @@
+{
+    "tag": "fa",
+    "label": "حالت مرطوب‌ساز هوا",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "حالت مرطوب‌ساز هوا",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "خودکار"
+                    },
+                    "high": {
+                        "label": "زیاد"
+                    },
+                    "low": {
+                        "label": "ضعیف"
+                    },
+                    "medium": {
+                        "label": "متوسط"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "خودکار"
+                        },
+                        "high": {
+                            "label": "زیاد"
+                        },
+                        "low": {
+                            "label": "ضعیف"
+                        },
+                        "medium": {
+                            "label": "متوسط"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

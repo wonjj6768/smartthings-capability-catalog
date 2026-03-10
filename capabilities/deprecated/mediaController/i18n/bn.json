@@ -1,0 +1,31 @@
+{
+    "tag": "bn",
+    "label": "Media Controller",
+    "description": "Allows for the control of a media controller device",
+    "attributes": {
+        "currentActivity": {
+            "label": "সাম্প্রতিক কর্মকাণ্ড",
+            "description": "The currently active activity on the media controller",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "activities": {
+            "label": "অ্যাক্টিভিটি",
+            "description": "A list of all of the configured activities on the media controller",
+            "displayTemplate": "{{device.label}} এর {{attribute}} আপডেট করা হয়েছিল",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "startActivity": {
+            "label": "startActivity",
+            "description": "Start an activity",
+            "arguments": {
+                "activityId": {
+                    "i18n": {},
+                    "description": "The identification number of the activity to start"
+                }
+            }
+        }
+    }
+}

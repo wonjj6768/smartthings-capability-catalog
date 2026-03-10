@@ -1,0 +1,65 @@
+{
+    "tag": "zh-HK",
+    "label": "正在清潔",
+    "description": "Allows for the control of the robot cleaner cleaning mode.",
+    "attributes": {
+        "robotCleanerCleaningMode": {
+            "label": "正在清潔",
+            "description": "Current status of the robot cleaner cleaning mode",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "自動"
+                    },
+                    "stop": {
+                        "label": "停止"
+                    },
+                    "part": {
+                        "label": "定點"
+                    },
+                    "repeat": {
+                        "label": "重複"
+                    },
+                    "manual": {
+                        "label": "手動"
+                    },
+                    "map": {
+                        "label": "地圖"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerCleaningMode": {
+            "label": "setRobotCleanerCleaningMode",
+            "description": "Set the robot cleaner cleaning mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "自動"
+                        },
+                        "stop": {
+                            "label": "停止"
+                        },
+                        "part": {
+                            "label": "定點"
+                        },
+                        "repeat": {
+                            "label": "重複"
+                        },
+                        "manual": {
+                            "label": "手動"
+                        },
+                        "map": {
+                            "label": "地圖"
+                        }
+                    },
+                    "description": "Set the robot cleaner cleaning mode, to \"auto\", \"part\", \"repeat\", \"manual\" or \"stop\" modes"
+                }
+            }
+        }
+    }
+}

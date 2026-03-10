@@ -1,0 +1,107 @@
+{
+    "id": "refrigeration",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Refrigeration",
+    "ephemeral": false,
+    "attributes": {
+        "rapidCooling": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    }
+                }
+            },
+            "setter": "setRapidCooling"
+        },
+        "rapidFreezing": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    }
+                }
+            },
+            "setter": "setRapidFreezing"
+        },
+        "defrost": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    }
+                }
+            },
+            "setter": "setDefrost"
+        }
+    },
+    "commands": {
+        "setRapidCooling": {
+            "arguments": [
+                {
+                    "name": "rapidCooling",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setRapidCooling"
+        },
+        "setRapidFreezing": {
+            "arguments": [
+                {
+                    "name": "rapidFreezing",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setRapidFreezing"
+        },
+        "setDefrost": {
+            "arguments": [
+                {
+                    "name": "defrost",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setDefrost"
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "tag": "in",
+    "label": "Manajemen biaya",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Sisa waktu pengisian daya",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Baterai",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "Pelepasan daya V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "Pengisian daya yang dipesan"
+                    },
+                    "v2lCharging": {
+                        "label": "Pengisian daya V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "Pelepasan daya V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "Pengisian daya V2X"
+                    },
+                    "charging": {
+                        "label": "Mengisi daya"
+                    },
+                    "v2lStop": {
+                        "label": "V2L berhenti"
+                    },
+                    "noCharging": {
+                        "label": "Tidak mengisi"
+                    },
+                    "veryFastCharging": {
+                        "label": "Pengisian daya sangat cepat"
+                    },
+                    "fastCharging": {
+                        "label": "Pengisian daya cepat"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Status titik pengisian daya",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Tersambung"
+                    },
+                    "disconnected": {
+                        "label": "Terputus"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Baterai",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Status pengisian daya",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Hentikan"
+                    },
+                    "charging": {
+                        "label": "Mengisi daya"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Mulai mengisi daya",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Berhenti mengisi daya",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

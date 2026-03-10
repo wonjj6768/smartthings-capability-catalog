@@ -1,0 +1,116 @@
+{
+    "tag": "hy-AM",
+    "label": "Լվացքի մեքենա",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Սարքի կարգավիճակը",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Կանգնեցված է"
+                    },
+                    "run": {
+                        "label": "Լվալ"
+                    },
+                    "pause": {
+                        "label": "Ընդմիջված"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Լվացքի մեքենա",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "ԱԲ պարզաջրում"
+                    },
+                    "weightSensing": {
+                        "label": "Քաշի ստուգում"
+                    },
+                    "wash": {
+                        "label": "Լվալ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Ճմռթման կանխում"
+                    },
+                    "delayWash": {
+                        "label": "Հետաձգել ավարտը"
+                    },
+                    "none": {
+                        "label": "Ոչ մի"
+                    },
+                    "airWash": {
+                        "label": "Օդային լվացում"
+                    },
+                    "aIWash": {
+                        "label": "ԱԲ լվացում"
+                    },
+                    "drying": {
+                        "label": "Չորացում"
+                    },
+                    "spin": {
+                        "label": "Կենտրոնախուսակ"
+                    },
+                    "aISpin": {
+                        "label": "ԱԲ քամում"
+                    },
+                    "cooling": {
+                        "label": "Հովացում"
+                    },
+                    "preWash": {
+                        "label": "Նախնական լվացում"
+                    },
+                    "finish": {
+                        "label": "Ավարտվեց"
+                    },
+                    "rinse": {
+                        "label": "Պարզաջրել"
+                    },
+                    "freezeProtection": {
+                        "label": "Պաշտպանություն սառչումից"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Կանգնեցված է"
+                        },
+                        "run": {
+                            "label": "Լվալ"
+                        },
+                        "pause": {
+                            "label": "Ընդմիջված"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

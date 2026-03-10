@@ -1,0 +1,32 @@
+{
+    "tag": "ja",
+    "label": "エレベーターの状態",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "エレベーターの状態",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "呼び出し済み"
+                    },
+                    "standby": {
+                        "label": "呼び出しなし"
+                    },
+                    "unknown": {
+                        "label": "不明"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "呼び出し",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

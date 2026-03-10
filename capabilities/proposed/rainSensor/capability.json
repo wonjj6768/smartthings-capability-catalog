@@ -1,0 +1,29 @@
+{
+    "id": "rainSensor",
+    "version": 1,
+    "status": "proposed",
+    "name": "Rain Sensor",
+    "ephemeral": false,
+    "attributes": {
+        "rain": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "RainState",
+                        "type": "string",
+                        "enum": [
+                            "undetected",
+                            "detected"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

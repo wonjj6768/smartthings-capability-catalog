@@ -1,0 +1,69 @@
+{
+    "tag": "te-IN",
+    "label": "లాక్ స్థితి",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "లాక్ స్థితి",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "తాత్కాలికంగా అన్‌లాక్ చేయబడింది"
+                    },
+                    "not fully locked": {
+                        "label": "పూర్తిగా లాక్ చేయబడలేదు"
+                    },
+                    "unlatched": {
+                        "label": "అన్‌లాచ్ చేయబడింది"
+                    },
+                    "locked": {
+                        "label": "లాక్ చేయబడింది"
+                    },
+                    "unlocked": {
+                        "label": "అన్‌లాక్ చేయబడింది"
+                    },
+                    "unknown": {
+                        "label": "తెలియని"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "అన్‌లాక్",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "అన్‌లాచ్",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "లాక్",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

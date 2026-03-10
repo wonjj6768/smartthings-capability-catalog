@@ -1,0 +1,83 @@
+{
+    "tag": "nb",
+    "label": "Luftrenserviftemodus",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Luftrenserviftemodus",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Dvale"
+                    },
+                    "auto": {
+                        "label": "Automatisk"
+                    },
+                    "high": {
+                        "label": "Høy"
+                    },
+                    "low": {
+                        "label": "Lav"
+                    },
+                    "windFree": {
+                        "label": "Uten vind"
+                    },
+                    "medium": {
+                        "label": "Middels"
+                    },
+                    "quiet": {
+                        "label": "Stille"
+                    },
+                    "off": {
+                        "label": "Av"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Dvale"
+                        },
+                        "high": {
+                            "label": "Høy"
+                        },
+                        "auto": {
+                            "label": "Automatisk"
+                        },
+                        "windFree": {
+                            "label": "Uten vind"
+                        },
+                        "low": {
+                            "label": "Lav"
+                        },
+                        "medium": {
+                            "label": "Middels"
+                        },
+                        "quiet": {
+                            "label": "Stille"
+                        },
+                        "off": {
+                            "label": "Av"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "tag": "pa-IN",
+    "label": "ਲੌਕ ਸਥਿਤੀ",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "ਲੌਕ ਸਥਿਤੀ",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "ਅਸਥਾਈ ਰੂਪ ਤੋਂ ਅਨਲੌਕ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "not fully locked": {
+                        "label": "ਪੂਰੀ ਤਰ੍ਹਾਂ ਲੌਕ ਨਹੀਂ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "unlatched": {
+                        "label": "ਖੋਲ੍ਹਿਆ ਗਿਆ"
+                    },
+                    "locked": {
+                        "label": "ਲੌਕ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "unlocked": {
+                        "label": "ਅਨਲੌਕ ਕੀਤਾ ਗਿਆ"
+                    },
+                    "unknown": {
+                        "label": "ਅਗਿਆਤ"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "ਅਨਲੌਕ ਕਰੋ",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "ਖੋਲ੍ਹਣਾ",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "ਲੌਕ ਕਰੋ",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

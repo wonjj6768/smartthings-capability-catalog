@@ -1,0 +1,53 @@
+{
+    "tag": "el",
+    "label": "Λειτουργία υγραντήρα",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Λειτουργία υγραντήρα",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "Το {{attribute}} στη συσκευή {{device.label}} ήταν {{value}}.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Αυτόματα"
+                    },
+                    "high": {
+                        "label": "Υψηλή"
+                    },
+                    "low": {
+                        "label": "Χαμηλή"
+                    },
+                    "medium": {
+                        "label": "Μεσαία"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Αυτόματα"
+                        },
+                        "high": {
+                            "label": "Υψηλή"
+                        },
+                        "low": {
+                            "label": "Χαμηλή"
+                        },
+                        "medium": {
+                            "label": "Μεσαία"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "ko-KR",
+    "label": "소모품",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "소모품",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "필터"
+                    },
+                    "diffuser": {
+                        "label": "디퓨져"
+                    },
+                    "desiccant": {
+                        "label": "제습제"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "최근 교체일",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "초기화",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

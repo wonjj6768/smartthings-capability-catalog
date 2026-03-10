@@ -1,0 +1,152 @@
+{
+    "tag": "ar",
+    "label": "تأرجح المروحة",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "تأرجح المروحة",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "الكل"
+                    },
+                    "individual": {
+                        "label": "فردي"
+                    },
+                    "indirect": {
+                        "label": "غير مباشر"
+                    },
+                    "wide": {
+                        "label": "عريض"
+                    },
+                    "direct": {
+                        "label": "مباشر"
+                    },
+                    "mid": {
+                        "label": "متوسطة"
+                    },
+                    "vertical": {
+                        "label": "عمودية"
+                    },
+                    "off": {
+                        "label": "إيقاف التشغيل"
+                    },
+                    "horizontal": {
+                        "label": "أفقية"
+                    },
+                    "fixedLeft": {
+                        "label": "إلى اليسار"
+                    },
+                    "swing": {
+                        "label": "تأرجح"
+                    },
+                    "rightZone": {
+                        "label": "Right zone"
+                    },
+                    "far": {
+                        "label": "بعيدة"
+                    },
+                    "spot": {
+                        "label": "قصير"
+                    },
+                    "fixedRight": {
+                        "label": "إلى اليمين"
+                    },
+                    "fixedCenter": {
+                        "label": "الوسط"
+                    },
+                    "fixed": {
+                        "label": "ثابت"
+                    },
+                    "leftZone": {
+                        "label": "Left zone"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "الكل"
+                        },
+                        "wide": {
+                            "label": "عريض"
+                        },
+                        "individual": {
+                            "label": "فردي"
+                        },
+                        "indirect": {
+                            "label": "غير مباشر"
+                        },
+                        "direct": {
+                            "label": "مباشر"
+                        },
+                        "vertcal": {
+                            "label": "عمودية"
+                        },
+                        "mid": {
+                            "label": "متوسطة"
+                        },
+                        "vertical": {
+                            "label": "عمودية"
+                        },
+                        "off": {
+                            "label": "إيقاف التشغيل"
+                        },
+                        "fixedLeft": {
+                            "label": "إلى اليسار"
+                        },
+                        "horizontal": {
+                            "label": "أفقية"
+                        },
+                        "swing": {
+                            "label": "تأرجح"
+                        },
+                        "rightZone": {
+                            "label": "Right zone"
+                        },
+                        "far": {
+                            "label": "بعيدة"
+                        },
+                        "spot": {
+                            "label": "قصير"
+                        },
+                        "fixedRight": {
+                            "label": "إلى اليمين"
+                        },
+                        "fixedCenter": {
+                            "label": "الوسط"
+                        },
+                        "fixed": {
+                            "label": "ثابت"
+                        },
+                        "leftZone": {
+                            "label": "Left zone"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "km-KH",
+    "label": "ស្ថានភាព",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "ស្ថានភាព",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "កំពុង​ដំណើរការ"
+                    },
+                    "stopped": {
+                        "label": "បាន​បញ្ឈប់"
+                    },
+                    "paused": {
+                        "label": "បាន​ផ្អាក"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "មិន​អាច​បញ្ចប់"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "មិន​អាច​ចាប់ផ្ដើម"
+                    },
+                    "standby": {
+                        "label": "រង់ចាំ​ប្រើ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "មិន​អាច​ធ្វើ​សកម្មភាព"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "ចាប់ផ្ដើម​បន្ត",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ឈប់",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ចាប់ផ្ដើម",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "ផ្អាក",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

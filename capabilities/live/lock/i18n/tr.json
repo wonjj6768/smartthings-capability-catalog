@@ -1,0 +1,69 @@
+{
+    "tag": "tr",
+    "label": "Kilit durumu",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Kilit durumu",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Geçici olarak kilidi açıldı"
+                    },
+                    "not fully locked": {
+                        "label": "Tam kilitli değil"
+                    },
+                    "unlatched": {
+                        "label": "Mandal açıldı"
+                    },
+                    "locked": {
+                        "label": "Kilitli"
+                    },
+                    "unlocked": {
+                        "label": "Kilit açıldı"
+                    },
+                    "unknown": {
+                        "label": "Bilinmeyen"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Kilit aç",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Mandalı aç",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Kilitle",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

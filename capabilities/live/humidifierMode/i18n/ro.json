@@ -1,0 +1,53 @@
+{
+    "tag": "ro",
+    "label": "Mod umidificator",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Mod umidificator",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "O {{attribute}} de {{device.label}} era {{value}}.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automat"
+                    },
+                    "high": {
+                        "label": "Ridicat"
+                    },
+                    "low": {
+                        "label": "Redus"
+                    },
+                    "medium": {
+                        "label": "Mediu"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automat"
+                        },
+                        "high": {
+                            "label": "Ridicat"
+                        },
+                        "low": {
+                            "label": "Redus"
+                        },
+                        "medium": {
+                            "label": "Mediu"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

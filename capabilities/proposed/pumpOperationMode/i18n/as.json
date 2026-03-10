@@ -1,0 +1,83 @@
+{
+    "tag": "as",
+    "label": "অপাৰেশ্বন ম'ড",
+    "description": "Allows for setting the operation mode on a pump.",
+    "attributes": {
+        "operationMode": {
+            "label": "Operation Mode",
+            "description": "The operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "Normal"
+                    },
+                    "localSetting": {
+                        "label": "localSetting"
+                    },
+                    "maximum": {
+                        "label": "Maximum"
+                    },
+                    "minimum": {
+                        "label": "Minimum"
+                    }
+                }
+            }
+        },
+        "supportedOperationModes": {
+            "label": "supported operation modes",
+            "description": "Supported operation modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "currentOperationMode": {
+            "label": "অপাৰেশ্বন ম'ড",
+            "description": "The current effective operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "স্বাভাৱিক"
+                    },
+                    "localSetting": {
+                        "label": "স্থানীয়"
+                    },
+                    "maximum": {
+                        "label": "সৰ্বাধিক"
+                    },
+                    "minimum": {
+                        "label": "সৰ্বনিম্ন"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setOperationMode": {
+            "label": "setOperationMode",
+            "description": "Set the operation mode",
+            "arguments": {
+                "operationMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "স্বাভাৱিক"
+                        },
+                        "localSetting": {
+                            "label": "স্থানীয়"
+                        },
+                        "maximum": {
+                            "label": "সৰ্বাধিক"
+                        },
+                        "minimum": {
+                            "label": "সৰ্বনিম্ন"
+                        },
+                        "local": {
+                            "label": "স্থানীয়"
+                        }
+                    },
+                    "description": "The operation mode to set the device to"
+                }
+            }
+        }
+    }
+}

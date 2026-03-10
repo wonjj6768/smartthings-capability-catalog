@@ -1,0 +1,116 @@
+{
+    "tag": "lo-LA",
+    "label": "ຈັກຊັກເຄື່ອງ",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ສະຖານະອຸປະກອນ",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "ຢຸດແລ້ວ"
+                    },
+                    "run": {
+                        "label": "ຊັກເຄື່ອງ"
+                    },
+                    "pause": {
+                        "label": "ຢຸດຊົ່ວຄາວແລ້ວ"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "ຈັກຊັກເຄື່ອງ",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "ການໄລດ້ວຍ AI"
+                    },
+                    "weightSensing": {
+                        "label": "ການກວດສອບນ້ຳໜັກ"
+                    },
+                    "wash": {
+                        "label": "ຊັກເຄື່ອງ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ປ້ອງກັນຮອຍຍໍ່"
+                    },
+                    "delayWash": {
+                        "label": "ສິ້ນສຸດການເລື່ອນ"
+                    },
+                    "none": {
+                        "label": "ບໍ່ມີຫຍັງ"
+                    },
+                    "airWash": {
+                        "label": "ລ້າງແອ"
+                    },
+                    "aIWash": {
+                        "label": "ການລ້າງດ້ວຍ AI"
+                    },
+                    "drying": {
+                        "label": "ການອົບແຫ້ງ"
+                    },
+                    "spin": {
+                        "label": "ປັ່ນ"
+                    },
+                    "aISpin": {
+                        "label": "ການປັ່ນດ້ວຍ AI"
+                    },
+                    "cooling": {
+                        "label": "ການເຢັນລົງ"
+                    },
+                    "preWash": {
+                        "label": "ການຊັກ-ລ່ວງໜ້າ"
+                    },
+                    "finish": {
+                        "label": "ສຳເລັດແລ້ວ"
+                    },
+                    "rinse": {
+                        "label": "ລ້າງ"
+                    },
+                    "freezeProtection": {
+                        "label": "ການປົກປ້ອງການແຊ່ແຂງ"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ຢຸດແລ້ວ"
+                        },
+                        "run": {
+                            "label": "ຊັກເຄື່ອງ"
+                        },
+                        "pause": {
+                            "label": "ຢຸດຊົ່ວຄາວແລ້ວ"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

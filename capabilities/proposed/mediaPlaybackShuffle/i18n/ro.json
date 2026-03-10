@@ -1,0 +1,41 @@
+{
+    "tag": "ro",
+    "label": "Amestecare",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Amestecare",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} pentru {{device.label}} a fost: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Oprit"
+                    },
+                    "enabled": {
+                        "label": "Pornit"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Oprit"
+                        },
+                        "enabled": {
+                            "label": "Pornit"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

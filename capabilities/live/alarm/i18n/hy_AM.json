@@ -1,0 +1,50 @@
+{
+    "tag": "hy-AM",
+    "label": "Տագնապի տեսակ",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Տագնապի տեսակ",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Շչակ"
+                    },
+                    "strobe": {
+                        "label": "Ստրոբ"
+                    },
+                    "off": {
+                        "label": "Անջատել"
+                    },
+                    "both": {
+                        "label": "Շչակ կամ ստրոբ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Շչակ",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Ստրոբ",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Անջատել",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Շչակ կամ ստրոբ",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

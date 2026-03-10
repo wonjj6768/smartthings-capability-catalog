@@ -1,0 +1,102 @@
+{
+    "tag": "fi",
+    "label": "Tila",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "Tila",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "Pölysäiliö täynnä"
+                    },
+                    "stopped": {
+                        "label": "Pysäytetty"
+                    },
+                    "paused": {
+                        "label": "Keskeytetty"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Käynnistäminen epäonnistui"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "Sijaintia ei löytynyt"
+                    },
+                    "charging": {
+                        "label": "Latautuu"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "Moppi puuttuu"
+                    },
+                    "running": {
+                        "label": "Siivous"
+                    },
+                    "seekingCharger": {
+                        "label": "Palaa"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Suorittaminen epäonnistui"
+                    },
+                    "commandInvalidInState": {
+                        "label": "Toiminnon suorittaminen epäonnistui"
+                    },
+                    "stuck": {
+                        "label": "Juuttunut"
+                    },
+                    "waterTankEmpty": {
+                        "label": "Vesisäiliö tyhjä"
+                    },
+                    "waterTankMissing": {
+                        "label": "Vesisäiliö puuttuu"
+                    },
+                    "docked": {
+                        "label": "Täysin ladattu"
+                    },
+                    "dustBinMissing": {
+                        "label": "Pölysäiliö puuttuu"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "Vesisäiliön kansi avattu"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "Palaa",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Käynnistä",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Tauko",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

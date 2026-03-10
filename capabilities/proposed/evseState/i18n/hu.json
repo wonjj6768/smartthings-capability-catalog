@@ -1,0 +1,122 @@
+{
+    "tag": "hu",
+    "label": "Elektromosautó-töltő berendezés állapota",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Elektromos jármű töltési állapota",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Töltés engedélyezve"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Kisütés engedélyezve"
+                    },
+                    "disabledError": {
+                        "label": "Hiba"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Diagnosztikai hiba"
+                    },
+                    "disabled": {
+                        "label": "Kikapcsolva"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Hibaérzékelő",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Túl magas hőmérséklet"
+                    },
+                    "emergencyStop": {
+                        "label": "Vészleállítás"
+                    },
+                    "other": {
+                        "label": "Egyebek"
+                    },
+                    "contactWetFailure": {
+                        "label": "Hiba: feszültség nyitott érintkezőn"
+                    },
+                    "overCurrent": {
+                        "label": "Túláram"
+                    },
+                    "powerQuality": {
+                        "label": "Tápellátás minősége"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Fázis és nulla felcserélve"
+                    },
+                    "contactDryFailure": {
+                        "label": "Hiba: nincs feszültség az érintkezőn"
+                    },
+                    "underVoltage": {
+                        "label": "Feszültséghiány"
+                    },
+                    "groundFault": {
+                        "label": "Földhiba"
+                    },
+                    "powerLoss": {
+                        "label": "Áramkimaradás"
+                    },
+                    "eVDisconnected": {
+                        "label": "Elektromos jármű leválasztva"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Vezérlőjel rövidzárlata"
+                    },
+                    "overVoltage": {
+                        "label": "Túlfeszültség"
+                    },
+                    "noError": {
+                        "label": "Tiszta"
+                    },
+                    "meterFailure": {
+                        "label": "Mérési hiba"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Rossz tápegység"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Töltési pont állapota",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Töltés"
+                    },
+                    "notPluggedIn": {
+                        "label": "Elérhető"
+                    },
+                    "sessionEnding": {
+                        "label": "Befejeződött a program"
+                    },
+                    "fault": {
+                        "label": "Hibás"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Felfüggesztett elektromosautó-töltő berendezés"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Kisütés"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Felfüggesztett elektromos jármű"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

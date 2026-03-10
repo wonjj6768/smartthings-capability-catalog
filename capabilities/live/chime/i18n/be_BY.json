@@ -1,0 +1,34 @@
+{
+    "tag": "be-BY",
+    "label": "Перазвон",
+    "description": "The Chime capability allows for interacting with devices that serve as a non-alarming attention getter; such as door bells and time-of-day indicators.",
+    "attributes": {
+        "chime": {
+            "label": "Перазвон",
+            "description": "A string representation of whether the chime is active or off",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "Выключана"
+                    },
+                    "chime": {
+                        "label": "Перазвон"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "off": {
+            "label": "Выключана",
+            "description": "Disable the chime",
+            "arguments": {}
+        },
+        "chime": {
+            "label": "Перазвон",
+            "description": "Enable the chime",
+            "arguments": {}
+        }
+    }
+}

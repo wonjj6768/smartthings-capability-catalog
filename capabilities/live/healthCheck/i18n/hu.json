@@ -1,0 +1,56 @@
+{
+    "tag": "hu",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "ellenőrzési időköz",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{device.label}} – {{attribute}}: {{value}} mp",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "állapot",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "offline"
+                    },
+                    "online": {
+                        "label": "online"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "eszközfigyelés – eszköz állapota",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "offline"
+                    },
+                    "online": {
+                        "label": "online"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

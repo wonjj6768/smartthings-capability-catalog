@@ -1,0 +1,38 @@
+{
+    "id": "mediaTrackControl",
+    "version": 1,
+    "status": "live",
+    "name": "Media Track Control",
+    "ephemeral": false,
+    "attributes": {
+        "supportedTrackControlCommands": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "MediaTrackCommands",
+                            "type": "string",
+                            "enum": [
+                                "previousTrack",
+                                "nextTrack"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "nextTrack": {
+            "arguments": [],
+            "name": "nextTrack"
+        },
+        "previousTrack": {
+            "arguments": [],
+            "name": "previousTrack"
+        }
+    }
+}

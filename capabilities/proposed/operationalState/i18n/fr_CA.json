@@ -1,0 +1,71 @@
+{
+    "tag": "fr-CA",
+    "label": "État",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "État",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Actif"
+                    },
+                    "stopped": {
+                        "label": "Arrêté"
+                    },
+                    "paused": {
+                        "label": "Pause"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Impossible de terminer l'opération"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Impossible de démarrer"
+                    },
+                    "standby": {
+                        "label": "En veille"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Impossible d'effectuer l\\'action"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Reprendre",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Arrêter",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Démarrer",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pause",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

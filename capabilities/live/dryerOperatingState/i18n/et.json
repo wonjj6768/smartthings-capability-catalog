@@ -1,0 +1,113 @@
+{
+    "tag": "et",
+    "label": "Dryer Operating State",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "lõpetamise aeg",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "masina olek",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "seiskunud"
+                    },
+                    "run": {
+                        "label": "aktiivne"
+                    },
+                    "pause": {
+                        "label": "pausil"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "toetatud masinaolekud",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "kuivati tööolek",
+            "description": "The state of the dryer job",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "massituvastus"
+                    },
+                    "wrinklePrevent": {
+                        "label": "kortsude vältimine"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "viivitusega pesu"
+                    },
+                    "finished": {
+                        "label": "lõpetatud"
+                    },
+                    "none": {
+                        "label": "puudub"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "kuivatamine"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "jahutamine"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Lõpetatud"
+                        },
+                        "run": {
+                            "label": "Kuivatamine"
+                        },
+                        "pause": {
+                            "label": "Peatatud"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

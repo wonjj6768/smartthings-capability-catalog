@@ -1,0 +1,116 @@
+{
+    "tag": "pl-SP",
+    "label": "Waszmaszina",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Czas ukończenia",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stan masziny",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Sztopniynto"
+                    },
+                    "run": {
+                        "label": "Pranie"
+                    },
+                    "pause": {
+                        "label": "Sztopniynto"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Waszmaszina",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Płukanie z użyciem SI"
+                    },
+                    "weightSensing": {
+                        "label": "Badanie wŏgi"
+                    },
+                    "wash": {
+                        "label": "Pranie"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Chrōń przed gniecyniym"
+                    },
+                    "delayWash": {
+                        "label": "Kōniyc niyskorości"
+                    },
+                    "none": {
+                        "label": "Niy ma"
+                    },
+                    "airWash": {
+                        "label": "Pranie luftym"
+                    },
+                    "aIWash": {
+                        "label": "Pranie z użyciem SI"
+                    },
+                    "drying": {
+                        "label": "Suszynie"
+                    },
+                    "spin": {
+                        "label": "Fyrlej"
+                    },
+                    "aISpin": {
+                        "label": "Wirowanie z użyciem SI"
+                    },
+                    "cooling": {
+                        "label": "Chłodniyńcie"
+                    },
+                    "preWash": {
+                        "label": "Mycie wstępne"
+                    },
+                    "finish": {
+                        "label": "Skōńczōne"
+                    },
+                    "rinse": {
+                        "label": "Płukej"
+                    },
+                    "freezeProtection": {
+                        "label": "Ochrona przed zamarzaniem"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Obsługiwany stan maszyny",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Sztopniynto"
+                        },
+                        "run": {
+                            "label": "Pranie"
+                        },
+                        "pause": {
+                            "label": "Sztopniynto"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

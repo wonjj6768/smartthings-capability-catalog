@@ -1,0 +1,33 @@
+{
+    "id": "activitySensor",
+    "version": 1,
+    "status": "live",
+    "name": "Activity Sensor",
+    "ephemeral": false,
+    "attributes": {
+        "activity": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "ActivityType",
+                        "type": "string",
+                        "enum": [
+                            "noActivity",
+                            "falling",
+                            "lying",
+                            "sitting",
+                            "standing",
+                            "eating"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

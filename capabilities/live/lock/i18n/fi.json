@@ -1,0 +1,69 @@
+{
+    "tag": "fi",
+    "label": "Lukituksen tila",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Lukituksen tila",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Lukitus poistettu tilapäisesti"
+                    },
+                    "not fully locked": {
+                        "label": "Ei täysin lukittu"
+                    },
+                    "unlatched": {
+                        "label": "Avattu"
+                    },
+                    "locked": {
+                        "label": "Lukittu"
+                    },
+                    "unlocked": {
+                        "label": "Lukitus poistettu"
+                    },
+                    "unknown": {
+                        "label": "Tuntematon"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Avaa",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Avaa",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Lukitse",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

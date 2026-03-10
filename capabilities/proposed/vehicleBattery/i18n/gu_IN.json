@@ -1,0 +1,100 @@
+{
+    "tag": "gu-IN",
+    "label": "ચાર્જ મૅનેજમેન્ટ",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "ચાર્જ થવામાં બાકી સમય",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "બૅટરી",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X ડિસ્ચાર્જિંગ"
+                    },
+                    "reseveredCharging": {
+                        "label": "આરક્ષિત ચાર્જિંગ"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L ચાર્જિંગ"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L ડિસ્ચાર્જિંગ"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X ચાર્જિંગ"
+                    },
+                    "charging": {
+                        "label": "ચાર્જ કરવું"
+                    },
+                    "v2lStop": {
+                        "label": "V2L બંધ થયું"
+                    },
+                    "noCharging": {
+                        "label": "ચાર્જ થતું નથી"
+                    },
+                    "veryFastCharging": {
+                        "label": "ખૂબ ઝડપી ચાર્જિંગ"
+                    },
+                    "fastCharging": {
+                        "label": "ઝડપી ચાર્જિંગ"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "ચાર્જિંગ પૉઇન્ટની સ્થિતિ",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "જોડેલ"
+                    },
+                    "disconnected": {
+                        "label": "ડિસ્કનેક્ટ કરેલ"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "બૅટરી",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "રોકો"
+                    },
+                    "charging": {
+                        "label": "ચાર્જ કરવું"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "ચાર્જિંગ શરૂ કરો",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ચાર્જિંગ થોભાવો",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

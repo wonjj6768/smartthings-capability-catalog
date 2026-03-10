@@ -1,0 +1,100 @@
+{
+    "tag": "fi",
+    "label": "Latauksen hallinta",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Jäljellä oleva latausaika",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Akku",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X purkautuu"
+                    },
+                    "reseveredCharging": {
+                        "label": "Varattu lataus"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L-lataus"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L purkautuu"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X-lataus"
+                    },
+                    "charging": {
+                        "label": "Latautuu"
+                    },
+                    "v2lStop": {
+                        "label": "V2L pysäytetty"
+                    },
+                    "noCharging": {
+                        "label": "Ei lataudu"
+                    },
+                    "veryFastCharging": {
+                        "label": "Hyvin nopea lataus"
+                    },
+                    "fastCharging": {
+                        "label": "Pikalataus"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Latauspisteen tila",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Yhdistetty"
+                    },
+                    "disconnected": {
+                        "label": "Yhteys katkaistu"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Akku",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Latauksen tila",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Lopeta"
+                    },
+                    "charging": {
+                        "label": "Latautuu"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Aloita lataus",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Lopeta lataus",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

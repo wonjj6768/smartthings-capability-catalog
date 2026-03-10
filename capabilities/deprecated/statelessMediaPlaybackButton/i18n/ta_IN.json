@@ -1,0 +1,41 @@
+{
+    "tag": "ta-IN",
+    "label": "Media Playback Button",
+    "description": "Allows for the control of a media playback device with stateless action buttons",
+    "attributes": {
+        "availableMediaPlaybackButtons": {
+            "label": "configured buttons",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "play": {
+                            "label": "இயக்குக"
+                        },
+                        "rewind": {
+                            "label": "பின்செல்லவும்"
+                        },
+                        "stop": {
+                            "label": "நிறுத்தம்"
+                        },
+                        "fastForward": {
+                            "label": "துரித முன்னனுப்புதல்"
+                        },
+                        "pause": {
+                            "label": "இடைநிறுத்தவும்"
+                        }
+                    },
+                    "description": "The button in availableMediaPlaybackButtons to send to the device"
+                }
+            }
+        }
+    }
+}

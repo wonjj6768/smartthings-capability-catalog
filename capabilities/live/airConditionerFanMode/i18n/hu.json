@@ -1,0 +1,149 @@
+{
+    "tag": "hu",
+    "label": "Szélerősség",
+    "description": "Maintains and sets the state of an air conditioner's fan",
+    "attributes": {
+        "fanMode": {
+            "label": "Szélerősség",
+            "description": "The current mode of the fan",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}} {{value}} volt.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automatikus"
+                    },
+                    "max": {
+                        "label": "max"
+                    },
+                    "turbo": {
+                        "label": "Turbó üzemmód"
+                    },
+                    "medium": {
+                        "label": "Közepes"
+                    },
+                    "off": {
+                        "label": "Kikapcsolva"
+                    },
+                    "smart": {
+                        "label": "Intelligens"
+                    },
+                    "sleep": {
+                        "label": "Alvó"
+                    },
+                    "1": {
+                        "label": "1"
+                    },
+                    "2": {
+                        "label": "2"
+                    },
+                    "high": {
+                        "label": "Nagy"
+                    },
+                    "3": {
+                        "label": "3"
+                    },
+                    "4": {
+                        "label": "4"
+                    },
+                    "windfree": {
+                        "label": "Fúvás nélküli"
+                    },
+                    "low": {
+                        "label": "Alacsony"
+                    },
+                    "5": {
+                        "label": "5"
+                    },
+                    "quite": {
+                        "label": "quite"
+                    },
+                    "quiet": {
+                        "label": "Halk"
+                    },
+                    "pet": {
+                        "label": "Kisállat"
+                    }
+                }
+            }
+        },
+        "supportedAcFanModes": {
+            "label": "supportedAcFanModes",
+            "description": "The complete list of air conditioner fan modes that are fully supported by a given device\n",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "availableAcFanModes": {
+            "label": "available ac fan modes",
+            "description": "The currently available air conditioner fan modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableAcFanModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "Szélerősség",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatikus"
+                        },
+                        "max": {
+                            "label": "max"
+                        },
+                        "turbo": {
+                            "label": "Turbó üzemmód"
+                        },
+                        "medium": {
+                            "label": "Közepes"
+                        },
+                        "smart": {
+                            "label": "Intelligens"
+                        },
+                        "off": {
+                            "label": "Kikapcsolva"
+                        },
+                        "sleep": {
+                            "label": "Alvó"
+                        },
+                        "1": {
+                            "label": "1"
+                        },
+                        "2": {
+                            "label": "2"
+                        },
+                        "high": {
+                            "label": "Nagy"
+                        },
+                        "3": {
+                            "label": "3"
+                        },
+                        "windfree": {
+                            "label": "Fúvás nélküli"
+                        },
+                        "4": {
+                            "label": "4"
+                        },
+                        "low": {
+                            "label": "Alacsony"
+                        },
+                        "5": {
+                            "label": "5"
+                        },
+                        "quite": {
+                            "label": "quite"
+                        },
+                        "quiet": {
+                            "label": "Halk"
+                        },
+                        "pet": {
+                            "label": "Kisállat"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

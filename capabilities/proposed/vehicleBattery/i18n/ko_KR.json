@@ -1,0 +1,100 @@
+{
+    "tag": "ko-KR",
+    "label": "충전 관리",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "충전 잔여 시간",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "배터리",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X 방전 중"
+                    },
+                    "reseveredCharging": {
+                        "label": "예약 충전 중"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L 충전 중"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L 방전 중"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X 충전 중"
+                    },
+                    "charging": {
+                        "label": "충전 중"
+                    },
+                    "v2lStop": {
+                        "label": "V2L 정지"
+                    },
+                    "noCharging": {
+                        "label": "충전 중 아님"
+                    },
+                    "veryFastCharging": {
+                        "label": "초급속 충전"
+                    },
+                    "fastCharging": {
+                        "label": "급속 충전"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "충전기 상태",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "연결됨"
+                    },
+                    "disconnected": {
+                        "label": "연결 안 됨"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "배터리",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "충전 상태",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "중지"
+                    },
+                    "charging": {
+                        "label": "충전 중"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "충전 시작",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "충전 중지",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,83 @@
+{
+    "tag": "fa",
+    "label": "حالت فن دستگاه تصفیه هوا",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "حالت فن دستگاه تصفیه هوا",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "بی‌حال"
+                    },
+                    "auto": {
+                        "label": "خودکار"
+                    },
+                    "high": {
+                        "label": "زیاد"
+                    },
+                    "low": {
+                        "label": "کم"
+                    },
+                    "windFree": {
+                        "label": "بدون باد"
+                    },
+                    "medium": {
+                        "label": "متوسط"
+                    },
+                    "quiet": {
+                        "label": "سکوت"
+                    },
+                    "off": {
+                        "label": "خاموش"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "بی‌حال"
+                        },
+                        "high": {
+                            "label": "زیاد"
+                        },
+                        "auto": {
+                            "label": "خودکار"
+                        },
+                        "windFree": {
+                            "label": "بدون باد"
+                        },
+                        "low": {
+                            "label": "کم"
+                        },
+                        "medium": {
+                            "label": "متوسط"
+                        },
+                        "quiet": {
+                            "label": "سکوت"
+                        },
+                        "off": {
+                            "label": "خاموش"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "id": "sceneActivity",
+    "version": 1,
+    "status": "proposed",
+    "name": "Scene Activity",
+    "ephemeral": false,
+    "attributes": {
+        "activatedScene": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedScenes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

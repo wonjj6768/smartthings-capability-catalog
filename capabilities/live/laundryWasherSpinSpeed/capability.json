@@ -1,0 +1,52 @@
+{
+    "id": "laundryWasherSpinSpeed",
+    "version": 1,
+    "status": "live",
+    "name": "Laundry Washer Spin Speed",
+    "ephemeral": false,
+    "attributes": {
+        "spinSpeed": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setSpinSpeed"
+        },
+        "supportedSpinSpeeds": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setSpinSpeed": {
+            "arguments": [
+                {
+                    "name": "spinSpeed",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setSpinSpeed"
+        }
+    }
+}

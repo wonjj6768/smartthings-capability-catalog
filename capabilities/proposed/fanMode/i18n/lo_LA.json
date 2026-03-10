@@ -1,0 +1,89 @@
+{
+    "tag": "lo-LA",
+    "label": "ໂໝດພັດລົມ",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "ໂໝດພັດລົມ",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ອັດຕະໂນມັດ"
+                    },
+                    "high": {
+                        "label": "ສູງ"
+                    },
+                    "low": {
+                        "label": "ຕ່ຳ"
+                    },
+                    "turbo": {
+                        "label": "ເທີໂບ"
+                    },
+                    "medium": {
+                        "label": "ປານກາງ"
+                    },
+                    "off": {
+                        "label": "ປິດ"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ອັດຕະໂນມັດ"
+                        },
+                        "high": {
+                            "label": "ສູງ"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "ຕ່ຳ"
+                        },
+                        "turbo": {
+                            "label": "ເທີໂບ"
+                        },
+                        "medium": {
+                            "label": "ປານກາງ"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "ປິດ"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

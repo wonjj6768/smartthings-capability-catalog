@@ -1,0 +1,44 @@
+{
+    "tag": "sl",
+    "label": "Zamenjava potrošnega materiala",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Zamenjava potrošnega materiala",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Filtriranje"
+                    },
+                    "diffuser": {
+                        "label": "Razpršilnik"
+                    },
+                    "desiccant": {
+                        "label": "Sušilno sredstvo"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Datum zadnje zamenjave",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Ponastavi",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

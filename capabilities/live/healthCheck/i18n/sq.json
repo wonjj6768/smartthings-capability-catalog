@@ -1,0 +1,56 @@
+{
+    "tag": "sq",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Intervali i kontrollit",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}} sek.",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "Statusi i shëndetit",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Jashtë linje"
+                    },
+                    "online": {
+                        "label": "Në linjë"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Kontrolli i pajisjes - statusi i pajisjes",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{attribute}} i/e {{device.label}} ishte: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Jashtë linje"
+                    },
+                    "online": {
+                        "label": "Në linjë"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "tag": "et",
+    "label": "Dishwasher Operating State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "lõpetamise aeg",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "masina olek",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "seiskunud"
+                    },
+                    "run": {
+                        "label": "aktiivne"
+                    },
+                    "pause": {
+                        "label": "pausil"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "toetatud masinaolekud",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "nõudepesumasina tööolek",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "eeltühjendus"
+                    },
+                    "drying": {
+                        "label": "kuivatamine"
+                    },
+                    "spin": {
+                        "label": "tsentrifuug"
+                    },
+                    "cooling": {
+                        "label": "jahutamine"
+                    },
+                    "wash": {
+                        "label": "pesemine"
+                    },
+                    "wrinklePrevent": {
+                        "label": "kortsude vältimine"
+                    },
+                    "finish": {
+                        "label": "lõpetamine"
+                    },
+                    "prewash": {
+                        "label": "eelpesu"
+                    },
+                    "airwash": {
+                        "label": "õhkpesu"
+                    },
+                    "rinse": {
+                        "label": "loputus"
+                    },
+                    "unknown": {
+                        "label": "tundmatu"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Tühista"
+                        },
+                        "run": {
+                            "label": "Alusta"
+                        },
+                        "pause": {
+                            "label": "Peata"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

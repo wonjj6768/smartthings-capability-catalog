@@ -1,0 +1,157 @@
+{
+    "tag": "fi",
+    "label": "Musiikkisoitin",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "Kappaleen kuvaus",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "Äänenvoimakkuus",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "Mykistä",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Poista mykistys"
+                    },
+                    "muted": {
+                        "label": "Mykistä"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "Mediakappaleiden hallinta",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{device.label}}, {{attribute}} päivitettiin",
+            "i18n": {}
+        },
+        "status": {
+            "label": "Tila",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "Toista"
+                    },
+                    "paused": {
+                        "label": "Keskeytetty"
+                    },
+                    "stopped": {
+                        "label": "Pysäytetty"
+                    },
+                    "standby": {
+                        "label": "Valmiustila"
+                    },
+                    "stop": {
+                        "label": "Lopeta"
+                    },
+                    "playing": {
+                        "label": "Toistetaan"
+                    },
+                    "pause": {
+                        "label": "Tauko"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Toista",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Lopeta",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Edellinen",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Seuraava",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Mykistä",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Poista mykistys",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Tauko",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

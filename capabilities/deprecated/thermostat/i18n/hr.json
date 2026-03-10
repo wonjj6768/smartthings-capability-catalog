@@ -1,0 +1,461 @@
+{
+    "tag": "hr",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Raspon zadanih točki termostata",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Raspon zadanih točki grijanja",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Postavljanje temperature",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bila je: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Podržani načini ventilatora termostata",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Raspored",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} aktualizirao se",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Raspon zadanih točki hlađenja",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Temperatura grijanja",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bila je: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Temperatura hlađenja",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bila je: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Status",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Mirovanje"
+                    },
+                    "pending heat": {
+                        "label": "Grijanje na čekanju"
+                    },
+                    "vent economizer": {
+                        "label": "Način štednje"
+                    },
+                    "cooling": {
+                        "label": "Hlađenje"
+                    },
+                    "pending cool": {
+                        "label": "Hlađenje na čekanju"
+                    },
+                    "fan only": {
+                        "label": "Samo ventilator"
+                    },
+                    "heating": {
+                        "label": "Grijanje"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Temperatura",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bila je: {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Način ventilatora",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Zakaži"
+                    },
+                    "auto": {
+                        "label": "Automatski"
+                    },
+                    "circulate": {
+                        "label": "Cirkuliraj"
+                    },
+                    "on": {
+                        "label": "Uključeno"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Način termostata",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Zagrij"
+                    },
+                    "autowithreset": {
+                        "label": "Automatski s ponovnim postavljanjem"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Automatsko prebacivanje je aktivno"
+                    },
+                    "auto": {
+                        "label": "Automatski"
+                    },
+                    "away": {
+                        "label": "Odsutno"
+                    },
+                    "furnace": {
+                        "label": "Peć"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Vlažan zrak"
+                    },
+                    "manual": {
+                        "label": "Ručno"
+                    },
+                    "out": {
+                        "label": "Izlazno"
+                    },
+                    "eco": {
+                        "label": "Eko"
+                    },
+                    "energysavecool": {
+                        "label": "Energetski štedljivo hlađenje"
+                    },
+                    "autoheat": {
+                        "label": "Automatsko grijanje"
+                    },
+                    "rush hour": {
+                        "label": "Udarni termin"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Spavanje"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Grijanje isključeno"
+                    },
+                    "dryair": {
+                        "label": "Suhi zrak"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Automatski s ekološkim načinom"
+                    },
+                    "resume": {
+                        "label": "Nastavi"
+                    },
+                    "emergency heat": {
+                        "label": "Hitno grijanje"
+                    },
+                    "in": {
+                        "label": "Ulazno"
+                    },
+                    "cool": {
+                        "label": "Ohladi"
+                    },
+                    "custom": {
+                        "label": "Prilagođeno"
+                    },
+                    "dayoff": {
+                        "label": "Slobodan dan"
+                    },
+                    "energysaveheat": {
+                        "label": "Energetski štedljivo grijanje"
+                    },
+                    "off": {
+                        "label": "Isključeno"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Automatsko hlađenje"
+                    },
+                    "schedule": {
+                        "label": "Zakazano"
+                    },
+                    "fanonly": {
+                        "label": "Samo ventilator"
+                    },
+                    "autochangeover": {
+                        "label": "Automatsko prebacivanje"
+                    },
+                    "frostguard": {
+                        "label": "Zaštita od mraza"
+                    },
+                    "southernaway": {
+                        "label": "Okrenut prema jugu"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Podržani načini rada termostata",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} bio je postavljen na: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Način ventilatora",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Zakaži"
+                        },
+                        "auto": {
+                            "label": "Automatski"
+                        },
+                        "circulate": {
+                            "label": "Cirkuliraj"
+                        },
+                        "on": {
+                            "label": "Uključeno"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Temperatura hlađenja",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Temperatura grijanja",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Način",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Zagrij"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Automatsko prebacivanje je aktivno"
+                        },
+                        "autowithreset": {
+                            "label": "Automatski s ponovnim postavljanjem"
+                        },
+                        "auto": {
+                            "label": "Automatski"
+                        },
+                        "away": {
+                            "label": "Odsutno"
+                        },
+                        "furnace": {
+                            "label": "Peć"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Vlažan zrak"
+                        },
+                        "manual": {
+                            "label": "Ručno"
+                        },
+                        "out": {
+                            "label": "Izlazno"
+                        },
+                        "eco": {
+                            "label": "Eko"
+                        },
+                        "energysavecool": {
+                            "label": "Energetski štedljivo hlađenje"
+                        },
+                        "autoheat": {
+                            "label": "Automatsko grijanje"
+                        },
+                        "rush hour": {
+                            "label": "Udarni termin"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Udarni termin"
+                        },
+                        "asleep": {
+                            "label": "Spavanje"
+                        },
+                        "emergencyheat": {
+                            "label": "Hitno grijanje"
+                        },
+                        "heatingoff": {
+                            "label": "Grijanje isključeno"
+                        },
+                        "dryair": {
+                            "label": "Suhi zrak"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Automatski s ekološkim načinom"
+                        },
+                        "resume": {
+                            "label": "Nastavi"
+                        },
+                        "emergency heat": {
+                            "label": "Hitno grijanje"
+                        },
+                        "in": {
+                            "label": "Ulazno"
+                        },
+                        "cool": {
+                            "label": "Ohladi"
+                        },
+                        "dayoff": {
+                            "label": "Slobodan dan"
+                        },
+                        "custom": {
+                            "label": "Prilagođeno"
+                        },
+                        "energysaveheat": {
+                            "label": "Energetski štedljivo grijanje"
+                        },
+                        "off": {
+                            "label": "Isključeno"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Automatsko hlađenje"
+                        },
+                        "schedule": {
+                            "label": "Zakazano"
+                        },
+                        "hotwateronly": {
+                            "label": "Samo vruća voda"
+                        },
+                        "antifreezing": {
+                            "label": "Sprečavanje smrzavanja"
+                        },
+                        "fanonly": {
+                            "label": "Samo ventilator"
+                        },
+                        "autochangeover": {
+                            "label": "Automatsko prebacivanje"
+                        },
+                        "frostguard": {
+                            "label": "Zaštita od mraza"
+                        },
+                        "southernaway": {
+                            "label": "Okrenut prema jugu"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

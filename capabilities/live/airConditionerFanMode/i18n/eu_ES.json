@@ -1,0 +1,149 @@
+{
+    "tag": "eu-ES",
+    "label": "Haizearen indarra",
+    "description": "Maintains and sets the state of an air conditioner's fan",
+    "attributes": {
+        "fanMode": {
+            "label": "Haizearen indarra",
+            "description": "The current mode of the fan",
+            "displayTemplate": "{{device.label}}-(r)en {{attribute}} {{value}}-koa zen.",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automatikoa"
+                    },
+                    "max": {
+                        "label": "max"
+                    },
+                    "turbo": {
+                        "label": "turbo"
+                    },
+                    "medium": {
+                        "label": "Ertaina"
+                    },
+                    "off": {
+                        "label": "Desaktibatuta"
+                    },
+                    "smart": {
+                        "label": "smart"
+                    },
+                    "sleep": {
+                        "label": "sleep"
+                    },
+                    "1": {
+                        "label": "1"
+                    },
+                    "2": {
+                        "label": "2"
+                    },
+                    "high": {
+                        "label": "Handia"
+                    },
+                    "3": {
+                        "label": "3"
+                    },
+                    "4": {
+                        "label": "4"
+                    },
+                    "windfree": {
+                        "label": "Haizerik gabe"
+                    },
+                    "low": {
+                        "label": "Txikia"
+                    },
+                    "5": {
+                        "label": "5"
+                    },
+                    "quite": {
+                        "label": "quite"
+                    },
+                    "quiet": {
+                        "label": "Isilik"
+                    },
+                    "pet": {
+                        "label": "pet"
+                    }
+                }
+            }
+        },
+        "supportedAcFanModes": {
+            "label": "supportedAcFanModes",
+            "description": "The complete list of air conditioner fan modes that are fully supported by a given device\n",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "availableAcFanModes": {
+            "label": "available ac fan modes",
+            "description": "The currently available air conditioner fan modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableAcFanModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "Haizearen indarra",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatikoa"
+                        },
+                        "max": {
+                            "label": "max"
+                        },
+                        "turbo": {
+                            "label": "turbo"
+                        },
+                        "medium": {
+                            "label": "Ertaina"
+                        },
+                        "smart": {
+                            "label": "smart"
+                        },
+                        "off": {
+                            "label": "Desaktibatuta"
+                        },
+                        "sleep": {
+                            "label": "sleep"
+                        },
+                        "1": {
+                            "label": "1"
+                        },
+                        "2": {
+                            "label": "2"
+                        },
+                        "high": {
+                            "label": "Handia"
+                        },
+                        "3": {
+                            "label": "3"
+                        },
+                        "windfree": {
+                            "label": "Haizerik gabe"
+                        },
+                        "4": {
+                            "label": "4"
+                        },
+                        "low": {
+                            "label": "Txikia"
+                        },
+                        "5": {
+                            "label": "5"
+                        },
+                        "quite": {
+                            "label": "quite"
+                        },
+                        "quiet": {
+                            "label": "Isilik"
+                        },
+                        "pet": {
+                            "label": "pet"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

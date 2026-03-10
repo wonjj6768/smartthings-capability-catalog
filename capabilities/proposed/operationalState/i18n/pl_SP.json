@@ -1,0 +1,71 @@
+{
+    "tag": "pl-SP",
+    "label": "Status",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Status",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Lotanie"
+                    },
+                    "stopped": {
+                        "label": "Sztopniynte"
+                    },
+                    "paused": {
+                        "label": "Strzimany"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Nie udało się ukończyć"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Błąd uruchamiania"
+                    },
+                    "standby": {
+                        "label": "Tryb wachowaniŏ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Nie można wykonać akcji"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Dujś dalij",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Sztopnij",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Sztartnij",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Sztopnij",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,113 @@
+{
+    "tag": "eu-ES",
+    "label": "Lehorgailua",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Osatze ordua",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Gailuaren egoera",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Gelditu da"
+                    },
+                    "run": {
+                        "label": "Lehortzen"
+                    },
+                    "pause": {
+                        "label": "Pausatuta"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Makina bateragarriaren egoera",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Lehorgailua",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Pisua egiaztatzen"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Zimurrak galarazten"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Amaiera atzeratua"
+                    },
+                    "finished": {
+                        "label": "Amaituta"
+                    },
+                    "none": {
+                        "label": "Bat ere ez"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Lehortzen"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Hozten"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Gelditu da"
+                        },
+                        "run": {
+                            "label": "Lehortzen"
+                        },
+                        "pause": {
+                            "label": "Pausatuta"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

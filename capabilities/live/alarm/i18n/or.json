@@ -1,0 +1,50 @@
+{
+    "tag": "or",
+    "label": "ଆଲରାମ୍ ପ୍ରକାର",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "ଆଲରାମ୍ ପ୍ରକାର",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "ସିରେନ୍"
+                    },
+                    "strobe": {
+                        "label": "ଷ୍ଟ୍ରୋବ୍"
+                    },
+                    "off": {
+                        "label": "ଅଫ୍"
+                    },
+                    "both": {
+                        "label": "ସିରେନ୍ ଏବଂ ଷ୍ଟ୍ରୋବ୍"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "ସିରେନ୍",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "ଷ୍ଟ୍ରୋବ୍",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "ଅଫ୍",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "ସିରେନ୍ ଏବଂ ଷ୍ଟ୍ରୋବ୍",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

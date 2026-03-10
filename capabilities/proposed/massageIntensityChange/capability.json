@@ -1,0 +1,47 @@
+{
+    "id": "massageIntensityChange",
+    "version": 1,
+    "status": "proposed",
+    "name": "Massage Intensity Change",
+    "ephemeral": false,
+    "attributes": {
+        "supportedPositions": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "head",
+                                "foot",
+                                "whole"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "nextIntensity": {
+            "arguments": [
+                {
+                    "name": "position",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "head",
+                            "foot",
+                            "whole"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "nextIntensity"
+        }
+    }
+}

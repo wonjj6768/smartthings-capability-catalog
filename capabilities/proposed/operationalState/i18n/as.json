@@ -1,0 +1,71 @@
+{
+    "tag": "as",
+    "label": "স্থিতি",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "স্থিতি",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "চলি আছে"
+                    },
+                    "stopped": {
+                        "label": "বন্ধ হৈছে"
+                    },
+                    "paused": {
+                        "label": "বিৰতি দিছে"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "সম্পূৰ্ণ কৰিব পৰা নগ'ল"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "আৰম্ভ কৰিব পৰা নগ'ল"
+                    },
+                    "standby": {
+                        "label": "ষ্টেণ্ডবাই"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "কাৰ্য কৰিব পৰা নগ'ল"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "পুনৰাৰম্ভ কৰক",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "বন্ধ কৰক",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "আৰম্ভ কৰক",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "বিৰতি দিয়ক",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "id": "dryerMode",
+    "version": 1,
+    "status": "proposed",
+    "name": "Dryer Mode",
+    "ephemeral": false,
+    "attributes": {
+        "dryerMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "DryerMode",
+                        "type": "string",
+                        "enum": [
+                            "regular",
+                            "lowHeat",
+                            "highHeat"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setDryerMode"
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "title": "DryerMode",
+                        "type": "string",
+                        "enum": [
+                            "regular",
+                            "lowHeat",
+                            "highHeat"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setDryerMode"
+        }
+    }
+}

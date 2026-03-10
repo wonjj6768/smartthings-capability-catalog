@@ -1,0 +1,69 @@
+{
+    "tag": "sl",
+    "label": "Stanje zaklepanja",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Stanje zaklepanja",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Začasno odklenjeno"
+                    },
+                    "not fully locked": {
+                        "label": "Ni popolnoma zaklenjeno"
+                    },
+                    "unlatched": {
+                        "label": "Odklenjeno"
+                    },
+                    "locked": {
+                        "label": "Zaklenjeno"
+                    },
+                    "unlocked": {
+                        "label": "Odklenjeno"
+                    },
+                    "unknown": {
+                        "label": "Neznano"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Odkleni",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Odkleni",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Zakleni",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

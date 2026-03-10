@@ -1,0 +1,32 @@
+{
+    "tag": "sl",
+    "label": "Krmilnik za hišnega ljubljenčka",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "Krmilnik za hišnega ljubljenčka",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Vklopljeno"
+                    },
+                    "feeding": {
+                        "label": "Krmljenje"
+                    },
+                    "error": {
+                        "label": "Nekaj je narobe"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "Krmljenje",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "tag": "gl-ES",
+    "label": "Silenciar",
+    "description": "Allows for the control of a device with a stateless audio mute toggle button",
+    "attributes": {
+        "availableAudioMuteButtons": {
+            "label": "Botóns configurados",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{attribute}} de {{device.label}} é: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "muteToggle": {
+                            "label": "Silenciar"
+                        }
+                    },
+                    "description": "The button in availableAudioMuteButtons to send to the device"
+                }
+            }
+        }
+    }
+}

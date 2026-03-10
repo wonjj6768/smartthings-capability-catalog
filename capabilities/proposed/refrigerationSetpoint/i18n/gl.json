@@ -1,0 +1,25 @@
+{
+    "tag": "gl",
+    "label": "Refrigeration Setpoint",
+    "description": "Allows for the control of the refrigeration set point.",
+    "attributes": {
+        "refrigerationSetpoint": {
+            "label": "Punto de axuste da refrixeración",
+            "description": "The temperature at which refrigeration should trigger",
+            "displayTemplate": "{{attribute}} de {{device.label}} era: {{value}}{{unit}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRefrigerationSetpoint": {
+            "label": "Definir temperatura",
+            "description": "Set the refrigeration setpoint.",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A temperature value to which the refrigeration setpoint should be set to"
+                }
+            }
+        }
+    }
+}

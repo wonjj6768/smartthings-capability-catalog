@@ -1,0 +1,44 @@
+{
+    "tag": "sl",
+    "label": "Utišanje zvoka",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Utišanje zvoka",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} za {{device.label}} je: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Zvok je vklopljen"
+                    },
+                    "muted": {
+                        "label": "Utišano"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Izklopi zvok",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Vklopi zvok",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

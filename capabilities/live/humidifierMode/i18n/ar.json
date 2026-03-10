@@ -1,0 +1,53 @@
+{
+    "tag": "ar",
+    "label": "وضع مرطب الجو",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "وضع مرطب الجو",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "كان {{attribute}} الخاص بـ {{device.label}}‏ {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "تلقائي"
+                    },
+                    "high": {
+                        "label": "مرتفع"
+                    },
+                    "low": {
+                        "label": "منخفض"
+                    },
+                    "medium": {
+                        "label": "متوسط"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "تلقائي"
+                        },
+                        "high": {
+                            "label": "مرتفع"
+                        },
+                        "low": {
+                            "label": "منخفض"
+                        },
+                        "medium": {
+                            "label": "متوسط"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

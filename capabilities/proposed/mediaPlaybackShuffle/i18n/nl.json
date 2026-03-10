@@ -1,0 +1,41 @@
+{
+    "tag": "nl",
+    "label": "Willekeurig",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Willekeurig",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} van {{device.label}} was: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Uit"
+                    },
+                    "enabled": {
+                        "label": "Aan"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Uit"
+                        },
+                        "enabled": {
+                            "label": "Aan"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

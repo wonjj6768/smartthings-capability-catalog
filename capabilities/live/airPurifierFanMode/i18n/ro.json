@@ -1,0 +1,83 @@
+{
+    "tag": "ro",
+    "label": "Mod ventilator purificator de aer",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Mod ventilator purificator de aer",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Inactiv"
+                    },
+                    "auto": {
+                        "label": "Automat"
+                    },
+                    "high": {
+                        "label": "Ridicat"
+                    },
+                    "low": {
+                        "label": "Redus"
+                    },
+                    "windFree": {
+                        "label": "Fără curent de aer"
+                    },
+                    "medium": {
+                        "label": "Mediu"
+                    },
+                    "quiet": {
+                        "label": "Liniște"
+                    },
+                    "off": {
+                        "label": "Oprit"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Inactiv"
+                        },
+                        "high": {
+                            "label": "Ridicat"
+                        },
+                        "auto": {
+                            "label": "Automat"
+                        },
+                        "windFree": {
+                            "label": "Fără curent de aer"
+                        },
+                        "low": {
+                            "label": "Redus"
+                        },
+                        "medium": {
+                            "label": "Mediu"
+                        },
+                        "quiet": {
+                            "label": "Liniște"
+                        },
+                        "off": {
+                            "label": "Oprit"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,461 @@
+{
+    "tag": "ko-KR",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "온도조절기 설정 온도 범위",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "난방 설정 온도 범위",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "온도 설정",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "지원되는 온도조절기 송풍 모드",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "예약 설정",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}}이(가) 업데이트되었습니다",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "냉방 설정 온도 범위",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "난방 온도 설정",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "냉방 온도 설정",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "상태",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "대기"
+                    },
+                    "pending heat": {
+                        "label": "난방 준비 중"
+                    },
+                    "vent economizer": {
+                        "label": "절전"
+                    },
+                    "cooling": {
+                        "label": "냉방"
+                    },
+                    "pending cool": {
+                        "label": "냉방 준비 중"
+                    },
+                    "fan only": {
+                        "label": "송풍"
+                    },
+                    "heating": {
+                        "label": "난방"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "온도",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "팬 모드",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "예약"
+                    },
+                    "auto": {
+                        "label": "자동"
+                    },
+                    "circulate": {
+                        "label": "순환"
+                    },
+                    "on": {
+                        "label": "켜짐"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "온도조절 모드",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "난방"
+                    },
+                    "autowithreset": {
+                        "label": "자동 후 초기화"
+                    },
+                    "autochangeoveractive": {
+                        "label": "자동 전환 켜기"
+                    },
+                    "auto": {
+                        "label": "자동"
+                    },
+                    "away": {
+                        "label": "외출"
+                    },
+                    "furnace": {
+                        "label": "보일러"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "습윤한 공기"
+                    },
+                    "manual": {
+                        "label": "수동"
+                    },
+                    "out": {
+                        "label": "실외"
+                    },
+                    "eco": {
+                        "label": "에코"
+                    },
+                    "energysavecool": {
+                        "label": "에너지 절약 냉방"
+                    },
+                    "autoheat": {
+                        "label": "자동 난방"
+                    },
+                    "rush hour": {
+                        "label": "러시 아워"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "수면"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "난방 끄기"
+                    },
+                    "dryair": {
+                        "label": "건조한 공기"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "자동 에코"
+                    },
+                    "resume": {
+                        "label": "계속"
+                    },
+                    "emergency heat": {
+                        "label": "긴급 난방"
+                    },
+                    "in": {
+                        "label": "실내"
+                    },
+                    "cool": {
+                        "label": "냉방"
+                    },
+                    "custom": {
+                        "label": "직접 설정"
+                    },
+                    "dayoff": {
+                        "label": "휴무"
+                    },
+                    "energysaveheat": {
+                        "label": "에너지 절약 난방"
+                    },
+                    "off": {
+                        "label": "꺼짐"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "자동 냉방"
+                    },
+                    "schedule": {
+                        "label": "예약"
+                    },
+                    "fanonly": {
+                        "label": "송풍"
+                    },
+                    "autochangeover": {
+                        "label": "자동 전환"
+                    },
+                    "frostguard": {
+                        "label": "서리 방지"
+                    },
+                    "southernaway": {
+                        "label": "남향"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "지원되는 온도조절 모드",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "팬 모드",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "예약"
+                        },
+                        "auto": {
+                            "label": "자동"
+                        },
+                        "circulate": {
+                            "label": "순환"
+                        },
+                        "on": {
+                            "label": "켜짐"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "냉방 온도 설정",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "난방 온도 설정",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "모드",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "난방"
+                        },
+                        "autochangeoveractive": {
+                            "label": "자동 전환 켜기"
+                        },
+                        "autowithreset": {
+                            "label": "자동 후 초기화"
+                        },
+                        "auto": {
+                            "label": "자동"
+                        },
+                        "away": {
+                            "label": "외출"
+                        },
+                        "furnace": {
+                            "label": "보일러"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "습윤한 공기"
+                        },
+                        "manual": {
+                            "label": "수동"
+                        },
+                        "out": {
+                            "label": "실외"
+                        },
+                        "eco": {
+                            "label": "에코"
+                        },
+                        "energysavecool": {
+                            "label": "에너지 절약 냉방"
+                        },
+                        "autoheat": {
+                            "label": "자동 난방"
+                        },
+                        "rush hour": {
+                            "label": "러시 아워"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "러시 아워"
+                        },
+                        "asleep": {
+                            "label": "수면"
+                        },
+                        "emergencyheat": {
+                            "label": "긴급 난방"
+                        },
+                        "heatingoff": {
+                            "label": "난방 끄기"
+                        },
+                        "dryair": {
+                            "label": "건조한 공기"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "자동 에코"
+                        },
+                        "resume": {
+                            "label": "계속"
+                        },
+                        "emergency heat": {
+                            "label": "긴급 난방"
+                        },
+                        "in": {
+                            "label": "실내"
+                        },
+                        "cool": {
+                            "label": "냉방"
+                        },
+                        "dayoff": {
+                            "label": "휴무"
+                        },
+                        "custom": {
+                            "label": "직접 설정"
+                        },
+                        "energysaveheat": {
+                            "label": "에너지 절약 난방"
+                        },
+                        "off": {
+                            "label": "꺼짐"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "자동 냉방"
+                        },
+                        "schedule": {
+                            "label": "예약"
+                        },
+                        "hotwateronly": {
+                            "label": "온수 전용"
+                        },
+                        "antifreezing": {
+                            "label": "동파 방지"
+                        },
+                        "fanonly": {
+                            "label": "송풍"
+                        },
+                        "autochangeover": {
+                            "label": "자동 전환"
+                        },
+                        "frostguard": {
+                            "label": "서리 방지"
+                        },
+                        "southernaway": {
+                            "label": "남향"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

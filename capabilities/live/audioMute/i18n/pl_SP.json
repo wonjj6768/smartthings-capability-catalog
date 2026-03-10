@@ -1,0 +1,44 @@
+{
+    "tag": "pl-SP",
+    "label": "Dŏwanie klangu na blank cicho",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Dŏwanie klangu na blank cicho",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Wyciszenie wyłączone"
+                    },
+                    "muted": {
+                        "label": "Zrobiōne blank cicho"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Dźwięk wyłączony",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Dźwięk włączony",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "mk-MK",
+    "label": "Состојба",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Состојба",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Работи"
+                    },
+                    "stopped": {
+                        "label": "Сопрено"
+                    },
+                    "paused": {
+                        "label": "Паузирано"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Не може да заврши"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Не може да започне"
+                    },
+                    "standby": {
+                        "label": "Мирување"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Не може да се изврши дејство"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Продолжи",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Сопри",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Почни",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Паузирај",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

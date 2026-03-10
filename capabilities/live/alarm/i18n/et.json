@@ -1,0 +1,50 @@
+{
+    "tag": "et",
+    "label": "Alarm",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Alarm",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} seadmes {{device.label}} on: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "sireen"
+                    },
+                    "strobe": {
+                        "label": "valgusalarm"
+                    },
+                    "off": {
+                        "label": "väljas"
+                    },
+                    "both": {
+                        "label": "sireen ja valgusalarm"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sireen",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Valgusalarm",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Väljas",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sireen ja valgusalarm",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

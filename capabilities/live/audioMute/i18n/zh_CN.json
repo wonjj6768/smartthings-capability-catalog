@@ -1,0 +1,44 @@
+{
+    "tag": "zh-CN",
+    "label": "音频静音",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "音频静音",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是：{{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "已取消静音"
+                    },
+                    "muted": {
+                        "label": "已静音"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "声音关闭",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "声音开启",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

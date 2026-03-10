@@ -1,0 +1,69 @@
+{
+    "tag": "et",
+    "label": "Lock",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "lukustus",
+            "description": "The state of the lock device",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Ajutiselt lukust avatud"
+                    },
+                    "not fully locked": {
+                        "label": "Pole täielikult lukustatud"
+                    },
+                    "unlatched": {
+                        "label": "Vabastatud"
+                    },
+                    "locked": {
+                        "label": "lukustatud"
+                    },
+                    "unlocked": {
+                        "label": "lukust avatud"
+                    },
+                    "unknown": {
+                        "label": "tundmatu"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "Ava lukk",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "Vabasta",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "Lukusta",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

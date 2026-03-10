@@ -1,0 +1,152 @@
+{
+    "tag": "bo",
+    "label": "རླུང་འཁོར་འདར་འགུལ།",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "རླུང་འཁོར་འདར་འགུལ།",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "ཚང་མ།"
+                    },
+                    "individual": {
+                        "label": "逐个"
+                    },
+                    "indirect": {
+                        "label": "གཞན་རྒྱུད།"
+                    },
+                    "wide": {
+                        "label": "宽"
+                    },
+                    "direct": {
+                        "label": "ཐད་ཀར།"
+                    },
+                    "mid": {
+                        "label": "中等"
+                    },
+                    "vertical": {
+                        "label": "ཕྲེད་འཕྱང་།"
+                    },
+                    "off": {
+                        "label": "ཁ་རྒྱག"
+                    },
+                    "horizontal": {
+                        "label": "ཆུ་ཚད།"
+                    },
+                    "fixedLeft": {
+                        "label": "གཡོན་ཕྱོགས།"
+                    },
+                    "swing": {
+                        "label": "摇摆"
+                    },
+                    "rightZone": {
+                        "label": "Right zone"
+                    },
+                    "far": {
+                        "label": "ཐག་རིང་།"
+                    },
+                    "spot": {
+                        "label": "单点"
+                    },
+                    "fixedRight": {
+                        "label": "གཡས་ཕྱོགས།"
+                    },
+                    "fixedCenter": {
+                        "label": "ལྟེ་བ།"
+                    },
+                    "fixed": {
+                        "label": "གཏན་འཇགས་སུ་བཏང་།"
+                    },
+                    "leftZone": {
+                        "label": "Left zone"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "ཚང་མ།"
+                        },
+                        "wide": {
+                            "label": "宽"
+                        },
+                        "individual": {
+                            "label": "逐个"
+                        },
+                        "indirect": {
+                            "label": "གཞན་རྒྱུད།"
+                        },
+                        "direct": {
+                            "label": "ཐད་ཀར།"
+                        },
+                        "vertcal": {
+                            "label": "ཕྲེད་འཕྱང་།"
+                        },
+                        "mid": {
+                            "label": "中等"
+                        },
+                        "vertical": {
+                            "label": "ཕྲེད་འཕྱང་།"
+                        },
+                        "off": {
+                            "label": "ཁ་རྒྱག"
+                        },
+                        "fixedLeft": {
+                            "label": "གཡོན་ཕྱོགས།"
+                        },
+                        "horizontal": {
+                            "label": "ཆུ་ཚད།"
+                        },
+                        "swing": {
+                            "label": "摇摆"
+                        },
+                        "rightZone": {
+                            "label": "Right zone"
+                        },
+                        "far": {
+                            "label": "ཐག་རིང་།"
+                        },
+                        "spot": {
+                            "label": "单点"
+                        },
+                        "fixedRight": {
+                            "label": "གཡས་ཕྱོགས།"
+                        },
+                        "fixedCenter": {
+                            "label": "ལྟེ་བ།"
+                        },
+                        "fixed": {
+                            "label": "གཏན་འཇགས་སུ་བཏང་།"
+                        },
+                        "leftZone": {
+                            "label": "Left zone"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

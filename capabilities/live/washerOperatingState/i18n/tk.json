@@ -1,0 +1,116 @@
+{
+    "tag": "tk",
+    "label": "Ýuwujy",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Enjam ýagdaýy",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Durdy"
+                    },
+                    "run": {
+                        "label": "Ýuwmak"
+                    },
+                    "pause": {
+                        "label": "Sägindi"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Ýuwujy",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Ei durulamak"
+                    },
+                    "weightSensing": {
+                        "label": "Agram barlaýar"
+                    },
+                    "wash": {
+                        "label": "Ýuwmak"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Ýygyrtyň öňüni alma"
+                    },
+                    "delayWash": {
+                        "label": "Soňy gijikdirmek"
+                    },
+                    "none": {
+                        "label": "Ýok"
+                    },
+                    "airWash": {
+                        "label": "Howa duş"
+                    },
+                    "aIWash": {
+                        "label": "Ei ýuwmak"
+                    },
+                    "drying": {
+                        "label": "Guratmak"
+                    },
+                    "spin": {
+                        "label": "Saramak"
+                    },
+                    "aISpin": {
+                        "label": "Ei aýlamak"
+                    },
+                    "cooling": {
+                        "label": "Sowadylýar"
+                    },
+                    "preWash": {
+                        "label": "Deslapky ýuwuş"
+                    },
+                    "finish": {
+                        "label": "Gutardy"
+                    },
+                    "rinse": {
+                        "label": "Çaýkamak"
+                    },
+                    "freezeProtection": {
+                        "label": "Doňmak goragy"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Durdy"
+                        },
+                        "run": {
+                            "label": "Ýuwmak"
+                        },
+                        "pause": {
+                            "label": "Sägindi"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

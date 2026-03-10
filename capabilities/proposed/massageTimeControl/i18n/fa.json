@@ -1,0 +1,52 @@
+{
+    "tag": "fa",
+    "label": "ماساژ",
+    "attributes": {
+        "completionTime": {
+            "label": "زمان",
+            "description": "The completion time of the massage.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "supportedSetTimes": {
+            "label": "Supported Set Times",
+            "description": "The list of supported set times that can be used to control the massage time in minutes.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setTime": {
+            "label": "زمان",
+            "description": "Set the massage time for motion bed.",
+            "arguments": {
+                "massageTime": {
+                    "i18n": {
+                        "0": {
+                            "label": "خاموش"
+                        },
+                        "60": {
+                            "label": "۱ ساعت"
+                        },
+                        "50": {
+                            "label": "۵۰ دقیقه"
+                        },
+                        "40": {
+                            "label": "40 دقیقه"
+                        },
+                        "30": {
+                            "label": "۳۰ دقيقه"
+                        },
+                        "20": {
+                            "label": "۲۰ دقيقه"
+                        },
+                        "10": {
+                            "label": "۱۰ دقیقه"
+                        }
+                    },
+                    "description": "The desired massage time in minutes."
+                }
+            }
+        }
+    }
+}

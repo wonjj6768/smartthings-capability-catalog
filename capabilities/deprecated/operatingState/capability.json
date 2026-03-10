@@ -1,0 +1,73 @@
+{
+    "id": "operatingState",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Operating State",
+    "ephemeral": false,
+    "attributes": {
+        "machineState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "OperatingState",
+                        "type": "string",
+                        "enum": [
+                            "paused",
+                            "running",
+                            "ready"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setMachineState"
+        },
+        "supportedMachineStates": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "OperatingState",
+                            "type": "string",
+                            "enum": [
+                                "paused",
+                                "running",
+                                "ready"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "arguments": [
+                {
+                    "name": "state",
+                    "schema": {
+                        "title": "OperatingState",
+                        "type": "string",
+                        "enum": [
+                            "paused",
+                            "running",
+                            "ready"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setMachineState"
+        }
+    }
+}

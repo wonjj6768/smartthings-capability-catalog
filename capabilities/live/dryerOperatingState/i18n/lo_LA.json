@@ -1,0 +1,113 @@
+{
+    "tag": "lo-LA",
+    "label": "ເຄື່ອງອົບ",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ສະຖານະອຸປະກອນ",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "ຢຸດແລ້ວ"
+                    },
+                    "run": {
+                        "label": "ການອົບແຫ້ງ"
+                    },
+                    "pause": {
+                        "label": "ຢຸດຊົ່ວຄາວແລ້ວ"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "ເຄື່ອງອົບ",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "ການກວດສອບນ້ຳໜັກ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ປ້ອງກັນຮອຍຍໍ່"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "ສິ້ນສຸດການເລື່ອນ"
+                    },
+                    "finished": {
+                        "label": "ສຳເລັດແລ້ວ"
+                    },
+                    "none": {
+                        "label": "ບໍ່ມີຫຍັງ"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "ການອົບແຫ້ງ"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "ການເຢັນລົງ"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ຢຸດແລ້ວ"
+                        },
+                        "run": {
+                            "label": "ການອົບແຫ້ງ"
+                        },
+                        "pause": {
+                            "label": "ຢຸດຊົ່ວຄາວແລ້ວ"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "my-MM",
+    "label": "အခြေအနေ",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "အခြေအနေ",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "လုပ်ဆောင်နေသည်"
+                    },
+                    "stopped": {
+                        "label": "ရပ်ထားသည်"
+                    },
+                    "paused": {
+                        "label": "ခဏရပ်ထားသည်"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "အပြီးသတ်၍မရနိုင်ပါ"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "စတင်၍ မရနိုင်ပါ"
+                    },
+                    "standby": {
+                        "label": "အရန်အသင့်"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "လုပ်ဆောင်ချက်ကို ဆောင်ရွက်၍ မရပါ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "ပြန်စပါ",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ရပ်",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "စတင်ပါ",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "ခဏရပ်ထားပါ",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

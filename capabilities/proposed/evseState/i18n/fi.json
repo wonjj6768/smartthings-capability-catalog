@@ -1,0 +1,122 @@
+{
+    "tag": "fi",
+    "label": "Latausaseman tila",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Sähköajoneuvon toimitustila",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Lataus otettu käyttöön"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Latauksen purkaus otettu käyttöön"
+                    },
+                    "disabledError": {
+                        "label": "Virhe"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Vianmääritysvirhe"
+                    },
+                    "disabled": {
+                        "label": "Poistettu käytöstä"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Vian tunnistin",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Ylikuumeneminen"
+                    },
+                    "emergencyStop": {
+                        "label": "Hätäpysäytys"
+                    },
+                    "other": {
+                        "label": "Muut"
+                    },
+                    "contactWetFailure": {
+                        "label": "Märästä kontaktista johtuva virhe"
+                    },
+                    "overCurrent": {
+                        "label": "Ylivirta"
+                    },
+                    "powerQuality": {
+                        "label": "Virranlaatu"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Reaaliaikainen/neutraali vaihto"
+                    },
+                    "contactDryFailure": {
+                        "label": "Kuivasta kontaktista johtuva virhe"
+                    },
+                    "underVoltage": {
+                        "label": "Alijännite"
+                    },
+                    "groundFault": {
+                        "label": "Maadoitusvirhe"
+                    },
+                    "powerLoss": {
+                        "label": "Virtakatko"
+                    },
+                    "eVDisconnected": {
+                        "label": "Sähköajoneuvon kaapeli irrotettu"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Pilotin oikosulku"
+                    },
+                    "overVoltage": {
+                        "label": "Ylijännite"
+                    },
+                    "noError": {
+                        "label": "Puhdas"
+                    },
+                    "meterFailure": {
+                        "label": "Mittarivirhe"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Väärä virtalähde"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Latauspisteen tila",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Latautuu"
+                    },
+                    "notPluggedIn": {
+                        "label": "Käytettävissä"
+                    },
+                    "sessionEnding": {
+                        "label": "Valmis"
+                    },
+                    "fault": {
+                        "label": "Vioittunut"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Estetty latausasema"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Varausta puretaan"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Estetty sähköajoneuvo"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

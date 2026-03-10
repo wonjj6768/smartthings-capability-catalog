@@ -1,0 +1,77 @@
+{
+    "tag": "bn-BD",
+    "label": "মিডিয়া প্লেব্যাক",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "সমর্থিত প্লেব্যাক কমান্ড",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{device.label}} এর {{attribute}} হলো: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "মিডিয়া প্লেব্যাক",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "বিরতি"
+                    },
+                    "stopped": {
+                        "label": "বন্ধ"
+                    },
+                    "rewinding": {
+                        "label": "রিওয়াইন্ড"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "চালু"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "চালু",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "বন্ধ",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "রিওয়াইন্ড",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "ফাস্ট ফরোয়ার্ড",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "বিরতি",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

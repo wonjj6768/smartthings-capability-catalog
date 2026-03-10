@@ -1,0 +1,100 @@
+{
+    "tag": "ka-GE",
+    "label": "დატენვის მართვა",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "დატენვისთვის დარჩენილი დრო",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "კვების ელემენტი",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X იცლება"
+                    },
+                    "reseveredCharging": {
+                        "label": "სარეზერვო დატენვა"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L იტენება"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L იცლება"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X იტენება"
+                    },
+                    "charging": {
+                        "label": "იტენება"
+                    },
+                    "v2lStop": {
+                        "label": "V2L გაჩერდა"
+                    },
+                    "noCharging": {
+                        "label": "არ იტენება"
+                    },
+                    "veryFastCharging": {
+                        "label": "ძალიან სწრაფი დატენვა"
+                    },
+                    "fastCharging": {
+                        "label": "სწრაფი დატენვა"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "დატენვის წერტილის მდგომარეობა",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "დაკავშირებული"
+                    },
+                    "disconnected": {
+                        "label": "გათიშულია"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "კვების ელემენტი",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "გაჩერება"
+                    },
+                    "charging": {
+                        "label": "იტენება"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "დატენვის დაწყება",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "დატენვის შეწყვეტა",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

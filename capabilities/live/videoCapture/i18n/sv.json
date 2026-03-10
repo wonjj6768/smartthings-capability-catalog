@@ -1,0 +1,39 @@
+{
+    "tag": "sv",
+    "label": "Media",
+    "description": "Allows for the control of the video capture.",
+    "attributes": {
+        "stream": {
+            "label": "Ström",
+            "description": "Video stream details",
+            "displayTemplate": "{{attribute}} på {{device.label}} har uppdaterats",
+            "i18n": {}
+        },
+        "clip": {
+            "label": "Klipp",
+            "description": "Video clip details",
+            "displayTemplate": "{{attribute}} på {{device.label}} har uppdaterats",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "capture": {
+            "label": "Media",
+            "description": "Set the video capture schedule",
+            "arguments": {
+                "captureTime": {
+                    "i18n": {},
+                    "description": "Video capture time, in ISO 8601 format"
+                },
+                "startTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should start"
+                },
+                "endTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should end"
+                }
+            }
+        }
+    }
+}

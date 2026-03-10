@@ -1,0 +1,71 @@
+{
+    "tag": "ko",
+    "label": "상태",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "상태",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "동작 중"
+                    },
+                    "stopped": {
+                        "label": "중지됨"
+                    },
+                    "paused": {
+                        "label": "일시 정지"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "완료할 수 없음"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "시작할 수 없음"
+                    },
+                    "standby": {
+                        "label": "대기"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "실행할 수 없음"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "계속",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "중지",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "시작",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "일시정지",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

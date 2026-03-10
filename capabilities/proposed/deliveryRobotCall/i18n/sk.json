@@ -1,0 +1,54 @@
+{
+    "tag": "sk",
+    "label": "Doručovací robot",
+    "attributes": {
+        "robotState": {
+            "label": "Doručovací robot",
+            "description": "The current status of the delivery robot",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "using": {
+                        "label": "Používa sa"
+                    },
+                    "called": {
+                        "label": "Privolaný"
+                    },
+                    "available": {
+                        "label": "Čaká v pohotovosti na doručenie"
+                    },
+                    "callFailed": {
+                        "label": "Robota sa nepodarilo kontaktovať"
+                    },
+                    "error": {
+                        "label": "Chyba"
+                    }
+                }
+            }
+        },
+        "supportedRobotStates": {
+            "label": "Supported delivery robot states",
+            "description": "The list of supported delivery robot states",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedRobotCommands": {
+            "label": "Supported delivery robot commands",
+            "description": "The list of supported delivery robot commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Privolať",
+            "description": "Call a delivery robot",
+            "arguments": {}
+        },
+        "cancel": {
+            "label": "Zrušené",
+            "description": "Cancel a delivery robot call",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "tag": "da",
+    "label": "Tilstand",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Tilstand",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Høj"
+                    },
+                    "regular": {
+                        "label": "Mellem"
+                    },
+                    "lowHeat": {
+                        "label": "Lav"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Høj"
+                        },
+                        "lowHeat": {
+                            "label": "Lav"
+                        },
+                        "regular": {
+                            "label": "Mellem"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

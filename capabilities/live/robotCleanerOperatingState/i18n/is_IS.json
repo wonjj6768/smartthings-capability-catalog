@@ -1,0 +1,102 @@
+{
+    "tag": "is-IS",
+    "label": "Staða",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "Staða",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "Rykhólf fullt"
+                    },
+                    "stopped": {
+                        "label": "Stöðvað"
+                    },
+                    "paused": {
+                        "label": "Í bið"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Ekki tókst að ræsa"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "Staðsetningin fannst ekki"
+                    },
+                    "charging": {
+                        "label": "Í hleðslu"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "Moppu vantar"
+                    },
+                    "running": {
+                        "label": "Þrif"
+                    },
+                    "seekingCharger": {
+                        "label": "Til baka"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Ekki tókst að ljúka"
+                    },
+                    "commandInvalidInState": {
+                        "label": "Ekki tókst að framkvæma aðgerðina"
+                    },
+                    "stuck": {
+                        "label": "Fast"
+                    },
+                    "waterTankEmpty": {
+                        "label": "Vatnshólf tómt"
+                    },
+                    "waterTankMissing": {
+                        "label": "Vatnshólf vantar"
+                    },
+                    "docked": {
+                        "label": "Fullhlaðið"
+                    },
+                    "dustBinMissing": {
+                        "label": "Rykhólf vantar"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "Lok á vatnshólfi opið"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "Fara til baka",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Ræsa",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Gera hlé",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "ta-IN",
+    "label": "நிலை",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "நிலை",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "இயக்கத்தில்"
+                    },
+                    "stopped": {
+                        "label": "நிறுத்தப்பட்டது"
+                    },
+                    "paused": {
+                        "label": "இடைநிறுத்தப்பட்டது"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "நிறைவுசெய்ய இயலவில்லை"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "துவங்க இயலவில்லை"
+                    },
+                    "standby": {
+                        "label": "ஸ்டேன்பை"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "செயலை மேற்கொள்ள இயலவில்லை"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "மீண்டும் துவங்கவும்",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "நிறுத்துக",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "துவங்குக",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "இடைநிறுத்துக",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

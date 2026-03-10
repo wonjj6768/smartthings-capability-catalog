@@ -1,0 +1,61 @@
+{
+    "id": "objectDetection",
+    "version": 1,
+    "status": "live",
+    "name": "Object Detection",
+    "ephemeral": false,
+    "attributes": {
+        "detected": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "ObjectDetectionValue",
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "value": {
+                                "title": "String",
+                                "type": "string",
+                                "maxLength": 255
+                            },
+                            "qty": {
+                                "title": "PositiveInteger",
+                                "type": "integer",
+                                "minimum": 0
+                            },
+                            "data": {
+                                "title": "JsonObject",
+                                "type": "object"
+                            }
+                        },
+                        "required": [
+                            "value"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedValues": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "String",
+                            "type": "string",
+                            "maxLength": 255
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

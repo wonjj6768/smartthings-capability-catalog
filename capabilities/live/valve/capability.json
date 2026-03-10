@@ -1,0 +1,47 @@
+{
+    "id": "valve",
+    "version": 1,
+    "status": "live",
+    "name": "Valve",
+    "ephemeral": false,
+    "attributes": {
+        "valve": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "closed",
+                            "open"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "close",
+                    "value": "closed"
+                },
+                {
+                    "command": "open",
+                    "value": "open"
+                }
+            ]
+        }
+    },
+    "commands": {
+        "close": {
+            "arguments": [],
+            "name": "close"
+        },
+        "open": {
+            "arguments": [],
+            "name": "open"
+        }
+    }
+}

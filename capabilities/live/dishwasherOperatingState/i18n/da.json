@@ -1,0 +1,107 @@
+{
+    "tag": "da",
+    "label": "Opvaskemaskine",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Fuldførelsestid",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Enhedsstatus",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Klar"
+                    },
+                    "run": {
+                        "label": "Kører"
+                    },
+                    "pause": {
+                        "label": "Pause"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Status for understøttet maskine",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Opvaskemaskine",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} for {{device.label}} var: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Fortømning"
+                    },
+                    "drying": {
+                        "label": "Tørrer"
+                    },
+                    "spin": {
+                        "label": "Centrifugering"
+                    },
+                    "cooling": {
+                        "label": "Køler af"
+                    },
+                    "wash": {
+                        "label": "Vask"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Antikrøl"
+                    },
+                    "finish": {
+                        "label": "Afsluttet"
+                    },
+                    "prewash": {
+                        "label": "Forvask"
+                    },
+                    "airwash": {
+                        "label": "Air Wash"
+                    },
+                    "rinse": {
+                        "label": "Skyl"
+                    },
+                    "unknown": {
+                        "label": "Ukendt"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Annuller"
+                        },
+                        "run": {
+                            "label": "Start"
+                        },
+                        "pause": {
+                            "label": "Pause"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

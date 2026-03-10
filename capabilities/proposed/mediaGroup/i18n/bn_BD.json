@@ -1,0 +1,100 @@
+{
+    "tag": "bn-BD",
+    "label": "স্পিকার গ্রুপ",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "গ্রুপ মৌন করুন",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "সরব করা হয়েছে"
+                    },
+                    "muted": {
+                        "label": "মৌন হয়েছে"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "গ্রুপ কন্ট্রোলার শনাক্তকরণ",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "গ্রুপ হিসেবে শনাক্তকরণ",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "গ্রুপের ভলিউম",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{device.label}}-এর {{attribute}}: {{value}} %",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "স্পিকার গ্রুপ",
+            "description": "Current role in the group",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "আনগ্রুপ হয়েছে"
+                    },
+                    "auxilary": {
+                        "label": "মাধ্যমিক স্পিকার"
+                    },
+                    "primary": {
+                        "label": "মূল স্পিকার"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "মৌন হয়েছে",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "গ্রুপের ভলিউম",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "সরব করা হয়েছে",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

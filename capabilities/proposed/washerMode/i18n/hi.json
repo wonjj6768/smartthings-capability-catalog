@@ -1,0 +1,53 @@
+{
+    "tag": "hi",
+    "label": "मोड",
+    "description": "Allows for the control of the washer mode.",
+    "attributes": {
+        "washerMode": {
+            "label": "मोड",
+            "description": "The current mode of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "regular": {
+                        "label": "सामान्य"
+                    },
+                    "rinse": {
+                        "label": "धोकर साफ करें"
+                    },
+                    "heavy": {
+                        "label": "भारी"
+                    },
+                    "spinDry": {
+                        "label": "Spin Dry"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWasherMode": {
+            "label": "setWasherMode",
+            "description": "Set the washer mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "regular": {
+                            "label": "सामान्य"
+                        },
+                        "rinse": {
+                            "label": "धोकर साफ करें"
+                        },
+                        "heavy": {
+                            "label": "भारी"
+                        },
+                        "spinDry": {
+                            "label": "Spin Dry"
+                        }
+                    },
+                    "description": "The mode to which washer should be set, either \"regular\" or \"heavy\" or \"rinse\" or \"spinDry\""
+                }
+            }
+        }
+    }
+}

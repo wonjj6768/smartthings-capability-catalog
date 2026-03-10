@@ -1,0 +1,461 @@
+{
+    "tag": "bo",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "དྲོད་ཚད་སྒྲིག་པ།",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "ཚ་གཏོང་དྲོད་ཚད།",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "གྲང་བཟོས་དྲོད་ཚད།",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "གནས་སྟངས།",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "སྤྱོད་མཁོ་མེད།"
+                    },
+                    "pending heat": {
+                        "label": "ཚ་བོ་ཡོང་རྒྱུ་སྒུགས་པ།"
+                    },
+                    "vent economizer": {
+                        "label": "ནུས་བསྲི་རླུང་གཏོང་བྱེད་པ།"
+                    },
+                    "cooling": {
+                        "label": "གྲང་མོ་བཟོ་བྱས།"
+                    },
+                    "pending cool": {
+                        "label": "གྲང་མོ་ཡོང་རྒྱུ་སྒུགས་པ།"
+                    },
+                    "fan only": {
+                        "label": "རླུང་གཡབ་ཁོ་ན།"
+                    },
+                    "heating": {
+                        "label": "ཚ་པོ་བཟོས།"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "རླུང་གཡབ་རྣམ་པ།",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "སྔོན་ཐོག་སྒྲིག་འགོད།"
+                    },
+                    "auto": {
+                        "label": "རང་འགུལ།"
+                    },
+                    "circulate": {
+                        "label": "རེས་འཁོར།"
+                    },
+                    "on": {
+                        "label": "ཕྱེ།"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "དྲོད་འཛིན་ཆས་ཀྱི་རྣམ་པ།",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "ཚ་བ།"
+                    },
+                    "autowithreset": {
+                        "label": "自动重置"
+                    },
+                    "autochangeoveractive": {
+                        "label": "自动切换激活"
+                    },
+                    "auto": {
+                        "label": "རང་འགུལ།"
+                    },
+                    "away": {
+                        "label": "外出"
+                    },
+                    "furnace": {
+                        "label": "火炉"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "加湿"
+                    },
+                    "manual": {
+                        "label": "ལག་འགུལ།"
+                    },
+                    "out": {
+                        "label": "室外"
+                    },
+                    "eco": {
+                        "label": "ཁོར་ཡུག་སྲུང་སྐྱོང་།"
+                    },
+                    "energysavecool": {
+                        "label": "节能制冷"
+                    },
+                    "autoheat": {
+                        "label": "自动制热"
+                    },
+                    "rush hour": {
+                        "label": "མཐོ་རླབས་སྐབས།"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "གཉིད་ཉལ།"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "制热关闭"
+                    },
+                    "dryair": {
+                        "label": "除湿"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "自动节能"
+                    },
+                    "resume": {
+                        "label": "མུ་མཐུད།"
+                    },
+                    "emergency heat": {
+                        "label": "མགྱོགས་མྱུར་དྲོད་གཏོང་"
+                    },
+                    "in": {
+                        "label": "室内"
+                    },
+                    "cool": {
+                        "label": "གྲང་།"
+                    },
+                    "custom": {
+                        "label": "རང་འགྲོས།"
+                    },
+                    "dayoff": {
+                        "label": "休息日"
+                    },
+                    "energysaveheat": {
+                        "label": "节能制热"
+                    },
+                    "off": {
+                        "label": "ཁ་རྒྱག"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "自动制冷"
+                    },
+                    "schedule": {
+                        "label": "已定时"
+                    },
+                    "fanonly": {
+                        "label": "仅风扇"
+                    },
+                    "autochangeover": {
+                        "label": "自动切换"
+                    },
+                    "frostguard": {
+                        "label": "除霜"
+                    },
+                    "southernaway": {
+                        "label": "南方除湿"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "支持的温控器模式",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "རླུང་གཡབ་རྣམ་པ།",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "སྔོན་ཐོག་སྒྲིག་འགོད།"
+                        },
+                        "auto": {
+                            "label": "རང་འགུལ།"
+                        },
+                        "circulate": {
+                            "label": "རེས་འཁོར།"
+                        },
+                        "on": {
+                            "label": "ཕྱེ།"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "གྲང་བཟོས་དྲོད་ཚད།",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "ཚ་གཏོང་དྲོད་ཚད།",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "རྣམ་པ།",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "ཚ་བ།"
+                        },
+                        "autochangeoveractive": {
+                            "label": "自动切换激活"
+                        },
+                        "autowithreset": {
+                            "label": "自动重置"
+                        },
+                        "auto": {
+                            "label": "རང་འགུལ།"
+                        },
+                        "away": {
+                            "label": "外出"
+                        },
+                        "furnace": {
+                            "label": "火炉"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "加湿"
+                        },
+                        "manual": {
+                            "label": "ལག་འགུལ།"
+                        },
+                        "out": {
+                            "label": "室外"
+                        },
+                        "eco": {
+                            "label": "ཁོར་ཡུག་སྲུང་སྐྱོང་།"
+                        },
+                        "energysavecool": {
+                            "label": "节能制冷"
+                        },
+                        "autoheat": {
+                            "label": "自动制热"
+                        },
+                        "rush hour": {
+                            "label": "མཐོ་རླབས་སྐབས།"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "མཐོ་རླབས་སྐབས།"
+                        },
+                        "asleep": {
+                            "label": "གཉིད་ཉལ།"
+                        },
+                        "emergencyheat": {
+                            "label": "མགྱོགས་མྱུར་དྲོད་གཏོང་"
+                        },
+                        "heatingoff": {
+                            "label": "制热关闭"
+                        },
+                        "dryair": {
+                            "label": "除湿"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "自动节能"
+                        },
+                        "resume": {
+                            "label": "མུ་མཐུད།"
+                        },
+                        "emergency heat": {
+                            "label": "མགྱོགས་མྱུར་དྲོད་གཏོང་"
+                        },
+                        "in": {
+                            "label": "室内"
+                        },
+                        "cool": {
+                            "label": "གྲང་།"
+                        },
+                        "dayoff": {
+                            "label": "休息日"
+                        },
+                        "custom": {
+                            "label": "རང་འགྲོས།"
+                        },
+                        "energysaveheat": {
+                            "label": "节能制热"
+                        },
+                        "off": {
+                            "label": "ཁ་རྒྱག"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "自动制冷"
+                        },
+                        "schedule": {
+                            "label": "已定时"
+                        },
+                        "hotwateronly": {
+                            "label": "仅热水"
+                        },
+                        "antifreezing": {
+                            "label": "Anti-freezing"
+                        },
+                        "fanonly": {
+                            "label": "仅风扇"
+                        },
+                        "autochangeover": {
+                            "label": "自动切换"
+                        },
+                        "frostguard": {
+                            "label": "除霜"
+                        },
+                        "southernaway": {
+                            "label": "南方除湿"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

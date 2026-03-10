@@ -1,0 +1,157 @@
+{
+    "tag": "zh-TW",
+    "label": "音樂播放器",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "歌曲说明",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "音量",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "靜音",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "取消靜音"
+                    },
+                    "muted": {
+                        "label": "靜音"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "媒體歌曲控制",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 已更新",
+            "i18n": {}
+        },
+        "status": {
+            "label": "status",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "播放"
+                    },
+                    "paused": {
+                        "label": "已暫停"
+                    },
+                    "stopped": {
+                        "label": "已停止"
+                    },
+                    "standby": {
+                        "label": "待機"
+                    },
+                    "stop": {
+                        "label": "停止"
+                    },
+                    "playing": {
+                        "label": "正在播放"
+                    },
+                    "pause": {
+                        "label": "暫停"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "播放",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "停止",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "上一頁",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "下一首",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "靜音",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "取消靜音",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "暫停",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,83 @@
+{
+    "tag": "lo-LA",
+    "label": "ໂໝດພັດລົມເຄື່ອງກັ່ນອາກາດ",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "ໂໝດພັດລົມເຄື່ອງກັ່ນອາກາດ",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "ນອນຫຼັບ"
+                    },
+                    "auto": {
+                        "label": "ອັດຕະໂນມັດ"
+                    },
+                    "high": {
+                        "label": "ສູງ"
+                    },
+                    "low": {
+                        "label": "ຕ່ຳ"
+                    },
+                    "windFree": {
+                        "label": "ບໍ່ມີລົມ"
+                    },
+                    "medium": {
+                        "label": "ປານກາງ"
+                    },
+                    "quiet": {
+                        "label": "ງຽບ"
+                    },
+                    "off": {
+                        "label": "ປິດ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "ນອນຫຼັບ"
+                        },
+                        "high": {
+                            "label": "ສູງ"
+                        },
+                        "auto": {
+                            "label": "ອັດຕະໂນມັດ"
+                        },
+                        "windFree": {
+                            "label": "ບໍ່ມີລົມ"
+                        },
+                        "low": {
+                            "label": "ຕ່ຳ"
+                        },
+                        "medium": {
+                            "label": "ປານກາງ"
+                        },
+                        "quiet": {
+                            "label": "ງຽບ"
+                        },
+                        "off": {
+                            "label": "ປິດ"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

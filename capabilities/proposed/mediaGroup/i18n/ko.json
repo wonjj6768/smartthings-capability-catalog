@@ -1,0 +1,100 @@
+{
+    "tag": "ko",
+    "label": "스피커 그룹",
+    "description": "Allows for the expression of media grouping.",
+    "attributes": {
+        "groupMute": {
+            "label": "모두 소리 끄기",
+            "description": "Current status of group audio mute",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "소리 켜짐"
+                    },
+                    "muted": {
+                        "label": "소리 꺼짐"
+                    }
+                }
+            }
+        },
+        "groupPrimaryDeviceId": {
+            "label": "그룹 컨트롤러 ID",
+            "description": "Reference to the main controller of the group",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "groupId": {
+            "label": "그룹 ID",
+            "description": "An identifier for the group",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "groupVolume": {
+            "label": "그룹 음량",
+            "description": "The current group volume setting of the audio group",
+            "displayTemplate": "{{device.label}}의 {{attribute}}: {{value}}%",
+            "i18n": {}
+        },
+        "groupRole": {
+            "label": "스피커 그룹",
+            "description": "Current role in the group",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "ungrouped": {
+                        "label": "그룹 지정 안 됨"
+                    },
+                    "auxilary": {
+                        "label": "대체 스피커"
+                    },
+                    "primary": {
+                        "label": "메인 스피커"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "groupVolumeUp": {
+            "label": "groupVolumeUp",
+            "description": "Turn the group volume up",
+            "arguments": {}
+        },
+        "groupVolumeDown": {
+            "label": "groupVolumeDown",
+            "description": "Turn the group volume down",
+            "arguments": {}
+        },
+        "muteGroup": {
+            "label": "소리 꺼짐",
+            "description": "Set the group audio to mute state",
+            "arguments": {}
+        },
+        "setGroupVolume": {
+            "label": "그룹 음량",
+            "description": "Set the group volume level",
+            "arguments": {
+                "groupVolume": {
+                    "i18n": {},
+                    "description": "A value to which the group volume level should be set"
+                }
+            }
+        },
+        "unmuteGroup": {
+            "label": "소리 켜짐",
+            "description": "Set the group audio to unmute state",
+            "arguments": {}
+        },
+        "setGroupMute": {
+            "label": "setGroupMute",
+            "description": "Set the group audio mute state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the group audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        }
+    }
+}

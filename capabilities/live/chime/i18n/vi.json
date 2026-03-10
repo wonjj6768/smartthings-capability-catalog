@@ -1,0 +1,34 @@
+{
+    "tag": "vi",
+    "label": "Chuông",
+    "description": "The Chime capability allows for interacting with devices that serve as a non-alarming attention getter; such as door bells and time-of-day indicators.",
+    "attributes": {
+        "chime": {
+            "label": "Chuông",
+            "description": "A string representation of whether the chime is active or off",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "Tắt"
+                    },
+                    "chime": {
+                        "label": "Chuông"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "off": {
+            "label": "Tắt",
+            "description": "Disable the chime",
+            "arguments": {}
+        },
+        "chime": {
+            "label": "Chuông",
+            "description": "Enable the chime",
+            "arguments": {}
+        }
+    }
+}

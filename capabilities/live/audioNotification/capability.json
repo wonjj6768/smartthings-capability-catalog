@@ -1,0 +1,79 @@
+{
+    "id": "audioNotification",
+    "version": 1,
+    "status": "live",
+    "name": "Audio Notification",
+    "ephemeral": false,
+    "attributes": {},
+    "commands": {
+        "playTrack": {
+            "arguments": [
+                {
+                    "name": "uri",
+                    "schema": {
+                        "title": "URI",
+                        "type": "string",
+                        "format": "uri"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "level",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "playTrack"
+        },
+        "playTrackAndResume": {
+            "arguments": [
+                {
+                    "name": "uri",
+                    "schema": {
+                        "title": "URI",
+                        "type": "string",
+                        "format": "uri"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "level",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "playTrackAndResume"
+        },
+        "playTrackAndRestore": {
+            "arguments": [
+                {
+                    "name": "uri",
+                    "schema": {
+                        "title": "URI",
+                        "type": "string",
+                        "format": "uri"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "level",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "playTrackAndRestore"
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "tag": "tk",
+    "label": "Zarýad dolandyrmak",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Galan zarýad wagty",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Batareýa",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X zarýad boşatmak"
+                    },
+                    "reseveredCharging": {
+                        "label": "Rezerwlenen zarýad bermek"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L zarýad bermek"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L zarýad boşatmak"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X zarýad bermek"
+                    },
+                    "charging": {
+                        "label": "Zarýad almak"
+                    },
+                    "v2lStop": {
+                        "label": "V2L duruzyldy"
+                    },
+                    "noCharging": {
+                        "label": "Zarýad almaýar"
+                    },
+                    "veryFastCharging": {
+                        "label": "Örän çalt zarýad"
+                    },
+                    "fastCharging": {
+                        "label": "Çalt zarýad"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Zarýad bermek nokady ýagdaýy",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Birikdi"
+                    },
+                    "disconnected": {
+                        "label": "Birikme kesildi"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Batareýa",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Duruz"
+                    },
+                    "charging": {
+                        "label": "Zarýad almak"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Zarýad bermegi başlat",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Zarýad bermegi duruz",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

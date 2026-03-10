@@ -1,0 +1,100 @@
+{
+    "tag": "is-IS",
+    "label": "Hleðslustjórnun",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "Hleðslutími sem eftir er",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "Rafhlaða",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X-afhleðsla"
+                    },
+                    "reseveredCharging": {
+                        "label": "Frátekin hleðsla í gangi"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L-hleðsla"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L-afhleðsla"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X-hleðsla"
+                    },
+                    "charging": {
+                        "label": "Í hleðslu"
+                    },
+                    "v2lStop": {
+                        "label": "V2L stöðvaðist"
+                    },
+                    "noCharging": {
+                        "label": "Engin hleðsla"
+                    },
+                    "veryFastCharging": {
+                        "label": "Mjög hröð hleðsla"
+                    },
+                    "fastCharging": {
+                        "label": "Hraðhleðsla"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "Staða hleðslustaðar",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "Tengt"
+                    },
+                    "disconnected": {
+                        "label": "Aftengt"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "Rafhlaða",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Hleðslustaða",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Stöðva"
+                    },
+                    "charging": {
+                        "label": "Í hleðslu"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "Hefja hleðslu",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Hætta hleðslu",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

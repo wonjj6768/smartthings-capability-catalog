@@ -1,0 +1,40 @@
+{
+    "tag": "bs",
+    "label": "Bežični režim rada",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Bežični režim rada",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "Po potrebi"
+                    },
+                    "alwaysOn": {
+                        "label": "Uvijek uključeno"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "Po potrebi"
+                        },
+                        "alwaysOn": {
+                            "label": "Uvijek uključeno"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

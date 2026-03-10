@@ -1,0 +1,50 @@
+{
+    "tag": "kn-IN",
+    "label": "ಎಚ್ಚರಗಂಟೆ ಪ್ರಕಾರ",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "ಎಚ್ಚರಗಂಟೆ ಪ್ರಕಾರ",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "ಸೈರನ್"
+                    },
+                    "strobe": {
+                        "label": "ಭ್ರಮಣದರ್ಶಕ"
+                    },
+                    "off": {
+                        "label": "ಆಫ್"
+                    },
+                    "both": {
+                        "label": "ಸೈರನ್ ಮತ್ತು ಭ್ರಮಣದರ್ಶಕ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "ಸೈರನ್",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "ಭ್ರಮಣದರ್ಶಕ",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "ಆಫ್",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "ಸೈರನ್ ಮತ್ತು ಭ್ರಮಣದರ್ಶಕ",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

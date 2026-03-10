@@ -1,0 +1,44 @@
+{
+    "tag": "lo-LA",
+    "label": "ປິດສຽງ",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "ປິດສຽງ",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "ເປີດສຽງແລ້ວ"
+                    },
+                    "muted": {
+                        "label": "ປິດສຽງແລ້ວ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "ສຽງ ປິດຢູ່",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "ສຽງ ເປີດຢູ່",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

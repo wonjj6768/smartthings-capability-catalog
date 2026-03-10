@@ -1,0 +1,157 @@
+{
+    "tag": "sk-SK",
+    "label": "Music Player",
+    "description": "Allows for control of a music playing device",
+    "attributes": {
+        "trackDescription": {
+            "label": "Popis stopy",
+            "description": "Description of the current playing track",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "level": {
+            "label": "Hlasitosť",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "mute": {
+            "label": "Stíšiť",
+            "description": "A string representation of whether the music player is muted or not",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Zrušiť stíšenie"
+                    },
+                    "muted": {
+                        "label": "Stíšiť"
+                    }
+                }
+            }
+        },
+        "trackData": {
+            "label": "Údaje stopy",
+            "description": "A JSON data structure that represents current track data",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}} bol aktualizovaný",
+            "i18n": {}
+        },
+        "status": {
+            "label": "Stav",
+            "description": "State of the music player as a string",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "play": {
+                        "label": "Prehrávanie"
+                    },
+                    "paused": {
+                        "label": "Pozastavené"
+                    },
+                    "stopped": {
+                        "label": "Zastavené"
+                    },
+                    "standby": {
+                        "label": "Pohotovostný režim"
+                    },
+                    "stop": {
+                        "label": "Zastaviť"
+                    },
+                    "playing": {
+                        "label": "Prehráva sa"
+                    },
+                    "pause": {
+                        "label": "Pozastaviť"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Prehrať",
+            "description": "Start playback",
+            "arguments": {}
+        },
+        "restoreTrack": {
+            "label": "restoreTrack",
+            "description": "Restore the playlist position to the given track",
+            "arguments": {
+                "trackToRestore": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to restore"
+                }
+            }
+        },
+        "resumeTrack": {
+            "label": "resumeTrack",
+            "description": "Restore the playlist position to the given track and start playback",
+            "arguments": {
+                "trackToResume": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to resume"
+                }
+            }
+        },
+        "stop": {
+            "label": "Zastaviť",
+            "description": "Stop playback",
+            "arguments": {}
+        },
+        "previousTrack": {
+            "label": "Predchádzajúca",
+            "description": "Revert to the previous track",
+            "arguments": {}
+        },
+        "nextTrack": {
+            "label": "Nasledujúca",
+            "description": "Advance to the next track",
+            "arguments": {}
+        },
+        "mute": {
+            "label": "Stíšiť",
+            "description": "Mute playback",
+            "arguments": {}
+        },
+        "setTrack": {
+            "label": "setTrack",
+            "description": "Set the current track",
+            "arguments": {
+                "trackToSet": {
+                    "i18n": {},
+                    "description": "Set the given track to the given URI String"
+                }
+            }
+        },
+        "unmute": {
+            "label": "Zrušiť stlmenie",
+            "description": "Unmute playback",
+            "arguments": {}
+        },
+        "playTrack": {
+            "label": "playTrack",
+            "description": "Play the given track",
+            "arguments": {
+                "trackToPlay": {
+                    "i18n": {},
+                    "description": "A URI String representing the track to play"
+                }
+            }
+        },
+        "pause": {
+            "label": "Pozastaviť",
+            "description": "Pause playback",
+            "arguments": {}
+        },
+        "setLevel": {
+            "label": "setLevel",
+            "description": "Set the level to the specified value",
+            "arguments": {
+                "level": {
+                    "i18n": {},
+                    "description": "The level to set playback to in the range ``0-100`` as a percent"
+                }
+            }
+        }
+    }
+}

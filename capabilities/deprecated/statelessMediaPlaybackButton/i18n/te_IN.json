@@ -1,0 +1,41 @@
+{
+    "tag": "te-IN",
+    "label": "Media Playback Button",
+    "description": "Allows for the control of a media playback device with stateless action buttons",
+    "attributes": {
+        "availableMediaPlaybackButtons": {
+            "label": "configured buttons",
+            "description": "A list of commands/buttons that have been configured in the device",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setButton": {
+            "label": "setButton",
+            "description": "Emulate the pressing of a supported button",
+            "arguments": {
+                "button": {
+                    "i18n": {
+                        "play": {
+                            "label": "ప్లే చేయి"
+                        },
+                        "rewind": {
+                            "label": "రివైండ్"
+                        },
+                        "stop": {
+                            "label": "ఆపు"
+                        },
+                        "fastForward": {
+                            "label": "ఫాస్ట్ ఫార్వార్డ్"
+                        },
+                        "pause": {
+                            "label": "పాజ్ చేయి"
+                        }
+                    },
+                    "description": "The button in availableMediaPlaybackButtons to send to the device"
+                }
+            }
+        }
+    }
+}

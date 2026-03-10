@@ -1,0 +1,50 @@
+{
+    "tag": "bn-BD",
+    "label": "অ্যালার্মের ধরন",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "অ্যালার্মের ধরন",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{device.label}} এর {{attribute}} হলো: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "সাইরেন"
+                    },
+                    "strobe": {
+                        "label": "পিটপিটে আলো"
+                    },
+                    "off": {
+                        "label": "বন্ধ"
+                    },
+                    "both": {
+                        "label": "সাইরেন ও পিটপিটে আলো"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "সাইরেন",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "পিটপিটে আলো",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "বন্ধ",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "সাইরেন ও পিটপিটে আলো",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

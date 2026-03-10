@@ -1,0 +1,77 @@
+{
+    "tag": "sl",
+    "label": "Predvajanje predstavnosti",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "Podprti ukazi za predvajanje",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "Predvajanje predstavnosti",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{attribute}} v napravi {{device.label}} prej: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "Premor"
+                    },
+                    "stopped": {
+                        "label": "Ustavi"
+                    },
+                    "rewinding": {
+                        "label": "Previj nazaj"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "Predvajaj"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Predvajaj",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Ustavi",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "Previj nazaj",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "Hitro previjanje naprej",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "Premor",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

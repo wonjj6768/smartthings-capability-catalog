@@ -1,0 +1,50 @@
+{
+    "tag": "th",
+    "label": "ประเภทการเตือน",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "ประเภทการเตือน",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} ของ {{device.label}} มีสถานะ: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "ไซเรน"
+                    },
+                    "strobe": {
+                        "label": "แสงกระพริบ"
+                    },
+                    "off": {
+                        "label": "ปิด"
+                    },
+                    "both": {
+                        "label": "ไซเรนและแสงกะพริบ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "ไซเรน",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "แสงกระพริบ",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "ปิด",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "ไซเรนและแสงกะพริบ",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "tag": "uk",
+    "label": "Посудомийна машина",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Стан пристрою",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Готово"
+                    },
+                    "run": {
+                        "label": "Працюють"
+                    },
+                    "pause": {
+                        "label": "Призупинено"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Посудомийна машина",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "Сушіння"
+                    },
+                    "spin": {
+                        "label": "Віджимання"
+                    },
+                    "cooling": {
+                        "label": "Остигання"
+                    },
+                    "wash": {
+                        "label": "Прання"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Захист від зминання"
+                    },
+                    "finish": {
+                        "label": "Завершено"
+                    },
+                    "prewash": {
+                        "label": "Попереднє прання"
+                    },
+                    "airwash": {
+                        "label": "Очищення струменем повітря"
+                    },
+                    "rinse": {
+                        "label": "Полоскання"
+                    },
+                    "unknown": {
+                        "label": "Невідомо"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Скасув."
+                        },
+                        "run": {
+                            "label": "Почати"
+                        },
+                        "pause": {
+                            "label": "Пауза"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

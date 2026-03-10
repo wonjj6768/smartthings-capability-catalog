@@ -1,0 +1,32 @@
+{
+    "tag": "sr",
+    "label": "Status lifta",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "Status lifta",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "Pozvan"
+                    },
+                    "standby": {
+                        "label": "Nije pozvano"
+                    },
+                    "unknown": {
+                        "label": "Nepoznato"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Pozovi",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

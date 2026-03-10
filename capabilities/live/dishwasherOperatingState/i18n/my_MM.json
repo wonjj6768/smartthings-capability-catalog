@@ -1,0 +1,107 @@
+{
+    "tag": "my-MM",
+    "label": "ပန်းကန်ဆေးစက်",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ကိရိယာ အခြေအနေ",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "အဆင်သင့်"
+                    },
+                    "run": {
+                        "label": "လုပ်ဆောင်နေသည်"
+                    },
+                    "pause": {
+                        "label": "ရပ်တန့်ထားသည်"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "ပန်းကန်ဆေးစက်",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "အခြောက်ခံနေသည်"
+                    },
+                    "spin": {
+                        "label": "လှည့်ပါ"
+                    },
+                    "cooling": {
+                        "label": "အအေးခံနေသည်"
+                    },
+                    "wash": {
+                        "label": "ဆေးကြောရန်"
+                    },
+                    "wrinklePrevent": {
+                        "label": "အရေးအကြောင်း ကာကွယ်ခြင်း"
+                    },
+                    "finish": {
+                        "label": "ပြီးပါပြီ"
+                    },
+                    "prewash": {
+                        "label": "အကြို-လျှော်ဖွပ်ခြင်း"
+                    },
+                    "airwash": {
+                        "label": "လေသလပ်ခံခြင်း"
+                    },
+                    "rinse": {
+                        "label": "ရေဆေးရန်"
+                    },
+                    "unknown": {
+                        "label": "မသိ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ပယ်ဖျက်ပါ"
+                        },
+                        "run": {
+                            "label": "စတင်"
+                        },
+                        "pause": {
+                            "label": "ရပ်နားထားပါ"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

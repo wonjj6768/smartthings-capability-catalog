@@ -1,0 +1,107 @@
+{
+    "tag": "bo",
+    "label": "གོས་འཁྲུད་ཆས།",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "སྒྲིག་ཆས་གནས་བབ།",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "གྲ་སྒྲིག་བྱས།"
+                    },
+                    "run": {
+                        "label": "正在运行"
+                    },
+                    "pause": {
+                        "label": "མཚམས་འཇོག་ཟིན།"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "གོས་འཁྲུད་ཆས།",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "སྐམ།"
+                    },
+                    "spin": {
+                        "label": "འཁོར་འགུལ།"
+                    },
+                    "cooling": {
+                        "label": "གྲང་མོར་འབེབ།"
+                    },
+                    "wash": {
+                        "label": "འཁྲུད།"
+                    },
+                    "wrinklePrevent": {
+                        "label": "གཉེར་འགོག"
+                    },
+                    "finish": {
+                        "label": "འགྲུབ་པར་བྱས་ཟིན།"
+                    },
+                    "prewash": {
+                        "label": "Pre-washing"
+                    },
+                    "airwash": {
+                        "label": "རླུང་བཀྲུ།"
+                    },
+                    "rinse": {
+                        "label": "གཙང་བཤལ།"
+                    },
+                    "unknown": {
+                        "label": "རྒྱུས་མེད།"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Cancel"
+                        },
+                        "run": {
+                            "label": "Start"
+                        },
+                        "pause": {
+                            "label": "Pause"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

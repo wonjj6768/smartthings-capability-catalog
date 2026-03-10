@@ -1,0 +1,107 @@
+{
+    "tag": "eu-ES",
+    "label": "Ontzi garbigailua",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Osatze ordua",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Gailuaren egoera",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Prest"
+                    },
+                    "run": {
+                        "label": "Abian"
+                    },
+                    "pause": {
+                        "label": "Pausatuta"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Makina bateragarriaren egoera",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Ontzi garbigailua",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "Lehortzen"
+                    },
+                    "spin": {
+                        "label": "Zentrifugatzen"
+                    },
+                    "cooling": {
+                        "label": "Hozten"
+                    },
+                    "wash": {
+                        "label": "Garbitzen"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Zimurrak galarazten"
+                    },
+                    "finish": {
+                        "label": "Amaituta"
+                    },
+                    "prewash": {
+                        "label": "Aurre garbiketa"
+                    },
+                    "airwash": {
+                        "label": "Aire bidez garbitzen"
+                    },
+                    "rinse": {
+                        "label": "Xaboia kentzen"
+                    },
+                    "unknown": {
+                        "label": "Ezezaguna"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Utzi"
+                        },
+                        "run": {
+                            "label": "Abiarazi"
+                        },
+                        "pause": {
+                            "label": "Pausatu"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

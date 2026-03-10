@@ -1,0 +1,94 @@
+{
+    "tag": "hu",
+    "label": "Washer Operational State",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "befejezési idő",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "gépállapot",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "leállítás"
+                    },
+                    "run": {
+                        "label": "futás"
+                    },
+                    "pause": {
+                        "label": "szünet"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "mosógép feladatállapota",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "airWash": {
+                        "label": "levegős mosás"
+                    },
+                    "weightSensing": {
+                        "label": "súlyérzékelés"
+                    },
+                    "drying": {
+                        "label": "szárítás"
+                    },
+                    "spin": {
+                        "label": "centrifugálás"
+                    },
+                    "cooling": {
+                        "label": "hűtés"
+                    },
+                    "preWash": {
+                        "label": "előmosás"
+                    },
+                    "wash": {
+                        "label": "mosás"
+                    },
+                    "wrinklePrevent": {
+                        "label": "vasaláskönnyítés"
+                    },
+                    "delayWash": {
+                        "label": "késleltetett mosás"
+                    },
+                    "finish": {
+                        "label": "befejezés"
+                    },
+                    "none": {
+                        "label": "egyik sem"
+                    },
+                    "rinse": {
+                        "label": "öblítés"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "támogatott gépállapot",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

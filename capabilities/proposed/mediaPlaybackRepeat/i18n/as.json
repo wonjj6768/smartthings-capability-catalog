@@ -1,0 +1,47 @@
+{
+    "tag": "as",
+    "label": "পুনৰ কৰক",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "পুনৰ কৰক",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "সকলো"
+                    },
+                    "one": {
+                        "label": "এটা"
+                    },
+                    "off": {
+                        "label": "বন্ধ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "সকলো"
+                        },
+                        "one": {
+                            "label": "এটা"
+                        },
+                        "off": {
+                            "label": "বন্ধ"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

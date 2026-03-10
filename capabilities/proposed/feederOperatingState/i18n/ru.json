@@ -1,0 +1,32 @@
+{
+    "tag": "ru",
+    "label": "Кормушка для питомцев",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "Кормушка для питомцев",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Вкл"
+                    },
+                    "feeding": {
+                        "label": "Кормлю"
+                    },
+                    "error": {
+                        "label": "Произошла ошибка"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "Кормлю",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

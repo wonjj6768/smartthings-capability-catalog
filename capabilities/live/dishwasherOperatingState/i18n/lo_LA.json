@@ -1,0 +1,107 @@
+{
+    "tag": "lo-LA",
+    "label": "ເຄື່ອງລ້າງຈານ",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ສະຖານະອຸປະກອນ",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "ພ້ອມແລ້ວ"
+                    },
+                    "run": {
+                        "label": "ແລ່ນຢູ່"
+                    },
+                    "pause": {
+                        "label": "ຢຸດຊົ່ວຄາວ"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "ເຄື່ອງລ້າງຈານ",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "ການອົບແຫ້ງ"
+                    },
+                    "spin": {
+                        "label": "ປັ່ນ"
+                    },
+                    "cooling": {
+                        "label": "ການເຢັນລົງ"
+                    },
+                    "wash": {
+                        "label": "ຊັກເຄື່ອງ"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ປ້ອງກັນຮອຍຍໍ່"
+                    },
+                    "finish": {
+                        "label": "ສຳເລັດແລ້ວ"
+                    },
+                    "prewash": {
+                        "label": "ການຊັກ-ລ່ວງໜ້າ"
+                    },
+                    "airwash": {
+                        "label": "ລ້າງແອ"
+                    },
+                    "rinse": {
+                        "label": "ລ້າງ"
+                    },
+                    "unknown": {
+                        "label": "ບໍ່ຮູ້ຈັກ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ຍົກເລີກ"
+                        },
+                        "run": {
+                            "label": "ເລີ່ມຕົ້ນ"
+                        },
+                        "pause": {
+                            "label": "ຢຸດຊົ່ວຄາວ"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

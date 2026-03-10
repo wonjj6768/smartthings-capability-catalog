@@ -1,0 +1,113 @@
+{
+    "tag": "el",
+    "label": "Στεγνωτήριο",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Χρόνος ολοκλήρωσης",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Κατάσταση συσκευής",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Διακόπηκε"
+                    },
+                    "run": {
+                        "label": "Στέγνωμα"
+                    },
+                    "pause": {
+                        "label": "Σε παύση"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Υποστηριζόμενη κατάσταση μηχανήματος",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "Στεγνωτήριο",
+            "description": "The state of the dryer job",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "Έλεγχος βάρους"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Αποφυγή τσαλακώματος"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "Λήξη καθυστέρησης"
+                    },
+                    "finished": {
+                        "label": "Ολοκληρώθηκε"
+                    },
+                    "none": {
+                        "label": "Κανένα"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "Στέγνωμα"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "Μείωση θερμοκρασίας"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Διακόπηκε"
+                        },
+                        "run": {
+                            "label": "Στέγνωμα"
+                        },
+                        "pause": {
+                            "label": "Σε παύση"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

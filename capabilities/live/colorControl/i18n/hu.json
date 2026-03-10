@@ -1,0 +1,64 @@
+{
+    "tag": "hu",
+    "label": "Színvezérlés",
+    "description": "Allows for control of a color changing device by setting its hue, saturation, and color values",
+    "attributes": {
+        "saturation": {
+            "label": "Telítettség",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "color": {
+            "label": "Szín",
+            "description": "``{\"hue\":\"0-100 (percent)\", \"saturation\":\"0-100 (percent)\"}``",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        },
+        "hue": {
+            "label": "Árnyalat",
+            "description": "``0-100`` (percent)",
+            "displayTemplate": "A(z) {{device.label}} {{attribute}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setColor": {
+            "label": "setColor",
+            "description": "Sets the color based on the values passed in with the given map",
+            "arguments": {
+                "color": {
+                    "i18n": {
+                        "saturation": {
+                            "label": "saturation"
+                        },
+                        "hue": {
+                            "label": "hue"
+                        }
+                    },
+                    "description": "The color map supports the following key/value pairs:"
+                }
+            }
+        },
+        "setHue": {
+            "label": "setHue",
+            "description": "Set the hue value of the color",
+            "arguments": {
+                "hue": {
+                    "i18n": {},
+                    "description": "A number in the range ``0-100`` representing the hue as a value of percent"
+                }
+            }
+        },
+        "setSaturation": {
+            "label": "setSaturation",
+            "description": "Set the saturation value of the color",
+            "arguments": {
+                "saturation": {
+                    "i18n": {},
+                    "description": "A number in the range ``0-100`` representing the saturation as a value of percent"
+                }
+            }
+        }
+    }
+}

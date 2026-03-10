@@ -1,0 +1,56 @@
+{
+    "tag": "ar",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "التحقق من الفاصل الزمني",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}} من الثواني",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "حالة الصحّة",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "غير متصل بالإنترنت"
+                    },
+                    "online": {
+                        "label": "متصل بالإنترنت"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "حالة الجهاز - عرض حالة الجهاز",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "غير متصل بالإنترنت"
+                    },
+                    "online": {
+                        "label": "متصل بالإنترنت"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "tag": "zh-HK",
+    "label": "高速",
+    "description": "Allows for the control of the robot cleaner turbo mode.",
+    "attributes": {
+        "robotCleanerTurboMode": {
+            "label": "高速",
+            "description": "Current status of the robot cleaner turbo mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "extraSilence": {
+                        "label": "超級靜音"
+                    },
+                    "silence": {
+                        "label": "靜音"
+                    },
+                    "off": {
+                        "label": "關閉"
+                    },
+                    "on": {
+                        "label": "開啟"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerTurboMode": {
+            "label": "setRobotCleanerTurboMode",
+            "description": "Set the robot cleaner turbo mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "extraSilence": {
+                            "label": "超級靜音"
+                        },
+                        "silence": {
+                            "label": "靜音"
+                        },
+                        "off": {
+                            "label": "關閉"
+                        },
+                        "on": {
+                            "label": "開啟"
+                        }
+                    },
+                    "description": "Set the robot cleaner movement mode to 'on', 'off', 'silence' or 'extraSilence' mode"
+                }
+            }
+        }
+    }
+}

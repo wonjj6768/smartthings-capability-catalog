@@ -1,0 +1,57 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{filterLifeRemaining.value}} {{filterLifeRemaining.unit}}"
+            }
+        ],
+        "actions": [],
+        "panelItems": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "state",
+            "state": {
+                "label": "{{filterLifeRemaining.value}}",
+                "unit": "filterLifeRemaining.unit"
+            }
+        },
+        {
+            "label": "{{i18n.commands.resetFilter.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "alternatives": [
+                        {
+                            "key": "resetFilter",
+                            "value": "{{i18n.commands.resetFilter.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedFilterCommands.value"
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "numberField",
+                "numberField": {
+                    "value": "filterLifeRemaining.value",
+                    "valueType": "integer",
+                    "unit": "filterLifeRemaining.unit",
+                    "range": [
+                        0.0,
+                        100.0
+                    ]
+                }
+            }
+        ],
+        "actions": []
+    },
+    "id": "filterState",
+    "version": 1
+}

@@ -1,0 +1,116 @@
+{
+    "tag": "sk",
+    "label": "Práčka",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Čas dokončenia",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stav zariadenia",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Zastavené"
+                    },
+                    "run": {
+                        "label": "Prať"
+                    },
+                    "pause": {
+                        "label": "Pozastavený"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Práčka",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Plákanie s využitím umelej inteligencie"
+                    },
+                    "weightSensing": {
+                        "label": "Kontrola hmotnosti"
+                    },
+                    "wash": {
+                        "label": "Prať"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Zabrániť pokrčeniu"
+                    },
+                    "delayWash": {
+                        "label": "Odloženie skončenia"
+                    },
+                    "none": {
+                        "label": "Žiadne"
+                    },
+                    "airWash": {
+                        "label": "Pranie vzduchom"
+                    },
+                    "aIWash": {
+                        "label": "Pranie s využitím umelej inteligencie"
+                    },
+                    "drying": {
+                        "label": "Sušenie"
+                    },
+                    "spin": {
+                        "label": "Odstreďovanie"
+                    },
+                    "aISpin": {
+                        "label": "Odstreďovanie s využitím umelej inteligencie"
+                    },
+                    "cooling": {
+                        "label": "Ochladzovanie"
+                    },
+                    "preWash": {
+                        "label": "Predpranie"
+                    },
+                    "finish": {
+                        "label": "Dokončené"
+                    },
+                    "rinse": {
+                        "label": "Opláchnuť"
+                    },
+                    "freezeProtection": {
+                        "label": "Ochrana proti mrazu"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Podporovaný stav zariadenia",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Zastavené"
+                        },
+                        "run": {
+                            "label": "Prať"
+                        },
+                        "pause": {
+                            "label": "Pozastavený"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

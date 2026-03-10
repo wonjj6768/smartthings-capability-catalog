@@ -1,0 +1,39 @@
+{
+    "tag": "da",
+    "label": "Optag",
+    "description": "Allows for the control of the video capture.",
+    "attributes": {
+        "stream": {
+            "label": "Stream",
+            "description": "Video stream details",
+            "displayTemplate": "{{attribute}} for {{device.label}} er blevet opdateret",
+            "i18n": {}
+        },
+        "clip": {
+            "label": "Klip",
+            "description": "Video clip details",
+            "displayTemplate": "{{attribute}} for {{device.label}} er blevet opdateret",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "capture": {
+            "label": "Optag",
+            "description": "Set the video capture schedule",
+            "arguments": {
+                "captureTime": {
+                    "i18n": {},
+                    "description": "Video capture time, in ISO 8601 format"
+                },
+                "startTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should start"
+                },
+                "endTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should end"
+                }
+            }
+        }
+    }
+}

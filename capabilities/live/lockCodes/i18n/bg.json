@@ -1,0 +1,185 @@
+{
+    "tag": "bg",
+    "label": "Lock Codes",
+    "description": "Allows for the control of the lock codes from the Smart Lock Guest Access service in the SmartThings mobile app. Note that this capability does not appear in the device detail page.",
+    "attributes": {
+        "codeLength": {
+            "label": "Дължина на кода",
+            "description": "Length of the code, an integer",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "maxCodes": {
+            "label": "Макс. кодове",
+            "description": "Maximum number of codes, an integer",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "maxCodeLength": {
+            "label": "Макс. дължина на кода",
+            "description": "Maximum code length, an integer",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "codeChanged": {
+            "label": "Кодът е променен",
+            "description": "Indicator if the code has changed",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "Ключалка",
+            "description": "The state of the lock",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "Незаключен с време на изчакване"
+                    },
+                    "not fully locked": {
+                        "label": "not fully locked"
+                    },
+                    "unlatched": {
+                        "label": "unlatched"
+                    },
+                    "locked": {
+                        "label": "Заключена"
+                    },
+                    "unlocked": {
+                        "label": "Отключено"
+                    },
+                    "unknown": {
+                        "label": "Няма информация"
+                    }
+                }
+            }
+        },
+        "minCodeLength": {
+            "label": "Мин. дължина на кода",
+            "description": "Minimum code length, an integer",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "migrated": {
+            "label": "migrated",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "codeReport": {
+            "label": "Отчет за код",
+            "description": "A report on the code",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било актуализирано",
+            "i18n": {}
+        },
+        "scanCodes": {
+            "label": "Сканиране на кодове",
+            "description": "Scan codes",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        },
+        "lockCodes": {
+            "label": "Кодове за заключване",
+            "description": "Lock codes",
+            "displayTemplate": "{{attribute}} на {{device.label}} е било: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setCodeLength": {
+            "label": "setCodeLength",
+            "description": "Set the code length for the code",
+            "arguments": {
+                "length": {
+                    "i18n": {},
+                    "description": "Length to which the code should be set"
+                }
+            }
+        },
+        "reloadAllCodes": {
+            "label": "reloadAllCodes",
+            "description": "Reload all the codes",
+            "arguments": {}
+        },
+        "unlock": {
+            "label": "unlock",
+            "description": "Unlock the lock",
+            "arguments": {}
+        },
+        "unlockWithTimeout": {
+            "label": "unlockWithTimeout",
+            "description": "Unlock the lock with a timeout",
+            "arguments": {}
+        },
+        "setCode": {
+            "label": "setCode",
+            "description": "Set a code",
+            "arguments": {
+                "codeName": {
+                    "i18n": {},
+                    "description": "Set the code name"
+                },
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Set the code in this code slot"
+                },
+                "codePIN": {
+                    "i18n": {},
+                    "description": "Set the code pin"
+                }
+            }
+        },
+        "updateCodes": {
+            "label": "updateCodes",
+            "description": "Update the codes",
+            "arguments": {
+                "codes": {
+                    "i18n": {},
+                    "description": "Update to these codes"
+                }
+            }
+        },
+        "lock": {
+            "label": "lock",
+            "description": "Lock the lock",
+            "arguments": {}
+        },
+        "requestCode": {
+            "label": "requestCode",
+            "description": "Request a code",
+            "arguments": {
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Request the code from this code slot"
+                }
+            }
+        },
+        "deleteCode": {
+            "label": "deleteCode",
+            "description": "Delete the code",
+            "arguments": {
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Delete the code in this code slot"
+                }
+            }
+        },
+        "nameSlot": {
+            "label": "nameSlot",
+            "description": "Set the name slot for the code",
+            "arguments": {
+                "codeName": {
+                    "i18n": {},
+                    "description": "Code name for the code"
+                },
+                "codeSlot": {
+                    "i18n": {},
+                    "description": "Code slot number for the code"
+                }
+            }
+        },
+        "migrate": {
+            "label": "migrate",
+            "arguments": {}
+        }
+    }
+}

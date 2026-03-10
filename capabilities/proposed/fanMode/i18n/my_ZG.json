@@ -1,0 +1,89 @@
+{
+    "tag": "my-ZG",
+    "label": "ပန္ကာအေနအထား",
+    "description": "Maintains and sets the state of a fan",
+    "attributes": {
+        "fanMode": {
+            "label": "ပန္ကာအေနအထား",
+            "description": "The current mode of the fan, an enum of off, low, medium, high, auto or turbo",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ေအာ္တုိ"
+                    },
+                    "high": {
+                        "label": "ျမင့္"
+                    },
+                    "low": {
+                        "label": "နိမ့္"
+                    },
+                    "turbo": {
+                        "label": "တာဘို"
+                    },
+                    "medium": {
+                        "label": "အလယ္အလတ္"
+                    },
+                    "off": {
+                        "label": "ပိတ္"
+                    }
+                }
+            }
+        },
+        "supportedFanModes": {
+            "label": "supported fan modes",
+            "description": "Supported states for this fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "label": "setFanMode",
+            "description": "Set the fan's mode",
+            "arguments": {
+                "fanMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ေအာ္တုိ"
+                        },
+                        "high": {
+                            "label": "ျမင့္"
+                        },
+                        "turbo description": {
+                            "label": "The fan is on turbo mode"
+                        },
+                        "low": {
+                            "label": "နိမ့္"
+                        },
+                        "turbo": {
+                            "label": "တာဘို"
+                        },
+                        "medium": {
+                            "label": "အလယ္အလတ္"
+                        },
+                        "off description": {
+                            "label": "The fan is off"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "off": {
+                            "label": "ပိတ္"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
+                        }
+                    },
+                    "description": "The fan mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,77 @@
+{
+    "tag": "pa-IN",
+    "label": "ਮੀਡੀਆ ਪਲੇਬੈਕ",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "supported playback commands",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "ਮੀਡੀਆ ਪਲੇਬੈਕ",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "ਵਿਰਾਮ ਕਰੋ"
+                    },
+                    "stopped": {
+                        "label": "ਸਟਾੱਪ"
+                    },
+                    "rewinding": {
+                        "label": "ਰਿਵਾਈਂਡ"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "ਪਲੇ ਕਰੋ"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "ਪਲੇ ਕਰੋ",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ਸਟਾੱਪ",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "ਰਿਵਾਈਂਡ",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "ਫਾਸਟ ਫਾਰਵਰਡ",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "ਵਿਰਾਮ ਕਰੋ",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

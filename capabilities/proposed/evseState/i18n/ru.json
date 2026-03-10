@@ -1,0 +1,122 @@
+{
+    "tag": "ru",
+    "label": "Состояние EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Состояние источника питания электромобиля",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Зарядка активирована"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Разрядка активирована"
+                    },
+                    "disabledError": {
+                        "label": "Ошибка"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Ошибка диагностики"
+                    },
+                    "disabled": {
+                        "label": "Отключено"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Указатель повреждений",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Избыточный нагрев"
+                    },
+                    "emergencyStop": {
+                        "label": "Аварийная остановка"
+                    },
+                    "other": {
+                        "label": "Другое"
+                    },
+                    "contactWetFailure": {
+                        "label": "Сбой контакта, пропускающего ток"
+                    },
+                    "overCurrent": {
+                        "label": "Сверхток"
+                    },
+                    "powerQuality": {
+                        "label": "Качество электроэнергии"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Провод под напряжением и нейтраль поменяны местами"
+                    },
+                    "contactDryFailure": {
+                        "label": "Сбой контакта без тока"
+                    },
+                    "underVoltage": {
+                        "label": "Пониженное напряжение"
+                    },
+                    "groundFault": {
+                        "label": "Сбой заземления"
+                    },
+                    "powerLoss": {
+                        "label": "Потеря мощности"
+                    },
+                    "eVDisconnected": {
+                        "label": "Электромобиль отключен"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Короткое замыкание контрольного провода"
+                    },
+                    "overVoltage": {
+                        "label": "Перенапряжение"
+                    },
+                    "noError": {
+                        "label": "Не обнаружен"
+                    },
+                    "meterFailure": {
+                        "label": "Сбой счетчика"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Несовместимый источник питания"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Состояние зарядной станции",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Зарядка"
+                    },
+                    "notPluggedIn": {
+                        "label": "Доступно"
+                    },
+                    "sessionEnding": {
+                        "label": "Завершено"
+                    },
+                    "fault": {
+                        "label": "Сбой"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Электрозаправка: приостановлено"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Разряжается"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Электромобиль: приостановлено"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

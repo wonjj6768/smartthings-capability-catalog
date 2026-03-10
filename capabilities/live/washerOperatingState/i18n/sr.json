@@ -1,0 +1,116 @@
+{
+    "tag": "sr",
+    "label": "Mašina za veš",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Vreme završetka",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Status uređaja",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Zaustavljeno"
+                    },
+                    "run": {
+                        "label": "Pranje"
+                    },
+                    "pause": {
+                        "label": "Pauzirano"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Mašina za veš",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "VI ispiranje"
+                    },
+                    "weightSensing": {
+                        "label": "Proveravanje težine"
+                    },
+                    "wash": {
+                        "label": "Pranje"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Sprečavanje gužvanja"
+                    },
+                    "delayWash": {
+                        "label": "Odlaganje završetka"
+                    },
+                    "none": {
+                        "label": "Ništa"
+                    },
+                    "airWash": {
+                        "label": "Pranje vazduhom"
+                    },
+                    "aIWash": {
+                        "label": "VI pranje"
+                    },
+                    "drying": {
+                        "label": "Sušenje"
+                    },
+                    "spin": {
+                        "label": "Centrifuga"
+                    },
+                    "aISpin": {
+                        "label": "VI centrifuga"
+                    },
+                    "cooling": {
+                        "label": "Hlađenje"
+                    },
+                    "preWash": {
+                        "label": "Pretpranje"
+                    },
+                    "finish": {
+                        "label": "Završeno"
+                    },
+                    "rinse": {
+                        "label": "Ispiranje"
+                    },
+                    "freezeProtection": {
+                        "label": "Zaštita od smrzavanja"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Status podržanog uređaja",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Zaustavljeno"
+                        },
+                        "run": {
+                            "label": "Pranje"
+                        },
+                        "pause": {
+                            "label": "Pauzirano"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

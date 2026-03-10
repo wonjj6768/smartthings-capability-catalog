@@ -1,0 +1,717 @@
+{
+    "id": "thermostat",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Thermostat",
+    "ephemeral": false,
+    "attributes": {
+        "coolingSetpoint": {
+            "schema": {
+                "title": "Temperature",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "unit": {
+                        "title": "TemperatureUnit",
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            },
+            "setter": "setCoolingSetpoint"
+        },
+        "coolingSetpointRange": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": [
+                            {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            },
+                            {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            }
+                        ],
+                        "minItems": 2,
+                        "maxItems": 2
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "heatingSetpoint": {
+            "schema": {
+                "title": "Temperature",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "unit": {
+                        "title": "TemperatureUnit",
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            },
+            "setter": "setHeatingSetpoint"
+        },
+        "heatingSetpointRange": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": [
+                            {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            },
+                            {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            }
+                        ],
+                        "minItems": 2,
+                        "maxItems": 2
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "schedule": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setSchedule"
+        },
+        "temperature": {
+            "schema": {
+                "title": "Temperature",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "unit": {
+                        "title": "TemperatureUnit",
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            }
+        },
+        "thermostatFanMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "ThermostatFanMode",
+                        "type": "string",
+                        "enum": [
+                            "auto",
+                            "circulate",
+                            "followschedule",
+                            "on"
+                        ]
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "supportedThermostatFanModes": {
+                                "type": "array",
+                                "items": {
+                                    "title": "ThermostatFanMode",
+                                    "type": "string",
+                                    "enum": [
+                                        "auto",
+                                        "circulate",
+                                        "followschedule",
+                                        "on"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setThermostatFanMode",
+            "enumCommands": [
+                {
+                    "command": "fanAuto",
+                    "value": "auto"
+                },
+                {
+                    "command": "fanCirculate",
+                    "value": "circulate"
+                },
+                {
+                    "command": "fanOn",
+                    "value": "on"
+                }
+            ]
+        },
+        "supportedThermostatFanModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "ThermostatFanMode",
+                            "type": "string",
+                            "enum": [
+                                "auto",
+                                "circulate",
+                                "followschedule",
+                                "on"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "ThermostatMode",
+                        "type": "string",
+                        "enum": [
+                            "antifreezing",
+                            "asleep",
+                            "auto",
+                            "autowitheco",
+                            "autowithreset",
+                            "autochangeover",
+                            "autochangeoveractive",
+                            "autocool",
+                            "autoheat",
+                            "auxheatonly",
+                            "auxiliaryemergencyheat",
+                            "away",
+                            "cool",
+                            "coolingfloorandcoldair",
+                            "comfort",
+                            "custom",
+                            "dayoff",
+                            "dryair",
+                            "eco",
+                            "emergency heat",
+                            "emergencyheat",
+                            "emergencyheatactive",
+                            "energysavecool",
+                            "energysaveheat",
+                            "fanonly",
+                            "frostguard",
+                            "furnace",
+                            "heat",
+                            "heatingoff",
+                            "home",
+                            "hotwateronly",
+                            "in",
+                            "manual",
+                            "moistair",
+                            "off",
+                            "on",
+                            "out",
+                            "radiatingfloor",
+                            "radiatingfloorandhotair",
+                            "resume",
+                            "rush hour",
+                            "rushhour",
+                            "schedule",
+                            "southernaway",
+                            "precooling",
+                            "lukewarm",
+                            "warm",
+                            "hot",
+                            "veryhot",
+                            "ondol",
+                            "bath",
+                            "iterativeReservation",
+                            "24hourReservation"
+                        ]
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "supportedThermostatModes": {
+                                "type": "array",
+                                "items": {
+                                    "title": "ThermostatMode",
+                                    "type": "string",
+                                    "enum": [
+                                        "antifreezing",
+                                        "asleep",
+                                        "auto",
+                                        "autowitheco",
+                                        "autowithreset",
+                                        "autochangeover",
+                                        "autochangeoveractive",
+                                        "autocool",
+                                        "autoheat",
+                                        "auxheatonly",
+                                        "auxiliaryemergencyheat",
+                                        "away",
+                                        "cool",
+                                        "coolingfloorandcoldair",
+                                        "comfort",
+                                        "custom",
+                                        "dayoff",
+                                        "dryair",
+                                        "eco",
+                                        "emergency heat",
+                                        "emergencyheat",
+                                        "emergencyheatactive",
+                                        "energysavecool",
+                                        "energysaveheat",
+                                        "fanonly",
+                                        "frostguard",
+                                        "furnace",
+                                        "heat",
+                                        "heatingoff",
+                                        "home",
+                                        "hotwateronly",
+                                        "in",
+                                        "manual",
+                                        "moistair",
+                                        "off",
+                                        "on",
+                                        "out",
+                                        "radiatingfloor",
+                                        "radiatingfloorandhotair",
+                                        "resume",
+                                        "rush hour",
+                                        "rushhour",
+                                        "schedule",
+                                        "southernaway",
+                                        "precooling",
+                                        "lukewarm",
+                                        "warm",
+                                        "hot",
+                                        "veryhot",
+                                        "ondol",
+                                        "bath",
+                                        "iterativeReservation",
+                                        "24hourReservation"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setThermostatMode",
+            "enumCommands": [
+                {
+                    "command": "auto",
+                    "value": "auto"
+                },
+                {
+                    "command": "cool",
+                    "value": "cool"
+                },
+                {
+                    "command": "emergencyHeat",
+                    "value": "emergency heat"
+                },
+                {
+                    "command": "heat",
+                    "value": "heat"
+                },
+                {
+                    "command": "off",
+                    "value": "off"
+                }
+            ]
+        },
+        "supportedThermostatModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "ThermostatMode",
+                            "type": "string",
+                            "enum": [
+                                "antifreezing",
+                                "asleep",
+                                "auto",
+                                "autowitheco",
+                                "autowithreset",
+                                "autochangeover",
+                                "autochangeoveractive",
+                                "autocool",
+                                "autoheat",
+                                "auxheatonly",
+                                "auxiliaryemergencyheat",
+                                "away",
+                                "cool",
+                                "coolingfloorandcoldair",
+                                "comfort",
+                                "custom",
+                                "dayoff",
+                                "dryair",
+                                "eco",
+                                "emergency heat",
+                                "emergencyheat",
+                                "emergencyheatactive",
+                                "energysavecool",
+                                "energysaveheat",
+                                "fanonly",
+                                "frostguard",
+                                "furnace",
+                                "heat",
+                                "heatingoff",
+                                "home",
+                                "hotwateronly",
+                                "in",
+                                "manual",
+                                "moistair",
+                                "off",
+                                "on",
+                                "out",
+                                "radiatingfloor",
+                                "radiatingfloorandhotair",
+                                "resume",
+                                "rush hour",
+                                "rushhour",
+                                "schedule",
+                                "southernaway",
+                                "precooling",
+                                "lukewarm",
+                                "warm",
+                                "hot",
+                                "veryhot",
+                                "ondol",
+                                "bath",
+                                "iterativeReservation",
+                                "24hourReservation"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "thermostatOperatingState": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "ThermostatOperatingState",
+                        "type": "string",
+                        "enum": [
+                            "cooling",
+                            "fan only",
+                            "heating",
+                            "idle",
+                            "pending cool",
+                            "pending heat",
+                            "vent economizer"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "thermostatSetpoint": {
+            "schema": {
+                "title": "Temperature",
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "unit": {
+                        "title": "TemperatureUnit",
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            }
+        },
+        "thermostatSetpointRange": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": [
+                            {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            },
+                            {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            }
+                        ],
+                        "minItems": 2,
+                        "maxItems": 2
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "auto": {
+            "arguments": [],
+            "name": "auto"
+        },
+        "cool": {
+            "arguments": [],
+            "name": "cool"
+        },
+        "emergencyHeat": {
+            "arguments": [],
+            "name": "emergencyHeat"
+        },
+        "fanAuto": {
+            "arguments": [],
+            "name": "fanAuto"
+        },
+        "fanCirculate": {
+            "arguments": [],
+            "name": "fanCirculate"
+        },
+        "fanOn": {
+            "arguments": [],
+            "name": "fanOn"
+        },
+        "heat": {
+            "arguments": [],
+            "name": "heat"
+        },
+        "off": {
+            "arguments": [],
+            "name": "off"
+        },
+        "setCoolingSetpoint": {
+            "arguments": [
+                {
+                    "name": "setpoint",
+                    "schema": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setCoolingSetpoint"
+        },
+        "setHeatingSetpoint": {
+            "arguments": [
+                {
+                    "name": "setpoint",
+                    "schema": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setHeatingSetpoint"
+        },
+        "setSchedule": {
+            "arguments": [
+                {
+                    "name": "schedule",
+                    "schema": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setSchedule"
+        },
+        "setThermostatFanMode": {
+            "arguments": [
+                {
+                    "name": "fanmode",
+                    "schema": {
+                        "title": "ThermostatFanMode",
+                        "type": "string",
+                        "enum": [
+                            "auto",
+                            "circulate",
+                            "followschedule",
+                            "on"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setThermostatFanMode"
+        },
+        "setThermostatMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "title": "ThermostatMode",
+                        "type": "string",
+                        "enum": [
+                            "antifreezing",
+                            "asleep",
+                            "auto",
+                            "autowitheco",
+                            "autowithreset",
+                            "autochangeover",
+                            "autochangeoveractive",
+                            "autocool",
+                            "autoheat",
+                            "auxheatonly",
+                            "auxiliaryemergencyheat",
+                            "away",
+                            "cool",
+                            "coolingfloorandcoldair",
+                            "comfort",
+                            "custom",
+                            "dayoff",
+                            "dryair",
+                            "eco",
+                            "emergency heat",
+                            "emergencyheat",
+                            "emergencyheatactive",
+                            "energysavecool",
+                            "energysaveheat",
+                            "fanonly",
+                            "frostguard",
+                            "furnace",
+                            "heat",
+                            "heatingoff",
+                            "home",
+                            "hotwateronly",
+                            "in",
+                            "manual",
+                            "moistair",
+                            "off",
+                            "on",
+                            "out",
+                            "radiatingfloor",
+                            "radiatingfloorandhotair",
+                            "resume",
+                            "rush hour",
+                            "rushhour",
+                            "schedule",
+                            "southernaway",
+                            "precooling",
+                            "lukewarm",
+                            "warm",
+                            "hot",
+                            "veryhot",
+                            "ondol",
+                            "bath",
+                            "iterativeReservation",
+                            "24hourReservation"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setThermostatMode"
+        }
+    }
+}

@@ -1,0 +1,116 @@
+{
+    "tag": "sv",
+    "label": "Tvättmaskin",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Tid för slutförande",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Enhetsstatus",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stoppat"
+                    },
+                    "run": {
+                        "label": "Tvätta"
+                    },
+                    "pause": {
+                        "label": "Pausad"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Tvättmaskin",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI-sköljning"
+                    },
+                    "weightSensing": {
+                        "label": "Kontrollerar vikt"
+                    },
+                    "wash": {
+                        "label": "Tvätta"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Skrynkelskydd"
+                    },
+                    "delayWash": {
+                        "label": "Skjut upp avslutning"
+                    },
+                    "none": {
+                        "label": "Inget"
+                    },
+                    "airWash": {
+                        "label": "Varmluftstvätt"
+                    },
+                    "aIWash": {
+                        "label": "AI-tvätt"
+                    },
+                    "drying": {
+                        "label": "Torkar"
+                    },
+                    "spin": {
+                        "label": "Centrifugera"
+                    },
+                    "aISpin": {
+                        "label": "AI-centrifugering"
+                    },
+                    "cooling": {
+                        "label": "Svalnar"
+                    },
+                    "preWash": {
+                        "label": "Förtvätt"
+                    },
+                    "finish": {
+                        "label": "Klar"
+                    },
+                    "rinse": {
+                        "label": "Sköljer"
+                    },
+                    "freezeProtection": {
+                        "label": "Frysskydd"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Maskinstatus som stöds",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{attribute}} för {{device.label}} var {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Stoppat"
+                        },
+                        "run": {
+                            "label": "Tvätta"
+                        },
+                        "pause": {
+                            "label": "Pausad"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

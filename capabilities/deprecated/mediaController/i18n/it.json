@@ -1,0 +1,31 @@
+{
+    "tag": "it",
+    "label": "Media Controller",
+    "description": "Allows for the control of a media controller device",
+    "attributes": {
+        "currentActivity": {
+            "label": "Attività corrente",
+            "description": "The currently active activity on the media controller",
+            "displayTemplate": "{{attribute}} di {{device.label}} era: {{value}}",
+            "i18n": {}
+        },
+        "activities": {
+            "label": "Attività",
+            "description": "A list of all of the configured activities on the media controller",
+            "displayTemplate": "{{attribute}} di {{device.label}} è stato aggiornato",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "startActivity": {
+            "label": "startActivity",
+            "description": "Start an activity",
+            "arguments": {
+                "activityId": {
+                    "i18n": {},
+                    "description": "The identification number of the activity to start"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "tr",
+    "label": "Durum",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Durum",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Çalışıyor"
+                    },
+                    "stopped": {
+                        "label": "Durduruldu"
+                    },
+                    "paused": {
+                        "label": "Durakltldı"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Tamamlanamadı"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Başlatılamadı"
+                    },
+                    "standby": {
+                        "label": "Bekleme"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "İşlem yapılamadı"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Sürdür",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Durdur",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Başla",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Duraklat",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

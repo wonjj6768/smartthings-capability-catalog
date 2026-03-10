@@ -1,0 +1,53 @@
+{
+    "tag": "nb",
+    "label": "Luftfuktermodus",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Luftfuktermodus",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Automatisk"
+                    },
+                    "high": {
+                        "label": "Høy"
+                    },
+                    "low": {
+                        "label": "Lav"
+                    },
+                    "medium": {
+                        "label": "Middels"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Automatisk"
+                        },
+                        "high": {
+                            "label": "Høy"
+                        },
+                        "low": {
+                            "label": "Lav"
+                        },
+                        "medium": {
+                            "label": "Middels"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

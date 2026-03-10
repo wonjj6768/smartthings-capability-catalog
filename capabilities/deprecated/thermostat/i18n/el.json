@@ -1,0 +1,461 @@
+{
+    "tag": "el",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "Εύρος καθορισμένων τιμών θερμοστάτη",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "Εύρος καθορισμένων τιμών θέρμανσης",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Ρύθμιση θερμοκρασίας",
+            "description": "The current setpoint value",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "Υποστηριζόμενες λειτουργίες ανεμιστήρα θερμοστάτη",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "Πρόγραμμα",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν ενημερωμένο",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "Εύρος καθορισμένων τιμών ψύξης",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Θερμοκρασία θέρμανσης",
+            "description": "The current heating setpoint",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Θερμοκρασία ψύξης",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Κατάσταση",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Αδρανής"
+                    },
+                    "pending heat": {
+                        "label": "Θέρμανση σε εκκρεμότητα"
+                    },
+                    "vent economizer": {
+                        "label": "Εξοικονομητής αεραγωγού"
+                    },
+                    "cooling": {
+                        "label": "Ψύξη"
+                    },
+                    "pending cool": {
+                        "label": "Ψύξη σε εκκρεμότητα"
+                    },
+                    "fan only": {
+                        "label": "Μόνο ανεμιστήρας"
+                    },
+                    "heating": {
+                        "label": "Θέρμανση"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "Θερμοκρασία",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Λειτουργία ανεμιστήρα",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Πρόγραμμα"
+                    },
+                    "auto": {
+                        "label": "Αυτόματα"
+                    },
+                    "circulate": {
+                        "label": "Κυκλοφορία"
+                    },
+                    "on": {
+                        "label": "Ενεργοποίηση"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Λειτουργία θερμοστάτη",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Ζέστη"
+                    },
+                    "autowithreset": {
+                        "label": "Αυτόματα με επαναφορά"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Η αυτόματη εναλλαγή είναι ενεργή"
+                    },
+                    "auto": {
+                        "label": "Αυτόματα"
+                    },
+                    "away": {
+                        "label": "Εκτός"
+                    },
+                    "furnace": {
+                        "label": "Καυστήρας"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Υγρός αέρας"
+                    },
+                    "manual": {
+                        "label": "Χειροκίνητα"
+                    },
+                    "out": {
+                        "label": "Εξωτερικός χώρος"
+                    },
+                    "eco": {
+                        "label": "Eco"
+                    },
+                    "energysavecool": {
+                        "label": "Ψύξη με εξοικονόμηση ενέργειας"
+                    },
+                    "autoheat": {
+                        "label": "Αυτόματη θέρμανση"
+                    },
+                    "rush hour": {
+                        "label": "Ώρα αιχμής"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Κοιμισμέν."
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Απενεργοποίηση θέρμανσης"
+                    },
+                    "dryair": {
+                        "label": "Ξηρός αέρας"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Αυτόματα με eco"
+                    },
+                    "resume": {
+                        "label": "Συνέχεια"
+                    },
+                    "emergency heat": {
+                        "label": "Θερμότητα έκτακτης ανάγκης"
+                    },
+                    "in": {
+                        "label": "Εσωτερικός χώρος"
+                    },
+                    "cool": {
+                        "label": "Κρύο"
+                    },
+                    "custom": {
+                        "label": "Προσαρμοσμένη"
+                    },
+                    "dayoff": {
+                        "label": "Ρεπό"
+                    },
+                    "energysaveheat": {
+                        "label": "Θέρμανση με εξοικονόμηση ενέργειας"
+                    },
+                    "off": {
+                        "label": "Ανενεργό"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Αυτόματη ψύξη"
+                    },
+                    "schedule": {
+                        "label": "Προγραμματισμένο"
+                    },
+                    "fanonly": {
+                        "label": "Μόνο ανεμιστήρας"
+                    },
+                    "autochangeover": {
+                        "label": "Αυτόματη εναλλαγή"
+                    },
+                    "frostguard": {
+                        "label": "Προστασία από παγετό"
+                    },
+                    "southernaway": {
+                        "label": "Southern away"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Υποστηριζόμενες λειτουργίες θερμοστάτη",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "Το στοιχείο «{{attribute}}» της συσκευής {{device.label}} ήταν: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Λειτουργία ανεμιστήρα",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Πρόγραμμα"
+                        },
+                        "auto": {
+                            "label": "Αυτόματα"
+                        },
+                        "circulate": {
+                            "label": "Κυκλοφορία"
+                        },
+                        "on": {
+                            "label": "Ενεργοποίηση"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Θερμοκρασία ψύξης",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Θερμοκρασία θέρμανσης",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Λειτουργία",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Ζέστη"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Η αυτόματη εναλλαγή είναι ενεργή"
+                        },
+                        "autowithreset": {
+                            "label": "Αυτόματα με επαναφορά"
+                        },
+                        "auto": {
+                            "label": "Αυτόματα"
+                        },
+                        "away": {
+                            "label": "Εκτός"
+                        },
+                        "furnace": {
+                            "label": "Καυστήρας"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Υγρός αέρας"
+                        },
+                        "manual": {
+                            "label": "Χειροκίνητα"
+                        },
+                        "out": {
+                            "label": "Εξωτερικός χώρος"
+                        },
+                        "eco": {
+                            "label": "Eco"
+                        },
+                        "energysavecool": {
+                            "label": "Ψύξη με εξοικονόμηση ενέργειας"
+                        },
+                        "autoheat": {
+                            "label": "Αυτόματη θέρμανση"
+                        },
+                        "rush hour": {
+                            "label": "Ώρα αιχμής"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Ώρα αιχμής"
+                        },
+                        "asleep": {
+                            "label": "Κοιμισμέν."
+                        },
+                        "emergencyheat": {
+                            "label": "Θερμότητα έκτακτης ανάγκης"
+                        },
+                        "heatingoff": {
+                            "label": "Απενεργοποίηση θέρμανσης"
+                        },
+                        "dryair": {
+                            "label": "Ξηρός αέρας"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Αυτόματα με eco"
+                        },
+                        "resume": {
+                            "label": "Συνέχεια"
+                        },
+                        "emergency heat": {
+                            "label": "Θερμότητα έκτακτης ανάγκης"
+                        },
+                        "in": {
+                            "label": "Εσωτερικός χώρος"
+                        },
+                        "cool": {
+                            "label": "Κρύο"
+                        },
+                        "dayoff": {
+                            "label": "Ρεπό"
+                        },
+                        "custom": {
+                            "label": "Προσαρμοσμένη"
+                        },
+                        "energysaveheat": {
+                            "label": "Θέρμανση με εξοικονόμηση ενέργειας"
+                        },
+                        "off": {
+                            "label": "Ανενεργό"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Αυτόματη ψύξη"
+                        },
+                        "schedule": {
+                            "label": "Προγραμματισμένο"
+                        },
+                        "hotwateronly": {
+                            "label": "Μόνο ζεστό νερό"
+                        },
+                        "antifreezing": {
+                            "label": "Προστασία από παγετό"
+                        },
+                        "fanonly": {
+                            "label": "Μόνο ανεμιστήρας"
+                        },
+                        "autochangeover": {
+                            "label": "Αυτόματη εναλλαγή"
+                        },
+                        "frostguard": {
+                            "label": "Προστασία από παγετό"
+                        },
+                        "southernaway": {
+                            "label": "Southern away"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

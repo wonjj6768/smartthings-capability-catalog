@@ -1,0 +1,47 @@
+{
+    "tag": "ru",
+    "label": "Повторить",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "Повторить",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{attribute}} на {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Все"
+                    },
+                    "one": {
+                        "label": "Один"
+                    },
+                    "off": {
+                        "label": "Выключено"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Все"
+                        },
+                        "one": {
+                            "label": "Один"
+                        },
+                        "off": {
+                            "label": "Выключено"
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

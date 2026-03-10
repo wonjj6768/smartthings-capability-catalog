@@ -1,0 +1,71 @@
+{
+    "tag": "iw",
+    "label": "סטאטוס",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "סטאטוס",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "מופעל"
+                    },
+                    "stopped": {
+                        "label": "מופסק"
+                    },
+                    "paused": {
+                        "label": "מושהה"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "לא ניתן להשלים"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "לא ניתן להפעיל את"
+                    },
+                    "standby": {
+                        "label": "בהמתנה"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "לא ניתן לבצע פעולה"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "המשך",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "עצור",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "התחל",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "השהה",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

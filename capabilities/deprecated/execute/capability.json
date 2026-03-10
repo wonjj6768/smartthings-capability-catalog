@@ -1,0 +1,55 @@
+{
+    "id": "execute",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Execute",
+    "ephemeral": false,
+    "attributes": {
+        "data": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": true
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "actedOnBy": [
+                "execute"
+            ]
+        }
+    },
+    "commands": {
+        "execute": {
+            "arguments": [
+                {
+                    "name": "command",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "args",
+                    "schema": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    },
+                    "optional": true
+                }
+            ],
+            "name": "execute"
+        }
+    }
+}

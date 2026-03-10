@@ -1,0 +1,83 @@
+{
+    "tag": "km-KH",
+    "label": "ទម្រង់​ប្រតិបត្តិការ",
+    "description": "Allows for setting the operation mode on a pump.",
+    "attributes": {
+        "operationMode": {
+            "label": "Operation Mode",
+            "description": "The operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "Normal"
+                    },
+                    "localSetting": {
+                        "label": "localSetting"
+                    },
+                    "maximum": {
+                        "label": "Maximum"
+                    },
+                    "minimum": {
+                        "label": "Minimum"
+                    }
+                }
+            }
+        },
+        "supportedOperationModes": {
+            "label": "supported operation modes",
+            "description": "Supported operation modes for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "currentOperationMode": {
+            "label": "ទម្រង់​ប្រតិបត្តិការ",
+            "description": "The current effective operation mode of the pump",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "ធម្មតា"
+                    },
+                    "localSetting": {
+                        "label": "ក្នុង​ស្រុក"
+                    },
+                    "maximum": {
+                        "label": "អតិបរមា"
+                    },
+                    "minimum": {
+                        "label": "អប្បបរមា"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setOperationMode": {
+            "label": "setOperationMode",
+            "description": "Set the operation mode",
+            "arguments": {
+                "operationMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "ធម្មតា"
+                        },
+                        "localSetting": {
+                            "label": "ក្នុង​ស្រុក"
+                        },
+                        "maximum": {
+                            "label": "អតិបរមា"
+                        },
+                        "minimum": {
+                            "label": "អប្បបរមា"
+                        },
+                        "local": {
+                            "label": "ក្នុង​ស្រុក"
+                        }
+                    },
+                    "description": "The operation mode to set the device to"
+                }
+            }
+        }
+    }
+}

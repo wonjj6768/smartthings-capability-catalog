@@ -1,0 +1,152 @@
+{
+    "tag": "si",
+    "label": "පංකා දෝලනය",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "පංකා දෝලනය",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "සියල්ල"
+                    },
+                    "individual": {
+                        "label": "තනි"
+                    },
+                    "indirect": {
+                        "label": "වක්‍ර"
+                    },
+                    "wide": {
+                        "label": "පුළුල්"
+                    },
+                    "direct": {
+                        "label": "ඍජු"
+                    },
+                    "mid": {
+                        "label": "මැද"
+                    },
+                    "vertical": {
+                        "label": "සිරස්"
+                    },
+                    "off": {
+                        "label": "ක්‍රියා විරහිතයි"
+                    },
+                    "horizontal": {
+                        "label": "තිරස්"
+                    },
+                    "fixedLeft": {
+                        "label": "වම"
+                    },
+                    "swing": {
+                        "label": "පැද්දීම"
+                    },
+                    "rightZone": {
+                        "label": "දකුණු කලාපය"
+                    },
+                    "far": {
+                        "label": "දිගු"
+                    },
+                    "spot": {
+                        "label": "තැන"
+                    },
+                    "fixedRight": {
+                        "label": "දකුණ"
+                    },
+                    "fixedCenter": {
+                        "label": "මැද"
+                    },
+                    "fixed": {
+                        "label": "විසඳා ඇත"
+                    },
+                    "leftZone": {
+                        "label": "වම් කලාපය"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "සියල්ල"
+                        },
+                        "wide": {
+                            "label": "පුළුල්"
+                        },
+                        "individual": {
+                            "label": "තනි"
+                        },
+                        "indirect": {
+                            "label": "වක්‍ර"
+                        },
+                        "direct": {
+                            "label": "ඍජු"
+                        },
+                        "vertcal": {
+                            "label": "සිරස්"
+                        },
+                        "mid": {
+                            "label": "මැද"
+                        },
+                        "vertical": {
+                            "label": "සිරස්"
+                        },
+                        "off": {
+                            "label": "ක්‍රියා විරහිතයි"
+                        },
+                        "fixedLeft": {
+                            "label": "වම"
+                        },
+                        "horizontal": {
+                            "label": "තිරස්"
+                        },
+                        "swing": {
+                            "label": "පැද්දීම"
+                        },
+                        "rightZone": {
+                            "label": "දකුණු කලාපය"
+                        },
+                        "far": {
+                            "label": "දිගු"
+                        },
+                        "spot": {
+                            "label": "තැන"
+                        },
+                        "fixedRight": {
+                            "label": "දකුණ"
+                        },
+                        "fixedCenter": {
+                            "label": "මැද"
+                        },
+                        "fixed": {
+                            "label": "විසඳා ඇත"
+                        },
+                        "leftZone": {
+                            "label": "වම් කලාපය"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

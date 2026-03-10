@@ -1,0 +1,44 @@
+{
+    "tag": "nb",
+    "label": "Karbonmonoksidnivå",
+    "description": "Get the health concern level from a carbon monoxide sensor",
+    "attributes": {
+        "carbonMonoxideHealthConcern": {
+            "label": "Karbonmonoksidnivå",
+            "description": "The current health concern level due to carbon monoxide.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "veryUnhealthy": {
+                        "label": "Svært usunn"
+                    },
+                    "slightlyUnhealthy": {
+                        "label": "Litt usunn"
+                    },
+                    "unhealthy": {
+                        "label": "Usunn"
+                    },
+                    "hazardous": {
+                        "label": "Farlig"
+                    },
+                    "good": {
+                        "label": "Bra"
+                    },
+                    "unknown": {
+                        "label": "Ukjent"
+                    },
+                    "moderate": {
+                        "label": "Moderat"
+                    }
+                }
+            }
+        },
+        "supportedCarbonMonoxideValues": {
+            "label": "Supported carbon monoxide values",
+            "description": "The list of carbon monoxide health concern values that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "sv",
+    "label": "Ersättning av förbrukningsvara",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Ersättning av förbrukningsvara",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Filtrera"
+                    },
+                    "diffuser": {
+                        "label": "Diffusor"
+                    },
+                    "desiccant": {
+                        "label": "Torkmedel"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Sista bytesdatum",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Återställ",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

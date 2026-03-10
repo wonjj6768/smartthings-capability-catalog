@@ -1,0 +1,53 @@
+{
+    "tag": "tk",
+    "label": "Şemal tertibi",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "Şemal tertibi",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "Uky şemaly"
+                    },
+                    "noWind": {
+                        "label": "Ýapyk"
+                    },
+                    "naturalWind": {
+                        "label": "Tebigy şemal"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "Uky şemaly"
+                        },
+                        "noWind": {
+                            "label": "Ýapyk"
+                        },
+                        "naturalWind": {
+                            "label": "Tebigy şemal"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

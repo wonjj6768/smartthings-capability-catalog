@@ -1,0 +1,41 @@
+{
+    "tag": "cs",
+    "label": "Náhodně",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Náhodně",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Vypnuto"
+                    },
+                    "enabled": {
+                        "label": "Zapnuto"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Vypnuto"
+                        },
+                        "enabled": {
+                            "label": "Zapnuto"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

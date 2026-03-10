@@ -1,0 +1,53 @@
+{
+    "tag": "lt",
+    "label": "Vėjo režimas",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "Vėjo režimas",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "Miego vėjas"
+                    },
+                    "noWind": {
+                        "label": "Išjungta"
+                    },
+                    "naturalWind": {
+                        "label": "Natūralus vėjas"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "Miego vėjas"
+                        },
+                        "noWind": {
+                            "label": "Išjungta"
+                        },
+                        "naturalWind": {
+                            "label": "Natūralus vėjas"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

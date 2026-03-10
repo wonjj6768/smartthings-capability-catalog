@@ -1,0 +1,47 @@
+{
+    "tag": "sk",
+    "label": "Opakovať",
+    "description": "Allows for the control of the media playback repeat.",
+    "attributes": {
+        "playbackRepeatMode": {
+            "label": "Opakovať",
+            "description": "The current mode of the playback repeat mode, \"all\", \"off\" or \"one\"",
+            "displayTemplate": "{{attribute}} zariadenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Všetky"
+                    },
+                    "one": {
+                        "label": "Jeden"
+                    },
+                    "off": {
+                        "label": "Vyp."
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackRepeatMode": {
+            "label": "setPlaybackRepeatMode",
+            "description": "Set the playback repeat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Všetky"
+                        },
+                        "one": {
+                            "label": "Jeden"
+                        },
+                        "off": {
+                            "label": "Vyp."
+                        }
+                    },
+                    "description": "Mode to which to the playback repeat mode should be set, \"all\", \"off\" or \"one\""
+                }
+            }
+        }
+    }
+}

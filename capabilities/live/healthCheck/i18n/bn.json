@@ -1,0 +1,56 @@
+{
+    "tag": "bn",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "চেকের মধ্যবর্তী বিরতি",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}} সেকেন্ড৷",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "স্বাস্থ্যের অবস্থা",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "অফলাইন"
+                    },
+                    "online": {
+                        "label": "অনলাইন"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "ডিভাইস ঘড়ি-ডিভাইস স্ট্যাটাস",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{device.label}} এর {{attribute}} ছিল: {{value}}",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "অফলাইন"
+                    },
+                    "online": {
+                        "label": "অনলাইন"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

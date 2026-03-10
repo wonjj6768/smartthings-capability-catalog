@@ -1,0 +1,71 @@
+{
+    "tag": "th",
+    "label": "ม่านหน้าต่าง",
+    "description": "Allows for the control of the window shade.",
+    "attributes": {
+        "supportedWindowShadeCommands": {
+            "label": "supportedWindowShadeCommands",
+            "description": "Window shade commands supported by this instance of Window Shade",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {
+                "value": {
+                    "close": {
+                        "label": "close"
+                    },
+                    "open": {
+                        "label": "open"
+                    },
+                    "pause": {
+                        "label": "pause"
+                    }
+                }
+            }
+        },
+        "windowShade": {
+            "label": "ม่านหน้าต่าง",
+            "displayTemplate": "{{attribute}} {{device.label}} คือ {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "closing": {
+                        "label": "กำลังปิด…"
+                    },
+                    "partially open": {
+                        "label": "เปิดบางส่วน"
+                    },
+                    "closed": {
+                        "label": "ปิดแล้ว"
+                    },
+                    "opening": {
+                        "label": "กำลังเปิด…"
+                    },
+                    "open": {
+                        "label": "เปิด"
+                    },
+                    "unknown": {
+                        "label": "ไม่ทราบ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "close": {
+            "label": "ปิด",
+            "description": "Close the window shade",
+            "arguments": {}
+        },
+        "open": {
+            "label": "เปิด",
+            "description": "Open the window shade",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "พัก",
+            "description": "Pause opening or closing the window shade",
+            "arguments": {}
+        }
+    }
+}

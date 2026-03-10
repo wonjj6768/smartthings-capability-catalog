@@ -1,0 +1,41 @@
+{
+    "tag": "et-EE",
+    "label": "Juhuesitus",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Juhuesitus",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "Seadme {{device.label}} {{attribute}} oli {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Väljas"
+                    },
+                    "enabled": {
+                        "label": "Sees"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Väljas"
+                        },
+                        "enabled": {
+                            "label": "Sees"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

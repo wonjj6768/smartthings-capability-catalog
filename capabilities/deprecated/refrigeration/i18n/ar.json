@@ -1,0 +1,81 @@
+{
+    "tag": "ar",
+    "label": "قوة التبريد",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "تذويب الثلج",
+            "description": "Status of the defrost",
+            "displayTemplate": "{{attribute}} لـ {{device.label}} هي: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "التبريد السريع",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "{{attribute}} لـ {{device.label}} هي: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "التجميد السريع",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "{{attribute}} لـ {{device.label}} هي: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "قوة التبريد",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "قوة التبريد",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "إيقاف التشغيل"
+                        },
+                        "on": {
+                            "label": "قيد التشغيل"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

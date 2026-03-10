@@ -1,0 +1,44 @@
+{
+    "tag": "es-US",
+    "label": "Sustitución de consumibles",
+    "description": "Allows consumable management",
+    "attributes": {
+        "lifespan": {
+            "label": "lifespan",
+            "description": "How long the consumable can be used",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "type": {
+            "label": "Sustitución de consumibles",
+            "description": "What type of consumable it is",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "filter": {
+                        "label": "Filtrar"
+                    },
+                    "diffuser": {
+                        "label": "Difusor"
+                    },
+                    "desiccant": {
+                        "label": "Desecante"
+                    }
+                }
+            }
+        },
+        "startDate": {
+            "label": "Fecha de la última sustitución",
+            "description": "When the consumable was started using",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "reset": {
+            "label": "Restablecer",
+            "description": "Reset start date",
+            "arguments": {}
+        }
+    }
+}

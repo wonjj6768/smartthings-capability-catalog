@@ -1,0 +1,50 @@
+{
+    "tag": "pl",
+    "label": "Typ alarmu",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Typ alarmu",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Syrena"
+                    },
+                    "strobe": {
+                        "label": "Stroboskop"
+                    },
+                    "off": {
+                        "label": "Wyłączone"
+                    },
+                    "both": {
+                        "label": "Syrena i stroboskop"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Syrena",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Stroboskop",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Wyłączone",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Syrena i stroboskop",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

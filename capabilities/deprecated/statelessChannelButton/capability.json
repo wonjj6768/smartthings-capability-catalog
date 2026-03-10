@@ -1,0 +1,45 @@
+{
+    "id": "statelessChannelButton",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Stateless Channel Button",
+    "ephemeral": false,
+    "attributes": {
+        "availableChannelButtons": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "channelUp",
+                                "channelDown"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setButton": {
+            "arguments": [
+                {
+                    "name": "button",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "channelUp",
+                            "channelDown"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setButton"
+        }
+    }
+}

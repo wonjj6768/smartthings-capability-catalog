@@ -1,0 +1,95 @@
+{
+    "tag": "zh-CN",
+    "label": "Wifi Mesh Router",
+    "description": "Allows for basic control of a mesh router",
+    "attributes": {
+        "disconnectedRouterCount": {
+            "label": "断开连接的路由器计数",
+            "description": "A numeric representation of the quantity of disconnected routers in the mesh network",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "wifiGuestNetworkStatus": {
+            "label": "Wifi 访客网络状态",
+            "description": "The current state of the guest network.  Possible values are \"enabled\", \"disabled\", and \"not configured\"",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "disabled"
+                    },
+                    "not configured": {
+                        "label": "not configured"
+                    },
+                    "enabled": {
+                        "label": "enabled"
+                    }
+                }
+            }
+        },
+        "connectedRouterCount": {
+            "label": "已连接的路由器计数",
+            "description": "A numeric representation of the quantity of connected routers in the mesh network",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "connectedDeviceCount": {
+            "label": "已连接的设备计数",
+            "description": "A numeric representation of the quantity of connected WiFi devices in the network",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "wifiNetworkName": {
+            "label": "Wifi 网络名称",
+            "description": "A string representation of the primary WiFi network name",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "wifiGuestNetworkName": {
+            "label": "Wifi 访客网络名称",
+            "description": "A string representation of the guest WiFi network name",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {}
+        },
+        "wifiNetworkStatus": {
+            "label": "Wifi 网络状态",
+            "description": "The current state of the primary network.  Possible values are \"enabled\", \"disabled\", and \"not configured\"",
+            "displayTemplate": "{{device.label}} 的 {{attribute}} 是 {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "disabled"
+                    },
+                    "not configured": {
+                        "label": "not configured"
+                    },
+                    "enabled": {
+                        "label": "enabled"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "enableWifiGuestNetwork": {
+            "label": "enableWifiGuestNetwork",
+            "description": "Enable the guest WiFi network",
+            "arguments": {}
+        },
+        "disableWifiNetwork": {
+            "label": "disableWifiNetwork",
+            "description": "Disable the primary WiFi network",
+            "arguments": {}
+        },
+        "enableWifiNetwork": {
+            "label": "enableWifiNetwork",
+            "description": "Enable the primary WiFi network",
+            "arguments": {}
+        },
+        "disableWifiGuestNetwork": {
+            "label": "disableWifiGuestNetwork",
+            "description": "Disable the guest WiFi network",
+            "arguments": {}
+        }
+    }
+}

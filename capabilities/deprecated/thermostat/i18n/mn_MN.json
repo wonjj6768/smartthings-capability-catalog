@@ -1,0 +1,461 @@
+{
+    "tag": "mn-MN",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Температурыг тохируул",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Халаах температур",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Хөргөх температур",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Төлөв",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Сул зогсолт"
+                    },
+                    "pending heat": {
+                        "label": "Халж байна"
+                    },
+                    "vent economizer": {
+                        "label": "Салхивч хэмнэгч"
+                    },
+                    "cooling": {
+                        "label": "Хөргөлт"
+                    },
+                    "pending cool": {
+                        "label": "Хөрж байна"
+                    },
+                    "fan only": {
+                        "label": "Зөвхөн сэнс"
+                    },
+                    "heating": {
+                        "label": "Халаалт"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Сэнсний горим",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Хуваарь"
+                    },
+                    "auto": {
+                        "label": "Автомат"
+                    },
+                    "circulate": {
+                        "label": "Эргэлдэх"
+                    },
+                    "on": {
+                        "label": "Идэвхтэй"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Термостат горим",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Халуун"
+                    },
+                    "autowithreset": {
+                        "label": "Дахин тохируулсан автомат"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Автоматаар солих идэвхтэй"
+                    },
+                    "auto": {
+                        "label": "Автомат"
+                    },
+                    "away": {
+                        "label": "Гадуур"
+                    },
+                    "furnace": {
+                        "label": "Зуух"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Чийглэг агаар"
+                    },
+                    "manual": {
+                        "label": "Гараар"
+                    },
+                    "out": {
+                        "label": "Холдуулах"
+                    },
+                    "eco": {
+                        "label": "Eко"
+                    },
+                    "energysavecool": {
+                        "label": "Эрчим хүч хэмнэх сэрүүн"
+                    },
+                    "autoheat": {
+                        "label": "Автомат халаалт"
+                    },
+                    "rush hour": {
+                        "label": "Ачаалалтай цаг"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Унтах"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Халаалт унтарлаа"
+                    },
+                    "dryair": {
+                        "label": "Хуурай агаар"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Экотой автомат"
+                    },
+                    "resume": {
+                        "label": "Үргэлжлүүлэх"
+                    },
+                    "emergency heat": {
+                        "label": "Яаралтай халах"
+                    },
+                    "in": {
+                        "label": "Ойртуулах"
+                    },
+                    "cool": {
+                        "label": "Хөрсөн"
+                    },
+                    "custom": {
+                        "label": "Дурын"
+                    },
+                    "dayoff": {
+                        "label": "Амралтын өдөр"
+                    },
+                    "energysaveheat": {
+                        "label": "Эрчим хүч хэмнэх дулаан"
+                    },
+                    "off": {
+                        "label": "Унтраах"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Автомат хөргөлт"
+                    },
+                    "schedule": {
+                        "label": "Товлосон"
+                    },
+                    "fanonly": {
+                        "label": "Зөвхөн сэнс"
+                    },
+                    "autochangeover": {
+                        "label": "Автоматаар солих"
+                    },
+                    "frostguard": {
+                        "label": "Хүйтэн хамгаалагч"
+                    },
+                    "southernaway": {
+                        "label": "Өмнөд зайтай"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Дэмжигдсэн термостатын горимууд",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Сэнсний горим",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Хуваарь"
+                        },
+                        "auto": {
+                            "label": "Автомат"
+                        },
+                        "circulate": {
+                            "label": "Эргэлдэх"
+                        },
+                        "on": {
+                            "label": "Идэвхтэй"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Хөргөх температур",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Халаах температур",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Горим",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Халуун"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Автоматаар солих идэвхтэй"
+                        },
+                        "autowithreset": {
+                            "label": "Дахин тохируулсан автомат"
+                        },
+                        "auto": {
+                            "label": "Автомат"
+                        },
+                        "away": {
+                            "label": "Гадуур"
+                        },
+                        "furnace": {
+                            "label": "Зуух"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Чийглэг агаар"
+                        },
+                        "manual": {
+                            "label": "Гараар"
+                        },
+                        "out": {
+                            "label": "Холдуулах"
+                        },
+                        "eco": {
+                            "label": "Eко"
+                        },
+                        "energysavecool": {
+                            "label": "Эрчим хүч хэмнэх сэрүүн"
+                        },
+                        "autoheat": {
+                            "label": "Автомат халаалт"
+                        },
+                        "rush hour": {
+                            "label": "Ачаалалтай цаг"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Ачаалалтай цаг"
+                        },
+                        "asleep": {
+                            "label": "Унтах"
+                        },
+                        "emergencyheat": {
+                            "label": "Яаралтай халах"
+                        },
+                        "heatingoff": {
+                            "label": "Халаалт унтарлаа"
+                        },
+                        "dryair": {
+                            "label": "Хуурай агаар"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Экотой автомат"
+                        },
+                        "resume": {
+                            "label": "Үргэлжлүүлэх"
+                        },
+                        "emergency heat": {
+                            "label": "Яаралтай халах"
+                        },
+                        "in": {
+                            "label": "Ойртуулах"
+                        },
+                        "cool": {
+                            "label": "Хөрсөн"
+                        },
+                        "dayoff": {
+                            "label": "Амралтын өдөр"
+                        },
+                        "custom": {
+                            "label": "Дурын"
+                        },
+                        "energysaveheat": {
+                            "label": "Эрчим хүч хэмнэх дулаан"
+                        },
+                        "off": {
+                            "label": "Унтраах"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Автомат хөргөлт"
+                        },
+                        "schedule": {
+                            "label": "Товлосон"
+                        },
+                        "hotwateronly": {
+                            "label": "Зөвхөн халуун ус"
+                        },
+                        "antifreezing": {
+                            "label": "Хөлдөлтийн эсрэг"
+                        },
+                        "fanonly": {
+                            "label": "Зөвхөн сэнс"
+                        },
+                        "autochangeover": {
+                            "label": "Автоматаар солих"
+                        },
+                        "frostguard": {
+                            "label": "Хүйтэн хамгаалагч"
+                        },
+                        "southernaway": {
+                            "label": "Өмнөд зайтай"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

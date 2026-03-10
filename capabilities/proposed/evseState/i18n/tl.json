@@ -1,0 +1,122 @@
+{
+    "tag": "tl",
+    "label": "Estado ng EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Estado ng EV supply",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Pinagana ang pag-charge"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Pinagana ang pag-discharge"
+                    },
+                    "disabledError": {
+                        "label": "Error"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Error sa diagnostics"
+                    },
+                    "disabled": {
+                        "label": "Hindi pinagana"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Pantukoy ng fault",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Lagpas sa temperatura"
+                    },
+                    "emergencyStop": {
+                        "label": "Emergency stop"
+                    },
+                    "other": {
+                        "label": "Iba pa"
+                    },
+                    "contactWetFailure": {
+                        "label": "Wet failure sa contact"
+                    },
+                    "overCurrent": {
+                        "label": "Lagpas sa current"
+                    },
+                    "powerQuality": {
+                        "label": "Kalidad ng power"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Live/neutral na pag-swap"
+                    },
+                    "contactDryFailure": {
+                        "label": "Dry failure sa contact"
+                    },
+                    "underVoltage": {
+                        "label": "Kulang sa boltahe"
+                    },
+                    "groundFault": {
+                        "label": "Ground fault"
+                    },
+                    "powerLoss": {
+                        "label": "Walang power"
+                    },
+                    "eVDisconnected": {
+                        "label": "Nadiskonekta ang EV"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Short circuit sa pilot"
+                    },
+                    "overVoltage": {
+                        "label": "Lagpas sa boltahe"
+                    },
+                    "noError": {
+                        "label": "Malinis"
+                    },
+                    "meterFailure": {
+                        "label": "Pagkabigo ng metro"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Maling power supply"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Estado ng charging point",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Nagcha-charge"
+                    },
+                    "notPluggedIn": {
+                        "label": "Magagamit"
+                    },
+                    "sessionEnding": {
+                        "label": "Tapos na"
+                    },
+                    "fault": {
+                        "label": "Naka-fault"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Suspindidong EVSE"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Nagdi-discharge"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Suspindidong EV"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

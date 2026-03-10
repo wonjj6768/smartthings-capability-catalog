@@ -1,0 +1,152 @@
+{
+    "tag": "ko-KR",
+    "label": "바람 방향",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "바람 방향",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "모든 방향"
+                    },
+                    "individual": {
+                        "label": "독립"
+                    },
+                    "indirect": {
+                        "label": "간접풍"
+                    },
+                    "wide": {
+                        "label": "와이드"
+                    },
+                    "direct": {
+                        "label": "직접풍"
+                    },
+                    "mid": {
+                        "label": "중간"
+                    },
+                    "vertical": {
+                        "label": "수직"
+                    },
+                    "off": {
+                        "label": "사용 안 함"
+                    },
+                    "horizontal": {
+                        "label": "수평"
+                    },
+                    "fixedLeft": {
+                        "label": "왼쪽"
+                    },
+                    "swing": {
+                        "label": "스윙"
+                    },
+                    "rightZone": {
+                        "label": "우공간"
+                    },
+                    "far": {
+                        "label": "멀리"
+                    },
+                    "spot": {
+                        "label": "스팟"
+                    },
+                    "fixedRight": {
+                        "label": "오른쪽"
+                    },
+                    "fixedCenter": {
+                        "label": "중앙"
+                    },
+                    "fixed": {
+                        "label": "고정"
+                    },
+                    "leftZone": {
+                        "label": "좌공간"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "모든 방향"
+                        },
+                        "wide": {
+                            "label": "와이드"
+                        },
+                        "individual": {
+                            "label": "독립"
+                        },
+                        "indirect": {
+                            "label": "간접풍"
+                        },
+                        "direct": {
+                            "label": "직접풍"
+                        },
+                        "vertcal": {
+                            "label": "수직"
+                        },
+                        "mid": {
+                            "label": "중간"
+                        },
+                        "vertical": {
+                            "label": "수직"
+                        },
+                        "off": {
+                            "label": "사용 안 함"
+                        },
+                        "fixedLeft": {
+                            "label": "왼쪽"
+                        },
+                        "horizontal": {
+                            "label": "수평"
+                        },
+                        "swing": {
+                            "label": "스윙"
+                        },
+                        "rightZone": {
+                            "label": "우공간"
+                        },
+                        "far": {
+                            "label": "멀리"
+                        },
+                        "spot": {
+                            "label": "스팟"
+                        },
+                        "fixedRight": {
+                            "label": "오른쪽"
+                        },
+                        "fixedCenter": {
+                            "label": "중앙"
+                        },
+                        "fixed": {
+                            "label": "고정"
+                        },
+                        "leftZone": {
+                            "label": "좌공간"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

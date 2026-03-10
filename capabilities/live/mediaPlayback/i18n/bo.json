@@ -1,0 +1,77 @@
+{
+    "tag": "bo",
+    "label": "སྨྱན་པོའི་སྒྲོག་གཏོང་།",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "supported playback commands",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "སྨྱན་པོའི་སྒྲོག་གཏོང་།",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "མཚམས་འཇོག"
+                    },
+                    "stopped": {
+                        "label": "མཚམས་འཇོག"
+                    },
+                    "rewinding": {
+                        "label": "ཕྱི་མཆོངས།"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "གཏོང་ལེན།"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "གཏོང་ལེན།",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "མཚམས་འཇོག",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "ཕྱི་མཆོངས།",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "མདུན་མཆོངས།",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "མཚམས་འཇོག",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

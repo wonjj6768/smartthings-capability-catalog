@@ -1,0 +1,81 @@
+{
+    "tag": "cs",
+    "label": "Rychlé chlazení",
+    "description": "Allows for the control of the refrigeration.",
+    "attributes": {
+        "defrost": {
+            "label": "Rozmrazování",
+            "description": "Status of the defrost",
+            "displayTemplate": "{{attribute}} zařízení {{device.label}} je: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidCooling": {
+            "label": "Rychlé chlazení",
+            "description": "Status of the rapid cooling",
+            "displayTemplate": "{{attribute}} zařízení {{device.label}} je: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        },
+        "rapidFreezing": {
+            "label": "Rychle mrazení",
+            "description": "Status of the rapid freezing",
+            "displayTemplate": "{{attribute}} zařízení {{device.label}} je: {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "off"
+                    },
+                    "on": {
+                        "label": "on"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDefrost": {
+            "label": "setDefrost",
+            "description": "Sets the defrost on or off",
+            "arguments": {}
+        },
+        "setRapidFreezing": {
+            "label": "Rychlé chlazení",
+            "description": "Sets the rapid freezing on or off",
+            "arguments": {}
+        },
+        "setRapidCooling": {
+            "label": "Rychlé chlazení",
+            "description": "Sets the rapid cooling on or off",
+            "arguments": {
+                "rapidCooling": {
+                    "i18n": {
+                        "off": {
+                            "label": "Vypnuto"
+                        },
+                        "on": {
+                            "label": "Zapnuto"
+                        }
+                    },
+                    "description": "The on or off value for the rapid cooling"
+                }
+            }
+        }
+    }
+}

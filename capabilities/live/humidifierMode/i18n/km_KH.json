@@ -1,0 +1,53 @@
+{
+    "tag": "km-KH",
+    "label": "ទម្រង់​ម៉ាស៊ីនផ្សើម",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "ទម្រង់​ម៉ាស៊ីនផ្សើម",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ស្វ័យប្រវត្តិ"
+                    },
+                    "high": {
+                        "label": "ខ្ពស់"
+                    },
+                    "low": {
+                        "label": "ទាប"
+                    },
+                    "medium": {
+                        "label": "មធ្យម"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ស្វ័យប្រវត្តិ"
+                        },
+                        "high": {
+                            "label": "ខ្ពស់"
+                        },
+                        "low": {
+                            "label": "ទាប"
+                        },
+                        "medium": {
+                            "label": "មធ្យម"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "tag": "mr-IN",
+    "label": "ऑडिओ मूक",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "ऑडिओ मूक",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "अमूक केले"
+                    },
+                    "muted": {
+                        "label": "मूक केले"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "ध्वनी बंद",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "ध्‍वनी चालू",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

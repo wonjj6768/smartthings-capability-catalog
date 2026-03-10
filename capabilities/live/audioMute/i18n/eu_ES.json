@@ -1,0 +1,44 @@
+{
+    "tag": "eu-ES",
+    "label": "Audioa desaktibatzeko aukera",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Audioa desaktibatzeko aukera",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{device.label}} gailuko {{attribute}} {{value}} dago",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Audioa aktibatuta"
+                    },
+                    "muted": {
+                        "label": "Isilarazita"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Soinua itzalita",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Soinua piztuta",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

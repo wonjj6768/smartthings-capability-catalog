@@ -1,0 +1,83 @@
+{
+    "tag": "tk",
+    "label": "Howa arassalaýjy wentilýator tertibi",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Howa arassalaýjy wentilýator tertibi",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Uky"
+                    },
+                    "auto": {
+                        "label": "Awto"
+                    },
+                    "high": {
+                        "label": "Ýokary"
+                    },
+                    "low": {
+                        "label": "Pes"
+                    },
+                    "windFree": {
+                        "label": "Şemalsyz"
+                    },
+                    "medium": {
+                        "label": "Orta"
+                    },
+                    "quiet": {
+                        "label": "Asuda"
+                    },
+                    "off": {
+                        "label": "Ýapyk"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Uky"
+                        },
+                        "high": {
+                            "label": "Ýokary"
+                        },
+                        "auto": {
+                            "label": "Awto"
+                        },
+                        "windFree": {
+                            "label": "Şemalsyz"
+                        },
+                        "low": {
+                            "label": "Pes"
+                        },
+                        "medium": {
+                            "label": "Orta"
+                        },
+                        "quiet": {
+                            "label": "Asuda"
+                        },
+                        "off": {
+                            "label": "Ýapyk"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

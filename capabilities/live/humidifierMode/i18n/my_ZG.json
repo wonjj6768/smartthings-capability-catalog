@@ -1,0 +1,53 @@
+{
+    "tag": "my-ZG",
+    "label": "စိုထိုင္းမႈထိန္းစက္ အေနအထား",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "စိုထိုင္းမႈထိန္းစက္ အေနအထား",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ေအာ္တုိ"
+                    },
+                    "high": {
+                        "label": "ျမင့္ေသာ"
+                    },
+                    "low": {
+                        "label": "နိမ့္ေသာ"
+                    },
+                    "medium": {
+                        "label": "အလယ္အလတ္"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ေအာ္တုိ"
+                        },
+                        "high": {
+                            "label": "ျမင့္ေသာ"
+                        },
+                        "low": {
+                            "label": "နိမ့္ေသာ"
+                        },
+                        "medium": {
+                            "label": "အလယ္အလတ္"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

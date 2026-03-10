@@ -1,0 +1,36 @@
+{
+    "id": "dewPoint",
+    "version": 1,
+    "status": "live",
+    "name": "Dew Point",
+    "ephemeral": false,
+    "attributes": {
+        "dewpoint": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "unit": {
+                        "title": "TemperatureUnit",
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

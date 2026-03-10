@@ -1,0 +1,350 @@
+{
+    "tag": "ko-KR",
+    "label": "상태",
+    "description": "Allows for the control of the coffee maker.",
+    "attributes": {
+        "temperatureRange": {
+            "label": "Temperature range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedArgument": {
+            "label": "Arguments",
+            "description": "Arguments supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {}
+            }
+        },
+        "errorState": {
+            "label": "오류",
+            "description": "Status supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "pipelineBlockage": {
+                        "label": "파이프라인 막힘"
+                    },
+                    "grindingSystemAbnormality": {
+                        "label": "분쇄기 점검"
+                    },
+                    "coffeeBeansRunOut": {
+                        "label": "커피 원두 부족"
+                    },
+                    "wasteWaterTrayFull": {
+                        "label": "물받이 가득참"
+                    },
+                    "coffeeGroundsTankFull": {
+                        "label": "커피 찌꺼기통 가득참"
+                    },
+                    "wasteWaterTrayError": {
+                        "label": "물받이 점검"
+                    },
+                    "ntcAbnormality": {
+                        "label": "온도 센서 점검"
+                    },
+                    "brewingBoilerError": {
+                        "label": "추출 보일러 점검"
+                    },
+                    "abnormalCommunication": {
+                        "label": "연결 오류"
+                    },
+                    "transmissionSystemAbnormality": {
+                        "label": "신호 오류"
+                    },
+                    "waterTankShortOfWater": {
+                        "label": "물 부족"
+                    },
+                    "coffeeSpoutCoverError": {
+                        "label": "커피 배출구 덮개 점검"
+                    },
+                    "coffeeGroundsTankError": {
+                        "label": "커피 찌꺼기통 점검"
+                    },
+                    "valveFaulty": {
+                        "label": "밸브 점검"
+                    },
+                    "brewingUnitError": {
+                        "label": "추출 부품 점검"
+                    },
+                    "temperatureIsTooLow": {
+                        "label": "온도 너무 낮음"
+                    },
+                    "noError": {
+                        "label": "No error"
+                    },
+                    "temperatureIsTooHigh": {
+                        "label": "온도 너무 높음"
+                    },
+                    "brewingDoorOpen": {
+                        "label": "추출부 문 열림"
+                    },
+                    "boilerDisconnection": {
+                        "label": "커피 보일러 연결 해제됨"
+                    }
+                }
+            }
+        },
+        "waterAmountRange": {
+            "label": "Water amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "coffeeMakerOperationStatus": {
+            "label": "상태",
+            "description": "Current state of the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "making": {
+                        "label": "추출 중"
+                    },
+                    "stopped": {
+                        "label": "중지됨"
+                    },
+                    "ready": {
+                        "label": "대기 중"
+                    },
+                    "initializing": {
+                        "label": "초기화 중…"
+                    },
+                    "complete": {
+                        "label": "완료"
+                    },
+                    "error": {
+                        "label": "오류"
+                    }
+                }
+            }
+        },
+        "coffeeAmountRange": {
+            "label": "Coffee amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported extra commands by the coffee maker",
+            "description": "Extra commands supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Stop"
+                    },
+                    "makeCoffee": {
+                        "label": "Make Coffee"
+                    },
+                    "makeCustomizedCoffee": {
+                        "label": "Make Manual Coffee"
+                    }
+                }
+            }
+        },
+        "supportedCoffeeMakerOperationStatus": {
+            "label": "supported machine statuses",
+            "description": "Status supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "Stopped"
+                    },
+                    "making": {
+                        "label": "Making"
+                    },
+                    "ready": {
+                        "label": "Ready"
+                    },
+                    "initializing": {
+                        "label": "Initializing"
+                    },
+                    "error": {
+                        "label": "Error"
+                    },
+                    "complete": {
+                        "label": "Complete"
+                    }
+                }
+            }
+        },
+        "coffeeStrengthRange": {
+            "label": "Coffee strength range",
+            "description": "``{\"minimum\":\"1..5\", \"maximum\":\"1..5\", \"step\":\"1..5\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        },
+        "supportedMenu": {
+            "label": "supported menu by the coffee maker",
+            "description": "Menu supported by the coffee maker",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "hotMilkFoam": {
+                        "label": "Hot Milk Foam"
+                    },
+                    "espresso": {
+                        "label": "Espresso"
+                    },
+                    "cappuccino": {
+                        "label": "Cappuccino"
+                    },
+                    "aPotOfCoffee": {
+                        "label": "A Pot Of Coffee"
+                    },
+                    "ristretto": {
+                        "label": "Ristretto"
+                    },
+                    "demitasse": {
+                        "label": "Demitasse"
+                    },
+                    "americano": {
+                        "label": "Americano"
+                    },
+                    "latteMacchiato": {
+                        "label": "Latte Macchiato"
+                    },
+                    "hotMilk": {
+                        "label": "Hot Milk"
+                    },
+                    "cremaCoffee": {
+                        "label": "Crema Coffee"
+                    },
+                    "coffeeLatte": {
+                        "label": "Coffee Latte"
+                    },
+                    "doubleEspresso": {
+                        "label": "Double Espresso"
+                    },
+                    "cafeaulait": {
+                        "label": "Cafe au Lait"
+                    },
+                    "classicCoffee": {
+                        "label": "Classic Coffee"
+                    },
+                    "flatWhite": {
+                        "label": "Flat White"
+                    },
+                    "hotWater": {
+                        "label": "Hot Water"
+                    }
+                }
+            }
+        },
+        "milkAmountRange": {
+            "label": "Milk amount range",
+            "description": "``{\"minimum\":\"0..∞\", \"maximum\":\"0..∞\", \"step\":\"1..∞\"}``",
+            "displayTemplate": "{{device.label}} {{attribute}} is between {{minimum}} and {{maximum}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "중지",
+            "description": "Stop making coffee",
+            "arguments": {}
+        },
+        "makeCoffee": {
+            "label": "메뉴",
+            "description": "Make coffee with menu",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "hotMilkFoam": {
+                            "label": "따뜻한 우유 거품"
+                        },
+                        "espresso": {
+                            "label": "에스프레소"
+                        },
+                        "cappuccino": {
+                            "label": "카푸치노"
+                        },
+                        "aPotOfCoffee": {
+                            "label": "커피 한 잔"
+                        },
+                        "americano": {
+                            "label": "아메리카노"
+                        },
+                        "ristretto": {
+                            "label": "리스트레토"
+                        },
+                        "latteMacchiato": {
+                            "label": "라떼 마끼아또"
+                        },
+                        "demitasse": {
+                            "label": "데미타세"
+                        },
+                        "hotMilk": {
+                            "label": "따뜻한 우유"
+                        },
+                        "coffeeLatte": {
+                            "label": "카페라떼"
+                        },
+                        "cremaCoffee": {
+                            "label": "크레마 커피"
+                        },
+                        "doubleEspresso": {
+                            "label": "더블 에스프레소"
+                        },
+                        "cafeaulait": {
+                            "label": "카페오레"
+                        },
+                        "classicCoffee": {
+                            "label": "클래식 커피"
+                        },
+                        "flatWhite": {
+                            "label": "플랫 화이트"
+                        },
+                        "hotWater": {
+                            "label": "온수"
+                        }
+                    },
+                    "description": "The menu to be made"
+                }
+            }
+        },
+        "makeCustomizedCoffee": {
+            "label": "Make manual coffee",
+            "description": "Make coffee with customizable settings including strength, amount, and temperature",
+            "arguments": {
+                "beverageSetting": {
+                    "i18n": {
+                        "wateramount description": {
+                            "label": "The amount of water"
+                        },
+                        "wateramount": {
+                            "label": "Water Amount"
+                        },
+                        "temperature description": {
+                            "label": "The temperature of the coffee"
+                        },
+                        "coffeestrength": {
+                            "label": "Coffee Strength"
+                        },
+                        "temperature": {
+                            "label": "Temperature"
+                        },
+                        "milkamount": {
+                            "label": "Milk Amount"
+                        },
+                        "milkamount description": {
+                            "label": "The amount of milk"
+                        },
+                        "coffeeamount description": {
+                            "label": "The amount of coffee"
+                        },
+                        "coffeeamount": {
+                            "label": "Coffee Amount"
+                        },
+                        "coffeestrength description": {
+                            "label": "The strength of the coffee"
+                        }
+                    },
+                    "description": "The settings to use when making coffee"
+                }
+            }
+        }
+    }
+}

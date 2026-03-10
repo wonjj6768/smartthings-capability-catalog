@@ -1,0 +1,41 @@
+{
+    "tag": "pt-PT",
+    "label": "Aleatório",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Aleatório",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} de {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Desligado"
+                    },
+                    "enabled": {
+                        "label": "Ligado"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Desligado"
+                        },
+                        "enabled": {
+                            "label": "Ligado"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,116 @@
+{
+    "tag": "km-KH",
+    "label": "ម៉ាស៊ីន​បោកគក់",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ស្ថានភាព​ឧបករណ៍",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "បាន​បញ្ឈប់"
+                    },
+                    "run": {
+                        "label": "បោកគក់"
+                    },
+                    "pause": {
+                        "label": "បាន​ផ្អាក"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "ម៉ាស៊ីន​បោកគក់",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI លាង​ជម្រះ"
+                    },
+                    "weightSensing": {
+                        "label": "ពិនិត្យ​ទម្ងន់"
+                    },
+                    "wash": {
+                        "label": "បោកគក់"
+                    },
+                    "wrinklePrevent": {
+                        "label": "បង្ការ​ភាពជ្រួញ"
+                    },
+                    "delayWash": {
+                        "label": "ការពន្យារពេល​បាន​បញ្ចប់"
+                    },
+                    "none": {
+                        "label": "គ្មាន"
+                    },
+                    "airWash": {
+                        "label": "បោកគក់​ដោយ​ខ្យល់"
+                    },
+                    "aIWash": {
+                        "label": "AI បោកគក់"
+                    },
+                    "drying": {
+                        "label": "សម្ងួត"
+                    },
+                    "spin": {
+                        "label": "បង្វិល"
+                    },
+                    "aISpin": {
+                        "label": "AI បង្វិល"
+                    },
+                    "cooling": {
+                        "label": "ចុះ​ត្រជាក់"
+                    },
+                    "preWash": {
+                        "label": "មុន​លាង"
+                    },
+                    "finish": {
+                        "label": "បាន​បញ្ចប់"
+                    },
+                    "rinse": {
+                        "label": "លាង​ជម្រះ"
+                    },
+                    "freezeProtection": {
+                        "label": "ការការពារ​ការកក"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "បាន​បញ្ឈប់"
+                        },
+                        "run": {
+                            "label": "បោកគក់"
+                        },
+                        "pause": {
+                            "label": "បាន​ផ្អាក"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

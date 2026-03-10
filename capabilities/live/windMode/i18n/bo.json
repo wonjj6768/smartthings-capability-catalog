@@ -1,0 +1,53 @@
+{
+    "tag": "bo",
+    "label": "风力模式",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "风力模式",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "睡眠风"
+                    },
+                    "noWind": {
+                        "label": "ཁ་རྒྱག"
+                    },
+                    "naturalWind": {
+                        "label": "自然风"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "睡眠风"
+                        },
+                        "noWind": {
+                            "label": "ཁ་རྒྱག"
+                        },
+                        "naturalWind": {
+                            "label": "自然风"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

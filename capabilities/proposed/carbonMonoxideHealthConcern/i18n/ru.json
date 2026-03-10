@@ -1,0 +1,44 @@
+{
+    "tag": "ru",
+    "label": "Концентрация угарного газа",
+    "description": "Get the health concern level from a carbon monoxide sensor",
+    "attributes": {
+        "carbonMonoxideHealthConcern": {
+            "label": "Концентрация угарного газа",
+            "description": "The current health concern level due to carbon monoxide.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "veryUnhealthy": {
+                        "label": "Очень вредно"
+                    },
+                    "slightlyUnhealthy": {
+                        "label": "Немного вредно"
+                    },
+                    "unhealthy": {
+                        "label": "Вредно"
+                    },
+                    "hazardous": {
+                        "label": "Опасно"
+                    },
+                    "good": {
+                        "label": "Низкий уровень"
+                    },
+                    "unknown": {
+                        "label": "Неизвестно"
+                    },
+                    "moderate": {
+                        "label": "Средние"
+                    }
+                }
+            }
+        },
+        "supportedCarbonMonoxideValues": {
+            "label": "Supported carbon monoxide values",
+            "description": "The list of carbon monoxide health concern values that the device supports. Is optional, defaults to all values if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {}
+}

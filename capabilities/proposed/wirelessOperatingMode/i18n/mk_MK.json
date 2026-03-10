@@ -1,0 +1,40 @@
+{
+    "tag": "mk-MK",
+    "label": "Безжичен режим на работа",
+    "description": "Allows for the control of the wireless operating mode of a device",
+    "attributes": {
+        "wirelessOperatingMode": {
+            "label": "Безжичен режим на работа",
+            "description": "The current wireless operating mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "whenNeeded": {
+                        "label": "По потреба"
+                    },
+                    "alwaysOn": {
+                        "label": "Секогаш вклучено"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWirelessOperatingMode": {
+            "label": "setWirelessOperatingMode",
+            "description": "Set the wireless operating mode of a device",
+            "arguments": {
+                "wirelessOperatingMode": {
+                    "i18n": {
+                        "whenNeeded": {
+                            "label": "По потреба"
+                        },
+                        "alwaysOn": {
+                            "label": "Секогаш вклучено"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

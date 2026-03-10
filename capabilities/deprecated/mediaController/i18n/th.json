@@ -1,0 +1,31 @@
+{
+    "tag": "th",
+    "label": "Media Controller",
+    "description": "Allows for the control of a media controller device",
+    "attributes": {
+        "currentActivity": {
+            "label": "การทำงานในปัจจุบัน",
+            "description": "The currently active activity on the media controller",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "activities": {
+            "label": "การทำงาน",
+            "description": "A list of all of the configured activities on the media controller",
+            "displayTemplate": "{{attribute}}{{device.label}} ได้รับการอัพเดทแล้ว",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "startActivity": {
+            "label": "startActivity",
+            "description": "Start an activity",
+            "arguments": {
+                "activityId": {
+                    "i18n": {},
+                    "description": "The identification number of the activity to start"
+                }
+            }
+        }
+    }
+}

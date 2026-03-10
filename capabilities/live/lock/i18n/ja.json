@@ -1,0 +1,69 @@
+{
+    "tag": "ja",
+    "label": "ロックの状態",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "ロックの状態",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "一時的にロック解除"
+                    },
+                    "not fully locked": {
+                        "label": "完全にロックされていない"
+                    },
+                    "unlatched": {
+                        "label": "ラッチ解除済み"
+                    },
+                    "locked": {
+                        "label": "ロック中"
+                    },
+                    "unlocked": {
+                        "label": "ロック解除中"
+                    },
+                    "unknown": {
+                        "label": "不明"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "ﾛｯｸ解除",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "ラッチ解除",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "ロック",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

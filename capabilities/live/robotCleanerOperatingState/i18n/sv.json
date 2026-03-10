@@ -1,0 +1,102 @@
+{
+    "tag": "sv",
+    "label": "Status",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "Status",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "Dammbehållaren är full"
+                    },
+                    "stopped": {
+                        "label": "Stoppat"
+                    },
+                    "paused": {
+                        "label": "Pausat"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Det gick inte att starta"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "Det gick inte att hitta platsen"
+                    },
+                    "charging": {
+                        "label": "Laddning"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "Mopp saknas"
+                    },
+                    "running": {
+                        "label": "Städning"
+                    },
+                    "seekingCharger": {
+                        "label": "Återgår"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Det gick inte att slutföra"
+                    },
+                    "commandInvalidInState": {
+                        "label": "Det gick inte att utföra åtgärden"
+                    },
+                    "stuck": {
+                        "label": "Fastnat"
+                    },
+                    "waterTankEmpty": {
+                        "label": "Vattentanken är tom"
+                    },
+                    "waterTankMissing": {
+                        "label": "Vattentank saknas"
+                    },
+                    "docked": {
+                        "label": "Helt laddat"
+                    },
+                    "dustBinMissing": {
+                        "label": "Dammbehållare saknas"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "Vattentankens lock är öppet"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "Återgå",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Start",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Paus",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

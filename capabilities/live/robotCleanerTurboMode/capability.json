@@ -1,0 +1,50 @@
+{
+    "id": "robotCleanerTurboMode",
+    "version": 1,
+    "status": "live",
+    "name": "Robot Cleaner Turbo Mode",
+    "ephemeral": false,
+    "attributes": {
+        "robotCleanerTurboMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "on",
+                            "off",
+                            "silence",
+                            "extraSilence"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setRobotCleanerTurboMode"
+        }
+    },
+    "commands": {
+        "setRobotCleanerTurboMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "on",
+                            "off",
+                            "silence",
+                            "extraSilence"
+                        ]
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setRobotCleanerTurboMode"
+        }
+    }
+}

@@ -1,0 +1,461 @@
+{
+    "tag": "ms-MY",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Tetapkan suhu",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Suhu pemanasan",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Suhu menyejuk",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Negeri",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Melahu"
+                    },
+                    "pending heat": {
+                        "label": "Panas menunggu"
+                    },
+                    "vent economizer": {
+                        "label": "Penjimat liang udara"
+                    },
+                    "cooling": {
+                        "label": "Menyejuk"
+                    },
+                    "pending cool": {
+                        "label": "Sejuk menunggu"
+                    },
+                    "fan only": {
+                        "label": "Kipas sahaja"
+                    },
+                    "heating": {
+                        "label": "Memanas"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Mod kipas",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Jadual"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "circulate": {
+                        "label": "Putar"
+                    },
+                    "on": {
+                        "label": "Hidup"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Mod termostat",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Panas"
+                    },
+                    "autowithreset": {
+                        "label": "Auto dengan tetap semula"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Auto pertukaran aktif"
+                    },
+                    "auto": {
+                        "label": "Auto"
+                    },
+                    "away": {
+                        "label": "Tiada"
+                    },
+                    "furnace": {
+                        "label": "Relau"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Udara lembap"
+                    },
+                    "manual": {
+                        "label": "Manual"
+                    },
+                    "out": {
+                        "label": "Keluar"
+                    },
+                    "eco": {
+                        "label": "Eko"
+                    },
+                    "energysavecool": {
+                        "label": "Sejuk jimat elektrik"
+                    },
+                    "autoheat": {
+                        "label": "Auto panas"
+                    },
+                    "rush hour": {
+                        "label": "Waktu Puncak"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Tertidur"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Pemanasan mati"
+                    },
+                    "dryair": {
+                        "label": "Udara kering"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Auto dengan eko"
+                    },
+                    "resume": {
+                        "label": "Sambung semula"
+                    },
+                    "emergency heat": {
+                        "label": "Panas kecemasan"
+                    },
+                    "in": {
+                        "label": "Masuk"
+                    },
+                    "cool": {
+                        "label": "Dingin"
+                    },
+                    "custom": {
+                        "label": "Langganan"
+                    },
+                    "dayoff": {
+                        "label": "Hari cuti"
+                    },
+                    "energysaveheat": {
+                        "label": "Panas jimat elektrik"
+                    },
+                    "off": {
+                        "label": "Mati"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Auto sejuk"
+                    },
+                    "schedule": {
+                        "label": "Dijadualkan"
+                    },
+                    "fanonly": {
+                        "label": "Kipas sahaja"
+                    },
+                    "autochangeover": {
+                        "label": "Auto pertukaran"
+                    },
+                    "frostguard": {
+                        "label": "Pencegah beku"
+                    },
+                    "southernaway": {
+                        "label": "Arah selatan"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Mod termostat yang disokong",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Mod kipas",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Jadual"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "circulate": {
+                            "label": "Putar"
+                        },
+                        "on": {
+                            "label": "Hidup"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Suhu menyejuk",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Suhu pemanasan",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Mod",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Panas"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Auto pertukaran aktif"
+                        },
+                        "autowithreset": {
+                            "label": "Auto dengan tetap semula"
+                        },
+                        "auto": {
+                            "label": "Auto"
+                        },
+                        "away": {
+                            "label": "Tiada"
+                        },
+                        "furnace": {
+                            "label": "Relau"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Udara lembap"
+                        },
+                        "manual": {
+                            "label": "Manual"
+                        },
+                        "out": {
+                            "label": "Keluar"
+                        },
+                        "eco": {
+                            "label": "Eko"
+                        },
+                        "energysavecool": {
+                            "label": "Sejuk jimat elektrik"
+                        },
+                        "autoheat": {
+                            "label": "Auto panas"
+                        },
+                        "rush hour": {
+                            "label": "Waktu Puncak"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Waktu Puncak"
+                        },
+                        "asleep": {
+                            "label": "Tertidur"
+                        },
+                        "emergencyheat": {
+                            "label": "Panas kecemasan"
+                        },
+                        "heatingoff": {
+                            "label": "Pemanasan mati"
+                        },
+                        "dryair": {
+                            "label": "Udara kering"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Auto dengan eko"
+                        },
+                        "resume": {
+                            "label": "Sambung semula"
+                        },
+                        "emergency heat": {
+                            "label": "Panas kecemasan"
+                        },
+                        "in": {
+                            "label": "Masuk"
+                        },
+                        "cool": {
+                            "label": "Dingin"
+                        },
+                        "dayoff": {
+                            "label": "Hari cuti"
+                        },
+                        "custom": {
+                            "label": "Langganan"
+                        },
+                        "energysaveheat": {
+                            "label": "Panas jimat elektrik"
+                        },
+                        "off": {
+                            "label": "Mati"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Auto sejuk"
+                        },
+                        "schedule": {
+                            "label": "Dijadualkan"
+                        },
+                        "hotwateronly": {
+                            "label": "Air panas sahaja"
+                        },
+                        "antifreezing": {
+                            "label": "Antibeku"
+                        },
+                        "fanonly": {
+                            "label": "Kipas sahaja"
+                        },
+                        "autochangeover": {
+                            "label": "Auto pertukaran"
+                        },
+                        "frostguard": {
+                            "label": "Pencegah beku"
+                        },
+                        "southernaway": {
+                            "label": "Arah selatan"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

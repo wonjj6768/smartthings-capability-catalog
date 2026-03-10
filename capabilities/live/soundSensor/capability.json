@@ -1,0 +1,28 @@
+{
+    "id": "soundSensor",
+    "version": 1,
+    "status": "live",
+    "name": "Sound Sensor",
+    "ephemeral": false,
+    "attributes": {
+        "sound": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "detected",
+                            "not detected"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

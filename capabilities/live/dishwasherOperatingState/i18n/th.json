@@ -1,0 +1,107 @@
+{
+    "tag": "th",
+    "label": "เครื่องล้างจาน",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "ระยะเวลาที่เสร็จสิ้น",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "สถานะของอุปกรณ์",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "พร้อม"
+                    },
+                    "run": {
+                        "label": "ทำงานอยู่"
+                    },
+                    "pause": {
+                        "label": "พัก"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "สถานะเครื่องที่รองรับ",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "เครื่องล้างจาน",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "กำลังอบแห้ง"
+                    },
+                    "spin": {
+                        "label": "ปั่น"
+                    },
+                    "cooling": {
+                        "label": "กำลังปล่อยให้เย็น"
+                    },
+                    "wash": {
+                        "label": "ซัก"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ป้องกันการยับ"
+                    },
+                    "finish": {
+                        "label": "เสร็จสิ้น"
+                    },
+                    "prewash": {
+                        "label": "ก่อนการซัก"
+                    },
+                    "airwash": {
+                        "label": "ซักเครื่องเปล่า"
+                    },
+                    "rinse": {
+                        "label": "ล้างน้ำ"
+                    },
+                    "unknown": {
+                        "label": "ไม่ทราบ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ยกเลิก"
+                        },
+                        "run": {
+                            "label": "เริ่ม"
+                        },
+                        "pause": {
+                            "label": "พัก"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

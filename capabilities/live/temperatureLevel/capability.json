@@ -1,0 +1,52 @@
+{
+    "id": "temperatureLevel",
+    "version": 1,
+    "status": "live",
+    "name": "Temperature Level",
+    "ephemeral": false,
+    "attributes": {
+        "temperatureLevel": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setTemperatureLevel"
+        },
+        "supportedTemperatureLevels": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setTemperatureLevel": {
+            "arguments": [
+                {
+                    "name": "temperatureLevel",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setTemperatureLevel"
+        }
+    }
+}

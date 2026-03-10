@@ -1,0 +1,60 @@
+{
+    "tag": "gu-IN",
+    "label": "વીંછળો મોડ",
+    "description": "Allows for the control of the laundry washer rinse mode.",
+    "attributes": {
+        "rinseMode": {
+            "label": "વીંછળો મોડ",
+            "description": "Mode representing the number of rinse cycles performed by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "સામાન્ય"
+                    },
+                    "max": {
+                        "label": "અધિકતમ"
+                    },
+                    "extra": {
+                        "label": "અતિરિક્ત"
+                    },
+                    "none": {
+                        "label": "એકેય નહિ"
+                    }
+                }
+            }
+        },
+        "supportedRinseModes": {
+            "label": "supported rinse modes",
+            "description": "Rinse modes supported by the laundry washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setRinseMode": {
+            "label": "setRinseMode",
+            "description": "Set the laundry washer rinse mode",
+            "arguments": {
+                "rinseMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "સામાન્ય"
+                        },
+                        "max": {
+                            "label": "અધિકતમ"
+                        },
+                        "extra": {
+                            "label": "અતિરિક્ત"
+                        },
+                        "none": {
+                            "label": "એકેય નહિ"
+                        }
+                    },
+                    "label": "Rinse Mode",
+                    "description": "Set the laundry washer rinse mode to rinse, none, normal, extra or max"
+                }
+            }
+        }
+    }
+}

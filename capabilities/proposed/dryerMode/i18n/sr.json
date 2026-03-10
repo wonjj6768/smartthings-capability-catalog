@@ -1,0 +1,47 @@
+{
+    "tag": "sr",
+    "label": "Režim",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Režim",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Visok"
+                    },
+                    "regular": {
+                        "label": "Srednji"
+                    },
+                    "lowHeat": {
+                        "label": "Nizak"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Visok"
+                        },
+                        "lowHeat": {
+                            "label": "Nizak"
+                        },
+                        "regular": {
+                            "label": "Srednji"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,166 @@
+{
+    "tag": "th",
+    "label": "เตาอบ",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "เวลาทำอาหาร",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "สถานะของอุปกรณ์",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ทำงานอยู่"
+                    },
+                    "paused": {
+                        "label": "พัก"
+                    },
+                    "ready": {
+                        "label": "พร้อม"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "ความคืบหน้า",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{attribute}} {{device.label}} คือ {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "สถานะเครื่องที่รองรับ",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ทำงานอยู่"
+                    },
+                    "paused": {
+                        "label": "พักชั่วคราว"
+                    },
+                    "ready": {
+                        "label": "พร้อม"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "เตาอบ",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "กำลังทำความสะอาด"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "อุ่นเตาก่อนใช้"
+                    },
+                    "rinsing": {
+                        "label": "กำลังล้าง"
+                    },
+                    "ready": {
+                        "label": "พร้อม"
+                    },
+                    "draining": {
+                        "label": "กำลังระบายน้ำ"
+                    },
+                    "cooling": {
+                        "label": "กำลังปล่อยให้เย็น"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "กำลังทำอาหาร"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "เวลาทำงาน",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "เริ่ม"
+                        },
+                        "ready": {
+                            "label": "ยกเลิก"
+                        },
+                        "pause": {
+                            "label": "พัก"
+                        }
+                    },
+                    "description": "Set the oven to this state"
+                }
+            }
+        },
+        "start": {
+            "label": "start",
+            "description": "Start the oven operation",
+            "arguments": {
+                "mode": {
+                    "i18n": {},
+                    "description": "the mode for oven-mode"
+                },
+                "setpoint": {
+                    "i18n": {},
+                    "description": "the setpoint for oven-setpoint"
+                },
+                "time": {
+                    "i18n": {},
+                    "description": "operationTime for oven-operaitng-state"
+                }
+            }
+        }
+    }
+}

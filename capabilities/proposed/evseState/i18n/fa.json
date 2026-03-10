@@ -1,0 +1,122 @@
+{
+    "tag": "fa",
+    "label": "حالت EVSE",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "وضعیت عرضه EV",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "شارژ فعال شد"
+                    },
+                    "dischargingEnabled": {
+                        "label": "تخلیه شارژ فعال شد"
+                    },
+                    "disabledError": {
+                        "label": "خطا"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "خطای تشخیصی"
+                    },
+                    "disabled": {
+                        "label": "غیرفعال"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "شناساگر عیب",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "دمای زیاد"
+                    },
+                    "emergencyStop": {
+                        "label": "توقف اضطراری"
+                    },
+                    "other": {
+                        "label": "سایر موارد"
+                    },
+                    "contactWetFailure": {
+                        "label": "قطع اتصال خیس"
+                    },
+                    "overCurrent": {
+                        "label": "جریان زیاد"
+                    },
+                    "powerQuality": {
+                        "label": "کیفیت برق"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "مبادله زنده/خنثی"
+                    },
+                    "contactDryFailure": {
+                        "label": "قطع اتصال خشک"
+                    },
+                    "underVoltage": {
+                        "label": "ولتاژ کم"
+                    },
+                    "groundFault": {
+                        "label": "خرابی اتصال به زمین"
+                    },
+                    "powerLoss": {
+                        "label": "اتلاف توان"
+                    },
+                    "eVDisconnected": {
+                        "label": "‏EV قطع شد"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "اتصال کوتاه پیلوت"
+                    },
+                    "overVoltage": {
+                        "label": "ولتاژ زیاد"
+                    },
+                    "noError": {
+                        "label": "تمیز"
+                    },
+                    "meterFailure": {
+                        "label": "خرابی کنتور"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "منبع تغذیه اشتباه"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "وضعیت نقطه شارژ",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "شارژ کردن"
+                    },
+                    "notPluggedIn": {
+                        "label": "در دسترس"
+                    },
+                    "sessionEnding": {
+                        "label": "تمام شد"
+                    },
+                    "fault": {
+                        "label": "دارای ایراد"
+                    },
+                    "pluggedInDemand": {
+                        "label": "‏EVSE تعلیق‌شده"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "تخلیه شارژ"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "‏EV تعلیق‌شده"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

@@ -1,0 +1,107 @@
+{
+    "tag": "ur-PK",
+    "label": "ڈش واشر",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "آلہ کی صورتحال",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "تیا رہیں"
+                    },
+                    "run": {
+                        "label": "چل رہا ہے"
+                    },
+                    "pause": {
+                        "label": "موقوف"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "ڈش واشر",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "سوکھانا"
+                    },
+                    "spin": {
+                        "label": "گھمانا"
+                    },
+                    "cooling": {
+                        "label": "ٹھنڈا ہورہا ہے"
+                    },
+                    "wash": {
+                        "label": "دھوئیں"
+                    },
+                    "wrinklePrevent": {
+                        "label": "شیکن کا بچاؤ"
+                    },
+                    "finish": {
+                        "label": "ختم شدہ"
+                    },
+                    "prewash": {
+                        "label": "پری واشنگ"
+                    },
+                    "airwash": {
+                        "label": "ایئر واش"
+                    },
+                    "rinse": {
+                        "label": "دھوئیں"
+                    },
+                    "unknown": {
+                        "label": "نامعلوم"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "منسوخ کریں"
+                        },
+                        "run": {
+                            "label": "شروع"
+                        },
+                        "pause": {
+                            "label": "موقوف کریں"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

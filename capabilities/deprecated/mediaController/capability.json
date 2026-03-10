@@ -1,0 +1,62 @@
+{
+    "id": "mediaController",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Media Controller",
+    "ephemeral": false,
+    "attributes": {
+        "activities": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "actedOnBy": [
+                "startActivity"
+            ]
+        },
+        "currentActivity": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "actedOnBy": [
+                "startActivity"
+            ]
+        }
+    },
+    "commands": {
+        "startActivity": {
+            "arguments": [
+                {
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "name": "activityId",
+                    "optional": false
+                }
+            ],
+            "name": "startActivity"
+        }
+    }
+}

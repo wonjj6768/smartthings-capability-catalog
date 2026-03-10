@@ -1,0 +1,113 @@
+{
+    "tag": "ar",
+    "label": "المجفف",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "وقت الاكتمال",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "كان {{attribute}} لـ {{device.label}} هو {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "حالة الجهاز",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "تم الإيقاف"
+                    },
+                    "run": {
+                        "label": "التجفيف"
+                    },
+                    "pause": {
+                        "label": "تم الإيقاف مؤقتاً"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "حالات الآلة المدعومة",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "المجفف",
+            "description": "The state of the dryer job",
+            "displayTemplate": "كانت {{attribute}} لـ {{device.label}} هي {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "التحقق من الوزن"
+                    },
+                    "wrinklePrevent": {
+                        "label": "تجنّب التجعّد"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "تأخير وقت الإنهاء"
+                    },
+                    "finished": {
+                        "label": "تم الإنهاء"
+                    },
+                    "none": {
+                        "label": "لا شىء"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "التجفيف"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "التبريد"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "تم الإيقاف"
+                        },
+                        "run": {
+                            "label": "التجفيف"
+                        },
+                        "pause": {
+                            "label": "تم الإيقاف مؤقتاً"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "tag": "el",
+    "label": "Ταΐστρα κατοικίδιου",
+    "description": "Allows for the control of a feeder device.",
+    "attributes": {
+        "feederOperatingState": {
+            "label": "Ταΐστρα κατοικίδιου",
+            "description": "The current state of the feeder.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Ενεργό"
+                    },
+                    "feeding": {
+                        "label": "Τάισμα"
+                    },
+                    "error": {
+                        "label": "Παρουσιάστηκε πρόβλημα"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "startFeeding": {
+            "label": "Τάισμα",
+            "description": "Begin the feeding process.",
+            "arguments": {}
+        }
+    }
+}

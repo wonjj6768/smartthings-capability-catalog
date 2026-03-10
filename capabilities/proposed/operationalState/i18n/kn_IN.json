@@ -1,0 +1,71 @@
+{
+    "tag": "kn-IN",
+    "label": "ಸ್ಥಿತಿ",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "ಸ್ಥಿತಿ",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "ರನ್ ಆಗುತ್ತಿದೆ"
+                    },
+                    "stopped": {
+                        "label": "ನಿಂತಿದೆ"
+                    },
+                    "paused": {
+                        "label": "ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ಆರಂಭಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
+                    },
+                    "standby": {
+                        "label": "ಸ್ಟ್ಯಾಂಡ್‌ಬೈ"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "ಕ್ರಿಯೆ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "ಮುಂದುವರಿಸಿ",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "ನಿಲ್ಲಿಸಿ",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ಪ್ರಾರಂಭಿಸು",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "ವಿರಾಮ",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

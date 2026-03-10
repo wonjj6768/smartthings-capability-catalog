@@ -1,0 +1,107 @@
+{
+    "tag": "my-ZG",
+    "label": "ပန္းကန္ေဆးစက္",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ကိရိယာ အေျခအေန",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "အဆင္သင့္"
+                    },
+                    "run": {
+                        "label": "လုပ္ေဆာင္ေနသည္"
+                    },
+                    "pause": {
+                        "label": "ရပ္တန္႔ထားသည္"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "progress",
+            "description": "The percentage complete for the dishwasher job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "ပန္းကန္ေဆးစက္",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Pre Drain"
+                    },
+                    "drying": {
+                        "label": "အေျခာက္ခံေနသည္"
+                    },
+                    "spin": {
+                        "label": "လွည့္ပါ"
+                    },
+                    "cooling": {
+                        "label": "အေအးခံေနသည္"
+                    },
+                    "wash": {
+                        "label": "ေဆးေၾကာရန္"
+                    },
+                    "wrinklePrevent": {
+                        "label": "အေရးအေၾကာင္း ကာကြယ္ျခင္း"
+                    },
+                    "finish": {
+                        "label": "ၿပီးပါၿပီ"
+                    },
+                    "prewash": {
+                        "label": "အႀကိဳ-ေလွ်ာ္ဖြပ္ျခင္း"
+                    },
+                    "airwash": {
+                        "label": "ေလသလပ္ခံျခင္း"
+                    },
+                    "rinse": {
+                        "label": "ေရေဆးရန္"
+                    },
+                    "unknown": {
+                        "label": "မသိ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "ပယ္ဖ်က္ပါ"
+                        },
+                        "run": {
+                            "label": "စတင္"
+                        },
+                        "pause": {
+                            "label": "ရပ္နားထားပါ"
+                        }
+                    },
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

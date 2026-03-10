@@ -1,0 +1,53 @@
+{
+    "tag": "kn-IN",
+    "label": "ಹ್ಯುಮಿಡಿಫೈರ್ ಮೋಡ್",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "ಹ್ಯುಮಿಡಿಫೈರ್ ಮೋಡ್",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "ಸ್ವಯಂ"
+                    },
+                    "high": {
+                        "label": "ಅಧಿಕ"
+                    },
+                    "low": {
+                        "label": "ಕಡಿಮೆ"
+                    },
+                    "medium": {
+                        "label": "ಮಧ್ಯಮ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "ಸ್ವಯಂ"
+                        },
+                        "high": {
+                            "label": "ಅಧಿಕ"
+                        },
+                        "low": {
+                            "label": "ಕಡಿಮೆ"
+                        },
+                        "medium": {
+                            "label": "ಮಧ್ಯಮ"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

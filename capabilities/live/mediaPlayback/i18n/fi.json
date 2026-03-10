@@ -1,0 +1,77 @@
+{
+    "tag": "fi",
+    "label": "Median toisto",
+    "description": "Allows for the control of the media playback.",
+    "attributes": {
+        "supportedPlaybackCommands": {
+            "label": "Tuetut toistokomennot",
+            "description": "Media playback commands which are supported",
+            "displayTemplate": "{{device.label}}, {{attribute}} on: {{value}}",
+            "i18n": {}
+        },
+        "playbackStatus": {
+            "label": "Median toisto",
+            "description": "Status of the media playback",
+            "displayTemplate": "{{attribute}}, {{device.label}} oli: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "Tauko"
+                    },
+                    "stopped": {
+                        "label": "Lopeta"
+                    },
+                    "rewinding": {
+                        "label": "Pikakelaus taaksepäin"
+                    },
+                    "buffering": {
+                        "label": "Buffering"
+                    },
+                    "playing": {
+                        "label": "Toista"
+                    },
+                    "fast forwarding": {
+                        "label": "Fast forward"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "play": {
+            "label": "Toista",
+            "description": "Start the media playback",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Lopeta",
+            "description": "Stop the media playback",
+            "arguments": {}
+        },
+        "rewind": {
+            "label": "Pikakelaus taaksepäin",
+            "description": "Rewind the media playback",
+            "arguments": {}
+        },
+        "fastForward": {
+            "label": "Pikakelaus eteenpäin",
+            "description": "Fast forward the media playback",
+            "arguments": {}
+        },
+        "setPlaybackStatus": {
+            "label": "Set playback status",
+            "description": "Set the playback status",
+            "arguments": {
+                "status": {
+                    "i18n": {},
+                    "description": "Set the playback status to \"paused\", \"playing\", \"stopped\", \"fast forwarding\" or \"rewinding\" state."
+                }
+            }
+        },
+        "pause": {
+            "label": "Tauko",
+            "description": "Pause the media playback",
+            "arguments": {}
+        }
+    }
+}

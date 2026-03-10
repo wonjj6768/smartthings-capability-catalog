@@ -1,0 +1,53 @@
+{
+    "tag": "mk-MK",
+    "label": "Режим на ветер",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "Режим на ветер",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "Ветер за спиење"
+                    },
+                    "noWind": {
+                        "label": "Исклучено"
+                    },
+                    "naturalWind": {
+                        "label": "Природен ветер"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "Ветер за спиење"
+                        },
+                        "noWind": {
+                            "label": "Исклучено"
+                        },
+                        "naturalWind": {
+                            "label": "Природен ветер"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

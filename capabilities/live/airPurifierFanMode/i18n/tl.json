@@ -1,0 +1,83 @@
+{
+    "tag": "tl",
+    "label": "Fan mode ng air purifier",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Fan mode ng air purifier",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Tulog"
+                    },
+                    "auto": {
+                        "label": "Awto"
+                    },
+                    "high": {
+                        "label": "Mataas"
+                    },
+                    "low": {
+                        "label": "Mababa"
+                    },
+                    "windFree": {
+                        "label": "Wind free"
+                    },
+                    "medium": {
+                        "label": "Katamtaman"
+                    },
+                    "quiet": {
+                        "label": "Tahimik"
+                    },
+                    "off": {
+                        "label": "Naka-off"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Tulog"
+                        },
+                        "high": {
+                            "label": "Mataas"
+                        },
+                        "auto": {
+                            "label": "Awto"
+                        },
+                        "windFree": {
+                            "label": "Wind free"
+                        },
+                        "low": {
+                            "label": "Mababa"
+                        },
+                        "medium": {
+                            "label": "Katamtaman"
+                        },
+                        "quiet": {
+                            "label": "Tahimik"
+                        },
+                        "off": {
+                            "label": "Naka-off"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

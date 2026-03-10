@@ -1,0 +1,113 @@
+{
+    "tag": "km-KH",
+    "label": "ម៉ាស៊ីន​សម្ងួត",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "ស្ថានភាព​ឧបករណ៍",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "បាន​បញ្ឈប់"
+                    },
+                    "run": {
+                        "label": "សម្ងួត"
+                    },
+                    "pause": {
+                        "label": "បាន​ផ្អាក"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "ម៉ាស៊ីន​សម្ងួត",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "ពិនិត្យ​ទម្ងន់"
+                    },
+                    "wrinklePrevent": {
+                        "label": "បង្ការ​ភាពជ្រួញ"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "ការពន្យារពេល​បាន​បញ្ចប់"
+                    },
+                    "finished": {
+                        "label": "បាន​បញ្ចប់"
+                    },
+                    "none": {
+                        "label": "គ្មាន"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "សម្ងួត"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "ចុះ​ត្រជាក់"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "បាន​បញ្ឈប់"
+                        },
+                        "run": {
+                            "label": "សម្ងួត"
+                        },
+                        "pause": {
+                            "label": "បាន​ផ្អាក"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

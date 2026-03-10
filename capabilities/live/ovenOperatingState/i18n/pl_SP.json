@@ -1,0 +1,166 @@
+{
+    "tag": "pl-SP",
+    "label": "Bratrōła",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Czas gotowania",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stan masziny",
+            "description": "Current state of the oven",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Działa"
+                    },
+                    "paused": {
+                        "label": "Sztopniynto"
+                    },
+                    "ready": {
+                        "label": "Fertich"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "Postęp",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}%",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Obsługiwany stan maszyny",
+            "description": "States supported by the oven",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Uruchomiono"
+                    },
+                    "paused": {
+                        "label": "Wstrzymano"
+                    },
+                    "ready": {
+                        "label": "Gotowe"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "Bratrōła",
+            "description": "The state of the oven job",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "Pucowanie"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "Wstympne grzōnie"
+                    },
+                    "rinsing": {
+                        "label": "Płukanie"
+                    },
+                    "ready": {
+                        "label": "Fertich"
+                    },
+                    "draining": {
+                        "label": "Ôsuszanie"
+                    },
+                    "cooling": {
+                        "label": "Chłodniyńcie"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "Warzynie"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "Czas działania",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "running": {
+                            "label": "Start"
+                        },
+                        "ready": {
+                            "label": "Anuluj"
+                        },
+                        "pause": {
+                            "label": "Wstrzymaj"
+                        }
+                    },
+                    "description": "Set the oven to this state"
+                }
+            }
+        },
+        "start": {
+            "label": "start",
+            "description": "Start the oven operation",
+            "arguments": {
+                "mode": {
+                    "i18n": {},
+                    "description": "the mode for oven-mode"
+                },
+                "setpoint": {
+                    "i18n": {},
+                    "description": "the setpoint for oven-setpoint"
+                },
+                "time": {
+                    "i18n": {},
+                    "description": "operationTime for oven-operaitng-state"
+                }
+            }
+        }
+    }
+}

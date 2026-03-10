@@ -1,0 +1,32 @@
+{
+    "tag": "tr",
+    "label": "Asansörün durumu",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "Asansörün durumu",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "Çağrıldı"
+                    },
+                    "standby": {
+                        "label": "Çağırılmadı"
+                    },
+                    "unknown": {
+                        "label": "Bilinmeyen"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Çağır",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

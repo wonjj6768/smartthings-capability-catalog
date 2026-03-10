@@ -1,0 +1,31 @@
+{
+    "tag": "el",
+    "label": "Θερμοκρασία ψύξης",
+    "description": "Allows for setting the cooling setpoint on a thermostat",
+    "attributes": {
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Constraints on the cooling setpoint value",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Θερμοκρασία ψύξης",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "Η {{attribute}} της συσκευής {{device.label}} είναι: {{value}} {{unit}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setCoolingSetpoint": {
+            "label": "Θερμοκρασία ψύξης",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        }
+    }
+}

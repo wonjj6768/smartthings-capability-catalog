@@ -1,0 +1,32 @@
+{
+    "id": "currentMeasurement",
+    "version": 1,
+    "status": "live",
+    "name": "Current Measurement",
+    "ephemeral": false,
+    "attributes": {
+        "current": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "Number",
+                        "type": "number"
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "A"
+                        ],
+                        "default": "A"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

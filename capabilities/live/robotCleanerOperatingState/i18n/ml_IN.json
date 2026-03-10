@@ -1,0 +1,102 @@
+{
+    "tag": "ml-IN",
+    "label": "സ്റ്റാറ്റസ്",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "സ്റ്റാറ്റസ്",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "ഡസ്റ്റ് ബിൻ നിറഞ്ഞു"
+                    },
+                    "stopped": {
+                        "label": "നിർത്തി"
+                    },
+                    "paused": {
+                        "label": "തൽ‍ക്കാലം നിർ‍ത്തി"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ആരംഭിക്കാനായില്ല"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "ലൊക്കേഷൻ കണ്ടെത്താനായില്ല"
+                    },
+                    "charging": {
+                        "label": "ചാർജ്ജിംഗ്"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "മോപ് കാണാനില്ല"
+                    },
+                    "running": {
+                        "label": "വൃത്തിയാക്കുന്നു"
+                    },
+                    "seekingCharger": {
+                        "label": "തിരിച്ചുവരുന്നു"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "പൂർത്തിയാക്കാനായില്ല"
+                    },
+                    "commandInvalidInState": {
+                        "label": "പ്രവൃത്തി നിർവഹിക്കാനായില്ല"
+                    },
+                    "stuck": {
+                        "label": "ചലനമില്ല"
+                    },
+                    "waterTankEmpty": {
+                        "label": "വാട്ടർ ടാങ്ക് ശൂന്യമാണ്"
+                    },
+                    "waterTankMissing": {
+                        "label": "വാട്ടർ ടാങ്ക് കാണാനില്ല"
+                    },
+                    "docked": {
+                        "label": "പൂർണ്ണമായി ചാർജ്ജ് ചെയ്തു"
+                    },
+                    "dustBinMissing": {
+                        "label": "ഡസ്റ്റ് ബിൻ കാണാനില്ല"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "വാട്ടർ ടാങ്കിന്റെ മൂടി തുറന്നു"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "മടക്കുക",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ആരംഭി.",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "തല്‍ക്കാലം നിർത്തുക",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

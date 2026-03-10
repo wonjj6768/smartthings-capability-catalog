@@ -1,0 +1,71 @@
+{
+    "tag": "is-IS",
+    "label": "Staða",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Staða",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Í gangi"
+                    },
+                    "stopped": {
+                        "label": "Stöðvað"
+                    },
+                    "paused": {
+                        "label": "Í bið"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Ekki tókst að ljúka"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Ekki tókst að ræsa"
+                    },
+                    "standby": {
+                        "label": "Biðstaða"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Ekki tókst að framkvæma aðgerðina"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Halda áfr.",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Stopp",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Hefja",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Gera hlé",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

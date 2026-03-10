@@ -1,0 +1,66 @@
+{
+    "id": "airConditionerFanMode",
+    "version": 1,
+    "status": "live",
+    "name": "Air Conditioner Fan Mode",
+    "ephemeral": false,
+    "attributes": {
+        "fanMode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            }
+        },
+        "supportedAcFanModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "availableAcFanModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanMode": {
+            "arguments": [
+                {
+                    "name": "fanMode",
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setFanMode"
+        }
+    }
+}

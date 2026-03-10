@@ -1,0 +1,152 @@
+{
+    "tag": "ky-KG",
+    "label": "Желдеткичтин термелүүсү",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "Желдеткичтин термелүүсү",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Баары"
+                    },
+                    "individual": {
+                        "label": "Жеке"
+                    },
+                    "indirect": {
+                        "label": "Кыйыр"
+                    },
+                    "wide": {
+                        "label": "Кең"
+                    },
+                    "direct": {
+                        "label": "Түз"
+                    },
+                    "mid": {
+                        "label": "Орто"
+                    },
+                    "vertical": {
+                        "label": "Вертикалд."
+                    },
+                    "off": {
+                        "label": "Өчүк"
+                    },
+                    "horizontal": {
+                        "label": "Горизонтлд"
+                    },
+                    "fixedLeft": {
+                        "label": "Сол"
+                    },
+                    "swing": {
+                        "label": "Жай"
+                    },
+                    "rightZone": {
+                        "label": "Оң аймак"
+                    },
+                    "far": {
+                        "label": "Узун"
+                    },
+                    "spot": {
+                        "label": "Салкын"
+                    },
+                    "fixedRight": {
+                        "label": "Оң"
+                    },
+                    "fixedCenter": {
+                        "label": "Борбор"
+                    },
+                    "fixed": {
+                        "label": "Туруктуу"
+                    },
+                    "leftZone": {
+                        "label": "Сол аймак"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Баары"
+                        },
+                        "wide": {
+                            "label": "Кең"
+                        },
+                        "individual": {
+                            "label": "Жеке"
+                        },
+                        "indirect": {
+                            "label": "Кыйыр"
+                        },
+                        "direct": {
+                            "label": "Түз"
+                        },
+                        "vertcal": {
+                            "label": "Вертикалд."
+                        },
+                        "mid": {
+                            "label": "Орто"
+                        },
+                        "vertical": {
+                            "label": "Вертикалд."
+                        },
+                        "off": {
+                            "label": "Өчүк"
+                        },
+                        "fixedLeft": {
+                            "label": "Сол"
+                        },
+                        "horizontal": {
+                            "label": "Горизонтлд"
+                        },
+                        "swing": {
+                            "label": "Жай"
+                        },
+                        "rightZone": {
+                            "label": "Оң аймак"
+                        },
+                        "far": {
+                            "label": "Узун"
+                        },
+                        "spot": {
+                            "label": "Салкын"
+                        },
+                        "fixedRight": {
+                            "label": "Оң"
+                        },
+                        "fixedCenter": {
+                            "label": "Борбор"
+                        },
+                        "fixed": {
+                            "label": "Туруктуу"
+                        },
+                        "leftZone": {
+                            "label": "Сол аймак"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

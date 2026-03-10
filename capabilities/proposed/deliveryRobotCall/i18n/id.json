@@ -1,0 +1,54 @@
+{
+    "tag": "in",
+    "label": "Robot pengiriman",
+    "attributes": {
+        "robotState": {
+            "label": "Robot pengiriman",
+            "description": "The current status of the delivery robot",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "using": {
+                        "label": "Sedang digunakan"
+                    },
+                    "called": {
+                        "label": "Dipanggil"
+                    },
+                    "available": {
+                        "label": "Bersiap untuk pengiriman"
+                    },
+                    "callFailed": {
+                        "label": "Tidak dapat mengontak robot"
+                    },
+                    "error": {
+                        "label": "Kesalahan"
+                    }
+                }
+            }
+        },
+        "supportedRobotStates": {
+            "label": "Supported delivery robot states",
+            "description": "The list of supported delivery robot states",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedRobotCommands": {
+            "label": "Supported delivery robot commands",
+            "description": "The list of supported delivery robot commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Panggil",
+            "description": "Call a delivery robot",
+            "arguments": {}
+        },
+        "cancel": {
+            "label": "Dibatalkan",
+            "description": "Cancel a delivery robot call",
+            "arguments": {}
+        }
+    }
+}

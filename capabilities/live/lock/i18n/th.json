@@ -1,0 +1,69 @@
+{
+    "tag": "th",
+    "label": "สถานะการล็อก",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "สถานะการล็อก",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "ปลดล็อกชั่วคราว"
+                    },
+                    "not fully locked": {
+                        "label": "ไม่ได้ล็อกอย่างสมบูรณ์"
+                    },
+                    "unlatched": {
+                        "label": "ปลดล็อกแล้ว"
+                    },
+                    "locked": {
+                        "label": "ล็อก"
+                    },
+                    "unlocked": {
+                        "label": "ปลดล็อกแล้ว"
+                    },
+                    "unknown": {
+                        "label": "ไม่ทราบ"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "ปลดล็อก",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "ปลดล็อก",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "ล็อก",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,116 @@
+{
+    "tag": "hu",
+    "label": "Mosógép",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "befejezési idő",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Eszköz állapota",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Áll"
+                    },
+                    "run": {
+                        "label": "Mosás"
+                    },
+                    "pause": {
+                        "label": "Szüneteltetve"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Mosógép",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI-alapú öblítés"
+                    },
+                    "weightSensing": {
+                        "label": "Súlyellenőrzés"
+                    },
+                    "wash": {
+                        "label": "Mosás"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Gyűrődésmegelőzés"
+                    },
+                    "delayWash": {
+                        "label": "Késleltetés vége"
+                    },
+                    "none": {
+                        "label": "Egyik sem"
+                    },
+                    "airWash": {
+                        "label": "Air Wash"
+                    },
+                    "aIWash": {
+                        "label": "AI-alapú mosás"
+                    },
+                    "drying": {
+                        "label": "Szárítás"
+                    },
+                    "spin": {
+                        "label": "Forgatás"
+                    },
+                    "aISpin": {
+                        "label": "AI-alapú centrifugázás"
+                    },
+                    "cooling": {
+                        "label": "Hűlés"
+                    },
+                    "preWash": {
+                        "label": "Előmosás"
+                    },
+                    "finish": {
+                        "label": "Befejeződött a program"
+                    },
+                    "rinse": {
+                        "label": "Öblítés"
+                    },
+                    "freezeProtection": {
+                        "label": "Fagyvédelem"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "támogatott gépállapot",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} – {{attribute}} korábban: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Áll"
+                        },
+                        "run": {
+                            "label": "Mosás"
+                        },
+                        "pause": {
+                            "label": "Szüneteltetve"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

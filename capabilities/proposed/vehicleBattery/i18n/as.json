@@ -1,0 +1,100 @@
+{
+    "tag": "as",
+    "label": "চাৰ্জ পৰিচালনা",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "অৱশিষ্ট চাৰ্জিঙৰ সময়",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "বেটাৰী",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "V2X ডিচাৰ্জ কৰা"
+                    },
+                    "reseveredCharging": {
+                        "label": "সংৰক্ষিত চাৰ্জিং"
+                    },
+                    "v2lCharging": {
+                        "label": "V2L চাৰ্জিং"
+                    },
+                    "v2lDischarge": {
+                        "label": "V2L ডিচাৰ্জ কৰা"
+                    },
+                    "v2xCharging": {
+                        "label": "V2X চাৰ্জিং"
+                    },
+                    "charging": {
+                        "label": "চাৰ্জ হৈ আছে"
+                    },
+                    "v2lStop": {
+                        "label": "V2L বন্ধ হৈছে"
+                    },
+                    "noCharging": {
+                        "label": "চাৰ্জ হৈ থকা নাই"
+                    },
+                    "veryFastCharging": {
+                        "label": "অতি দ্ৰুত চাৰ্জিং"
+                    },
+                    "fastCharging": {
+                        "label": "দ্ৰুত চাৰ্জিং"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "চাৰ্জিং পইণ্টৰ স্থিতি",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "সংযোজিত"
+                    },
+                    "disconnected": {
+                        "label": "সংযোগহীন হৈছে"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "বেটাৰী",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "Charging status",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "বন্ধ"
+                    },
+                    "charging": {
+                        "label": "চাৰ্জ হৈ আছে"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "চাৰ্জ কৰা আৰম্ভ কৰক",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "চাৰ্জ কৰা বন্ধ কৰক",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "tag": "pl-SP",
+    "label": "Kolejność losowŏ",
+    "description": "Allows for the control of media playback shuffle.",
+    "attributes": {
+        "playbackShuffle": {
+            "label": "Kolejność losowŏ",
+            "description": "The current state of the playback shuffle",
+            "displayTemplate": "{{attribute}} urządzenia {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "disabled": {
+                        "label": "Wyłōnczōne"
+                    },
+                    "enabled": {
+                        "label": "Załōnczōne"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setPlaybackShuffle": {
+            "label": "setPlaybackShuffle",
+            "description": "Set the shuffle playback mode",
+            "arguments": {
+                "shuffle": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Wyłōnczōne"
+                        },
+                        "enabled": {
+                            "label": "Załōnczōne"
+                        }
+                    },
+                    "description": "Set the shuffle playback to enabled or disabled"
+                }
+            }
+        }
+    }
+}

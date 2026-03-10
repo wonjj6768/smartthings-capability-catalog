@@ -1,0 +1,56 @@
+{
+    "tag": "eu",
+    "label": "Health Check",
+    "description": "Allows for the control of the health check.",
+    "attributes": {
+        "checkInterval": {
+            "label": "Egiaztapen tartea",
+            "description": "The current value of checkInterval",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}}: {{value}} s.",
+            "i18n": {}
+        },
+        "healthStatus": {
+            "label": "Osasun egoera",
+            "description": "The current online/offline status of the device",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Deskonektatuta"
+                    },
+                    "online": {
+                        "label": "Konektatuta"
+                    }
+                }
+            }
+        },
+        "DeviceWatch-Enroll": {
+            "label": "DeviceWatch-Enroll",
+            "description": "Event sent to enroll a device in device health.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "DeviceWatch-DeviceStatus": {
+            "label": "Gailuko erlojua - Gailuaren egoera",
+            "description": "The current online/offline status of the device. Deprecated in favor of healthStatus attribute.",
+            "displayTemplate": "{{device.label}} gailuaren {{attribute}} {{value}} zen",
+            "i18n": {
+                "value": {
+                    "offline": {
+                        "label": "Deskonektatuta"
+                    },
+                    "online": {
+                        "label": "Konektatuta"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "ping": {
+            "label": "ping",
+            "description": "Ping the device",
+            "arguments": {}
+        }
+    }
+}

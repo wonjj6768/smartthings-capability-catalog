@@ -1,0 +1,113 @@
+{
+    "tag": "th",
+    "label": "เครื่องอบแห้ง",
+    "description": "Allows for the control of the dryer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "ระยะเวลาที่เสร็จสิ้น",
+            "description": "The completion time for the dryer job",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "สถานะของอุปกรณ์",
+            "description": "Current state of the dryer machine operation",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "หยุดแล้ว"
+                    },
+                    "run": {
+                        "label": "กำลังอบแห้ง"
+                    },
+                    "pause": {
+                        "label": "พักแล้ว"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "สถานะเครื่องที่รองรับ",
+            "description": "The states supported by the dryer machine",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {}
+        },
+        "dryerJobState": {
+            "label": "เครื่องอบแห้ง",
+            "description": "The state of the dryer job",
+            "displayTemplate": "{{attribute}} {{device.label}} มีสถานะ {{value}}",
+            "i18n": {
+                "value": {
+                    "weightSensing": {
+                        "label": "กำลังตรวจสอบน้ำหนัก"
+                    },
+                    "wrinklePrevent": {
+                        "label": "ป้องกันการยับ"
+                    },
+                    "sanitizing": {
+                        "label": "sanitizing"
+                    },
+                    "delayWash": {
+                        "label": "เลื่อนเวลาสิ้นสุด"
+                    },
+                    "finished": {
+                        "label": "เสร็จสิ้น"
+                    },
+                    "none": {
+                        "label": "ไม่มี"
+                    },
+                    "thawingFrozenInside": {
+                        "label": "thawingFrozenInside"
+                    },
+                    "dehumidifying": {
+                        "label": "dehumidifying"
+                    },
+                    "continuousDehumidifying": {
+                        "label": "continuousDehumidifying"
+                    },
+                    "drying": {
+                        "label": "กำลังอบแห้ง"
+                    },
+                    "refreshing": {
+                        "label": "refreshing"
+                    },
+                    "cooling": {
+                        "label": "กำลังปล่อยให้เย็น"
+                    },
+                    "internalCare": {
+                        "label": "internalCare"
+                    },
+                    "aIDrying": {
+                        "label": "aIDrying"
+                    },
+                    "freezeProtection": {
+                        "label": "freezeProtection"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dryer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "หยุดแล้ว"
+                        },
+                        "run": {
+                            "label": "กำลังอบแห้ง"
+                        },
+                        "pause": {
+                            "label": "พักแล้ว"
+                        }
+                    },
+                    "description": "Set the dryer machine to a state; pause, run or stop"
+                }
+            }
+        }
+    }
+}

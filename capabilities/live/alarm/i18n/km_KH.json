@@ -1,0 +1,50 @@
+{
+    "tag": "km-KH",
+    "label": "ប្រភេទ​ម៉ោងរោទ៍",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "ប្រភេទ​ម៉ោងរោទ៍",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "ស៊ីរ៉ែន"
+                    },
+                    "strobe": {
+                        "label": "ភ្លើងហ្វា"
+                    },
+                    "off": {
+                        "label": "បិទ"
+                    },
+                    "both": {
+                        "label": "ស៊ីរ៉ែន និង ភ្លើងហ្វា"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "ស៊ីរ៉ែន",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "ភ្លើងហ្វា",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "បិទ",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "ស៊ីរ៉ែន និង ភ្លើងហ្វា",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

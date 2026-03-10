@@ -1,0 +1,71 @@
+{
+    "tag": "fa",
+    "label": "Window shade",
+    "description": "Allows for the control of the window shade.",
+    "attributes": {
+        "supportedWindowShadeCommands": {
+            "label": "supported window shade commands",
+            "description": "Window shade commands supported by this instance of Window Shade",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "close": {
+                        "label": "close"
+                    },
+                    "open": {
+                        "label": "open"
+                    },
+                    "pause": {
+                        "label": "pause"
+                    }
+                }
+            }
+        },
+        "windowShade": {
+            "label": "Window shade",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "paused": {
+                        "label": "paused"
+                    },
+                    "closing": {
+                        "label": "درحال بستن…"
+                    },
+                    "partially open": {
+                        "label": "نیمه باز"
+                    },
+                    "closed": {
+                        "label": "بسته شد"
+                    },
+                    "opening": {
+                        "label": "درحال باز کردن…"
+                    },
+                    "open": {
+                        "label": "باز کردن"
+                    },
+                    "unknown": {
+                        "label": "نامشخص"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "close": {
+            "label": "بستن",
+            "description": "Close the window shade",
+            "arguments": {}
+        },
+        "open": {
+            "label": "باز کردن",
+            "description": "Open the window shade",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "مکث",
+            "description": "Pause opening or closing the window shade",
+            "arguments": {}
+        }
+    }
+}

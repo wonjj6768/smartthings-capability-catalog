@@ -1,0 +1,69 @@
+{
+    "tag": "bn-IN",
+    "label": "লকের অবস্থা",
+    "description": "Allow for the control of a lock device",
+    "attributes": {
+        "supportedUnlockDirections": {
+            "label": "Supported unlock directions",
+            "description": "The list of direction that the device could be unlocked from",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedLockValues": {
+            "label": "Supported lock values",
+            "description": "The list of states that the lock can be in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "lock": {
+            "label": "লকের অবস্থা",
+            "description": "The state of the lock device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "unlocked with timeout": {
+                        "label": "অস্থায়ীভাবে আনলক করা হয়েছে"
+                    },
+                    "not fully locked": {
+                        "label": "সম্পূর্ণরূপে লক করা হয়নি"
+                    },
+                    "unlatched": {
+                        "label": "খোলা হয়েছে"
+                    },
+                    "locked": {
+                        "label": "লক হয়েছে"
+                    },
+                    "unlocked": {
+                        "label": "আনলক হয়েছে"
+                    },
+                    "unknown": {
+                        "label": "অজানা"
+                    }
+                }
+            }
+        },
+        "supportedLockCommands": {
+            "label": "Supported lock commands",
+            "description": "The list of commands supported by the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "unlock": {
+            "label": "আনলক",
+            "description": "Unlock the device",
+            "arguments": {}
+        },
+        "unlatch": {
+            "label": "খুলুন",
+            "description": "Unlatch the device",
+            "arguments": {}
+        },
+        "lock": {
+            "label": "লক",
+            "description": "Lock the device",
+            "arguments": {}
+        }
+    }
+}

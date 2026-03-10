@@ -1,0 +1,53 @@
+{
+    "tag": "tk",
+    "label": "Çyglandyryjy tertip",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "Çyglandyryjy tertip",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "Awto"
+                    },
+                    "high": {
+                        "label": "Ýokary"
+                    },
+                    "low": {
+                        "label": "Pes"
+                    },
+                    "medium": {
+                        "label": "Orta"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "Awto"
+                        },
+                        "high": {
+                            "label": "Ýokary"
+                        },
+                        "low": {
+                            "label": "Pes"
+                        },
+                        "medium": {
+                            "label": "Orta"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

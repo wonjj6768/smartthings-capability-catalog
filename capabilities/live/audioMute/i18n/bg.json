@@ -1,0 +1,44 @@
+{
+    "tag": "bg",
+    "label": "Заглушаване на аудиото",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Заглушаване на аудиото",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} на {{device.label}} е: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Звукът е включен"
+                    },
+                    "muted": {
+                        "label": "Заглушено"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Звук изкл",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Звук включен",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

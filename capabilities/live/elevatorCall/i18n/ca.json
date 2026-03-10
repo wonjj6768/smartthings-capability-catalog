@@ -1,0 +1,32 @@
+{
+    "tag": "ca",
+    "label": "Estat de l'ascensor",
+    "description": "Allows for calling an elevator",
+    "attributes": {
+        "callStatus": {
+            "label": "Estat de l'ascensor",
+            "description": "The current status of the elevator",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "called": {
+                        "label": "Demanat"
+                    },
+                    "standby": {
+                        "label": "No demanat"
+                    },
+                    "unknown": {
+                        "label": "Desconegut"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Cridar",
+            "description": "Call an elevator",
+            "arguments": {}
+        }
+    }
+}

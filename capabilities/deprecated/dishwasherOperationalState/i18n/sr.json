@@ -1,0 +1,91 @@
+{
+    "tag": "sr",
+    "label": "Dishwasher Operational State",
+    "description": "Allows for the control of the dishwasher operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Vreme završetka",
+            "description": "Completion time for the current dishwasher operation",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Status uređaja",
+            "description": "State of the dishwasher operation",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Prekid"
+                    },
+                    "run": {
+                        "label": "Pokretanje"
+                    },
+                    "pause": {
+                        "label": "Pauza"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "Status podržanog uređaja",
+            "description": "Operating states supported by the dishwasher machine",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {}
+        },
+        "dishwasherJobState": {
+            "label": "Status rada mašine za pranje sudova",
+            "description": "Current status of the dishwasher machine",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}} je bio: {{value}}",
+            "i18n": {
+                "value": {
+                    "preDrain": {
+                        "label": "Predispuštanje"
+                    },
+                    "drying": {
+                        "label": "Sušenje"
+                    },
+                    "spin": {
+                        "label": "Centrifuga"
+                    },
+                    "cooling": {
+                        "label": "Hladi"
+                    },
+                    "wash": {
+                        "label": "Pranje"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Sprečavanje gužvanja"
+                    },
+                    "finish": {
+                        "label": "Završi"
+                    },
+                    "prewash": {
+                        "label": "Pretpranje"
+                    },
+                    "airwash": {
+                        "label": "Pranje vazduhom"
+                    },
+                    "rinse": {
+                        "label": "Ispiranje"
+                    },
+                    "unknown": {
+                        "label": "Nepoznato"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the dishwasher machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the dishwasher machine in an operational state, pause, run or stop"
+                }
+            }
+        }
+    }
+}

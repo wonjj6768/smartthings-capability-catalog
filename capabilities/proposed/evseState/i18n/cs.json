@@ -1,0 +1,122 @@
+{
+    "tag": "cs",
+    "label": "Stav dobíjecí stanice",
+    "description": "State of the Electric Vehicle Supply Equipment",
+    "attributes": {
+        "supplyState": {
+            "label": "Stav dobíjení elektrického vozidla",
+            "description": "Whether the EV is currently allowed to charge from or discharge to the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "chargingEnabled": {
+                        "label": "Dobíjení je povoleno"
+                    },
+                    "dischargingEnabled": {
+                        "label": "Vybíjení je povoleno"
+                    },
+                    "disabledError": {
+                        "label": "Chyba"
+                    },
+                    "disabledDiagnostics": {
+                        "label": "Chyba diagnostiky"
+                    },
+                    "disabled": {
+                        "label": "Zakázáno"
+                    }
+                }
+            }
+        },
+        "faultState": {
+            "label": "Detektor poruch",
+            "description": "The type of fault detected by the EVSE.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "overTemperature": {
+                        "label": "Nadměrná teplota"
+                    },
+                    "emergencyStop": {
+                        "label": "Nouzové zastavení"
+                    },
+                    "other": {
+                        "label": "Jiné"
+                    },
+                    "contactWetFailure": {
+                        "label": "Porucha – vlhký kontakt"
+                    },
+                    "overCurrent": {
+                        "label": "Nadproud"
+                    },
+                    "powerQuality": {
+                        "label": "Kvalita napájení"
+                    },
+                    "liveNeutralSwap": {
+                        "label": "Záměna fázového/nulového vodiče"
+                    },
+                    "contactDryFailure": {
+                        "label": "Porucha – suchý kontakt"
+                    },
+                    "underVoltage": {
+                        "label": "Podpětí"
+                    },
+                    "groundFault": {
+                        "label": "Zemní spojení"
+                    },
+                    "powerLoss": {
+                        "label": "Výpadek sítě"
+                    },
+                    "eVDisconnected": {
+                        "label": "Elektrické vozidlo bylo odpojeno"
+                    },
+                    "pilotShortCircuit": {
+                        "label": "Zkrat řídicího signálu"
+                    },
+                    "overVoltage": {
+                        "label": "Přepětí"
+                    },
+                    "noError": {
+                        "label": "Čistý"
+                    },
+                    "meterFailure": {
+                        "label": "Porucha měřiče"
+                    },
+                    "wrongPowerSupply": {
+                        "label": "Chybné napájení"
+                    }
+                }
+            }
+        },
+        "state": {
+            "label": "Stav dobíjecí stanice",
+            "description": "The current status of the EVSE",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "pluggedInCharging": {
+                        "label": "Nabíjení"
+                    },
+                    "notPluggedIn": {
+                        "label": "Dostupné"
+                    },
+                    "sessionEnding": {
+                        "label": "Dokončeno"
+                    },
+                    "fault": {
+                        "label": "Porucha"
+                    },
+                    "pluggedInDemand": {
+                        "label": "Dobíjecí stanice je pozastavena"
+                    },
+                    "pluggedInDischarging": {
+                        "label": "Vybíjení"
+                    },
+                    "pluggedInNoDemand": {
+                        "label": "Elektrické vozidlo je pozastaveno"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

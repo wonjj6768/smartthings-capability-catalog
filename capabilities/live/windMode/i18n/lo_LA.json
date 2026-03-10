@@ -1,0 +1,53 @@
+{
+    "tag": "lo-LA",
+    "label": "ໂໝດລົມ",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "ໂໝດລົມ",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "ລົມທີ່ເຮັດໃຫ້ນອນຫຼັບ"
+                    },
+                    "noWind": {
+                        "label": "ປິດ"
+                    },
+                    "naturalWind": {
+                        "label": "ລົມທຳມະຊາດ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "ລົມທີ່ເຮັດໃຫ້ນອນຫຼັບ"
+                        },
+                        "noWind": {
+                            "label": "ປິດ"
+                        },
+                        "naturalWind": {
+                            "label": "ລົມທຳມະຊາດ"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

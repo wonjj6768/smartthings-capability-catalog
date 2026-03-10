@@ -1,0 +1,47 @@
+{
+    "tag": "ja",
+    "label": "モード",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "モード",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "高"
+                    },
+                    "regular": {
+                        "label": "中"
+                    },
+                    "lowHeat": {
+                        "label": "低"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "高"
+                        },
+                        "lowHeat": {
+                            "label": "低"
+                        },
+                        "regular": {
+                            "label": "中"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

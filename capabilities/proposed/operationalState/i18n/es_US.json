@@ -1,0 +1,71 @@
+{
+    "tag": "es-US",
+    "label": "Estado",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Estado",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "En ejecución"
+                    },
+                    "stopped": {
+                        "label": "Detenido"
+                    },
+                    "paused": {
+                        "label": "En pausa"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "No fue posible completar"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "No fue posible iniciar"
+                    },
+                    "standby": {
+                        "label": "En espera"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "No fue posible realizar la acción"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Reanudar",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Detener",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Iniciar",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Pausar",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

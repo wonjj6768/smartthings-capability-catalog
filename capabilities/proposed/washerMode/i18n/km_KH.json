@@ -1,0 +1,53 @@
+{
+    "tag": "km-KH",
+    "label": "ទម្រង់",
+    "description": "Allows for the control of the washer mode.",
+    "attributes": {
+        "washerMode": {
+            "label": "ទម្រង់",
+            "description": "The current mode of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "regular": {
+                        "label": "ធម្មតា"
+                    },
+                    "rinse": {
+                        "label": "លាង​ជម្រះ"
+                    },
+                    "heavy": {
+                        "label": "ធ្ងន់"
+                    },
+                    "spinDry": {
+                        "label": "Spin Dry"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWasherMode": {
+            "label": "setWasherMode",
+            "description": "Set the washer mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "regular": {
+                            "label": "ធម្មតា"
+                        },
+                        "rinse": {
+                            "label": "លាង​ជម្រះ"
+                        },
+                        "heavy": {
+                            "label": "ធ្ងន់"
+                        },
+                        "spinDry": {
+                            "label": "Spin Dry"
+                        }
+                    },
+                    "description": "The mode to which washer should be set, either \"regular\" or \"heavy\" or \"rinse\" or \"spinDry\""
+                }
+            }
+        }
+    }
+}

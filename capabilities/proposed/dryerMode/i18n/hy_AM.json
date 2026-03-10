@@ -1,0 +1,47 @@
+{
+    "tag": "hy-AM",
+    "label": "Ռեժիմ",
+    "description": "Allows for the control of the dryer.",
+    "attributes": {
+        "dryerMode": {
+            "label": "Ռեժիմ",
+            "description": "The operational mode that the dryer is in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "highHeat": {
+                        "label": "Բարձր"
+                    },
+                    "regular": {
+                        "label": "Միջին"
+                    },
+                    "lowHeat": {
+                        "label": "Ցածր"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setDryerMode": {
+            "label": "setDryerMode",
+            "description": "Set the operational mode of the dryer",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "highHeat": {
+                            "label": "Բարձր"
+                        },
+                        "lowHeat": {
+                            "label": "Ցածր"
+                        },
+                        "regular": {
+                            "label": "Միջին"
+                        }
+                    },
+                    "description": "The mode to which the dryer should be set to"
+                }
+            }
+        }
+    }
+}

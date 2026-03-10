@@ -1,0 +1,54 @@
+{
+    "tag": "es-ES",
+    "label": "Robot repartidor",
+    "attributes": {
+        "robotState": {
+            "label": "Robot repartidor",
+            "description": "The current status of the delivery robot",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "using": {
+                        "label": "En uso"
+                    },
+                    "called": {
+                        "label": "Llamado"
+                    },
+                    "available": {
+                        "label": "En espera para la entrega"
+                    },
+                    "callFailed": {
+                        "label": "No se ha podido contactar con el robot"
+                    },
+                    "error": {
+                        "label": "Error"
+                    }
+                }
+            }
+        },
+        "supportedRobotStates": {
+            "label": "Supported delivery robot states",
+            "description": "The list of supported delivery robot states",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedRobotCommands": {
+            "label": "Supported delivery robot commands",
+            "description": "The list of supported delivery robot commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "call": {
+            "label": "Llamar",
+            "description": "Call a delivery robot",
+            "arguments": {}
+        },
+        "cancel": {
+            "label": "Cancelada",
+            "description": "Cancel a delivery robot call",
+            "arguments": {}
+        }
+    }
+}

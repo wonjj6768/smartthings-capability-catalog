@@ -1,0 +1,152 @@
+{
+    "tag": "or",
+    "label": "ଫ୍ୟାନ୍ ଓସିଲେସନ୍",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "ଫ୍ୟାନ୍ ଓସିଲେସନ୍",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "ସମସ୍ତ"
+                    },
+                    "individual": {
+                        "label": "ବ୍ୟକ୍ତିଗତ"
+                    },
+                    "indirect": {
+                        "label": "ପରୋକ୍ଷ ଭାବେ"
+                    },
+                    "wide": {
+                        "label": "ୱାଇଡ୍"
+                    },
+                    "direct": {
+                        "label": "ସିଧା"
+                    },
+                    "mid": {
+                        "label": "ମଧ୍ୟମ"
+                    },
+                    "vertical": {
+                        "label": "ଭର୍ଟିକାଲ୍"
+                    },
+                    "off": {
+                        "label": "ଅଫ୍"
+                    },
+                    "horizontal": {
+                        "label": "ହରିଜଣ୍ଟାଲ୍"
+                    },
+                    "fixedLeft": {
+                        "label": "ବାମ"
+                    },
+                    "swing": {
+                        "label": "ସ୍ଵିଂ"
+                    },
+                    "rightZone": {
+                        "label": "ଡାହାଣ ଜୋନ୍"
+                    },
+                    "far": {
+                        "label": "ଲମ୍ୱା"
+                    },
+                    "spot": {
+                        "label": "ସ୍ପଟ୍"
+                    },
+                    "fixedRight": {
+                        "label": "ଡାହାଣ"
+                    },
+                    "fixedCenter": {
+                        "label": "କେନ୍ଦ୍ର"
+                    },
+                    "fixed": {
+                        "label": "ନିର୍ଦ୍ଧିଷ୍ଟ"
+                    },
+                    "leftZone": {
+                        "label": "ବାମ ଜୋନ୍‌"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "ସମସ୍ତ"
+                        },
+                        "wide": {
+                            "label": "ୱାଇଡ୍"
+                        },
+                        "individual": {
+                            "label": "ବ୍ୟକ୍ତିଗତ"
+                        },
+                        "indirect": {
+                            "label": "ପରୋକ୍ଷ ଭାବେ"
+                        },
+                        "direct": {
+                            "label": "ସିଧା"
+                        },
+                        "vertcal": {
+                            "label": "ଭୂଲମ୍ବ"
+                        },
+                        "mid": {
+                            "label": "ମଧ୍ୟମ"
+                        },
+                        "vertical": {
+                            "label": "ଭର୍ଟିକାଲ୍"
+                        },
+                        "off": {
+                            "label": "ଅଫ୍"
+                        },
+                        "fixedLeft": {
+                            "label": "ବାମ"
+                        },
+                        "horizontal": {
+                            "label": "ହରିଜଣ୍ଟାଲ୍"
+                        },
+                        "swing": {
+                            "label": "ସ୍ଵିଂ"
+                        },
+                        "rightZone": {
+                            "label": "ଡାହାଣ ଜୋନ୍"
+                        },
+                        "far": {
+                            "label": "ଲମ୍ୱା"
+                        },
+                        "spot": {
+                            "label": "ସ୍ପଟ୍"
+                        },
+                        "fixedRight": {
+                            "label": "ଡାହାଣ"
+                        },
+                        "fixedCenter": {
+                            "label": "କେନ୍ଦ୍ର"
+                        },
+                        "fixed": {
+                            "label": "ନିର୍ଦ୍ଧିଷ୍ଟ"
+                        },
+                        "leftZone": {
+                            "label": "ବାମ ଜୋନ୍‌"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

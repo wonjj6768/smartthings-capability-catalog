@@ -1,0 +1,116 @@
+{
+    "tag": "ca",
+    "label": "Rentadora",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "completion time",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Estat del dispositiu",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Aturat"
+                    },
+                    "run": {
+                        "label": "Rentat"
+                    },
+                    "pause": {
+                        "label": "En pausa"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Rentadora",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "Esbandida amb IA"
+                    },
+                    "weightSensing": {
+                        "label": "S'està comprovant el pes"
+                    },
+                    "wash": {
+                        "label": "Rentat"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Prevenció d'arrugues"
+                    },
+                    "delayWash": {
+                        "label": "Hora de finalització del retard"
+                    },
+                    "none": {
+                        "label": "Cap"
+                    },
+                    "airWash": {
+                        "label": "Neteja amb aire a pressió"
+                    },
+                    "aIWash": {
+                        "label": "Rentat amb IA"
+                    },
+                    "drying": {
+                        "label": "Assecada"
+                    },
+                    "spin": {
+                        "label": "Centrifugat"
+                    },
+                    "aISpin": {
+                        "label": "Centrifugació amb IA"
+                    },
+                    "cooling": {
+                        "label": "S'està refredant"
+                    },
+                    "preWash": {
+                        "label": "Rentat previ"
+                    },
+                    "finish": {
+                        "label": "Finalitzat"
+                    },
+                    "rinse": {
+                        "label": "Esbandida"
+                    },
+                    "freezeProtection": {
+                        "label": "Protecció contra congelació"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "supported machine states",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Aturat"
+                        },
+                        "run": {
+                            "label": "Rentat"
+                        },
+                        "pause": {
+                            "label": "En pausa"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

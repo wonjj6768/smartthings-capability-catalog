@@ -1,0 +1,138 @@
+{
+    "tag": "cs",
+    "label": "Oven Operational State",
+    "description": "Allows for the control of the oven operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "Čas dokončení",
+            "description": "The completion time for the oven job",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Stav stroje",
+            "description": "Current state of the oven",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Spuštěno"
+                    },
+                    "paused": {
+                        "label": "Pozastaveno"
+                    },
+                    "ready": {
+                        "label": "Připraveno"
+                    }
+                }
+            }
+        },
+        "progress": {
+            "label": "Průběh",
+            "description": "The percentage complete for the oven job",
+            "displayTemplate": "Hodnota {{attribute}} zařízení {{device.label}} byla: {{value}} %",
+            "i18n": {}
+        },
+        "supportedMachineStates": {
+            "label": "Podporovaný stav stroje",
+            "description": "States supported by the oven",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Spuštěno"
+                    },
+                    "paused": {
+                        "label": "Pozastaveno"
+                    },
+                    "ready": {
+                        "label": "Připraveno"
+                    }
+                }
+            }
+        },
+        "ovenJobState": {
+            "label": "Stav úlohy trouby",
+            "description": "The state of the oven job",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {
+                "value": {
+                    "cleaning": {
+                        "label": "Čištění"
+                    },
+                    "sensing": {
+                        "label": "sensing"
+                    },
+                    "stoneHeating": {
+                        "label": "stoneHeating"
+                    },
+                    "fastPreheat": {
+                        "label": "fastPreheat"
+                    },
+                    "scheduledEnd": {
+                        "label": "scheduledEnd"
+                    },
+                    "finished": {
+                        "label": "finished"
+                    },
+                    "searing": {
+                        "label": "searing"
+                    },
+                    "preheat": {
+                        "label": "Předehřev"
+                    },
+                    "rinsing": {
+                        "label": "Oplachování"
+                    },
+                    "ready": {
+                        "label": "Připraveno"
+                    },
+                    "draining": {
+                        "label": "Vypouštění"
+                    },
+                    "cooling": {
+                        "label": "Chlazení"
+                    },
+                    "warming": {
+                        "label": "warming"
+                    },
+                    "timeHoldPreheat": {
+                        "label": "timeHoldPreheat"
+                    },
+                    "cooking": {
+                        "label": "Vaření"
+                    },
+                    "defrosting": {
+                        "label": "defrosting"
+                    },
+                    "scheduledStart": {
+                        "label": "scheduledStart"
+                    }
+                }
+            }
+        },
+        "operationTime": {
+            "label": "Doba provozu",
+            "description": "Operation time of the oven job",
+            "displayTemplate": "Nastavení {{attribute}} zařízení {{device.label}} bylo: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "stop": {
+            "label": "stop",
+            "description": "Stop the oven operation",
+            "arguments": {}
+        },
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the oven state",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the oven to this state"
+                }
+            }
+        }
+    }
+}

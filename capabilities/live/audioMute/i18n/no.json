@@ -1,0 +1,44 @@
+{
+    "tag": "no",
+    "label": "Audio Mute",
+    "description": "Allows for the control of audio mute.",
+    "attributes": {
+        "mute": {
+            "label": "Demp",
+            "description": "Current status of the audio mute",
+            "displayTemplate": "{{attribute}} for {{device.label}} er: {{value}}",
+            "i18n": {
+                "value": {
+                    "unmuted": {
+                        "label": "Lyd på"
+                    },
+                    "muted": {
+                        "label": "Lyd av"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMute": {
+            "label": "setMute",
+            "description": "Set the state of the audio mute",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set the audio mute state to \"muted\" or \"unmuted\""
+                }
+            }
+        },
+        "mute": {
+            "label": "Sound off",
+            "description": "Set the audio to mute state",
+            "arguments": {}
+        },
+        "unmute": {
+            "label": "Sound on",
+            "description": "Set the audio to unmute state",
+            "arguments": {}
+        }
+    }
+}

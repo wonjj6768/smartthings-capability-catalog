@@ -1,0 +1,34 @@
+{
+    "id": "bodyWeightMeasurement",
+    "version": 1,
+    "status": "live",
+    "name": "Body Weight Measurement",
+    "ephemeral": false,
+    "attributes": {
+        "bodyWeightMeasurement": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "number"
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "kg",
+                            "lbs",
+                            "斤"
+                        ],
+                        "default": "kg"
+                    }
+                },
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            }
+        }
+    },
+    "commands": {}
+}

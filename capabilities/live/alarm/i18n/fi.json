@@ -1,0 +1,50 @@
+{
+    "tag": "fi",
+    "label": "Hälytyksen tyyppi",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Hälytyksen tyyppi",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{device.label}}, {{attribute}} on: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sireeni"
+                    },
+                    "strobe": {
+                        "label": "Valohälytin"
+                    },
+                    "off": {
+                        "label": "Ei käytössä"
+                    },
+                    "both": {
+                        "label": "Sireeni ja valohälytin"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sireeni",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Valohälytin",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Ei käytössä",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sireeni ja valohälytin",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

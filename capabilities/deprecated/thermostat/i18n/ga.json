@@ -1,0 +1,461 @@
+{
+    "tag": "ga",
+    "label": "thermostat",
+    "description": "Allows for the control of a thermostat device",
+    "attributes": {
+        "thermostatSetpointRange": {
+            "label": "thermostat setpoint range",
+            "description": "Two element array containing minimum and maximum supported setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpointRange": {
+            "label": "heating setpoint range",
+            "description": "Two element array containing minimum and maximum supported heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "thermostatSetpoint": {
+            "label": "Socraigh teocht",
+            "description": "The current setpoint value",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "supportedThermostatFanModes": {
+            "label": "supported thermostat fan modes",
+            "description": "The fan modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "schedule": {
+            "label": "schedule",
+            "description": "The schedule for the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
+            "i18n": {}
+        },
+        "coolingSetpointRange": {
+            "label": "cooling setpoint range",
+            "description": "Two element array containing minimum and maximum supported cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "heatingSetpoint": {
+            "label": "Teocht téite",
+            "description": "The current heating setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "coolingSetpoint": {
+            "label": "Teocht fuaraithe",
+            "description": "The current cooling setpoint",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatOperatingState": {
+            "label": "Staid",
+            "description": "The current state that the thermostat is operating in",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "idle": {
+                        "label": "Díomhaoin"
+                    },
+                    "pending heat": {
+                        "label": "Téamh ar feitheamh"
+                    },
+                    "vent economizer": {
+                        "label": "Barainneoir gaothaire"
+                    },
+                    "cooling": {
+                        "label": "Fuarú"
+                    },
+                    "pending cool": {
+                        "label": "Fuarú ar feitheamh"
+                    },
+                    "fan only": {
+                        "label": "Fean amháin"
+                    },
+                    "heating": {
+                        "label": "Téamh"
+                    }
+                }
+            }
+        },
+        "temperature": {
+            "label": "temperature",
+            "description": "The current temperature measurement of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}{{unit}}",
+            "i18n": {}
+        },
+        "thermostatFanMode": {
+            "label": "Mód fean",
+            "description": "The current mode of the fan on a thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "followschedule": {
+                        "label": "Sceideal"
+                    },
+                    "auto": {
+                        "label": "Uath"
+                    },
+                    "circulate": {
+                        "label": "Imshruthaigh"
+                    },
+                    "on": {
+                        "label": "Air"
+                    }
+                }
+            }
+        },
+        "thermostatMode": {
+            "label": "Mód teirmeastait",
+            "description": "The current mode of the thermostat",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "heat": {
+                        "label": "Téigh"
+                    },
+                    "autowithreset": {
+                        "label": "Uathmhód le hathshocrú"
+                    },
+                    "autochangeoveractive": {
+                        "label": "Uath-athrú gníomhach"
+                    },
+                    "auto": {
+                        "label": "Uath"
+                    },
+                    "away": {
+                        "label": "As baile"
+                    },
+                    "furnace": {
+                        "label": "Foirnéis"
+                    },
+                    "auxiliaryemergencyheat": {
+                        "label": "Auxillary Emergency Heat"
+                    },
+                    "moistair": {
+                        "label": "Aer tais"
+                    },
+                    "manual": {
+                        "label": "Láimhe"
+                    },
+                    "out": {
+                        "label": "Lasmuigh"
+                    },
+                    "eco": {
+                        "label": "Éiceolaíoch"
+                    },
+                    "energysavecool": {
+                        "label": "Fuarú coigilte fuinnimh"
+                    },
+                    "autoheat": {
+                        "label": "Uath-théamh"
+                    },
+                    "rush hour": {
+                        "label": "Tréimhse Bhuaicéilimh"
+                    },
+                    "auxheatonly": {
+                        "label": "Auxillary Heat Only"
+                    },
+                    "rushhour": {
+                        "label": "rushhour"
+                    },
+                    "asleep": {
+                        "label": "Codladh"
+                    },
+                    "emergencyheat": {
+                        "label": "emergencyheat"
+                    },
+                    "heatingoff": {
+                        "label": "Téamh as"
+                    },
+                    "dryair": {
+                        "label": "Aer tirim"
+                    },
+                    "emergencyheatactive": {
+                        "label": "Emergency Heat Active"
+                    },
+                    "autowitheco": {
+                        "label": "Eicea-Uathmhód"
+                    },
+                    "resume": {
+                        "label": "Atosaigh"
+                    },
+                    "emergency heat": {
+                        "label": "Teas éigeandála"
+                    },
+                    "in": {
+                        "label": "Laistigh"
+                    },
+                    "cool": {
+                        "label": "Fuaraigh"
+                    },
+                    "custom": {
+                        "label": "Saincheaptha"
+                    },
+                    "dayoff": {
+                        "label": "Lá saor"
+                    },
+                    "energysaveheat": {
+                        "label": "Téamh coigilte fuinnimh"
+                    },
+                    "off": {
+                        "label": "As"
+                    },
+                    "home": {
+                        "label": "Home"
+                    },
+                    "autocool": {
+                        "label": "Uathfhuarú"
+                    },
+                    "schedule": {
+                        "label": "Sceidealaithe"
+                    },
+                    "fanonly": {
+                        "label": "Fean amháin"
+                    },
+                    "autochangeover": {
+                        "label": "Uath-athrú"
+                    },
+                    "frostguard": {
+                        "label": "Cosaint ar shioc"
+                    },
+                    "southernaway": {
+                        "label": "Deisceartach as baile"
+                    }
+                }
+            }
+        },
+        "supportedThermostatModes": {
+            "label": "Móid teirmeastait a bhfuil tacú ann dóibh",
+            "description": "The modes that the thermostat supports",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "heat": {
+            "label": "heat",
+            "description": "Set the mode to ``heat``",
+            "arguments": {}
+        },
+        "setSchedule": {
+            "label": "setSchedule",
+            "description": "Set the schedule",
+            "arguments": {
+                "schedule": {
+                    "i18n": {},
+                    "description": "A value that the schedule should be set to"
+                }
+            }
+        },
+        "auto": {
+            "label": "auto",
+            "description": "Set the mode to ``auto``",
+            "arguments": {}
+        },
+        "cool": {
+            "label": "cool",
+            "description": "Set the mode to ``cool``",
+            "arguments": {}
+        },
+        "emergencyHeat": {
+            "label": "emergencyHeat",
+            "description": "Set the mode to ``emergency heat``",
+            "arguments": {}
+        },
+        "setThermostatFanMode": {
+            "label": "Mód fean",
+            "description": "Set the thermostat fan mode",
+            "arguments": {
+                "fanmode": {
+                    "i18n": {
+                        "followschedule": {
+                            "label": "Sceideal"
+                        },
+                        "auto": {
+                            "label": "Uath"
+                        },
+                        "circulate": {
+                            "label": "Imshruthaigh"
+                        },
+                        "on": {
+                            "label": "Air"
+                        }
+                    },
+                    "description": "The mode may be one of the following values:"
+                }
+            }
+        },
+        "fanAuto": {
+            "label": "fanAuto",
+            "description": "Set the fan mode to ``auto``",
+            "arguments": {}
+        },
+        "fanCirculate": {
+            "label": "fanCirculate",
+            "description": "Set the fan mode to ``circulate``",
+            "arguments": {}
+        },
+        "off": {
+            "label": "off",
+            "description": "Set the mode to ``off``",
+            "arguments": {}
+        },
+        "setCoolingSetpoint": {
+            "label": "Teocht fuaraithe",
+            "description": "Set the cooling setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the cooling setpoint should be set to"
+                }
+            }
+        },
+        "setHeatingSetpoint": {
+            "label": "Teocht téite",
+            "description": "Set the heating setpoint",
+            "arguments": {
+                "setpoint": {
+                    "i18n": {},
+                    "description": "A value that the heating setpoint should be set to"
+                }
+            }
+        },
+        "setThermostatMode": {
+            "label": "Mód",
+            "description": "Set the thermostat mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "heat": {
+                            "label": "Téigh"
+                        },
+                        "autochangeoveractive": {
+                            "label": "Uath-athrú gníomhach"
+                        },
+                        "autowithreset": {
+                            "label": "Uathmhód le hathshocrú"
+                        },
+                        "auto": {
+                            "label": "Uath"
+                        },
+                        "away": {
+                            "label": "As baile"
+                        },
+                        "furnace": {
+                            "label": "Foirnéis"
+                        },
+                        "auxiliaryemergencyheat": {
+                            "label": "Auxillary Emergency Heat"
+                        },
+                        "moistair": {
+                            "label": "Aer tais"
+                        },
+                        "manual": {
+                            "label": "Láimhe"
+                        },
+                        "out": {
+                            "label": "Lasmuigh"
+                        },
+                        "eco": {
+                            "label": "Éiceolaíoch"
+                        },
+                        "energysavecool": {
+                            "label": "Fuarú coigilte fuinnimh"
+                        },
+                        "autoheat": {
+                            "label": "Uath-théamh"
+                        },
+                        "rush hour": {
+                            "label": "Tréimhse Bhuaicéilimh"
+                        },
+                        "auxheatonly": {
+                            "label": "Auxillary Heat Only"
+                        },
+                        "rushhour": {
+                            "label": "Tréimhse Bhuaicéilimh"
+                        },
+                        "asleep": {
+                            "label": "Codladh"
+                        },
+                        "emergencyheat": {
+                            "label": "Teas éigeandála"
+                        },
+                        "heatingoff": {
+                            "label": "Téamh as"
+                        },
+                        "dryair": {
+                            "label": "Aer tirim"
+                        },
+                        "emergencyheatactive": {
+                            "label": "Emergency Heat Active"
+                        },
+                        "autowitheco": {
+                            "label": "Eicea-Uathmhód"
+                        },
+                        "resume": {
+                            "label": "Atosaigh"
+                        },
+                        "emergency heat": {
+                            "label": "Teas éigeandála"
+                        },
+                        "in": {
+                            "label": "Laistigh"
+                        },
+                        "cool": {
+                            "label": "Fuaraigh"
+                        },
+                        "dayoff": {
+                            "label": "Lá saor"
+                        },
+                        "custom": {
+                            "label": "Saincheaptha"
+                        },
+                        "energysaveheat": {
+                            "label": "Téamh coigilte fuinnimh"
+                        },
+                        "off": {
+                            "label": "As"
+                        },
+                        "home": {
+                            "label": "Home"
+                        },
+                        "autocool": {
+                            "label": "Uathfhuarú"
+                        },
+                        "schedule": {
+                            "label": "Sceidealaithe"
+                        },
+                        "hotwateronly": {
+                            "label": "Uisce te amháin"
+                        },
+                        "antifreezing": {
+                            "label": "Frithreo"
+                        },
+                        "fanonly": {
+                            "label": "Fean amháin"
+                        },
+                        "autochangeover": {
+                            "label": "Uath-athrú"
+                        },
+                        "frostguard": {
+                            "label": "Cosaint ar shioc"
+                        },
+                        "southernaway": {
+                            "label": "Deisceartach as baile"
+                        }
+                    },
+                    "description": "heat.value=Put the thermostat in ``emergency heat`` mode"
+                }
+            }
+        },
+        "fanOn": {
+            "label": "fanOn",
+            "description": "Set the fan mode to ``on``",
+            "arguments": {}
+        }
+    }
+}

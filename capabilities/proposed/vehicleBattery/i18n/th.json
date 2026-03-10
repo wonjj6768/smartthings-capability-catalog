@@ -1,0 +1,100 @@
+{
+    "tag": "th",
+    "label": "การจัดการการชาร์จ",
+    "description": "Get the battery state of a vehicle and allow for the control of charging",
+    "attributes": {
+        "chargingRemainTime": {
+            "label": "เวลาที่เหลือในการชาร์จ",
+            "description": "Remaining time until battery is fully charged",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "chargingDetail": {
+            "label": "แบตเตอรี่",
+            "description": "The current charging detail state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "v2xDischarge": {
+                        "label": "การคายประจุ V2X"
+                    },
+                    "reseveredCharging": {
+                        "label": "การชาร์จที่จองไว้"
+                    },
+                    "v2lCharging": {
+                        "label": "การชาร์จ V2L"
+                    },
+                    "v2lDischarge": {
+                        "label": "การคายประจุ V2L"
+                    },
+                    "v2xCharging": {
+                        "label": "การชาร์จ V2X"
+                    },
+                    "charging": {
+                        "label": "การชาร์จ"
+                    },
+                    "v2lStop": {
+                        "label": "V2L หยุดแล้ว"
+                    },
+                    "noCharging": {
+                        "label": "เมื่อไม่ได้ชาร์จ"
+                    },
+                    "veryFastCharging": {
+                        "label": "การชาร์จด่วนพิเศษ"
+                    },
+                    "fastCharging": {
+                        "label": "การชาร์จด่วน"
+                    }
+                }
+            }
+        },
+        "chargingPlug": {
+            "label": "สถานะจุดการชาร์จ",
+            "description": "The connection stated of charging plug",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "connected": {
+                        "label": "เชื่อมต่อแล้ว"
+                    },
+                    "disconnected": {
+                        "label": "ยกเลิกการเชื่อมต่อ"
+                    }
+                }
+            }
+        },
+        "batteryLevel": {
+            "label": "แบตเตอรี่",
+            "description": "The battery level of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}} {{unit}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "สถานะการชาร์จ",
+            "description": "The current charging state of the vehicle",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "หยุด"
+                    },
+                    "charging": {
+                        "label": "การชาร์จ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "charge": {
+            "label": "เริ่มชาร์จ",
+            "description": "Start charging of the battery",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "หยุดชาร์จ",
+            "description": "Stop charging of the battery",
+            "arguments": {}
+        }
+    }
+}

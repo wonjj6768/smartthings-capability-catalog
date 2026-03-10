@@ -1,0 +1,53 @@
+{
+    "tag": "ko-KR",
+    "label": "가습기 모드",
+    "description": "Maintains and sets the state of an humidifier",
+    "attributes": {
+        "humidifierMode": {
+            "label": "가습기 모드",
+            "description": "The current mode of the humidifier, an enum of auto, low, medium, or high",
+            "displayTemplate": "{{device.label}} {{attribute}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "auto": {
+                        "label": "자동"
+                    },
+                    "high": {
+                        "label": "높게"
+                    },
+                    "low": {
+                        "label": "낮게"
+                    },
+                    "medium": {
+                        "label": "보통"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setHumidifierMode": {
+            "label": "setHumidifierMode",
+            "description": "Set the humidifier's mode",
+            "arguments": {
+                "humidifierMode": {
+                    "i18n": {
+                        "auto": {
+                            "label": "자동"
+                        },
+                        "high": {
+                            "label": "높게"
+                        },
+                        "low": {
+                            "label": "낮게"
+                        },
+                        "medium": {
+                            "label": "보통"
+                        }
+                    },
+                    "description": "The humidifier mode"
+                }
+            }
+        }
+    }
+}

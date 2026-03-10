@@ -1,0 +1,50 @@
+{
+    "tag": "hr",
+    "label": "Vrsta alarma",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "Vrsta alarma",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} uređaja {{device.label}}: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "Sirena"
+                    },
+                    "strobe": {
+                        "label": "Bljeskalica"
+                    },
+                    "off": {
+                        "label": "Isključeno"
+                    },
+                    "both": {
+                        "label": "Sirena i bljeskalica"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "Sirena",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "Bljeskalica",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "Isključeno",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "Sirena i bljeskalica",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

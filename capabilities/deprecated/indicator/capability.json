@@ -1,0 +1,56 @@
+{
+    "id": "indicator",
+    "version": 1,
+    "status": "deprecated",
+    "name": "Indicator",
+    "ephemeral": false,
+    "attributes": {
+        "indicatorStatus": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "never",
+                            "when off",
+                            "when on"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "indicatorNever",
+                    "value": "never"
+                },
+                {
+                    "command": "indicatorWhenOff",
+                    "value": "when off"
+                },
+                {
+                    "command": "indicatorWhenOn",
+                    "value": "when on"
+                }
+            ]
+        }
+    },
+    "commands": {
+        "indicatorNever": {
+            "arguments": [],
+            "name": "indicatorNever"
+        },
+        "indicatorWhenOff": {
+            "arguments": [],
+            "name": "indicatorWhenOff"
+        },
+        "indicatorWhenOn": {
+            "arguments": [],
+            "name": "indicatorWhenOn"
+        }
+    }
+}

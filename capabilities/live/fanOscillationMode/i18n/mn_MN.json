@@ -1,0 +1,152 @@
+{
+    "tag": "mn-MN",
+    "label": "Сэнсний хэлбэлзэл",
+    "description": "A representation of fan oscillation",
+    "attributes": {
+        "supportedFanOscillationModes": {
+            "label": "supported oscillating fan modes",
+            "description": "The complete list of fan oscillation modes that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "availableFanOscillationModes": {
+            "label": "available oscillating fan modes",
+            "description": "The currently available fan oscillation modes that a given device can support depending on its present state.\nThis feature is primarily utilized for real-time control as it reflects the current status of the device.\nIt is optional and may not be guaranteed to be provided by all devices.\nTo enable ‘availableFanOscillationModes’, you must specify it under the ‘supportedValues’ section of your device configuration.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "fanOscillationMode": {
+            "label": "Сэнсний хэлбэлзэл",
+            "description": "The current mode of oscillation; an enum of off, individual, fixed, vertical, horizontal, direct, indirect, fixedCenter, fixedLeft, fixedRight, far, all",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "all": {
+                        "label": "Бүгд"
+                    },
+                    "individual": {
+                        "label": "Тусдаа"
+                    },
+                    "indirect": {
+                        "label": "Шууд бус"
+                    },
+                    "wide": {
+                        "label": "Өргөн"
+                    },
+                    "direct": {
+                        "label": "Шууд"
+                    },
+                    "mid": {
+                        "label": "Дунд"
+                    },
+                    "vertical": {
+                        "label": "Босоо"
+                    },
+                    "off": {
+                        "label": "Унтраах"
+                    },
+                    "horizontal": {
+                        "label": "Хөндлөн"
+                    },
+                    "fixedLeft": {
+                        "label": "Зүүн"
+                    },
+                    "swing": {
+                        "label": "Савлуур"
+                    },
+                    "rightZone": {
+                        "label": "Баруун бүс"
+                    },
+                    "far": {
+                        "label": "Урт"
+                    },
+                    "spot": {
+                        "label": "Цэг"
+                    },
+                    "fixedRight": {
+                        "label": "Баруун"
+                    },
+                    "fixedCenter": {
+                        "label": "Төв"
+                    },
+                    "fixed": {
+                        "label": "Тогтмол"
+                    },
+                    "leftZone": {
+                        "label": "Зүүн бүс"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setFanOscillationMode": {
+            "label": "setFanOscillationMode",
+            "description": "set oscillation mode",
+            "arguments": {
+                "fanOscillationMode": {
+                    "i18n": {
+                        "all": {
+                            "label": "Бүгд"
+                        },
+                        "wide": {
+                            "label": "Өргөн"
+                        },
+                        "individual": {
+                            "label": "Тусдаа"
+                        },
+                        "indirect": {
+                            "label": "Шууд бус"
+                        },
+                        "direct": {
+                            "label": "Шууд"
+                        },
+                        "vertcal": {
+                            "label": "Босоо"
+                        },
+                        "mid": {
+                            "label": "Дунд"
+                        },
+                        "vertical": {
+                            "label": "Босоо"
+                        },
+                        "off": {
+                            "label": "Унтраах"
+                        },
+                        "fixedLeft": {
+                            "label": "Зүүн"
+                        },
+                        "horizontal": {
+                            "label": "Хөндлөн"
+                        },
+                        "swing": {
+                            "label": "Савлуур"
+                        },
+                        "rightZone": {
+                            "label": "Баруун бүс"
+                        },
+                        "far": {
+                            "label": "Урт"
+                        },
+                        "spot": {
+                            "label": "Цэг"
+                        },
+                        "fixedRight": {
+                            "label": "Баруун"
+                        },
+                        "fixedCenter": {
+                            "label": "Төв"
+                        },
+                        "fixed": {
+                            "label": "Тогтмол"
+                        },
+                        "leftZone": {
+                            "label": "Зүүн бүс"
+                        }
+                    },
+                    "description": "fan oscillation mode"
+                }
+            }
+        }
+    }
+}

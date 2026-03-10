@@ -1,0 +1,116 @@
+{
+    "tag": "tr",
+    "label": "Çamaşır makinesi",
+    "description": "Allows for the control of the washer operational state.",
+    "attributes": {
+        "completionTime": {
+            "label": "tamamlanma zamanı",
+            "description": "The completion time for the washer job",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        },
+        "machineState": {
+            "label": "Cihaz durumu",
+            "description": "Current status of the washer",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "stop": {
+                        "label": "Durduruldu"
+                    },
+                    "run": {
+                        "label": "Yıkama"
+                    },
+                    "pause": {
+                        "label": "Duraklatıldı"
+                    }
+                }
+            }
+        },
+        "washerJobState": {
+            "label": "Çamaşır makinesi",
+            "description": "The job states supported by the washer",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {
+                "value": {
+                    "aIRinse": {
+                        "label": "AI durulama"
+                    },
+                    "weightSensing": {
+                        "label": "Ağırlık kontrol ediliyor"
+                    },
+                    "wash": {
+                        "label": "Yıkama"
+                    },
+                    "wrinklePrevent": {
+                        "label": "Kırışıklık Önleme"
+                    },
+                    "delayWash": {
+                        "label": "Gecikme sona erdi"
+                    },
+                    "none": {
+                        "label": "Hiçbiri"
+                    },
+                    "airWash": {
+                        "label": "Havayla Yıkama"
+                    },
+                    "aIWash": {
+                        "label": "AI yıkama"
+                    },
+                    "drying": {
+                        "label": "Kurutuluyor"
+                    },
+                    "spin": {
+                        "label": "Çevirme"
+                    },
+                    "aISpin": {
+                        "label": "AI döndürme"
+                    },
+                    "cooling": {
+                        "label": "Soğutuluyor"
+                    },
+                    "preWash": {
+                        "label": "Ön yıkama"
+                    },
+                    "finish": {
+                        "label": "Bitti"
+                    },
+                    "rinse": {
+                        "label": "Durulama"
+                    },
+                    "freezeProtection": {
+                        "label": "Donmaya karşı koruma"
+                    }
+                }
+            }
+        },
+        "supportedMachineStates": {
+            "label": "desteklenen makine durumları",
+            "description": "The states supported by the washer machine",
+            "displayTemplate": "{{device.label}} için {{attribute}}, {{value}} idi",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setMachineState": {
+            "label": "setMachineState",
+            "description": "Set the washer machine state",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "stop": {
+                            "label": "Durduruldu"
+                        },
+                        "run": {
+                            "label": "Yıkama"
+                        },
+                        "pause": {
+                            "label": "Duraklatıldı"
+                        }
+                    },
+                    "description": "Set the washer machine state to \"pause\", \"run\", or \"stop\" state"
+                }
+            }
+        }
+    }
+}

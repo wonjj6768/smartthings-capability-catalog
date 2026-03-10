@@ -1,0 +1,41 @@
+{
+    "tag": "zh-HK",
+    "label": "充電狀態",
+    "description": "The current status of battery charging",
+    "attributes": {
+        "supportedChargingStates": {
+            "label": "Supported charging states",
+            "description": "The list of charging states that the device supports. Optional, defaults to all states if not set.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "chargingState": {
+            "label": "充電狀態",
+            "description": "The current charging state of the device",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "stopped": {
+                        "label": "未就緒"
+                    },
+                    "other": {
+                        "label": "其他"
+                    },
+                    "discharging": {
+                        "label": "放電"
+                    },
+                    "charging": {
+                        "label": "充電"
+                    },
+                    "fullyCharged": {
+                        "label": "充電已完成"
+                    },
+                    "error": {
+                        "label": "不可用"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {}
+}

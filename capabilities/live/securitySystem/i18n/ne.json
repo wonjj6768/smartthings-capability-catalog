@@ -1,0 +1,75 @@
+{
+    "tag": "ne",
+    "label": "सुरक्षा मोड",
+    "description": "Allows for the control of a security system",
+    "attributes": {
+        "sensorStatus": {
+            "label": "Sensor Status",
+            "description": "Array of sensors that are open or otherwise not functional, requiring a bypass to arm the system",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "ready": {
+                        "label": "Ready"
+                    },
+                    "bypassedNotReady": {
+                        "label": "Bypassed / Not Ready"
+                    }
+                }
+            }
+        },
+        "alarm": {
+            "label": "alarm",
+            "description": "[DEPRECATED] The reference to the device that most recently generated an event to trigger an alarm",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        },
+        "supportedSecuritySystemCommands": {
+            "label": "supported security system commands",
+            "description": "The complete list of security system commands that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "securitySystemStatus": {
+            "label": "सुरक्षा मोड",
+            "description": "The current arming status of the security system",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "disarmed": {
+                        "label": "डिसार्म गरियो"
+                    },
+                    "armedStay": {
+                        "label": "सशस्त्र (रहनुहोस्)"
+                    },
+                    "armedAway": {
+                        "label": "सशस्त्र (पर)"
+                    }
+                }
+            }
+        },
+        "supportedSecuritySystemStatuses": {
+            "label": "supported security system statuses",
+            "description": "The complete list of security system statuses that are fully supported by a given device\n",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "armStay": {
+            "label": "सशस्त्र (रहनुहोस्)",
+            "description": "Set the security system to ``armedStay``",
+            "arguments": {}
+        },
+        "disarm": {
+            "label": "डिसार्म गरियो",
+            "description": "Set the security system to ``disarmed``",
+            "arguments": {}
+        },
+        "armAway": {
+            "label": "सशस्त्र (पर)",
+            "description": "Set the security system to ``armedAway``",
+            "arguments": {}
+        }
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "tag": "in",
+    "label": "Memijat",
+    "attributes": {
+        "completionTime": {
+            "label": "Waktu",
+            "description": "The completion time of the massage.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "i18n": {}
+        },
+        "supportedSetTimes": {
+            "label": "Supported Set Times",
+            "description": "The list of supported set times that can be used to control the massage time in minutes.",
+            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "setTime": {
+            "label": "Waktu",
+            "description": "Set the massage time for motion bed.",
+            "arguments": {
+                "massageTime": {
+                    "i18n": {
+                        "0": {
+                            "label": "Nonaktif"
+                        },
+                        "60": {
+                            "label": "1 jam"
+                        },
+                        "50": {
+                            "label": "50 menit"
+                        },
+                        "40": {
+                            "label": "40 menit"
+                        },
+                        "30": {
+                            "label": "30 menit"
+                        },
+                        "20": {
+                            "label": "20 menit"
+                        },
+                        "10": {
+                            "label": "10 menit"
+                        }
+                    },
+                    "description": "The desired massage time in minutes."
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "tag": "ga",
+    "label": "Stádas",
+    "description": "Allows for the control of the operational state.",
+    "attributes": {
+        "supportedOperationalStates": {
+            "label": "Supported Operational States",
+            "description": "Supported operational states for this machine",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "Supported Commands",
+            "description": "Supported commands for this machine to receive",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "operationalState": {
+            "label": "Stádas",
+            "description": "Current state of the machine",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "running": {
+                        "label": "Ar rith"
+                    },
+                    "stopped": {
+                        "label": "Stoptha"
+                    },
+                    "paused": {
+                        "label": "Ar sos"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "Dochurtha i gcrích"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "Dothosaithe"
+                    },
+                    "standby": {
+                        "label": "Ar fuireachas"
+                    },
+                    "commandInvalidInCurrentState": {
+                        "label": "Gníomh dodhéanta"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "resume": {
+            "label": "Atosaigh",
+            "description": "Resume the machine",
+            "arguments": {}
+        },
+        "stop": {
+            "label": "Stop",
+            "description": "Stop the machine",
+            "arguments": {}
+        },
+        "start": {
+            "label": "Tosaigh",
+            "description": "Start the machine",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "Cuir ar sos",
+            "description": "Pause the machine",
+            "arguments": {}
+        }
+    }
+}

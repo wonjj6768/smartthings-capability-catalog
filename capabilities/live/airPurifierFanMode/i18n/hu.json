@@ -1,0 +1,83 @@
+{
+    "tag": "hu",
+    "label": "Légtisztító ventilátor módja",
+    "description": "Maintains and sets the state of an air purifier's fan",
+    "attributes": {
+        "supportedAirPurifierFanModes": {
+            "label": "supported air purifier fan modes",
+            "description": "Supported states for this air purifier fan to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "airPurifierFanMode": {
+            "label": "Légtisztító ventilátor módja",
+            "description": "The current mode of the air purifier fan, an enum of auto, low, medium, high, sleep, quiet or windFree",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleep": {
+                        "label": "Alvás"
+                    },
+                    "auto": {
+                        "label": "Automatikus"
+                    },
+                    "high": {
+                        "label": "Erős"
+                    },
+                    "low": {
+                        "label": "Gyenge"
+                    },
+                    "windFree": {
+                        "label": "Fúvás nélküli"
+                    },
+                    "medium": {
+                        "label": "Közepes"
+                    },
+                    "quiet": {
+                        "label": "Halk"
+                    },
+                    "off": {
+                        "label": "Kikapcsolva"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setAirPurifierFanMode": {
+            "label": "setAirPurifierFanMode",
+            "description": "Set the air purifier fan's mode",
+            "arguments": {
+                "airPurifierFanMode": {
+                    "i18n": {
+                        "sleep": {
+                            "label": "Alvás"
+                        },
+                        "high": {
+                            "label": "Erős"
+                        },
+                        "auto": {
+                            "label": "Automatikus"
+                        },
+                        "windFree": {
+                            "label": "Fúvás nélküli"
+                        },
+                        "low": {
+                            "label": "Gyenge"
+                        },
+                        "medium": {
+                            "label": "Közepes"
+                        },
+                        "quiet": {
+                            "label": "Halk"
+                        },
+                        "off": {
+                            "label": "Kikapcsolva"
+                        }
+                    },
+                    "description": "The air purifier fan mode"
+                }
+            }
+        }
+    }
+}

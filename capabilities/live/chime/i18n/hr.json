@@ -1,0 +1,34 @@
+{
+    "tag": "hr",
+    "label": "Zvonjava",
+    "description": "The Chime capability allows for interacting with devices that serve as a non-alarming attention getter; such as door bells and time-of-day indicators.",
+    "attributes": {
+        "chime": {
+            "label": "Zvonjava",
+            "description": "A string representation of whether the chime is active or off",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "off": {
+                        "label": "Isključeno"
+                    },
+                    "chime": {
+                        "label": "Zvonjava"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "off": {
+            "label": "Isključeno",
+            "description": "Disable the chime",
+            "arguments": {}
+        },
+        "chime": {
+            "label": "Zvonjava",
+            "description": "Enable the chime",
+            "arguments": {}
+        }
+    }
+}

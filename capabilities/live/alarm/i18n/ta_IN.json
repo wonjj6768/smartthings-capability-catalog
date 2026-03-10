@@ -1,0 +1,50 @@
+{
+    "tag": "ta-IN",
+    "label": "அலார வகை",
+    "description": "The Alarm capability allows for interacting with devices that serve as alarms",
+    "attributes": {
+        "alarm": {
+            "label": "அலார வகை",
+            "description": "A string representation of whether the switch is on or off",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {
+                "value": {
+                    "siren": {
+                        "label": "சைரன்"
+                    },
+                    "strobe": {
+                        "label": "ஸ்ட்ரோப்"
+                    },
+                    "off": {
+                        "label": "ஆஃப்"
+                    },
+                    "both": {
+                        "label": "சைரன் மற்றும் ஸ்ட்ரோப்"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "siren": {
+            "label": "சைரன்",
+            "description": "Sound the siren on the alarm",
+            "arguments": {}
+        },
+        "strobe": {
+            "label": "ஸ்ட்ரோப்",
+            "description": "Strobe the alarm",
+            "arguments": {}
+        },
+        "off": {
+            "label": "ஆஃப்",
+            "description": "Turn the alarm (siren and strobe) off",
+            "arguments": {}
+        },
+        "both": {
+            "label": "சைரன் மற்றும் ஸ்ட்ரோப்",
+            "description": "Strobe and sound the alarm",
+            "arguments": {}
+        }
+    }
+}

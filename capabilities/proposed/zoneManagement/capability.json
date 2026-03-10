@@ -1,0 +1,468 @@
+{
+    "id": "zoneManagement",
+    "version": 1,
+    "status": "proposed",
+    "name": "Zone Management",
+    "ephemeral": false,
+    "attributes": {
+        "zones": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "Zone",
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "id": {
+                                    "type": "integer"
+                                },
+                                "name": {
+                                    "type": "string"
+                                },
+                                "type": {
+                                    "type": "string",
+                                    "enum": [
+                                        "2DCartesian"
+                                    ]
+                                },
+                                "polygonVertices": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "object",
+                                        "additionalProperties": false,
+                                        "properties": {
+                                            "vertex": {
+                                                "title": "CartesianCoordinate",
+                                                "type": "object",
+                                                "additionalProperties": false,
+                                                "properties": {
+                                                    "x": {
+                                                        "type": "integer"
+                                                    },
+                                                    "y": {
+                                                        "type": "integer"
+                                                    }
+                                                },
+                                                "required": [
+                                                    "x",
+                                                    "y"
+                                                ]
+                                            }
+                                        },
+                                        "required": [
+                                            "vertex"
+                                        ]
+                                    }
+                                },
+                                "source": {
+                                    "type": "string",
+                                    "enum": [
+                                        "manufacturer",
+                                        "user"
+                                    ]
+                                },
+                                "use": {
+                                    "type": "string",
+                                    "enum": [
+                                        "motion",
+                                        "privacy",
+                                        "focus"
+                                    ]
+                                },
+                                "color": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "id",
+                                "name",
+                                "type",
+                                "polygonVertices",
+                                "source",
+                                "use"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "maxZones": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "triggers": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "ZoneTrigger",
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "zoneId": {
+                                    "type": "integer"
+                                },
+                                "initialDuration": {
+                                    "type": "integer"
+                                },
+                                "augmentationDuration": {
+                                    "type": "integer"
+                                },
+                                "maxDuration": {
+                                    "type": "integer"
+                                },
+                                "blindDuration": {
+                                    "type": "integer"
+                                },
+                                "sensitivity": {
+                                    "type": "integer",
+                                    "minimum": 1,
+                                    "maximum": 10
+                                }
+                            },
+                            "required": [
+                                "zoneId",
+                                "initialDuration"
+                            ]
+                        }
+                    }
+                }
+            },
+            "required": [
+                "value"
+            ]
+        },
+        "triggeredZones": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "zoneId": {
+                                    "type": "integer"
+                                }
+                            },
+                            "required": [
+                                "zoneId"
+                            ]
+                        }
+                    }
+                }
+            },
+            "required": [
+                "value"
+            ]
+        },
+        "sensitivity": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 10
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setSensitivity"
+        },
+        "sensitivityRange": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "minimum": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 9
+                            },
+                            "maximum": {
+                                "type": "integer",
+                                "minimum": 2,
+                                "maximum": 10
+                            }
+                        },
+                        "required": [
+                            "minimum",
+                            "maximum"
+                        ]
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            }
+        },
+        "supportedFeatures": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "perZoneSensitivity",
+                                "triggerAugmentation"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            }
+        }
+    },
+    "commands": {
+        "newZone": {
+            "name": "newZone",
+            "arguments": [
+                {
+                    "name": "name",
+                    "schema": {
+                        "type": "string"
+                    }
+                },
+                {
+                    "name": "polygonVertices",
+                    "schema": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "value": {
+                                    "title": "CartesianCoordinate",
+                                    "type": "object",
+                                    "additionalProperties": false,
+                                    "properties": {
+                                        "x": {
+                                            "type": "integer"
+                                        },
+                                        "y": {
+                                            "type": "integer"
+                                        }
+                                    },
+                                    "required": [
+                                        "x",
+                                        "y"
+                                    ]
+                                }
+                            },
+                            "required": [
+                                "value"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "use",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "motion",
+                            "privacy",
+                            "focus"
+                        ]
+                    }
+                },
+                {
+                    "name": "color",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": true
+                }
+            ]
+        },
+        "updateZone": {
+            "name": "updateZone",
+            "arguments": [
+                {
+                    "name": "zoneId",
+                    "schema": {
+                        "type": "integer"
+                    }
+                },
+                {
+                    "name": "name",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "polygonVertices",
+                    "schema": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "value": {
+                                    "title": "CartesianCoordinate",
+                                    "type": "object",
+                                    "additionalProperties": false,
+                                    "properties": {
+                                        "x": {
+                                            "type": "integer"
+                                        },
+                                        "y": {
+                                            "type": "integer"
+                                        }
+                                    },
+                                    "required": [
+                                        "x",
+                                        "y"
+                                    ]
+                                }
+                            },
+                            "required": [
+                                "value"
+                            ]
+                        }
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "use",
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "motion",
+                            "privacy",
+                            "focus"
+                        ]
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "color",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": true
+                }
+            ]
+        },
+        "removeZone": {
+            "name": "removeZone",
+            "arguments": [
+                {
+                    "name": "zoneId",
+                    "schema": {
+                        "type": "integer"
+                    }
+                }
+            ]
+        },
+        "createOrUpdateTrigger": {
+            "name": "createOrUpdateTrigger",
+            "arguments": [
+                {
+                    "name": "zoneId",
+                    "schema": {
+                        "type": "integer"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "initialDuration",
+                    "schema": {
+                        "type": "integer"
+                    },
+                    "optional": false
+                },
+                {
+                    "name": "augmentationDuration",
+                    "schema": {
+                        "type": "integer"
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "maxDuration",
+                    "schema": {
+                        "type": "integer"
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "blindDuration",
+                    "schema": {
+                        "type": "integer"
+                    },
+                    "optional": true
+                },
+                {
+                    "name": "sensitivity",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 10
+                    },
+                    "optional": true
+                }
+            ]
+        },
+        "removeTrigger": {
+            "name": "removeTrigger",
+            "arguments": [
+                {
+                    "name": "zoneId",
+                    "schema": {
+                        "type": "integer"
+                    }
+                }
+            ]
+        },
+        "setSensitivity": {
+            "name": "setSensitivity",
+            "arguments": [
+                {
+                    "name": "sensitivity",
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 10
+                    }
+                }
+            ]
+        }
+    }
+}

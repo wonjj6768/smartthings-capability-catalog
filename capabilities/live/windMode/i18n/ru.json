@@ -1,0 +1,53 @@
+{
+    "tag": "ru",
+    "label": "Режим воздушного потока",
+    "description": "Maintains and sets the wind mode",
+    "attributes": {
+        "supportedWindModes": {
+            "label": "supported wind modes",
+            "description": "Supported wind modes",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "windMode": {
+            "label": "Режим воздушного потока",
+            "description": "The current mode of the wind, an enum of sleepWind or naturalWind",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "sleepWind": {
+                        "label": "Режим потока во время сна"
+                    },
+                    "noWind": {
+                        "label": "Выкл"
+                    },
+                    "naturalWind": {
+                        "label": "Естественный ветер"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setWindMode": {
+            "label": "setWindMode",
+            "description": "Set the wind mode",
+            "arguments": {
+                "windMode": {
+                    "i18n": {
+                        "sleepWind": {
+                            "label": "Режим потока во время сна"
+                        },
+                        "noWind": {
+                            "label": "Выкл"
+                        },
+                        "naturalWind": {
+                            "label": "Естественный ветер"
+                        }
+                    },
+                    "description": "The wind mode"
+                }
+            }
+        }
+    }
+}

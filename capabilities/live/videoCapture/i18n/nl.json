@@ -1,0 +1,39 @@
+{
+    "tag": "nl",
+    "label": "Opname",
+    "description": "Allows for the control of the video capture.",
+    "attributes": {
+        "stream": {
+            "label": "Streamen",
+            "description": "Video stream details",
+            "displayTemplate": "{{attribute}} van {{device.label}} is bijgewerkt",
+            "i18n": {}
+        },
+        "clip": {
+            "label": "Clip",
+            "description": "Video clip details",
+            "displayTemplate": "{{attribute}} van {{device.label}} is bijgewerkt",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "capture": {
+            "label": "Opname",
+            "description": "Set the video capture schedule",
+            "arguments": {
+                "captureTime": {
+                    "i18n": {},
+                    "description": "Video capture time, in ISO 8601 format"
+                },
+                "startTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should start"
+                },
+                "endTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when the video capture should end"
+                }
+            }
+        }
+    }
+}

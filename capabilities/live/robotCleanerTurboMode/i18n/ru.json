@@ -1,0 +1,53 @@
+{
+    "tag": "ru",
+    "label": "Турборежим",
+    "description": "Allows for the control of the robot cleaner turbo mode.",
+    "attributes": {
+        "robotCleanerTurboMode": {
+            "label": "Турборежим",
+            "description": "Current status of the robot cleaner turbo mode",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "extraSilence": {
+                        "label": "Максимальная тишина"
+                    },
+                    "silence": {
+                        "label": "Тихий режим"
+                    },
+                    "off": {
+                        "label": "Выкл"
+                    },
+                    "on": {
+                        "label": "Вкл"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setRobotCleanerTurboMode": {
+            "label": "setRobotCleanerTurboMode",
+            "description": "Set the robot cleaner turbo mode",
+            "arguments": {
+                "mode": {
+                    "i18n": {
+                        "extraSilence": {
+                            "label": "Максимальная тишина"
+                        },
+                        "silence": {
+                            "label": "Тихий режим"
+                        },
+                        "off": {
+                            "label": "Выкл"
+                        },
+                        "on": {
+                            "label": "Вкл"
+                        }
+                    },
+                    "description": "Set the robot cleaner movement mode to 'on', 'off', 'silence' or 'extraSilence' mode"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,102 @@
+{
+    "tag": "lo-LA",
+    "label": "ສະຖານະ",
+    "description": "Allows for the control of the robot cleaner operational state.",
+    "attributes": {
+        "operatingState": {
+            "label": "ສະຖານະ",
+            "description": "State of the robot cleaner operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "dustBinFull": {
+                        "label": "ຖັງຂີ້ຝຸ່ນເຕັມ"
+                    },
+                    "stopped": {
+                        "label": "ຢຸດແລ້ວ"
+                    },
+                    "paused": {
+                        "label": "ຢຸດຊົ່ວຄາວ"
+                    },
+                    "unableToStartOrResume": {
+                        "label": "ບໍ່ສາມາດເລີ່ມຕົ້ນໄດ້"
+                    },
+                    "failedToFindChargingDock": {
+                        "label": "ບໍ່ສາມາດຊອກຫາຈຸດທີ່ຕັ້ງໄດ້"
+                    },
+                    "charging": {
+                        "label": "ກໍາລັງສາກ"
+                    },
+                    "mopCleaningPadMissing": {
+                        "label": "ໄມ້ຖູພື້ນຫາຍໄປ"
+                    },
+                    "running": {
+                        "label": "ທໍາຄວາມສະອາດ"
+                    },
+                    "seekingCharger": {
+                        "label": "ກຳລັງກັບຄືນ"
+                    },
+                    "unableToCompleteOperation": {
+                        "label": "ບໍ່ສາມາດເຮັດສຳເລັດໄດ້"
+                    },
+                    "commandInvalidInState": {
+                        "label": "ບໍ່ສາມາດດຳເນີນການກະທຳໄດ້"
+                    },
+                    "stuck": {
+                        "label": "ຕິດຢູ່"
+                    },
+                    "waterTankEmpty": {
+                        "label": "ຖັງນ້ຳຫວ່າງເປົ່າ"
+                    },
+                    "waterTankMissing": {
+                        "label": "ຖັງນ້ຳຫາຍໄປ"
+                    },
+                    "docked": {
+                        "label": "ສາກເຕັມແລ້ວ"
+                    },
+                    "dustBinMissing": {
+                        "label": "ຖັງຂີ້ຝຸ່ນຫາຍໄປ"
+                    },
+                    "waterTankLidOpen": {
+                        "label": "ຝາຖັງນ້ຳເປີດ"
+                    }
+                }
+            }
+        },
+        "supportedOperatingStates": {
+            "label": "supported operating states",
+            "description": "Operational states supported by the robot cleaner",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedCommands": {
+            "label": "supported commands",
+            "description": "An optional list of all commands supported by the robot cleaner, regardless of its current state. Setting this list is required for some integrations that may dynamically add or remove commands from the supportedOperatingStateCommands attribute based on the device's current operating state. In such cases, the supportedCommands attribute should be set to the full list of commands, and the device configuration should be patched to use supportedCommands rather than supportedOperatingStateCommands in the automation/actions section. If the device configuration is not patched, supportedCommands will not affect the routine builder user interface.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        },
+        "supportedOperatingStateCommands": {
+            "label": "supported operating state commands",
+            "description": "Current available operational state commands",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {
+        "goHome": {
+            "label": "ກັບຄືນ",
+            "description": "Return the robot cleaner to the charging dock",
+            "arguments": {}
+        },
+        "start": {
+            "label": "ເລີ່ມຕົ້ນ",
+            "description": "Start the robot cleaner",
+            "arguments": {}
+        },
+        "pause": {
+            "label": "ຢຸດຊົ່ວຄາວ",
+            "description": "Pause the robot cleaner",
+            "arguments": {}
+        }
+    }
+}

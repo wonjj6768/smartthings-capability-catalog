@@ -1,0 +1,66 @@
+{
+    "id": "mode",
+    "version": 1,
+    "status": "live",
+    "name": "Mode",
+    "ephemeral": false,
+    "attributes": {
+        "mode": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setMode"
+        },
+        "supportedModes": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "supportedArguments": {
+            "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setMode": {
+            "arguments": [
+                {
+                    "name": "mode",
+                    "schema": {
+                        "type": "string"
+                    },
+                    "optional": false
+                }
+            ],
+            "name": "setMode"
+        }
+    }
+}
