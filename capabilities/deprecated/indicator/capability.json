@@ -8,7 +8,6 @@
         "indicatorStatus": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -19,6 +18,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -41,16 +41,19 @@
     },
     "commands": {
         "indicatorNever": {
+            "name": "indicatorNever",
             "arguments": [],
-            "name": "indicatorNever"
-        },
-        "indicatorWhenOff": {
-            "arguments": [],
-            "name": "indicatorWhenOff"
+            "sensitive": false
         },
         "indicatorWhenOn": {
+            "name": "indicatorWhenOn",
             "arguments": [],
-            "name": "indicatorWhenOn"
+            "sensitive": false
+        },
+        "indicatorWhenOff": {
+            "name": "indicatorWhenOff",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

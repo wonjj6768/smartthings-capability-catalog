@@ -5,58 +5,55 @@
     "name": "Media Controller",
     "ephemeral": false,
     "attributes": {
+        "currentActivity": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
         "activities": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "JsonObject",
                         "type": "object"
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            },
-            "actedOnBy": [
-                "startActivity"
-            ]
-        },
-        "currentActivity": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    }
-                },
                 "required": [
                     "value"
                 ]
             },
-            "actedOnBy": [
-                "startActivity"
-            ]
+            "enumCommands": []
         }
     },
     "commands": {
         "startActivity": {
+            "name": "startActivity",
             "arguments": [
                 {
+                    "name": "activityId",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "name": "activityId",
-                    "optional": false
+                    }
                 }
             ],
-            "name": "startActivity"
+            "sensitive": false
         }
     }
 }

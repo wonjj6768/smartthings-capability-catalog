@@ -5,10 +5,30 @@
     "name": "Window Shade",
     "ephemeral": false,
     "attributes": {
+        "supportedWindowShadeCommands": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "open",
+                                "close",
+                                "pause"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
         "windowShade": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "OpenableState",
@@ -24,6 +44,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -37,45 +58,24 @@
                     "command": "open",
                     "value": "open"
                 }
-            ],
-            "actedOnBy": [
-                "open",
-                "close",
-                "pause"
             ]
-        },
-        "supportedWindowShadeCommands": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string",
-                            "enum": [
-                                "open",
-                                "close",
-                                "pause"
-                            ]
-                        }
-                    }
-                }
-            }
         }
     },
     "commands": {
         "close": {
+            "name": "close",
             "arguments": [],
-            "name": "close"
+            "sensitive": false
         },
         "open": {
+            "name": "open",
             "arguments": [],
-            "name": "open"
+            "sensitive": false
         },
         "pause": {
+            "name": "pause",
             "arguments": [],
-            "name": "pause"
+            "sensitive": false
         }
     }
 }

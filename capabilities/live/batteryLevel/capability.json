@@ -5,6 +5,23 @@
     "name": "Battery Level",
     "ephemeral": false,
     "attributes": {
+        "quantity": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
         "battery": {
             "schema": {
                 "type": "object",
@@ -22,12 +39,12 @@
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "type": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "BatteryType",
@@ -182,26 +199,12 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "quantity": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

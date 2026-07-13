@@ -5,10 +5,41 @@
     "name": "Air Conditioner Mode",
     "ephemeral": false,
     "attributes": {
+        "availableAcModes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "supportedAcModes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
         "airConditionerMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
@@ -16,55 +47,30 @@
                         "maxLength": 255
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setAirConditionerMode"
-        },
-        "supportedAcModes": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string"
-                        }
-                    }
-                }
-            }
-        },
-        "availableAcModes": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string"
-                        }
-                    }
-                }
-            }
+            "setter": "setAirConditionerMode",
+            "enumCommands": []
         }
     },
     "commands": {
         "setAirConditionerMode": {
+            "name": "setAirConditionerMode",
             "arguments": [
                 {
                     "name": "mode",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setAirConditionerMode"
+            "sensitive": false
         }
     }
 }

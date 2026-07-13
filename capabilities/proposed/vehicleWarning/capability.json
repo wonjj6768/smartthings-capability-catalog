@@ -9,7 +9,6 @@
             "schema": {
                 "title": "VehicleWarningState",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -19,111 +18,17 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "smartKeyBattery": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
-        },
-        "washerFluid": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "brakeFluid": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "engineOil": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "lampWire": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
+            },
+            "enumCommands": []
         },
         "tirePressureFrontLeft": {
             "schema": {
                 "title": "VehicleWarningState",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -133,73 +38,17 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "tirePressureFrontRight": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
-        },
-        "tirePressureRearLeft": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "tirePressureRearRight": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
+            },
+            "enumCommands": []
         },
         "electricVehicleBattery": {
             "schema": {
                 "title": "VehicleWarningState",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -209,34 +58,16 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "auxiliaryBattery": {
-            "schema": {
-                "title": "VehicleWarningState",
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normal",
-                            "warning"
-                        ]
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "supportedAttributes": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -260,10 +91,192 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "lampWire": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "auxiliaryBattery": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "brakeFluid": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "tirePressureFrontRight": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "washerFluid": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "smartKeyBattery": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "engineOil": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "tirePressureRearLeft": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "tirePressureRearRight": {
+            "schema": {
+                "title": "VehicleWarningState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "warning"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

@@ -5,34 +5,9 @@
     "name": "Dust Health Concern",
     "ephemeral": false,
     "attributes": {
-        "dustHealthConcern": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "AirQualityHealthConcern",
-                        "type": "string",
-                        "enum": [
-                            "unknown",
-                            "good",
-                            "moderate",
-                            "slightlyUnhealthy",
-                            "unhealthy",
-                            "veryUnhealthy",
-                            "hazardous"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
         "supportedDustValues": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -50,8 +25,36 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "dustHealthConcern": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "AirQualityHealthConcern",
+                        "type": "string",
+                        "enum": [
+                            "unknown",
+                            "good",
+                            "moderate",
+                            "slightlyUnhealthy",
+                            "unhealthy",
+                            "veryUnhealthy",
+                            "hazardous"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

@@ -8,22 +8,22 @@
         "temperatureLevel": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setTemperatureLevel"
+            "setter": "setTemperatureLevel",
+            "enumCommands": []
         },
         "supportedTemperatureLevels": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -31,22 +31,26 @@
                             "type": "string"
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setTemperatureLevel": {
+            "name": "setTemperatureLevel",
             "arguments": [
                 {
                     "name": "temperatureLevel",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setTemperatureLevel"
+            "sensitive": false
         }
     }
 }

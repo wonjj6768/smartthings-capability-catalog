@@ -5,34 +5,9 @@
     "name": "Evse State",
     "ephemeral": false,
     "attributes": {
-        "state": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "EvseState",
-                        "type": "string",
-                        "enum": [
-                            "notPluggedIn",
-                            "pluggedInNoDemand",
-                            "pluggedInDemand",
-                            "pluggedInCharging",
-                            "pluggedInDischarging",
-                            "sessionEnding",
-                            "fault"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
         "supplyState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "EvSupplyState",
@@ -46,15 +21,16 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "faultState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "EvseFaultState",
@@ -80,10 +56,37 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "state": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "EvseState",
+                        "type": "string",
+                        "enum": [
+                            "notPluggedIn",
+                            "pluggedInNoDemand",
+                            "pluggedInDemand",
+                            "pluggedInCharging",
+                            "pluggedInDischarging",
+                            "sessionEnding",
+                            "fault"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

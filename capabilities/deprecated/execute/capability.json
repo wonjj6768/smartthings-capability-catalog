@@ -8,7 +8,6 @@
         "data": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "JsonObject",
@@ -16,40 +15,41 @@
                     },
                     "data": {
                         "type": "object",
-                        "additionalProperties": true
+                        "additionalProperties": true,
+                        "required": []
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "actedOnBy": [
-                "execute"
-            ]
+            "enumCommands": []
         }
     },
     "commands": {
         "execute": {
+            "name": "execute",
             "arguments": [
                 {
                     "name": "command",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "args",
+                    "optional": true,
                     "schema": {
                         "title": "JsonObject",
                         "type": "object"
-                    },
-                    "optional": true
+                    }
                 }
             ],
-            "name": "execute"
+            "sensitive": false
         }
     }
 }

@@ -8,7 +8,6 @@
         "button": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "ButtonState",
@@ -43,15 +42,16 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "numberOfButtons": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "PositiveInteger",
@@ -59,15 +59,16 @@
                         "minimum": 0
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "supportedButtonValues": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -104,8 +105,11 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

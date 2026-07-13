@@ -8,16 +8,23 @@
         "checkInterval": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer",
                         "minimum": 0,
                         "maximum": 604800
                     },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "s"
+                        ],
+                        "default": "s"
+                    },
                     "data": {
                         "type": "object",
                         "additionalProperties": false,
+                        "required": [],
                         "properties": {
                             "deviceScheme": {
                                 "type": "string",
@@ -56,73 +63,18 @@
                                 "type": "string"
                             }
                         }
-                    },
-                    "unit": {
-                        "type": "string",
-                        "enum": [
-                            "s"
-                        ],
-                        "default": "s"
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "DeviceWatch-DeviceStatus": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "online",
-                            "offline"
-                        ]
-                    },
-                    "data": {
-                        "type": "object",
-                        "additionalProperties": false,
-                        "properties": {
-                            "deviceScheme": {
-                                "type": "string",
-                                "enum": [
-                                    "MIXED",
-                                    "TRACKED",
-                                    "UNTRACKED"
-                                ]
-                            },
-                            "badProperty": {
-                                "type": "string"
-                            },
-                            "reason": {
-                                "type": "string",
-                                "enum": [
-                                    "INVALID-ACCESS-TOKEN",
-                                    "INTEGRATION-OFFLINE",
-                                    "DEVICE-OFFLINE",
-                                    "DEVICE-DELETED",
-                                    "DEVICE-UNAVAILABLE",
-                                    "DEVICE-UNDISCOVERED"
-                                ]
-                            }
-                        }
-                    }
-                },
                 "required": [
                     "value"
                 ]
             },
-            "actedOnBy": [
-                "ping"
-            ]
+            "enumCommands": []
         },
         "healthStatus": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -134,6 +86,7 @@
                     "data": {
                         "type": "object",
                         "additionalProperties": false,
+                        "required": [],
                         "properties": {
                             "deviceScheme": {
                                 "type": "string",
@@ -160,18 +113,16 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "actedOnBy": [
-                "ping"
-            ]
+            "enumCommands": []
         },
         "DeviceWatch-Enroll": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "DeviceHealthEnroll",
@@ -208,16 +159,67 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "DeviceWatch-DeviceStatus": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "online",
+                            "offline"
+                        ]
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [],
+                        "properties": {
+                            "deviceScheme": {
+                                "type": "string",
+                                "enum": [
+                                    "MIXED",
+                                    "TRACKED",
+                                    "UNTRACKED"
+                                ]
+                            },
+                            "badProperty": {
+                                "type": "string"
+                            },
+                            "reason": {
+                                "type": "string",
+                                "enum": [
+                                    "INVALID-ACCESS-TOKEN",
+                                    "INTEGRATION-OFFLINE",
+                                    "DEVICE-OFFLINE",
+                                    "DEVICE-DELETED",
+                                    "DEVICE-UNAVAILABLE",
+                                    "DEVICE-UNDISCOVERED"
+                                ]
+                            }
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "ping": {
+            "name": "ping",
             "arguments": [],
-            "name": "ping"
+            "sensitive": false
         }
     }
 }

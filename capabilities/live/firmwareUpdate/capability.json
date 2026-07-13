@@ -5,142 +5,23 @@
     "name": "Firmware Update",
     "ephemeral": false,
     "attributes": {
-        "availableVersion": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string"
-                    }
-                }
-            }
-        },
-        "currentVersion": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string"
-                    }
-                }
-            }
-        },
-        "updateAvailable": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "boolean"
-                    }
-                }
-            }
-        },
-        "lastUpdateTime": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "Iso8601Date",
-                        "type": "string",
-                        "pattern": "^(?:[1-9]\\d{3}-?(?:(?:0[1-9]|1[0-2])-?(?:0[1-9]|1\\d|2[0-8])|(?:0[13-9]|1[0-2])-?(?:29|30)|(?:0[13578]|1[02])-?31)|(?:[1-9]\\d(?:0[48]|[2468][048]|[13579][26])|(?:[2468][048]|[13579][26])00)-?02-?29)T(?:[01]\\d|2[0-3]):?[0-5]\\d:?[0-5]\\d(?:\\.\\d{3})?(?:Z|[+-][01]\\d(?::?[0-5]\\d)?)$"
-                    }
-                }
-            }
-        },
-        "lastUpdateStatus": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "updateSucceeded",
-                            "updateFailed"
-                        ]
-                    }
-                }
-            }
-        },
         "lastUpdateStatusReason": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string"
                     }
-                }
-            }
-        },
-        "state": {
-            "schema": {
-                "type": "object",
+                },
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "normalOperation",
-                            "updateInProgress",
-                            "insufficientStorage",
-                            "updateRequested"
-                        ]
-                    }
-                }
-            }
-        },
-        "supportedCommands": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string",
-                            "enum": [
-                                "checkForFirmwareUpdate",
-                                "updateFirmware"
-                            ]
-                        }
-                    }
-                }
-            }
-        },
-        "supportsProgressReports": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "boolean"
-                    }
-                }
-            }
-        },
-        "estimatedTimeRemaining": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                }
-            }
+                "required": []
+            },
+            "enumCommands": []
         },
         "imageTransferProgress": {
             "schema": {
                 "title": "IntegerPercent",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer",
@@ -155,20 +36,162 @@
                         "default": "%"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "availableVersion": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "lastUpdateStatus": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "updateSucceeded",
+                            "updateFailed"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "supportedCommands": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "checkForFirmwareUpdate",
+                                "updateFirmware"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "state": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "normalOperation",
+                            "updateInProgress",
+                            "insufficientStorage",
+                            "updateRequested"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "estimatedTimeRemaining": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "updateAvailable": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "currentVersion": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "lastUpdateTime": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "Iso8601Date",
+                        "type": "string",
+                        "pattern": "^(?:[1-9]\\d{3}-?(?:(?:0[1-9]|1[0-2])-?(?:0[1-9]|1\\d|2[0-8])|(?:0[13-9]|1[0-2])-?(?:29|30)|(?:0[13578]|1[02])-?31)|(?:[1-9]\\d(?:0[48]|[2468][048]|[13579][26])|(?:[2468][048]|[13579][26])00)-?02-?29)T(?:[01]\\d|2[0-3]):?[0-5]\\d:?[0-5]\\d(?:\\.\\d{3})?(?:Z|[+-][01]\\d(?::?[0-5]\\d)?)$"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "supportsProgressReports": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "checkForFirmwareUpdate": {
-            "arguments": [],
-            "name": "checkForFirmwareUpdate"
-        },
         "updateFirmware": {
+            "name": "updateFirmware",
             "arguments": [],
-            "name": "updateFirmware"
+            "sensitive": false
+        },
+        "checkForFirmwareUpdate": {
+            "name": "checkForFirmwareUpdate",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

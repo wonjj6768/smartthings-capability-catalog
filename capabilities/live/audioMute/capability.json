@@ -8,7 +8,6 @@
         "mute": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "MuteState",
@@ -19,6 +18,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -38,9 +38,11 @@
     },
     "commands": {
         "setMute": {
+            "name": "setMute",
             "arguments": [
                 {
                     "name": "state",
+                    "optional": false,
                     "schema": {
                         "title": "MuteState",
                         "type": "string",
@@ -48,19 +50,20 @@
                             "muted",
                             "unmuted"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setMute"
+            "sensitive": false
         },
         "mute": {
+            "name": "mute",
             "arguments": [],
-            "name": "mute"
+            "sensitive": false
         },
         "unmute": {
+            "name": "unmute",
             "arguments": [],
-            "name": "unmute"
+            "sensitive": false
         }
     }
 }

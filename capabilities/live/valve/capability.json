@@ -8,7 +8,6 @@
         "valve": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -18,6 +17,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -36,12 +36,14 @@
     },
     "commands": {
         "close": {
+            "name": "close",
             "arguments": [],
-            "name": "close"
+            "sensitive": false
         },
         "open": {
+            "name": "open",
             "arguments": [],
-            "name": "open"
+            "sensitive": false
         }
     }
 }

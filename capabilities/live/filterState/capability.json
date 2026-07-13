@@ -9,7 +9,6 @@
             "schema": {
                 "title": "IntegerPercent",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer",
@@ -24,15 +23,16 @@
                         "default": "%"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "supportedFilterCommands": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -43,14 +43,18 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "resetFilter": {
+            "name": "resetFilter",
             "arguments": [],
-            "name": "resetFilter"
+            "sensitive": false
         }
     }
 }

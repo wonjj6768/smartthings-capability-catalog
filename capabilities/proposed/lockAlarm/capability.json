@@ -5,36 +5,9 @@
     "name": "Lock Alarm",
     "ephemeral": false,
     "attributes": {
-        "alarm": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "clear",
-                            "lockFactoryReset",
-                            "damaged",
-                            "forcedOpeningAttempt",
-                            "unableToLockTheDoor",
-                            "notClosedForALongTime",
-                            "highTemperature",
-                            "attemptsExceeded",
-                            "physicalImpact",
-                            "failedOpeningAttempt"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
         "supportedAlarmValues": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -50,12 +23,44 @@
                                 "highTemperature",
                                 "attemptsExceeded",
                                 "physicalImpact",
-                                "failedOpeningAttempt"
+                                "failedOpeningAttempt",
+                                "forcedUser"
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "alarm": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "clear",
+                            "lockFactoryReset",
+                            "damaged",
+                            "forcedOpeningAttempt",
+                            "unableToLockTheDoor",
+                            "notClosedForALongTime",
+                            "highTemperature",
+                            "attemptsExceeded",
+                            "physicalImpact",
+                            "failedOpeningAttempt",
+                            "forcedUser"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

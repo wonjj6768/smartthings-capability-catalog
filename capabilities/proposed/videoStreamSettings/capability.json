@@ -5,10 +5,57 @@
     "name": "Video Stream Settings",
     "ephemeral": false,
     "attributes": {
+        "supportedFeatures": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "liveStreaming",
+                                "clipRecording",
+                                "perStreamViewports",
+                                "watermark",
+                                "onScreenDisplay",
+                                "globalWatermark",
+                                "globalOnScreenDisplay"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "globalOnScreenDisplay": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setGlobalOnScreenDisplay",
+            "enumCommands": []
+        },
         "videoStreams": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -130,15 +177,37 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "globalWatermark": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setGlobalWatermark",
+            "enumCommands": []
         },
         "supportedResolutions": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -164,67 +233,64 @@
                         }
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "supportedFeatures": {
-            "schema": {
-                "type": "object",
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string",
-                            "enum": [
-                                "liveStreaming",
-                                "clipRecording",
-                                "perStreamViewports",
-                                "watermark",
-                                "onScreenDisplay"
-                            ]
-                        }
-                    }
-                },
                 "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {
+        "setGlobalWatermark": {
+            "name": "setGlobalWatermark",
+            "arguments": [
+                {
+                    "name": "state",
+                    "optional": false,
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                }
+            ],
+            "sensitive": false
+        },
         "setStream": {
             "name": "setStream",
             "arguments": [
                 {
                     "name": "streamId",
+                    "optional": false,
                     "schema": {
                         "type": "integer"
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "type",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
                             "liveStream",
                             "clipRecording"
                         ]
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "label",
+                    "optional": true,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": true
+                    }
                 },
                 {
                     "name": "resolution",
+                    "optional": true,
                     "schema": {
                         "title": "VideoResolution",
                         "type": "object",
@@ -244,11 +310,11 @@
                             "width",
                             "height"
                         ]
-                    },
-                    "optional": true
+                    }
                 },
                 {
                     "name": "viewport",
+                    "optional": true,
                     "schema": {
                         "title": "Viewport",
                         "type": "object",
@@ -293,11 +359,11 @@
                             "upperLeftVertex",
                             "lowerRightVertex"
                         ]
-                    },
-                    "optional": true
+                    }
                 },
                 {
                     "name": "watermark",
+                    "optional": true,
                     "schema": {
                         "title": "EnableState",
                         "type": "string",
@@ -305,11 +371,11 @@
                             "enabled",
                             "disabled"
                         ]
-                    },
-                    "optional": true
+                    }
                 },
                 {
                     "name": "onScreenDisplay",
+                    "optional": true,
                     "schema": {
                         "title": "EnableState",
                         "type": "string",
@@ -317,10 +383,28 @@
                             "enabled",
                             "disabled"
                         ]
-                    },
-                    "optional": true
+                    }
                 }
-            ]
+            ],
+            "sensitive": false
+        },
+        "setGlobalOnScreenDisplay": {
+            "name": "setGlobalOnScreenDisplay",
+            "arguments": [
+                {
+                    "name": "state",
+                    "optional": false,
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                }
+            ],
+            "sensitive": false
         }
     }
 }

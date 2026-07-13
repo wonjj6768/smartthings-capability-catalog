@@ -1,0 +1,440 @@
+{
+    "id": "lockAliro",
+    "version": 1,
+    "status": "live",
+    "name": "Lock Aliro",
+    "ephemeral": false,
+    "attributes": {
+        "commandResult": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "commandName": {
+                                "type": "string",
+                                "enum": [
+                                    "setReaderConfig",
+                                    "setCardId",
+                                    "setIssuerKey",
+                                    "setEndpointKey",
+                                    "clearIssuerKey",
+                                    "clearEndpointKey"
+                                ]
+                            },
+                            "userIndex": {
+                                "type": "integer",
+                                "minimum": 1
+                            },
+                            "keyId": {
+                                "type": "string"
+                            },
+                            "requestId": {
+                                "type": "string"
+                            },
+                            "statusCode": {
+                                "type": "string",
+                                "enum": [
+                                    "success",
+                                    "failure",
+                                    "occupied",
+                                    "duplicate",
+                                    "invalidCommand",
+                                    "resourceExhausted",
+                                    "busy"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "commandName",
+                            "statusCode"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "groupResolvingKey": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "setter": "setReaderConfig",
+            "enumCommands": []
+        },
+        "expeditedTransactionProtocolVersions": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "credentials": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "userIndex": {
+                                    "type": "integer",
+                                    "minimum": 1
+                                },
+                                "keyIndex": {
+                                    "type": "integer",
+                                    "minimum": 1
+                                },
+                                "keyType": {
+                                    "type": "string",
+                                    "enum": [
+                                        "issuerKey",
+                                        "evictableEndpointKey",
+                                        "nonEvictableEndpointKey"
+                                    ]
+                                },
+                                "keyId": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "userIndex",
+                                "keyIndex",
+                                "keyType"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "readerGroupIdentifier": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setReaderConfig",
+            "enumCommands": []
+        },
+        "bleAdvertisingVersion": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "cardId": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setCardId",
+            "enumCommands": []
+        },
+        "bleUWBProtocolVersions": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "maxCredentialIssuerKeys": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "maxEndpointKeys": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "readerVerificationKey": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setReaderConfig",
+            "enumCommands": []
+        }
+    },
+    "commands": {
+        "setEndpointKey": {
+            "name": "setEndpointKey",
+            "arguments": [
+                {
+                    "name": "userIndex",
+                    "optional": false,
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                {
+                    "name": "keyId",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                {
+                    "name": "keyType",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "evictableEndpointKey",
+                            "nonEvictableEndpointKey"
+                        ]
+                    }
+                },
+                {
+                    "name": "endpointKey",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 130
+                    }
+                },
+                {
+                    "name": "requestId",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 65
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "setCardId": {
+            "name": "setCardId",
+            "arguments": [
+                {
+                    "name": "cardId",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "setReaderConfig": {
+            "name": "setReaderConfig",
+            "arguments": [
+                {
+                    "name": "signingKey",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 64
+                    }
+                },
+                {
+                    "name": "verificationKey",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 130
+                    }
+                },
+                {
+                    "name": "groupId",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 32
+                    }
+                },
+                {
+                    "name": "groupResolvingKey",
+                    "optional": true,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 32
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "setIssuerKey": {
+            "name": "setIssuerKey",
+            "arguments": [
+                {
+                    "name": "userIndex",
+                    "optional": false,
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                {
+                    "name": "issuerKey",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 130
+                    }
+                },
+                {
+                    "name": "requestId",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 65
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "clearIssuerKey": {
+            "name": "clearIssuerKey",
+            "arguments": [
+                {
+                    "name": "userIndex",
+                    "optional": false,
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 1
+                    }
+                },
+                {
+                    "name": "requestId",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 65
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "clearEndpointKey": {
+            "name": "clearEndpointKey",
+            "arguments": [
+                {
+                    "name": "userIndex",
+                    "optional": false,
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 1
+                    }
+                },
+                {
+                    "name": "keyId",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                {
+                    "name": "keyType",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "evictableEndpointKey",
+                            "nonEvictableEndpointKey"
+                        ]
+                    }
+                },
+                {
+                    "name": "requestId",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "maxLength": 65
+                    }
+                }
+            ],
+            "sensitive": false
+        }
+    }
+}

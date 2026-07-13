@@ -8,7 +8,6 @@
         "videoClip": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "VideoClip",
@@ -59,38 +58,38 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "actedOnBy": [
-                "captureClip"
-            ]
+            "enumCommands": []
         }
     },
     "commands": {
         "captureClip": {
+            "name": "captureClip",
             "arguments": [
                 {
                     "name": "duration",
+                    "optional": false,
                     "schema": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "preFetch",
+                    "optional": false,
                     "schema": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "captureClip"
+            "sensitive": false
         }
     }
 }

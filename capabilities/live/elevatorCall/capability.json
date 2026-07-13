@@ -8,7 +8,6 @@
         "callStatus": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -19,16 +18,19 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "call": {
+            "name": "call",
             "arguments": [],
-            "name": "call"
+            "sensitive": false
         }
     }
 }

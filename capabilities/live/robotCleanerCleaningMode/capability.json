@@ -8,7 +8,6 @@
         "robotCleanerCleaningMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -22,18 +21,22 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setRobotCleanerCleaningMode"
+            "setter": "setRobotCleanerCleaningMode",
+            "enumCommands": []
         }
     },
     "commands": {
         "setRobotCleanerCleaningMode": {
+            "name": "setRobotCleanerCleaningMode",
             "arguments": [
                 {
                     "name": "mode",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
@@ -44,11 +47,10 @@
                             "stop",
                             "map"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setRobotCleanerCleaningMode"
+            "sensitive": false
         }
     }
 }

@@ -8,7 +8,6 @@
         "colorValue": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -16,53 +15,56 @@
                         "properties": {
                             "hue": {
                                 "type": "number",
-                                "minimum": 0.0,
-                                "maximum": 360.0
+                                "minimum": 0,
+                                "maximum": 360
                             },
                             "saturation": {
                                 "type": "number",
-                                "minimum": 0.0,
-                                "maximum": 100.0
+                                "minimum": 0,
+                                "maximum": 100
                             }
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setColorValue"
+            "setter": "setColorValue",
+            "enumCommands": []
         }
     },
     "commands": {
         "setColorValue": {
+            "name": "setColorValue",
             "arguments": [
                 {
                     "name": "colorValue",
+                    "optional": false,
                     "schema": {
                         "type": "object",
                         "additionalProperties": false,
                         "properties": {
                             "hue": {
                                 "type": "number",
-                                "minimum": 0.0,
-                                "maximum": 360.0
+                                "minimum": 0,
+                                "maximum": 360
                             },
                             "saturation": {
                                 "type": "number",
-                                "minimum": 0.0,
-                                "maximum": 100.0
+                                "minimum": 0,
+                                "maximum": 100
                             }
                         },
                         "required": [
                             "hue",
                             "saturation"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setColorValue"
+            "sensitive": false
         }
     }
 }

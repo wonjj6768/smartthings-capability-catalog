@@ -8,7 +8,6 @@
         "wirelessOperatingMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -18,29 +17,32 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setWirelessOperatingMode"
+            "setter": "setWirelessOperatingMode",
+            "enumCommands": []
         }
     },
     "commands": {
         "setWirelessOperatingMode": {
+            "name": "setWirelessOperatingMode",
             "arguments": [
                 {
                     "name": "wirelessOperatingMode",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
                             "whenNeeded",
                             "alwaysOn"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setWirelessOperatingMode"
+            "sensitive": false
         }
     }
 }

@@ -5,10 +5,28 @@
     "name": "Robot Cleaner State",
     "ephemeral": false,
     "attributes": {
+        "robotCleanerTurboState": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "turboOff",
+                            "turboOn",
+                            "turboSilence"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "setter": "setRobotCleanerTurboState",
+            "enumCommands": []
+        },
         "robotCleanerCleaningState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -20,14 +38,39 @@
                             "cleaningStop"
                         ]
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "setter": "setRobotCleanerCleaningState"
+            "setter": "setRobotCleanerCleaningState",
+            "enumCommands": []
+        },
+        "supportedRobotCleanerStates": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "cleaningAuto",
+                                "cleaningManual",
+                                "cleaningPart",
+                                "cleaningRepeat",
+                                "cleaningStop"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         },
         "robotCleanerControlState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -44,85 +87,59 @@
                             "controlReserve"
                         ]
                     }
-                }
-            },
-            "setter": "setRobotCleanerControlState"
-        },
-        "robotCleanerTurboState": {
-            "schema": {
-                "type": "object",
+                },
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "turboOff",
-                            "turboOn",
-                            "turboSilence"
-                        ]
-                    }
-                }
+                "required": []
             },
-            "setter": "setRobotCleanerTurboState"
-        },
-        "supportedRobotCleanerStates": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string",
-                            "enum": [
-                                "cleaningAuto",
-                                "cleaningManual",
-                                "cleaningPart",
-                                "cleaningRepeat",
-                                "cleaningStop"
-                            ]
-                        }
-                    }
-                }
-            }
+            "setter": "setRobotCleanerControlState",
+            "enumCommands": []
         }
     },
     "commands": {
         "setRobotCleanerCleaningState": {
+            "name": "setRobotCleanerCleaningState",
             "arguments": [
                 {
                     "name": "state",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
                             "cleaningAuto",
                             "cleaningStop"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setRobotCleanerCleaningState"
+            "sensitive": false
+        },
+        "stop": {
+            "name": "stop",
+            "arguments": [],
+            "sensitive": false
         },
         "setRobotCleanerControlState": {
+            "name": "setRobotCleanerControlState",
             "arguments": [
                 {
                     "name": "state",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
                             "controlHoming"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setRobotCleanerControlState"
+            "sensitive": false
         },
         "setRobotCleanerTurboState": {
+            "name": "setRobotCleanerTurboState",
             "arguments": [
                 {
                     "name": "state",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
@@ -130,15 +147,10 @@
                             "turboOn",
                             "turboSilence"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setRobotCleanerTurboState"
-        },
-        "stop": {
-            "arguments": [],
-            "name": "stop"
+            "sensitive": false
         }
     }
 }

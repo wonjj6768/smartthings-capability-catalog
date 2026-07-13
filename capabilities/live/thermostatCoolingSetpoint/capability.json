@@ -5,38 +5,9 @@
     "name": "Thermostat Cooling Setpoint",
     "ephemeral": false,
     "attributes": {
-        "coolingSetpoint": {
-            "schema": {
-                "title": "Temperature",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "TemperatureValue",
-                        "type": "number",
-                        "minimum": -460,
-                        "maximum": 10000
-                    },
-                    "unit": {
-                        "title": "TemperatureUnit",
-                        "type": "string",
-                        "enum": [
-                            "F",
-                            "C"
-                        ]
-                    }
-                },
-                "required": [
-                    "value",
-                    "unit"
-                ]
-            },
-            "setter": "setCoolingSetpoint"
-        },
         "coolingSetpointRange": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -67,7 +38,6 @@
                         ]
                     },
                     "unit": {
-                        "title": "TemperatureUnit",
                         "type": "string",
                         "enum": [
                             "F",
@@ -75,28 +45,59 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value",
                     "unit"
                 ]
-            }
-        }
-    },
-    "commands": {
-        "setCoolingSetpoint": {
-            "arguments": [
-                {
-                    "name": "setpoint",
-                    "schema": {
+            },
+            "enumCommands": []
+        },
+        "coolingSetpoint": {
+            "schema": {
+                "title": "Temperature",
+                "type": "object",
+                "properties": {
+                    "value": {
                         "title": "TemperatureValue",
                         "type": "number",
                         "minimum": -460,
                         "maximum": 10000
                     },
-                    "optional": false
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            },
+            "setter": "setCoolingSetpoint",
+            "enumCommands": []
+        }
+    },
+    "commands": {
+        "setCoolingSetpoint": {
+            "name": "setCoolingSetpoint",
+            "arguments": [
+                {
+                    "name": "setpoint",
+                    "optional": false,
+                    "schema": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    }
                 }
             ],
-            "name": "setCoolingSetpoint"
+            "sensitive": false
         }
     }
 }

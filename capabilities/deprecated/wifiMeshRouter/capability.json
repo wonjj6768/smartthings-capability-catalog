@@ -5,58 +5,9 @@
     "name": "Wifi Mesh Router",
     "ephemeral": false,
     "attributes": {
-        "wifiNetworkName": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "wifiGuestNetworkName": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "connectedRouterCount": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
         "disconnectedRouterCount": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "PositiveInteger",
@@ -64,61 +15,16 @@
                         "minimum": 0
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "connectedDeviceCount": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "wifiNetworkStatus": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "WifiState",
-                        "type": "string",
-                        "enum": [
-                            "enabled",
-                            "disabled",
-                            "not configured"
-                        ]
-                    }
-                },
                 "required": [
                     "value"
                 ]
             },
-            "enumCommands": [
-                {
-                    "command": "enableWifiNetwork",
-                    "value": "enabled"
-                },
-                {
-                    "command": "disableWifiNetwork",
-                    "value": "disabled"
-                }
-            ]
+            "enumCommands": []
         },
         "wifiGuestNetworkStatus": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "WifiState",
@@ -130,6 +36,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -144,24 +51,126 @@
                     "value": "disabled"
                 }
             ]
+        },
+        "connectedRouterCount": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "connectedDeviceCount": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "wifiNetworkName": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "wifiGuestNetworkName": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "wifiNetworkStatus": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "WifiState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled",
+                            "not configured"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "enableWifiNetwork",
+                    "value": "enabled"
+                },
+                {
+                    "command": "disableWifiNetwork",
+                    "value": "disabled"
+                }
+            ]
         }
     },
     "commands": {
-        "enableWifiNetwork": {
+        "enableWifiGuestNetwork": {
+            "name": "enableWifiGuestNetwork",
             "arguments": [],
-            "name": "enableWifiNetwork"
+            "sensitive": false
         },
         "disableWifiNetwork": {
+            "name": "disableWifiNetwork",
             "arguments": [],
-            "name": "disableWifiNetwork"
+            "sensitive": false
         },
-        "enableWifiGuestNetwork": {
+        "enableWifiNetwork": {
+            "name": "enableWifiNetwork",
             "arguments": [],
-            "name": "enableWifiGuestNetwork"
+            "sensitive": false
         },
         "disableWifiGuestNetwork": {
+            "name": "disableWifiGuestNetwork",
             "arguments": [],
-            "name": "disableWifiGuestNetwork"
+            "sensitive": false
         }
     }
 }

@@ -8,22 +8,22 @@
         "selectedSound": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setSelectedSound"
+            "setter": "setSelectedSound",
+            "enumCommands": []
         },
         "supportedSounds": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -40,26 +40,31 @@
                             }
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
+        "playSound": {
+            "name": "playSound",
+            "arguments": [],
+            "sensitive": false
+        },
         "setSelectedSound": {
             "name": "setSelectedSound",
             "arguments": [
                 {
                     "name": "id",
+                    "optional": false,
                     "schema": {
                         "type": "integer"
-                    },
-                    "optional": false
+                    }
                 }
-            ]
-        },
-        "playSound": {
-            "name": "playSound",
-            "arguments": []
+            ],
+            "sensitive": false
         }
     }
 }

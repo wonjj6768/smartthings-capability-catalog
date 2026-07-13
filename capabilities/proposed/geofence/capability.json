@@ -5,12 +5,17 @@
     "name": "Geofence",
     "ephemeral": false,
     "attributes": {
-        "name": {
+        "enableState": {
             "schema": {
                 "type": "object",
                 "properties": {
                     "value": {
-                        "type": "string"
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
                     }
                 },
                 "additionalProperties": false,
@@ -18,7 +23,8 @@
                     "value"
                 ]
             },
-            "setter": "setName"
+            "setter": "setEnableState",
+            "enumCommands": []
         },
         "geofence": {
             "schema": {
@@ -46,19 +52,15 @@
                     "value"
                 ]
             },
-            "setter": "setGeofence"
+            "setter": "setGeofence",
+            "enumCommands": []
         },
-        "enableState": {
+        "name": {
             "schema": {
                 "type": "object",
                 "properties": {
                     "value": {
-                        "title": "EnableState",
-                        "type": "string",
-                        "enum": [
-                            "enabled",
-                            "disabled"
-                        ]
+                        "type": "string"
                     }
                 },
                 "additionalProperties": false,
@@ -66,26 +68,48 @@
                     "value"
                 ]
             },
-            "setter": "setEnableState"
+            "setter": "setName",
+            "enumCommands": []
         }
     },
     "commands": {
         "setName": {
+            "name": "setName",
             "arguments": [
                 {
                     "name": "name",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setName"
+            "sensitive": false
+        },
+        "setEnableState": {
+            "name": "setEnableState",
+            "arguments": [
+                {
+                    "name": "enableState",
+                    "optional": false,
+                    "schema": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                }
+            ],
+            "sensitive": false
         },
         "setGeofence": {
+            "name": "setGeofence",
             "arguments": [
                 {
                     "name": "geofence",
+                    "optional": false,
                     "schema": {
                         "title": "GeofenceRadiusData",
                         "type": "object",
@@ -101,28 +125,10 @@
                                 "type": "number"
                             }
                         }
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setGeofence"
-        },
-        "setEnableState": {
-            "arguments": [
-                {
-                    "name": "enableState",
-                    "schema": {
-                        "title": "EnableState",
-                        "type": "string",
-                        "enum": [
-                            "enabled",
-                            "disabled"
-                        ]
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "setEnableState"
+            "sensitive": false
         }
     }
 }

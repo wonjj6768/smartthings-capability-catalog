@@ -1,0 +1,137 @@
+{
+    "tag": "or",
+    "label": "ନିୟନ୍ତ୍ରଣ ମୋଡ୍",
+    "description": "Allows for viewing the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device.",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "ନିୟନ୍ତ୍ରଣ ମୋଡ୍",
+            "description": "The current effective control mode of the pump.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "ସ୍ଥିର ତାପମାତ୍ରା"
+                    },
+                    "constantFlow": {
+                        "label": "ସ୍ଥିର ଫ୍ଲୋ"
+                    },
+                    "automatic": {
+                        "label": "ଅଟୋମେଟିକାଲି"
+                    },
+                    "constantSpeed": {
+                        "label": "ସ୍ଥିର ବେଗ"
+                    },
+                    "constantPressure": {
+                        "label": "ସ୍ଥିର ଚାପ"
+                    },
+                    "proportionalPressure": {
+                        "label": "ଅଟୋମେଟିକ୍ ଚାପ"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode.",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "ସ୍ଥିର ତାପମାତ୍ରା"
+                        },
+                        "constantflow description": {
+                            "label": "The pump will regulate its speed to maintain a constant flow through the pump."
+                        },
+                        "constanttemperature description": {
+                            "label": "The pump will regulate its speed to maintain a constant temperature."
+                        },
+                        "proportionalpressure description": {
+                            "label": "The pump will regulate its speed to maintain a constant differential pressure over its flanges that is proportional to the speed."
+                        },
+                        "constantFlow": {
+                            "label": "ସ୍ଥିର ଫ୍ଲୋ"
+                        },
+                        "automatic description": {
+                            "label": "The operation of the pump is automatically optimized to provide the most suitable performance with respect to comfort and energy savings."
+                        },
+                        "constantspeed description": {
+                            "label": "The pump is running at a constant speed."
+                        },
+                        "constantpressure description": {
+                            "label": "The pump will regulate its speed to maintain a constant differential pressure over its flanges."
+                        },
+                        "automatic": {
+                            "label": "ଅଟୋମେଟିକାଲି"
+                        },
+                        "constantPressure": {
+                            "label": "ସ୍ଥିର ଚାପ"
+                        },
+                        "proportionalPressure": {
+                            "label": "ଅଟୋମେଟିକ୍ ଚାପ"
+                        },
+                        "constantSpeed": {
+                            "label": "ସ୍ଥିର ବେଗ"
+                        }
+                    },
+                    "description": "The control mode to set the device to."
+                }
+            }
+        }
+    }
+}

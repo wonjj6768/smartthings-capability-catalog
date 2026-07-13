@@ -8,31 +8,35 @@
         "supportedTrackControlCommands": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
-                        "type": "array",
                         "items": {
                             "title": "MediaTrackCommands",
-                            "type": "string",
                             "enum": [
                                 "previousTrack",
                                 "nextTrack"
-                            ]
-                        }
+                            ],
+                            "type": "string"
+                        },
+                        "type": "array"
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "nextTrack": {
-            "arguments": [],
-            "name": "nextTrack"
-        },
         "previousTrack": {
+            "name": "previousTrack",
             "arguments": [],
-            "name": "previousTrack"
+            "sensitive": false
+        },
+        "nextTrack": {
+            "name": "nextTrack",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

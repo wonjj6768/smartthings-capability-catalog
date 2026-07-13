@@ -5,25 +5,9 @@
     "name": "Laundry Washer Spin Speed",
     "ephemeral": false,
     "attributes": {
-        "spinSpeed": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string"
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            },
-            "setter": "setSpinSpeed"
-        },
         "supportedSpinSpeeds": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -31,22 +15,42 @@
                             "type": "string"
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "spinSpeed": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setSpinSpeed",
+            "enumCommands": []
         }
     },
     "commands": {
         "setSpinSpeed": {
+            "name": "setSpinSpeed",
             "arguments": [
                 {
                     "name": "spinSpeed",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setSpinSpeed"
+            "sensitive": false
         }
     }
 }

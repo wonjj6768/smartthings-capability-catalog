@@ -1,0 +1,89 @@
+{
+    "id": "cameraEvent",
+    "version": 1,
+    "status": "live",
+    "name": "Camera Event",
+    "ephemeral": false,
+    "attributes": {
+        "event": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "CameraEvent",
+                        "type": "string",
+                        "enum": [
+                            "package",
+                            "packageDisappear",
+                            "person",
+                            "personDisappear",
+                            "vehicle",
+                            "vehicleDisappear",
+                            "pet",
+                            "petDisappear",
+                            "loitering",
+                            "loiteringDisappear",
+                            "gestureV",
+                            "gestureFour",
+                            "gestureFive",
+                            "gestureGun",
+                            "gestureOk",
+                            "lensObstruction"
+                        ]
+                    },
+                    "data": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [],
+                        "properties": {
+                            "imageUrl": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "supportedEvents": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "CameraEvent",
+                            "type": "string",
+                            "enum": [
+                                "package",
+                                "packageDisappear",
+                                "person",
+                                "personDisappear",
+                                "vehicle",
+                                "vehicleDisappear",
+                                "pet",
+                                "petDisappear",
+                                "loitering",
+                                "loiteringDisappear",
+                                "gestureV",
+                                "gestureFour",
+                                "gestureFive",
+                                "gestureGun",
+                                "gestureOk",
+                                "lensObstruction"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        }
+    },
+    "commands": {}
+}

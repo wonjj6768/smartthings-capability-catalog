@@ -8,7 +8,6 @@
         "humidifierMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "HumidifierMode",
@@ -20,15 +19,20 @@
                             "high"
                         ]
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setHumidifierMode": {
+            "name": "setHumidifierMode",
             "arguments": [
                 {
                     "name": "humidifierMode",
+                    "optional": false,
                     "schema": {
                         "title": "HumidifierMode",
                         "type": "string",
@@ -38,11 +42,10 @@
                             "medium",
                             "high"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setHumidifierMode"
+            "sensitive": false
         }
     }
 }

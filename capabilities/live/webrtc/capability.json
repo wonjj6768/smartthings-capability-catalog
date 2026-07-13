@@ -5,10 +5,96 @@
     "name": "webrtc",
     "ephemeral": false,
     "attributes": {
+        "sdpAnswer": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "sdp": {
+                                "type": "string"
+                            },
+                            "turn_url": {
+                                "type": "string"
+                            },
+                            "turn_user": {
+                                "type": "string"
+                            },
+                            "turn_pwd": {
+                                "type": "string"
+                            }
+                        },
+                        "required": [
+                            "id",
+                            "sdp"
+                        ]
+                    }
+                },
+                "sensitive": true,
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "talkback": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "turnInfo": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "turnUrl": {
+                                "type": "string"
+                            },
+                            "userName": {
+                                "type": "string"
+                            },
+                            "passWord": {
+                                "type": "string"
+                            }
+                        },
+                        "required": [
+                            "id",
+                            "turnUrl"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
         "supportedFeatures": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -55,43 +141,16 @@
                         }
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "audioOnly": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "boolean"
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
-        },
-        "standbyMode": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "boolean"
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
+            },
+            "enumCommands": []
         },
         "sdpOffer": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -110,51 +169,17 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "sdpAnswer": {
-            "schema": {
-                "type": "object",
-                "properties": {
-                    "value": {
-                        "type": "object",
-                        "additionalProperties": false,
-                        "properties": {
-                            "id": {
-                                "type": "string"
-                            },
-                            "sdp": {
-                                "type": "string"
-                            },
-                            "turn_url": {
-                                "type": "string"
-                            },
-                            "turn_user": {
-                                "type": "string"
-                            },
-                            "turn_pwd": {
-                                "type": "string"
-                            }
-                        },
-                        "required": [
-                            "id",
-                            "sdp"
-                        ]
-                    }
-                },
+                "sensitive": true,
                 "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "deviceIce": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -190,29 +215,17 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "talkback": {
-            "schema": {
-                "type": "object",
+                "sensitive": true,
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "boolean"
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "talkbackDuplex": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -222,15 +235,31 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "audioOnly": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         },
         "stunUrl": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "URL",
@@ -238,157 +267,76 @@
                         "pattern": "^(stun?):((?:[a-zA-Z0-9.-]|%[0-9A-F]{2}){3,})(?::(\\d+))?((?:\\/(?:[a-zA-Z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})*)*)(?:\\?((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?(?:#((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?$"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
-        "turnInfo": {
+        "standbyMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
-                        "type": "object",
-                        "additionalProperties": false,
-                        "properties": {
-                            "id": {
-                                "type": "string"
-                            },
-                            "turnUrl": {
-                                "type": "string"
-                            },
-                            "userName": {
-                                "type": "string"
-                            },
-                            "passWord": {
-                                "type": "string"
-                            }
-                        },
-                        "required": [
-                            "id",
-                            "turnUrl"
-                        ]
+                        "type": "boolean"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "solicitOffer": {
+        "startTalkback": {
+            "name": "startTalkback",
             "arguments": [
                 {
                     "name": "id",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "iceServers",
-                    "schema": {
-                        "type": "object",
-                        "additionalProperties": false,
-                        "properties": {
-                            "urls": {
-                                "type": "array",
-                                "items": {
-                                    "type": "string"
-                                }
-                            },
-                            "username": {
-                                "type": "string"
-                            },
-                            "password": {
-                                "type": "string"
-                            }
-                        },
-                        "required": [
-                            "urls"
-                        ]
-                    },
-                    "optional": true
+                    }
                 }
             ],
-            "name": "solicitOffer"
-        },
-        "sdpOffer": {
-            "arguments": [
-                {
-                    "name": "id",
-                    "schema": {
-                        "type": "string"
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "sdp",
-                    "schema": {
-                        "type": "string"
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "iceServers",
-                    "schema": {
-                        "type": "object",
-                        "additionalProperties": false,
-                        "properties": {
-                            "urls": {
-                                "type": "array",
-                                "items": {
-                                    "type": "string"
-                                }
-                            },
-                            "username": {
-                                "type": "string"
-                            },
-                            "password": {
-                                "type": "string"
-                            }
-                        },
-                        "required": [
-                            "urls"
-                        ]
-                    },
-                    "optional": true
-                }
-            ],
-            "name": "sdpOffer"
+            "sensitive": false
         },
         "sdpAnswer": {
+            "name": "sdpAnswer",
             "arguments": [
                 {
                     "name": "id",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "sdp",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "sdpAnswer"
+            "sensitive": false
         },
         "clientIce": {
+            "name": "clientIce",
             "arguments": [
                 {
                     "name": "id",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "ice",
+                    "optional": false,
                     "schema": {
                         "type": "object",
                         "additionalProperties": false,
@@ -408,59 +356,132 @@
                             "sdpMid",
                             "sdpMLineIndex"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "clientIce"
+            "sensitive": false
         },
-        "end": {
+        "sdpOffer": {
+            "name": "sdpOffer",
             "arguments": [
                 {
                     "name": "id",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
+                },
+                {
+                    "name": "sdp",
+                    "optional": false,
+                    "schema": {
+                        "type": "string"
+                    }
+                },
+                {
+                    "name": "iceServers",
+                    "optional": true,
+                    "schema": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "urls": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "username": {
+                                "type": "string"
+                            },
+                            "password": {
+                                "type": "string"
+                            }
+                        },
+                        "required": [
+                            "urls"
+                        ]
+                    }
                 }
             ],
-            "name": "end"
+            "sensitive": false
         },
-        "startTalkback": {
+        "solicitOffer": {
+            "name": "solicitOffer",
             "arguments": [
                 {
                     "name": "id",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
+                },
+                {
+                    "name": "iceServers",
+                    "optional": true,
+                    "schema": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "urls": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "username": {
+                                "type": "string"
+                            },
+                            "password": {
+                                "type": "string"
+                            }
+                        },
+                        "required": [
+                            "urls"
+                        ]
+                    }
                 }
             ],
-            "name": "startTalkback"
+            "sensitive": false
         },
         "stopTalkback": {
+            "name": "stopTalkback",
             "arguments": [
                 {
                     "name": "id",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "stopTalkback"
+            "sensitive": false
         },
         "requestTurnInfo": {
+            "name": "requestTurnInfo",
             "arguments": [
                 {
                     "name": "id",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "requestTurnInfo"
+            "sensitive": false
+        },
+        "end": {
+            "name": "end",
+            "arguments": [
+                {
+                    "name": "id",
+                    "optional": false,
+                    "schema": {
+                        "type": "string"
+                    }
+                }
+            ],
+            "sensitive": false
         }
     }
 }

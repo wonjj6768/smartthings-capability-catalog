@@ -8,7 +8,6 @@
         "fanSpeed": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "PositiveInteger",
@@ -16,27 +15,30 @@
                         "minimum": 0
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setFanSpeed"
+            "setter": "setFanSpeed",
+            "enumCommands": []
         }
     },
     "commands": {
         "setFanSpeed": {
+            "name": "setFanSpeed",
             "arguments": [
                 {
                     "name": "speed",
+                    "optional": false,
                     "schema": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setFanSpeed"
+            "sensitive": false
         }
     }
 }

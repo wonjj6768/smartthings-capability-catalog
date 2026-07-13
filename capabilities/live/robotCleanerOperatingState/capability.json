@@ -8,7 +8,6 @@
         "operatingState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "RobotCleanerOperatingState",
@@ -34,6 +33,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -51,17 +51,11 @@
                     "command": "goHome",
                     "value": "seekingCharger"
                 }
-            ],
-            "actedOnBy": [
-                "start",
-                "pause",
-                "goHome"
             ]
         },
         "supportedOperatingStates": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -90,15 +84,16 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "supportedCommands": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -111,13 +106,15 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         },
         "supportedOperatingStateCommands": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -130,22 +127,28 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "start": {
+        "goHome": {
+            "name": "goHome",
             "arguments": [],
-            "name": "start"
+            "sensitive": false
+        },
+        "start": {
+            "name": "start",
+            "arguments": [],
+            "sensitive": false
         },
         "pause": {
+            "name": "pause",
             "arguments": [],
-            "name": "pause"
-        },
-        "goHome": {
-            "arguments": [],
-            "name": "goHome"
+            "sensitive": false
         }
     }
 }

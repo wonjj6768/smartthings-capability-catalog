@@ -8,7 +8,6 @@
         "availableMediaPlaybackButtons": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -24,15 +23,20 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setButton": {
+            "name": "setButton",
             "arguments": [
                 {
                     "name": "button",
+                    "optional": false,
                     "schema": {
                         "title": "MediaPlaybackCommands",
                         "type": "string",
@@ -43,11 +47,10 @@
                             "fastForward",
                             "rewind"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setButton"
+            "sensitive": false
         }
     }
 }

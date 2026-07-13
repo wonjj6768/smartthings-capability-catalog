@@ -8,7 +8,6 @@
         "sunrise": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -17,71 +16,86 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
-        },
-        "sunset": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "true"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "sunriseTime": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    }
-                }
-            }
+            },
+            "setter": "sendEvent(sunrise)",
+            "enumCommands": []
         },
         "sunsetTime": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "setter": "sendEvent(sunsetTime)",
+            "enumCommands": []
+        },
+        "sunset": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "true"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "sendEvent(sunset)",
+            "enumCommands": []
+        },
+        "sunriseTime": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "setter": "sendEvent(sunriseTime)",
+            "enumCommands": []
         }
     },
     "commands": {
-        "sendEvent(sunrise)": {
+        "sendEvent(sunriseTime)": {
+            "name": "sendEvent(sunriseTime)",
             "arguments": [],
-            "name": "sendEvent(sunrise)"
+            "sensitive": false
+        },
+        "sendEvent(sunrise)": {
+            "name": "sendEvent(sunrise)",
+            "arguments": [],
+            "sensitive": false
         },
         "sendEvent(sunset)": {
+            "name": "sendEvent(sunset)",
             "arguments": [],
-            "name": "sendEvent(sunset)"
-        },
-        "sendEvent(sunriseTime)": {
-            "arguments": [],
-            "name": "sendEvent(sunriseTime)"
+            "sensitive": false
         },
         "sendEvent(sunsetTime)": {
+            "name": "sendEvent(sunsetTime)",
             "arguments": [],
-            "name": "sendEvent(sunsetTime)"
+            "sensitive": false
         }
     }
 }

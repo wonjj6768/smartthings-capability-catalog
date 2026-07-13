@@ -5,30 +5,10 @@
     "name": "Vehicle Window State",
     "ephemeral": false,
     "attributes": {
-        "frontLeftWindow": {
-            "schema": {
-                "title": "VehicleWindowState",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "open",
-                            "closed"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
         "frontRightWindow": {
             "schema": {
                 "title": "VehicleWindowState",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -38,35 +18,17 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "rearLeftWindow": {
-            "schema": {
-                "title": "VehicleWindowState",
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "open",
-                            "closed"
-                        ]
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "rearRightWindow": {
             "schema": {
                 "title": "VehicleWindowState",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -76,15 +38,16 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "supportedAttributes": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -99,10 +62,52 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "frontLeftWindow": {
+            "schema": {
+                "title": "VehicleWindowState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "open",
+                            "closed"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "rearLeftWindow": {
+            "schema": {
+                "title": "VehicleWindowState",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "open",
+                            "closed"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

@@ -8,7 +8,6 @@
         "supportedLanguages": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -16,36 +15,42 @@
                             "type": "string"
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         },
         "language": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string"
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "setter": "setLanguage"
+            "setter": "setLanguage",
+            "enumCommands": []
         }
     },
     "commands": {
         "setLanguage": {
+            "name": "setLanguage",
             "arguments": [
                 {
                     "name": "language",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setLanguage"
+            "sensitive": false
         }
     }
 }

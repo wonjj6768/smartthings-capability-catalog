@@ -8,7 +8,6 @@
         "energy": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "number"
@@ -24,16 +23,19 @@
                         "default": "kWh"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "resetEnergyMeter": {
+            "name": "resetEnergyMeter",
             "arguments": [],
-            "name": "resetEnergyMeter"
+            "sensitive": false
         }
     }
 }

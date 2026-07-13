@@ -8,7 +8,6 @@
         "rinseMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "RinseMode",
@@ -21,16 +20,17 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setRinseMode"
+            "setter": "setRinseMode",
+            "enumCommands": []
         },
         "supportedRinseModes": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -46,17 +46,21 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setRinseMode": {
+            "name": "setRinseMode",
             "arguments": [
                 {
                     "name": "rinseMode",
+                    "optional": false,
                     "schema": {
                         "title": "RinseMode",
                         "type": "string",
@@ -66,11 +70,10 @@
                             "extra",
                             "max"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setRinseMode"
+            "sensitive": false
         }
     }
 }

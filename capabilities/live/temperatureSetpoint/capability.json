@@ -9,7 +9,6 @@
             "schema": {
                 "title": "Temperature",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "TemperatureValue",
@@ -18,7 +17,6 @@
                         "maximum": 10000
                     },
                     "unit": {
-                        "title": "TemperatureUnit",
                         "type": "string",
                         "enum": [
                             "F",
@@ -26,17 +24,18 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value",
                     "unit"
                 ]
             },
-            "setter": "setTemperatureSetpoint"
+            "setter": "setTemperatureSetpoint",
+            "enumCommands": []
         },
         "temperatureSetpointRange": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -67,7 +66,6 @@
                         ]
                     },
                     "unit": {
-                        "title": "TemperatureUnit",
                         "type": "string",
                         "enum": [
                             "F",
@@ -75,28 +73,31 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value",
                     "unit"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setTemperatureSetpoint": {
+            "name": "setTemperatureSetpoint",
             "arguments": [
                 {
                     "name": "setpoint",
+                    "optional": false,
                     "schema": {
                         "title": "TemperatureValue",
                         "type": "number",
                         "minimum": -460,
                         "maximum": 10000
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setTemperatureSetpoint"
+            "sensitive": false
         }
     }
 }

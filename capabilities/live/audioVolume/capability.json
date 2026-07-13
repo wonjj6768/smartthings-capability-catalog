@@ -9,7 +9,6 @@
             "schema": {
                 "title": "IntegerPercent",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer",
@@ -24,39 +23,40 @@
                         "default": "%"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
             "setter": "setVolume",
-            "actedOnBy": [
-                "volumeUp",
-                "volumeDown"
-            ]
+            "enumCommands": []
         }
     },
     "commands": {
+        "volumeDown": {
+            "name": "volumeDown",
+            "arguments": [],
+            "sensitive": false
+        },
+        "volumeUp": {
+            "name": "volumeUp",
+            "arguments": [],
+            "sensitive": false
+        },
         "setVolume": {
+            "name": "setVolume",
             "arguments": [
                 {
                     "name": "volume",
+                    "optional": false,
                     "schema": {
                         "type": "integer",
                         "minimum": 0,
                         "maximum": 100
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setVolume"
-        },
-        "volumeUp": {
-            "arguments": [],
-            "name": "volumeUp"
-        },
-        "volumeDown": {
-            "arguments": [],
-            "name": "volumeDown"
+            "sensitive": false
         }
     }
 }

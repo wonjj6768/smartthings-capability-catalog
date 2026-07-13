@@ -8,7 +8,6 @@
         "chime": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -18,6 +17,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -35,13 +35,15 @@
         }
     },
     "commands": {
-        "chime": {
-            "arguments": [],
-            "name": "chime"
-        },
         "off": {
+            "name": "off",
             "arguments": [],
-            "name": "off"
+            "sensitive": false
+        },
+        "chime": {
+            "name": "chime",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

@@ -5,10 +5,54 @@
     "name": "Lock",
     "ephemeral": false,
     "attributes": {
+        "supportedUnlockDirections": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "fromInside",
+                                "fromOutside"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "supportedLockValues": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "LockState",
+                            "type": "string",
+                            "enum": [
+                                "locked",
+                                "unknown",
+                                "unlocked",
+                                "unlocked with timeout",
+                                "not fully locked",
+                                "unlatched"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
         "lock": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "LockState",
@@ -25,6 +69,7 @@
                     "data": {
                         "type": "object",
                         "additionalProperties": false,
+                        "required": [],
                         "properties": {
                             "method": {
                                 "type": "string",
@@ -80,6 +125,7 @@
                     }
                 },
                 "sensitive": true,
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -99,33 +145,9 @@
                 }
             ]
         },
-        "supportedLockValues": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "title": "LockState",
-                            "type": "string",
-                            "enum": [
-                                "locked",
-                                "unknown",
-                                "unlocked",
-                                "unlocked with timeout",
-                                "not fully locked",
-                                "unlatched"
-                            ]
-                        }
-                    }
-                }
-            }
-        },
         "supportedLockCommands": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -138,40 +160,28 @@
                             ]
                         }
                     }
-                }
-            }
-        },
-        "supportedUnlockDirections": {
-            "schema": {
-                "type": "object",
+                },
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string",
-                            "enum": [
-                                "fromInside",
-                                "fromOutside"
-                            ]
-                        }
-                    }
-                }
-            }
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "lock": {
-            "name": "lock",
-            "arguments": []
-        },
         "unlock": {
             "name": "unlock",
-            "arguments": []
+            "arguments": [],
+            "sensitive": false
         },
         "unlatch": {
             "name": "unlatch",
-            "arguments": []
+            "arguments": [],
+            "sensitive": false
+        },
+        "lock": {
+            "name": "lock",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

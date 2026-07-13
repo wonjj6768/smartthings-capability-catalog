@@ -8,72 +8,76 @@
         "tvChannel": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
             "setter": "setTvChannel",
-            "actedOnBy": [
-                "channelDown",
-                "channelUp"
-            ]
+            "enumCommands": []
         },
         "tvChannelName": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "setter": "setTvChannelName"
+            "setter": "setTvChannelName",
+            "enumCommands": []
         }
     },
     "commands": {
+        "channelDown": {
+            "name": "channelDown",
+            "arguments": [],
+            "sensitive": false
+        },
         "setTvChannel": {
+            "name": "setTvChannel",
             "arguments": [
                 {
                     "name": "tvChannel",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setTvChannel"
+            "sensitive": false
         },
         "channelUp": {
+            "name": "channelUp",
             "arguments": [],
-            "name": "channelUp"
-        },
-        "channelDown": {
-            "arguments": [],
-            "name": "channelDown"
+            "sensitive": false
         },
         "setTvChannelName": {
+            "name": "setTvChannelName",
             "arguments": [
                 {
                     "name": "tvChannelName",
+                    "optional": true,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": true
+                    }
                 }
             ],
-            "name": "setTvChannelName"
+            "sensitive": false
         }
     }
 }

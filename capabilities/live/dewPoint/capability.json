@@ -8,7 +8,6 @@
         "dewpoint": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "TemperatureValue",
@@ -17,7 +16,6 @@
                         "maximum": 10000
                     },
                     "unit": {
-                        "title": "TemperatureUnit",
                         "type": "string",
                         "enum": [
                             "F",
@@ -25,11 +23,13 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value",
                     "unit"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

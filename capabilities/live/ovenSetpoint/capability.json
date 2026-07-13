@@ -5,36 +5,9 @@
     "name": "Oven Setpoint",
     "ephemeral": false,
     "attributes": {
-        "ovenSetpoint": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "TemperatureValue",
-                        "type": "number",
-                        "minimum": -460,
-                        "maximum": 10000
-                    },
-                    "unit": {
-                        "title": "TemperatureUnit",
-                        "type": "string",
-                        "enum": [
-                            "F",
-                            "C"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            },
-            "setter": "setOvenSetpoint"
-        },
         "ovenSetpointRange": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -65,7 +38,6 @@
                         ]
                     },
                     "unit": {
-                        "title": "TemperatureUnit",
                         "type": "string",
                         "enum": [
                             "F",
@@ -73,27 +45,56 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
-        }
-    },
-    "commands": {
-        "setOvenSetpoint": {
-            "arguments": [
-                {
-                    "name": "setpoint",
-                    "schema": {
+            },
+            "enumCommands": []
+        },
+        "ovenSetpoint": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
                         "title": "TemperatureValue",
                         "type": "number",
                         "minimum": -460,
                         "maximum": 10000
                     },
-                    "optional": false
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setOvenSetpoint",
+            "enumCommands": []
+        }
+    },
+    "commands": {
+        "setOvenSetpoint": {
+            "name": "setOvenSetpoint",
+            "arguments": [
+                {
+                    "name": "setpoint",
+                    "optional": false,
+                    "schema": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    }
                 }
             ],
-            "name": "setOvenSetpoint"
+            "sensitive": false
         }
     }
 }

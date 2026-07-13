@@ -1,0 +1,137 @@
+{
+    "tag": "ta-IN",
+    "label": "கட்டுப்பாட்டு முறை",
+    "description": "Allows for viewing the current effective control mode of the pump.",
+    "attributes": {
+        "controlMode": {
+            "label": "Control Mode",
+            "description": "The control mode of the pump.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    }
+                }
+            }
+        },
+        "supportedControlModes": {
+            "label": "Supported Control Modes",
+            "description": "Supported control modes for this device.",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "Constant Temperature"
+                    },
+                    "constantFlow": {
+                        "label": "Constant Flow"
+                    },
+                    "automatic": {
+                        "label": "Automatic"
+                    },
+                    "proportionalPressure": {
+                        "label": "Proportional Pressure"
+                    },
+                    "constantPressure": {
+                        "label": "Constant Pressure"
+                    },
+                    "constantSpeed": {
+                        "label": "Constant Speed"
+                    }
+                }
+            }
+        },
+        "currentControlMode": {
+            "label": "கட்டுப்பாட்டு முறை",
+            "description": "The current effective control mode of the pump.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "constantTemperature": {
+                        "label": "நிலையான வெப்பநிலை"
+                    },
+                    "constantFlow": {
+                        "label": "நிலையான ஓட்டம்"
+                    },
+                    "automatic": {
+                        "label": "தானாக"
+                    },
+                    "constantSpeed": {
+                        "label": "நிலையான வேகம்"
+                    },
+                    "constantPressure": {
+                        "label": "நிலையான அழுத்தம்"
+                    },
+                    "proportionalPressure": {
+                        "label": "தானியங்கு அழுத்தம்"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setControlMode": {
+            "label": "setControlMode",
+            "description": "Set the control mode.",
+            "arguments": {
+                "controlMode": {
+                    "i18n": {
+                        "constantTemperature": {
+                            "label": "நிலையான வெப்பநிலை"
+                        },
+                        "constantflow description": {
+                            "label": "The pump will regulate its speed to maintain a constant flow through the pump."
+                        },
+                        "constanttemperature description": {
+                            "label": "The pump will regulate its speed to maintain a constant temperature."
+                        },
+                        "proportionalpressure description": {
+                            "label": "The pump will regulate its speed to maintain a constant differential pressure over its flanges that is proportional to the speed."
+                        },
+                        "constantFlow": {
+                            "label": "நிலையான ஓட்டம்"
+                        },
+                        "automatic description": {
+                            "label": "The operation of the pump is automatically optimized to provide the most suitable performance with respect to comfort and energy savings."
+                        },
+                        "constantspeed description": {
+                            "label": "The pump is running at a constant speed."
+                        },
+                        "constantpressure description": {
+                            "label": "The pump will regulate its speed to maintain a constant differential pressure over its flanges."
+                        },
+                        "automatic": {
+                            "label": "தானாக"
+                        },
+                        "constantPressure": {
+                            "label": "நிலையான அழுத்தம்"
+                        },
+                        "proportionalPressure": {
+                            "label": "தானியங்கு அழுத்தம்"
+                        },
+                        "constantSpeed": {
+                            "label": "நிலையான வேகம்"
+                        }
+                    },
+                    "description": "The control mode to set the device to."
+                }
+            }
+        }
+    }
+}

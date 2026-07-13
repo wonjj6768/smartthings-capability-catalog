@@ -5,10 +5,33 @@
     "name": "Media Playback",
     "ephemeral": false,
     "attributes": {
+        "supportedPlaybackCommands": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "MediaPlaybackCommands",
+                            "type": "string",
+                            "enum": [
+                                "pause",
+                                "play",
+                                "stop",
+                                "fastForward",
+                                "rewind"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
         "playbackStatus": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -21,7 +44,9 @@
                             "buffering"
                         ]
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
             "setter": "setPlaybackStatus",
             "enumCommands": [
@@ -46,35 +71,35 @@
                     "value": "rewinding"
                 }
             ]
-        },
-        "supportedPlaybackCommands": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "title": "MediaPlaybackCommands",
-                            "type": "string",
-                            "enum": [
-                                "pause",
-                                "play",
-                                "stop",
-                                "fastForward",
-                                "rewind"
-                            ]
-                        }
-                    }
-                }
-            }
         }
     },
     "commands": {
+        "play": {
+            "name": "play",
+            "arguments": [],
+            "sensitive": false
+        },
+        "stop": {
+            "name": "stop",
+            "arguments": [],
+            "sensitive": false
+        },
+        "rewind": {
+            "name": "rewind",
+            "arguments": [],
+            "sensitive": false
+        },
+        "fastForward": {
+            "name": "fastForward",
+            "arguments": [],
+            "sensitive": false
+        },
         "setPlaybackStatus": {
+            "name": "setPlaybackStatus",
             "arguments": [
                 {
                     "name": "status",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
@@ -84,31 +109,15 @@
                             "fast forwarding",
                             "rewinding"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setPlaybackStatus"
-        },
-        "play": {
-            "arguments": [],
-            "name": "play"
+            "sensitive": false
         },
         "pause": {
+            "name": "pause",
             "arguments": [],
-            "name": "pause"
-        },
-        "stop": {
-            "arguments": [],
-            "name": "stop"
-        },
-        "fastForward": {
-            "arguments": [],
-            "name": "fastForward"
-        },
-        "rewind": {
-            "arguments": [],
-            "name": "rewind"
+            "sensitive": false
         }
     }
 }

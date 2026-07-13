@@ -5,37 +5,25 @@
     "name": "Video Camera",
     "ephemeral": false,
     "attributes": {
-        "camera": {
+        "settings": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
-                        "type": "string",
-                        "enum": [
-                            "off",
-                            "on",
-                            "restarting",
-                            "unavailable"
-                        ]
+                        "title": "JsonObject",
+                        "type": "object"
                     }
-                }
-            },
-            "enumCommands": [
-                {
-                    "command": "on",
-                    "value": "on"
                 },
-                {
-                    "command": "off",
-                    "value": "off"
-                }
-            ]
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         },
         "mute": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "MuteState",
@@ -45,7 +33,9 @@
                             "unmuted"
                         ]
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
             "enumCommands": [
                 {
@@ -58,55 +48,75 @@
                 }
             ]
         },
-        "settings": {
+        "camera": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
-                        "title": "JsonObject",
-                        "type": "object"
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on",
+                            "restarting",
+                            "unavailable"
+                        ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": [
+                {
+                    "command": "on",
+                    "value": "on"
+                },
+                {
+                    "command": "off",
+                    "value": "off"
+                }
+            ]
         },
         "statusMessage": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "flip": {
-            "arguments": [],
-            "name": "flip"
-        },
         "mute": {
+            "name": "mute",
             "arguments": [],
-            "name": "mute"
-        },
-        "off": {
-            "arguments": [],
-            "name": "off"
-        },
-        "on": {
-            "arguments": [],
-            "name": "on"
+            "sensitive": false
         },
         "unmute": {
+            "name": "unmute",
             "arguments": [],
-            "name": "unmute"
+            "sensitive": false
+        },
+        "flip": {
+            "name": "flip",
+            "arguments": [],
+            "sensitive": false
+        },
+        "off": {
+            "name": "off",
+            "arguments": [],
+            "sensitive": false
+        },
+        "on": {
+            "name": "on",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

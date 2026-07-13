@@ -8,7 +8,6 @@
         "supportedPositions": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -21,15 +20,20 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "nextIntensity": {
+            "name": "nextIntensity",
             "arguments": [
                 {
                     "name": "position",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
@@ -37,11 +41,10 @@
                             "foot",
                             "whole"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "nextIntensity"
+            "sensitive": false
         }
     }
 }

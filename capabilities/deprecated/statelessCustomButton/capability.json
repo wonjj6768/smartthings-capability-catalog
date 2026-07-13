@@ -8,7 +8,6 @@
         "availableCustomButtons": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -16,22 +15,26 @@
                             "type": "string"
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setButton": {
+            "name": "setButton",
             "arguments": [
                 {
                     "name": "button",
+                    "optional": false,
                     "schema": {
                         "type": "string"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setButton"
+            "sensitive": false
         }
     }
 }

@@ -5,36 +5,9 @@
     "name": "Temperature Measurement",
     "ephemeral": false,
     "attributes": {
-        "temperature": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "TemperatureValue",
-                        "type": "number",
-                        "minimum": -460,
-                        "maximum": 10000
-                    },
-                    "unit": {
-                        "title": "TemperatureUnit",
-                        "type": "string",
-                        "enum": [
-                            "F",
-                            "C"
-                        ]
-                    }
-                },
-                "required": [
-                    "value",
-                    "unit"
-                ]
-            }
-        },
         "temperatureRange": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -65,7 +38,6 @@
                         ]
                     },
                     "unit": {
-                        "title": "TemperatureUnit",
                         "type": "string",
                         "enum": [
                             "F",
@@ -73,11 +45,39 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value",
                     "unit"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "temperature": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "TemperatureValue",
+                        "type": "number",
+                        "minimum": -460,
+                        "maximum": 10000
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

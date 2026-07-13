@@ -1,6 +1,6 @@
 ## SmartThings Capabilities
 
-#### Last Update: 2026-03-10
+#### Last Update: 2026-07-13
 
 - Source: public SmartThings endpoint
 - Layout: `capabilities/<status>/<capabilityId>/`
@@ -10,11 +10,11 @@
 
 | Status | Count |
 | ---- | ----: |
-| `live` | 136 |
-| `proposed` | 123 |
-| `deprecated` | 62 |
+| `live` | 212 |
+| `proposed` | 55 |
+| `deprecated` | 61 |
 | `dead` | 5 |
-| `total` | 326 |
+| `total` | 333 |
 
 ### live
 
@@ -29,9 +29,12 @@
 | [Air Quality Health Concern](./capabilities/live/airQualityHealthConcern/capability.json) | `live` | [json](./capabilities/live/airQualityHealthConcern/presentation.json) | [dir](./capabilities/live/airQualityHealthConcern/i18n) |
 | [Air Quality Sensor](./capabilities/live/airQualitySensor/capability.json) | `live` | [json](./capabilities/live/airQualitySensor/presentation.json) | [dir](./capabilities/live/airQualitySensor/i18n) |
 | [Alarm](./capabilities/live/alarm/capability.json) | `live` | [json](./capabilities/live/alarm/presentation.json) | [dir](./capabilities/live/alarm/i18n) |
+| [Anti Snoring Pillow](./capabilities/live/antiSnoringPillow/capability.json) | `live` | [json](./capabilities/live/antiSnoringPillow/presentation.json) | [dir](./capabilities/live/antiSnoringPillow/i18n) |
+| [Appliance Utilization](./capabilities/live/applianceUtilization/capability.json) | `live` | [json](./capabilities/live/applianceUtilization/presentation.json) | [dir](./capabilities/live/applianceUtilization/i18n) |
 | [Atmospheric Pressure Measurement](./capabilities/live/atmosphericPressureMeasurement/capability.json) | `live` | [json](./capabilities/live/atmosphericPressureMeasurement/presentation.json) | [dir](./capabilities/live/atmosphericPressureMeasurement/i18n) |
 | [Audio Mute](./capabilities/live/audioMute/capability.json) | `live` | [json](./capabilities/live/audioMute/presentation.json) | [dir](./capabilities/live/audioMute/i18n) |
 | [Audio Notification](./capabilities/live/audioNotification/capability.json) | `live` | [json](./capabilities/live/audioNotification/presentation.json) | [dir](./capabilities/live/audioNotification/i18n) |
+| [Audio Recording](./capabilities/live/audioRecording/capability.json) | `live` |  | [dir](./capabilities/live/audioRecording/i18n) |
 | [Audio Stream](./capabilities/live/audioStream/capability.json) | `live` | [json](./capabilities/live/audioStream/presentation.json) | [dir](./capabilities/live/audioStream/i18n) |
 | [Audio Track Data](./capabilities/live/audioTrackData/capability.json) | `live` | [json](./capabilities/live/audioTrackData/presentation.json) | [dir](./capabilities/live/audioTrackData/i18n) |
 | [Audio Volume](./capabilities/live/audioVolume/capability.json) | `live` | [json](./capabilities/live/audioVolume/presentation.json) | [dir](./capabilities/live/audioVolume/i18n) |
@@ -41,59 +44,105 @@
 | [Body Weight Measurement](./capabilities/live/bodyWeightMeasurement/capability.json) | `live` | [json](./capabilities/live/bodyWeightMeasurement/presentation.json) | [dir](./capabilities/live/bodyWeightMeasurement/i18n) |
 | [Button](./capabilities/live/button/capability.json) | `live` | [json](./capabilities/live/button/presentation.json) | [dir](./capabilities/live/button/i18n) |
 | [Bypassable](./capabilities/live/bypassable/capability.json) | `live` | [json](./capabilities/live/bypassable/presentation.json) | [dir](./capabilities/live/bypassable/i18n) |
+| [Camera Event](./capabilities/live/cameraEvent/capability.json) | `live` | [json](./capabilities/live/cameraEvent/presentation.json) | [dir](./capabilities/live/cameraEvent/i18n) |
+| [Camera Preset](./capabilities/live/cameraPreset/capability.json) | `live` | [json](./capabilities/live/cameraPreset/presentation.json) | [dir](./capabilities/live/cameraPreset/i18n) |
+| [Camera Privacy Mode](./capabilities/live/cameraPrivacyMode/capability.json) | `live` |  | [dir](./capabilities/live/cameraPrivacyMode/i18n) |
+| [Camera Viewport Settings](./capabilities/live/cameraViewportSettings/capability.json) | `live` |  | [dir](./capabilities/live/cameraViewportSettings/i18n) |
 | [Carbon Dioxide Health Concern](./capabilities/live/carbonDioxideHealthConcern/capability.json) | `live` | [json](./capabilities/live/carbonDioxideHealthConcern/presentation.json) | [dir](./capabilities/live/carbonDioxideHealthConcern/i18n) |
 | [Carbon Dioxide Measurement](./capabilities/live/carbonDioxideMeasurement/capability.json) | `live` | [json](./capabilities/live/carbonDioxideMeasurement/presentation.json) | [dir](./capabilities/live/carbonDioxideMeasurement/i18n) |
 | [Carbon Monoxide Detector](./capabilities/live/carbonMonoxideDetector/capability.json) | `live` | [json](./capabilities/live/carbonMonoxideDetector/presentation.json) | [dir](./capabilities/live/carbonMonoxideDetector/i18n) |
+| [Carbon Monoxide Health Concern](./capabilities/live/carbonMonoxideHealthConcern/capability.json) | `live` | [json](./capabilities/live/carbonMonoxideHealthConcern/presentation.json) | [dir](./capabilities/live/carbonMonoxideHealthConcern/i18n) |
 | [Carbon Monoxide Measurement](./capabilities/live/carbonMonoxideMeasurement/capability.json) | `live` | [json](./capabilities/live/carbonMonoxideMeasurement/presentation.json) | [dir](./capabilities/live/carbonMonoxideMeasurement/i18n) |
+| [Charge Point State](./capabilities/live/chargePointState/capability.json) | `live` | [json](./capabilities/live/chargePointState/presentation.json) | [dir](./capabilities/live/chargePointState/i18n) |
+| [Charging State](./capabilities/live/chargingState/capability.json) | `live` | [json](./capabilities/live/chargingState/presentation.json) | [dir](./capabilities/live/chargingState/i18n) |
 | [Chime](./capabilities/live/chime/capability.json) | `live` | [json](./capabilities/live/chime/presentation.json) | [dir](./capabilities/live/chime/i18n) |
+| [Coffee Maker Operation](./capabilities/live/coffeeMakerOperation/capability.json) | `live` | [json](./capabilities/live/coffeeMakerOperation/presentation.json) | [dir](./capabilities/live/coffeeMakerOperation/i18n) |
 | [Color Control](./capabilities/live/colorControl/capability.json) | `live` | [json](./capabilities/live/colorControl/presentation.json) | [dir](./capabilities/live/colorControl/i18n) |
 | [Color Temperature](./capabilities/live/colorTemperature/capability.json) | `live` | [json](./capabilities/live/colorTemperature/presentation.json) | [dir](./capabilities/live/colorTemperature/i18n) |
+| [Consumable](./capabilities/live/consumable/capability.json) | `live` | [json](./capabilities/live/consumable/presentation.json) | [dir](./capabilities/live/consumable/i18n) |
+| [Consumable Life](./capabilities/live/consumableLife/capability.json) | `live` | [json](./capabilities/live/consumableLife/presentation.json) | [dir](./capabilities/live/consumableLife/i18n) |
 | [Contact Sensor](./capabilities/live/contactSensor/capability.json) | `live` | [json](./capabilities/live/contactSensor/presentation.json) | [dir](./capabilities/live/contactSensor/i18n) |
+| [Container State](./capabilities/live/containerState/capability.json) | `live` | [json](./capabilities/live/containerState/presentation.json) | [dir](./capabilities/live/containerState/i18n) |
+| [Cook Time](./capabilities/live/cookTime/capability.json) | `live` | [json](./capabilities/live/cookTime/presentation.json) | [dir](./capabilities/live/cookTime/i18n) |
 | [Current Measurement](./capabilities/live/currentMeasurement/capability.json) | `live` | [json](./capabilities/live/currentMeasurement/presentation.json) | [dir](./capabilities/live/currentMeasurement/i18n) |
+| [Delivery Robot Call](./capabilities/live/deliveryRobotCall/capability.json) | `live` | [json](./capabilities/live/deliveryRobotCall/presentation.json) | [dir](./capabilities/live/deliveryRobotCall/i18n) |
 | [Demand Response Load Control](./capabilities/live/demandResponseLoadControl/capability.json) | `live` |  | [dir](./capabilities/live/demandResponseLoadControl/i18n) |
 | [Dew Point](./capabilities/live/dewPoint/capability.json) | `live` | [json](./capabilities/live/dewPoint/presentation.json) | [dir](./capabilities/live/dewPoint/i18n) |
+| [Dishwasher Mode](./capabilities/live/dishwasherMode/capability.json) | `live` | [json](./capabilities/live/dishwasherMode/presentation.json) | [dir](./capabilities/live/dishwasherMode/i18n) |
 | [Dishwasher Operating State](./capabilities/live/dishwasherOperatingState/capability.json) | `live` | [json](./capabilities/live/dishwasherOperatingState/presentation.json) | [dir](./capabilities/live/dishwasherOperatingState/i18n) |
 | [Door Control](./capabilities/live/doorControl/capability.json) | `live` | [json](./capabilities/live/doorControl/presentation.json) | [dir](./capabilities/live/doorControl/i18n) |
+| [Door State](./capabilities/live/doorState/capability.json) | `live` | [json](./capabilities/live/doorState/presentation.json) | [dir](./capabilities/live/doorState/i18n) |
+| [Driving Status](./capabilities/live/drivingStatus/capability.json) | `live` | [json](./capabilities/live/drivingStatus/presentation.json) | [dir](./capabilities/live/drivingStatus/i18n) |
+| [Dryer Mode](./capabilities/live/dryerMode/capability.json) | `live` | [json](./capabilities/live/dryerMode/presentation.json) | [dir](./capabilities/live/dryerMode/i18n) |
 | [Dryer Operating State](./capabilities/live/dryerOperatingState/capability.json) | `live` | [json](./capabilities/live/dryerOperatingState/presentation.json) | [dir](./capabilities/live/dryerOperatingState/i18n) |
 | [Dust Health Concern](./capabilities/live/dustHealthConcern/capability.json) | `live` | [json](./capabilities/live/dustHealthConcern/presentation.json) | [dir](./capabilities/live/dustHealthConcern/i18n) |
 | [Dust Sensor](./capabilities/live/dustSensor/capability.json) | `live` | [json](./capabilities/live/dustSensor/presentation.json) | [dir](./capabilities/live/dustSensor/i18n) |
 | [Elevator Call](./capabilities/live/elevatorCall/capability.json) | `live` | [json](./capabilities/live/elevatorCall/presentation.json) | [dir](./capabilities/live/elevatorCall/i18n) |
 | [Energy Meter](./capabilities/live/energyMeter/capability.json) | `live` | [json](./capabilities/live/energyMeter/presentation.json) | [dir](./capabilities/live/energyMeter/i18n) |
 | [Equivalent Carbon Dioxide Measurement](./capabilities/live/equivalentCarbonDioxideMeasurement/capability.json) | `live` | [json](./capabilities/live/equivalentCarbonDioxideMeasurement/presentation.json) | [dir](./capabilities/live/equivalentCarbonDioxideMeasurement/i18n) |
+| [Fan Direction](./capabilities/live/fanDirection/capability.json) | `live` | [json](./capabilities/live/fanDirection/presentation.json) | [dir](./capabilities/live/fanDirection/i18n) |
+| [Fan Mode](./capabilities/live/fanMode/capability.json) | `live` | [json](./capabilities/live/fanMode/presentation.json) | [dir](./capabilities/live/fanMode/i18n) |
 | [Fan Oscillation Mode](./capabilities/live/fanOscillationMode/capability.json) | `live` | [json](./capabilities/live/fanOscillationMode/presentation.json) | [dir](./capabilities/live/fanOscillationMode/i18n) |
 | [Fan Speed](./capabilities/live/fanSpeed/capability.json) | `live` | [json](./capabilities/live/fanSpeed/presentation.json) | [dir](./capabilities/live/fanSpeed/i18n) |
+| [Fan Speed Percent](./capabilities/live/fanSpeedPercent/capability.json) | `live` | [json](./capabilities/live/fanSpeedPercent/presentation.json) | [dir](./capabilities/live/fanSpeedPercent/i18n) |
+| [Feeder Operating State](./capabilities/live/feederOperatingState/capability.json) | `live` | [json](./capabilities/live/feederOperatingState/presentation.json) | [dir](./capabilities/live/feederOperatingState/i18n) |
+| [Feeder Portion](./capabilities/live/feederPortion/capability.json) | `live` | [json](./capabilities/live/feederPortion/presentation.json) | [dir](./capabilities/live/feederPortion/i18n) |
 | [Filter State](./capabilities/live/filterState/capability.json) | `live` | [json](./capabilities/live/filterState/presentation.json) | [dir](./capabilities/live/filterState/i18n) |
+| [Filter Status](./capabilities/live/filterStatus/capability.json) | `live` | [json](./capabilities/live/filterStatus/presentation.json) | [dir](./capabilities/live/filterStatus/i18n) |
 | [Fine Dust Health Concern](./capabilities/live/fineDustHealthConcern/capability.json) | `live` | [json](./capabilities/live/fineDustHealthConcern/presentation.json) | [dir](./capabilities/live/fineDustHealthConcern/i18n) |
 | [Fine Dust Sensor](./capabilities/live/fineDustSensor/capability.json) | `live` | [json](./capabilities/live/fineDustSensor/presentation.json) | [dir](./capabilities/live/fineDustSensor/i18n) |
 | [Firmware Update](./capabilities/live/firmwareUpdate/capability.json) | `live` |  | [dir](./capabilities/live/firmwareUpdate/i18n) |
+| [Flow Measurement](./capabilities/live/flowMeasurement/capability.json) | `live` | [json](./capabilities/live/flowMeasurement/presentation.json) | [dir](./capabilities/live/flowMeasurement/i18n) |
+| [Food Waste Drying Grinder](./capabilities/live/foodWasteDryingGrinder/capability.json) | `live` | [json](./capabilities/live/foodWasteDryingGrinder/presentation.json) | [dir](./capabilities/live/foodWasteDryingGrinder/i18n) |
 | [Formaldehyde Health Concern](./capabilities/live/formaldehydeHealthConcern/capability.json) | `live` | [json](./capabilities/live/formaldehydeHealthConcern/presentation.json) | [dir](./capabilities/live/formaldehydeHealthConcern/i18n) |
 | [Formaldehyde Measurement](./capabilities/live/formaldehydeMeasurement/capability.json) | `live` | [json](./capabilities/live/formaldehydeMeasurement/presentation.json) | [dir](./capabilities/live/formaldehydeMeasurement/i18n) |
 | [Gas Detector](./capabilities/live/gasDetector/capability.json) | `live` | [json](./capabilities/live/gasDetector/presentation.json) | [dir](./capabilities/live/gasDetector/i18n) |
 | [Gas Meter](./capabilities/live/gasMeter/capability.json) | `live` | [json](./capabilities/live/gasMeter/presentation.json) | [dir](./capabilities/live/gasMeter/i18n) |
+| [Geolocation](./capabilities/live/geolocation/capability.json) | `live` | [json](./capabilities/live/geolocation/presentation.json) | [dir](./capabilities/live/geolocation/i18n) |
+| [Grid State](./capabilities/live/gridState/capability.json) | `live` | [json](./capabilities/live/gridState/presentation.json) | [dir](./capabilities/live/gridState/i18n) |
 | [Hardware Fault](./capabilities/live/hardwareFault/capability.json) | `live` | [json](./capabilities/live/hardwareFault/presentation.json) | [dir](./capabilities/live/hardwareFault/i18n) |
+| [Hdr](./capabilities/live/hdr/capability.json) | `live` |  | [dir](./capabilities/live/hdr/i18n) |
 | [Health Check](./capabilities/live/healthCheck/capability.json) | `live` |  | [dir](./capabilities/live/healthCheck/i18n) |
 | [Humidifier Mode](./capabilities/live/humidifierMode/capability.json) | `live` | [json](./capabilities/live/humidifierMode/presentation.json) | [dir](./capabilities/live/humidifierMode/i18n) |
 | [Illuminance Measurement](./capabilities/live/illuminanceMeasurement/capability.json) | `live` | [json](./capabilities/live/illuminanceMeasurement/presentation.json) | [dir](./capabilities/live/illuminanceMeasurement/i18n) |
 | [Image Capture](./capabilities/live/imageCapture/capability.json) | `live` | [json](./capabilities/live/imageCapture/presentation.json) | [dir](./capabilities/live/imageCapture/i18n) |
+| [Image Control](./capabilities/live/imageControl/capability.json) | `live` |  | [dir](./capabilities/live/imageControl/i18n) |
 | [Infrared Level](./capabilities/live/infraredLevel/capability.json) | `live` | [json](./capabilities/live/infraredLevel/presentation.json) | [dir](./capabilities/live/infraredLevel/i18n) |
 | [Keypad Input](./capabilities/live/keypadInput/capability.json) | `live` | [json](./capabilities/live/keypadInput/presentation.json) | [dir](./capabilities/live/keypadInput/i18n) |
 | [Laundry Washer Rinse Mode](./capabilities/live/laundryWasherRinseMode/capability.json) | `live` | [json](./capabilities/live/laundryWasherRinseMode/presentation.json) | [dir](./capabilities/live/laundryWasherRinseMode/i18n) |
 | [Laundry Washer Spin Speed](./capabilities/live/laundryWasherSpinSpeed/capability.json) | `live` | [json](./capabilities/live/laundryWasherSpinSpeed/presentation.json) | [dir](./capabilities/live/laundryWasherSpinSpeed/i18n) |
+| [Level](./capabilities/live/level/capability.json) | `live` | [json](./capabilities/live/level/presentation.json) | [dir](./capabilities/live/level/i18n) |
+| [Light Controller Mode](./capabilities/live/lightControllerMode/capability.json) | `live` | [json](./capabilities/live/lightControllerMode/presentation.json) | [dir](./capabilities/live/lightControllerMode/i18n) |
+| [Location Mode](./capabilities/live/locationMode/capability.json) | `live` |  | [dir](./capabilities/live/locationMode/i18n) |
 | [Lock](./capabilities/live/lock/capability.json) | `live` | [json](./capabilities/live/lock/presentation.json) | [dir](./capabilities/live/lock/i18n) |
+| [Lock Aliro](./capabilities/live/lockAliro/capability.json) | `live` |  | [dir](./capabilities/live/lockAliro/i18n) |
 | [Lock Codes](./capabilities/live/lockCodes/capability.json) | `live` |  | [dir](./capabilities/live/lockCodes/i18n) |
+| [Lock Credentials](./capabilities/live/lockCredentials/capability.json) | `live` |  | [dir](./capabilities/live/lockCredentials/i18n) |
+| [Lock Schedules](./capabilities/live/lockSchedules/capability.json) | `live` |  | [dir](./capabilities/live/lockSchedules/i18n) |
+| [Lock Users](./capabilities/live/lockUsers/capability.json) | `live` |  | [dir](./capabilities/live/lockUsers/i18n) |
+| [Mechanical Pan Tilt Zoom](./capabilities/live/mechanicalPanTiltZoom/capability.json) | `live` |  | [dir](./capabilities/live/mechanicalPanTiltZoom/i18n) |
+| [Media Group](./capabilities/live/mediaGroup/capability.json) | `live` | [json](./capabilities/live/mediaGroup/presentation.json) | [dir](./capabilities/live/mediaGroup/i18n) |
 | [Media Input Source](./capabilities/live/mediaInputSource/capability.json) | `live` | [json](./capabilities/live/mediaInputSource/presentation.json) | [dir](./capabilities/live/mediaInputSource/i18n) |
 | [Media Playback](./capabilities/live/mediaPlayback/capability.json) | `live` | [json](./capabilities/live/mediaPlayback/presentation.json) | [dir](./capabilities/live/mediaPlayback/i18n) |
+| [Media Playback Repeat](./capabilities/live/mediaPlaybackRepeat/capability.json) | `live` | [json](./capabilities/live/mediaPlaybackRepeat/presentation.json) | [dir](./capabilities/live/mediaPlaybackRepeat/i18n) |
+| [Media Playback Shuffle](./capabilities/live/mediaPlaybackShuffle/capability.json) | `live` | [json](./capabilities/live/mediaPlaybackShuffle/presentation.json) | [dir](./capabilities/live/mediaPlaybackShuffle/i18n) |
+| [Media Presets](./capabilities/live/mediaPresets/capability.json) | `live` | [json](./capabilities/live/mediaPresets/presentation.json) | [dir](./capabilities/live/mediaPresets/i18n) |
 | [Media Track Control](./capabilities/live/mediaTrackControl/capability.json) | `live` | [json](./capabilities/live/mediaTrackControl/presentation.json) | [dir](./capabilities/live/mediaTrackControl/i18n) |
 | [Mode](./capabilities/live/mode/capability.json) | `live` | [json](./capabilities/live/mode/presentation.json) | [dir](./capabilities/live/mode/i18n) |
 | [Mold Health Concern](./capabilities/live/moldHealthConcern/capability.json) | `live` | [json](./capabilities/live/moldHealthConcern/presentation.json) | [dir](./capabilities/live/moldHealthConcern/i18n) |
 | [Momentary](./capabilities/live/momentary/capability.json) | `live` | [json](./capabilities/live/momentary/presentation.json) | [dir](./capabilities/live/momentary/i18n) |
+| [Motion Bed](./capabilities/live/motionBed/capability.json) | `live` | [json](./capabilities/live/motionBed/presentation.json) | [dir](./capabilities/live/motionBed/i18n) |
 | [Motion Sensor](./capabilities/live/motionSensor/capability.json) | `live` | [json](./capabilities/live/motionSensor/presentation.json) | [dir](./capabilities/live/motionSensor/i18n) |
+| [Movement Sensor](./capabilities/live/movementSensor/capability.json) | `live` | [json](./capabilities/live/movementSensor/presentation.json) | [dir](./capabilities/live/movementSensor/i18n) |
+| [Multiple Zone Presence](./capabilities/live/multipleZonePresence/capability.json) | `live` | [json](./capabilities/live/multipleZonePresence/presentation.json) | [dir](./capabilities/live/multipleZonePresence/i18n) |
+| [Night Vision](./capabilities/live/nightVision/capability.json) | `live` |  | [dir](./capabilities/live/nightVision/i18n) |
 | [Nitrogen Dioxide Health Concern](./capabilities/live/nitrogenDioxideHealthConcern/capability.json) | `live` | [json](./capabilities/live/nitrogenDioxideHealthConcern/presentation.json) | [dir](./capabilities/live/nitrogenDioxideHealthConcern/i18n) |
 | [Nitrogen Dioxide Measurement](./capabilities/live/nitrogenDioxideMeasurement/capability.json) | `live` | [json](./capabilities/live/nitrogenDioxideMeasurement/presentation.json) | [dir](./capabilities/live/nitrogenDioxideMeasurement/i18n) |
 | [Notification](./capabilities/live/notification/capability.json) | `live` | [json](./capabilities/live/notification/presentation.json) | [dir](./capabilities/live/notification/i18n) |
 | [Object Detection](./capabilities/live/objectDetection/capability.json) | `live` | [json](./capabilities/live/objectDetection/presentation.json) | [dir](./capabilities/live/objectDetection/i18n) |
 | [Occupancy Sensor](./capabilities/live/occupancySensor/capability.json) | `live` | [json](./capabilities/live/occupancySensor/presentation.json) | [dir](./capabilities/live/occupancySensor/i18n) |
 | [Odor Sensor](./capabilities/live/odorSensor/capability.json) | `live` | [json](./capabilities/live/odorSensor/presentation.json) | [dir](./capabilities/live/odorSensor/i18n) |
+| [Operational State](./capabilities/live/operationalState/capability.json) | `live` | [json](./capabilities/live/operationalState/presentation.json) | [dir](./capabilities/live/operationalState/i18n) |
 | [Oven Mode](./capabilities/live/ovenMode/capability.json) | `live` | [json](./capabilities/live/ovenMode/presentation.json) | [dir](./capabilities/live/ovenMode/i18n) |
 | [Oven Operating State](./capabilities/live/ovenOperatingState/capability.json) | `live` | [json](./capabilities/live/ovenOperatingState/presentation.json) | [dir](./capabilities/live/ovenOperatingState/i18n) |
 | [Oven Setpoint](./capabilities/live/ovenSetpoint/capability.json) | `live` | [json](./capabilities/live/ovenSetpoint/presentation.json) | [dir](./capabilities/live/ovenSetpoint/i18n) |
@@ -101,14 +150,23 @@
 | [Ozone Measurement](./capabilities/live/ozoneMeasurement/capability.json) | `live` | [json](./capabilities/live/ozoneMeasurement/presentation.json) | [dir](./capabilities/live/ozoneMeasurement/i18n) |
 | [Panic Alarm](./capabilities/live/panicAlarm/capability.json) | `live` | [json](./capabilities/live/panicAlarm/presentation.json) | [dir](./capabilities/live/panicAlarm/i18n) |
 | [Pest Control](./capabilities/live/pestControl/capability.json) | `live` | [json](./capabilities/live/pestControl/presentation.json) | [dir](./capabilities/live/pestControl/i18n) |
+| [Pet Activity](./capabilities/live/petActivity/capability.json) | `live` | [json](./capabilities/live/petActivity/presentation.json) | [dir](./capabilities/live/petActivity/i18n) |
 | [pH Measurement](./capabilities/live/pHMeasurement/capability.json) | `live` | [json](./capabilities/live/pHMeasurement/presentation.json) | [dir](./capabilities/live/pHMeasurement/i18n) |
+| [Plant Cultivation](./capabilities/live/plantCultivation/capability.json) | `live` | [json](./capabilities/live/plantCultivation/presentation.json) | [dir](./capabilities/live/plantCultivation/i18n) |
 | [Power Consumption Report](./capabilities/live/powerConsumptionReport/capability.json) | `live` |  | [dir](./capabilities/live/powerConsumptionReport/i18n) |
 | [Power Meter](./capabilities/live/powerMeter/capability.json) | `live` | [json](./capabilities/live/powerMeter/presentation.json) | [dir](./capabilities/live/powerMeter/i18n) |
 | [Power Source](./capabilities/live/powerSource/capability.json) | `live` | [json](./capabilities/live/powerSource/presentation.json) | [dir](./capabilities/live/powerSource/i18n) |
 | [Precipitation Sensor](./capabilities/live/precipitationSensor/capability.json) | `live` | [json](./capabilities/live/precipitationSensor/presentation.json) | [dir](./capabilities/live/precipitationSensor/i18n) |
 | [Presence Sensor](./capabilities/live/presenceSensor/capability.json) | `live` | [json](./capabilities/live/presenceSensor/presentation.json) | [dir](./capabilities/live/presenceSensor/i18n) |
+| [Pump Control Mode](./capabilities/live/pumpControlMode/capability.json) | `live` | [json](./capabilities/live/pumpControlMode/presentation.json) | [dir](./capabilities/live/pumpControlMode/i18n) |
+| [Pump Operation Mode](./capabilities/live/pumpOperationMode/capability.json) | `live` | [json](./capabilities/live/pumpOperationMode/presentation.json) | [dir](./capabilities/live/pumpOperationMode/i18n) |
+| [Radon Health Concern](./capabilities/live/radonHealthConcern/capability.json) | `live` | [json](./capabilities/live/radonHealthConcern/presentation.json) | [dir](./capabilities/live/radonHealthConcern/i18n) |
 | [Radon Measurement](./capabilities/live/radonMeasurement/capability.json) | `live` | [json](./capabilities/live/radonMeasurement/presentation.json) | [dir](./capabilities/live/radonMeasurement/i18n) |
+| [Rain Sensor](./capabilities/live/rainSensor/capability.json) | `live` | [json](./capabilities/live/rainSensor/presentation.json) | [dir](./capabilities/live/rainSensor/i18n) |
+| [Rapid Cooling](./capabilities/live/rapidCooling/capability.json) | `live` | [json](./capabilities/live/rapidCooling/presentation.json) | [dir](./capabilities/live/rapidCooling/i18n) |
 | [Refresh](./capabilities/live/refresh/capability.json) | `live` | [json](./capabilities/live/refresh/presentation.json) | [dir](./capabilities/live/refresh/i18n) |
+| [Refrigeration Setpoint](./capabilities/live/refrigerationSetpoint/capability.json) | `live` | [json](./capabilities/live/refrigerationSetpoint/presentation.json) | [dir](./capabilities/live/refrigerationSetpoint/i18n) |
+| [Relative Brightness](./capabilities/live/relativeBrightness/capability.json) | `live` | [json](./capabilities/live/relativeBrightness/presentation.json) | [dir](./capabilities/live/relativeBrightness/i18n) |
 | [Relative Humidity Measurement](./capabilities/live/relativeHumidityMeasurement/capability.json) | `live` | [json](./capabilities/live/relativeHumidityMeasurement/presentation.json) | [dir](./capabilities/live/relativeHumidityMeasurement/i18n) |
 | [Remote Control Status](./capabilities/live/remoteControlStatus/capability.json) | `live` | [json](./capabilities/live/remoteControlStatus/presentation.json) | [dir](./capabilities/live/remoteControlStatus/i18n) |
 | [Rice Cooker](./capabilities/live/riceCooker/capability.json) | `live` | [json](./capabilities/live/riceCooker/presentation.json) | [dir](./capabilities/live/riceCooker/i18n) |
@@ -116,7 +174,13 @@
 | [Robot Cleaner Movement](./capabilities/live/robotCleanerMovement/capability.json) | `live` | [json](./capabilities/live/robotCleanerMovement/presentation.json) | [dir](./capabilities/live/robotCleanerMovement/i18n) |
 | [Robot Cleaner Operating State](./capabilities/live/robotCleanerOperatingState/capability.json) | `live` | [json](./capabilities/live/robotCleanerOperatingState/presentation.json) | [dir](./capabilities/live/robotCleanerOperatingState/i18n) |
 | [Robot Cleaner Turbo Mode](./capabilities/live/robotCleanerTurboMode/capability.json) | `live` | [json](./capabilities/live/robotCleanerTurboMode/presentation.json) | [dir](./capabilities/live/robotCleanerTurboMode/i18n) |
+| [Safety Switch](./capabilities/live/safetySwitch/capability.json) | `live` | [json](./capabilities/live/safetySwitch/presentation.json) | [dir](./capabilities/live/safetySwitch/i18n) |
+| [Safety Valve](./capabilities/live/safetyValve/capability.json) | `live` | [json](./capabilities/live/safetyValve/presentation.json) | [dir](./capabilities/live/safetyValve/i18n) |
+| [Samsung TV](./capabilities/live/samsungTv/capability.json) | `live` |  | [dir](./capabilities/live/samsungTv/i18n) |
+| [Scene Activity](./capabilities/live/sceneActivity/capability.json) | `live` | [json](./capabilities/live/sceneActivity/presentation.json) | [dir](./capabilities/live/sceneActivity/i18n) |
+| [Scent](./capabilities/live/scent/capability.json) | `live` | [json](./capabilities/live/scent/presentation.json) | [dir](./capabilities/live/scent/i18n) |
 | [Security System](./capabilities/live/securitySystem/capability.json) | `live` | [json](./capabilities/live/securitySystem/presentation.json) | [dir](./capabilities/live/securitySystem/i18n) |
+| [Service Area](./capabilities/live/serviceArea/capability.json) | `live` | [json](./capabilities/live/serviceArea/presentation.json) | [dir](./capabilities/live/serviceArea/i18n) |
 | [Signal Strength](./capabilities/live/signalStrength/capability.json) | `live` | [json](./capabilities/live/signalStrength/presentation.json) | [dir](./capabilities/live/signalStrength/i18n) |
 | [Sleep Sensor](./capabilities/live/sleepSensor/capability.json) | `live` | [json](./capabilities/live/sleepSensor/presentation.json) | [dir](./capabilities/live/sleepSensor/i18n) |
 | [Smoke Detector](./capabilities/live/smokeDetector/capability.json) | `live` | [json](./capabilities/live/smokeDetector/presentation.json) | [dir](./capabilities/live/smokeDetector/i18n) |
@@ -137,115 +201,70 @@
 | [Thermostat Heating Setpoint](./capabilities/live/thermostatHeatingSetpoint/capability.json) | `live` | [json](./capabilities/live/thermostatHeatingSetpoint/presentation.json) | [dir](./capabilities/live/thermostatHeatingSetpoint/i18n) |
 | [Thermostat Mode](./capabilities/live/thermostatMode/capability.json) | `live` | [json](./capabilities/live/thermostatMode/presentation.json) | [dir](./capabilities/live/thermostatMode/i18n) |
 | [Thermostat Operating State](./capabilities/live/thermostatOperatingState/capability.json) | `live` | [json](./capabilities/live/thermostatOperatingState/presentation.json) | [dir](./capabilities/live/thermostatOperatingState/i18n) |
+| [Thermostat Water Heating Setpoint](./capabilities/live/thermostatWaterHeatingSetpoint/capability.json) | `live` | [json](./capabilities/live/thermostatWaterHeatingSetpoint/presentation.json) | [dir](./capabilities/live/thermostatWaterHeatingSetpoint/i18n) |
 | [Three Axis](./capabilities/live/threeAxis/capability.json) | `live` | [json](./capabilities/live/threeAxis/presentation.json) | [dir](./capabilities/live/threeAxis/i18n) |
 | [Tone](./capabilities/live/tone/capability.json) | `live` | [json](./capabilities/live/tone/presentation.json) | [dir](./capabilities/live/tone/i18n) |
 | [Tv Channel](./capabilities/live/tvChannel/capability.json) | `live` | [json](./capabilities/live/tvChannel/presentation.json) | [dir](./capabilities/live/tvChannel/i18n) |
+| [Tvoc Health Concern](./capabilities/live/tvocHealthConcern/capability.json) | `live` | [json](./capabilities/live/tvocHealthConcern/presentation.json) | [dir](./capabilities/live/tvocHealthConcern/i18n) |
 | [Tvoc Measurement](./capabilities/live/tvocMeasurement/capability.json) | `live` | [json](./capabilities/live/tvocMeasurement/presentation.json) | [dir](./capabilities/live/tvocMeasurement/i18n) |
 | [Ultraviolet Index](./capabilities/live/ultravioletIndex/capability.json) | `live` | [json](./capabilities/live/ultravioletIndex/presentation.json) | [dir](./capabilities/live/ultravioletIndex/i18n) |
 | [Valve](./capabilities/live/valve/capability.json) | `live` | [json](./capabilities/live/valve/presentation.json) | [dir](./capabilities/live/valve/i18n) |
+| [Vehicle Battery](./capabilities/live/vehicleBattery/capability.json) | `live` | [json](./capabilities/live/vehicleBattery/presentation.json) | [dir](./capabilities/live/vehicleBattery/i18n) |
+| [Vehicle Door State](./capabilities/live/vehicleDoorState/capability.json) | `live` | [json](./capabilities/live/vehicleDoorState/presentation.json) | [dir](./capabilities/live/vehicleDoorState/i18n) |
 | [Very Fine Dust Health Concern](./capabilities/live/veryFineDustHealthConcern/capability.json) | `live` | [json](./capabilities/live/veryFineDustHealthConcern/presentation.json) | [dir](./capabilities/live/veryFineDustHealthConcern/i18n) |
 | [Very Fine Dust Sensor](./capabilities/live/veryFineDustSensor/capability.json) | `live` | [json](./capabilities/live/veryFineDustSensor/presentation.json) | [dir](./capabilities/live/veryFineDustSensor/i18n) |
 | [Video Camera](./capabilities/live/videoCamera/capability.json) | `live` | [json](./capabilities/live/videoCamera/presentation.json) | [dir](./capabilities/live/videoCamera/i18n) |
 | [Video Capture](./capabilities/live/videoCapture/capability.json) | `live` | [json](./capabilities/live/videoCapture/presentation.json) | [dir](./capabilities/live/videoCapture/i18n) |
 | [Video Stream](./capabilities/live/videoStream/capability.json) | `live` | [json](./capabilities/live/videoStream/presentation.json) | [dir](./capabilities/live/videoStream/i18n) |
 | [Voltage Measurement](./capabilities/live/voltageMeasurement/capability.json) | `live` | [json](./capabilities/live/voltageMeasurement/presentation.json) | [dir](./capabilities/live/voltageMeasurement/i18n) |
+| [Washer Mode](./capabilities/live/washerMode/capability.json) | `live` | [json](./capabilities/live/washerMode/presentation.json) | [dir](./capabilities/live/washerMode/i18n) |
 | [Washer Operating State](./capabilities/live/washerOperatingState/capability.json) | `live` | [json](./capabilities/live/washerOperatingState/presentation.json) | [dir](./capabilities/live/washerOperatingState/i18n) |
+| [Water Flow Alarm](./capabilities/live/waterFlowAlarm/capability.json) | `live` | [json](./capabilities/live/waterFlowAlarm/presentation.json) | [dir](./capabilities/live/waterFlowAlarm/i18n) |
+| [Water Meter](./capabilities/live/waterMeter/capability.json) | `live` | [json](./capabilities/live/waterMeter/presentation.json) | [dir](./capabilities/live/waterMeter/i18n) |
+| [Water Pressure Measurement](./capabilities/live/waterPressureMeasurement/capability.json) | `live` | [json](./capabilities/live/waterPressureMeasurement/presentation.json) | [dir](./capabilities/live/waterPressureMeasurement/i18n) |
 | [Water Sensor](./capabilities/live/waterSensor/capability.json) | `live` | [json](./capabilities/live/waterSensor/presentation.json) | [dir](./capabilities/live/waterSensor/i18n) |
+| [Water Temperature Measurement](./capabilities/live/waterTemperatureMeasurement/capability.json) | `live` | [json](./capabilities/live/waterTemperatureMeasurement/presentation.json) | [dir](./capabilities/live/waterTemperatureMeasurement/i18n) |
+| [Water Usage Meter](./capabilities/live/waterUsageMeter/capability.json) | `live` | [json](./capabilities/live/waterUsageMeter/presentation.json) | [dir](./capabilities/live/waterUsageMeter/i18n) |
 | [webrtc](./capabilities/live/webrtc/capability.json) | `live` | [json](./capabilities/live/webrtc/presentation.json) | [dir](./capabilities/live/webrtc/i18n) |
 | [Wind Mode](./capabilities/live/windMode/capability.json) | `live` | [json](./capabilities/live/windMode/presentation.json) | [dir](./capabilities/live/windMode/i18n) |
 | [Window Shade](./capabilities/live/windowShade/capability.json) | `live` | [json](./capabilities/live/windowShade/presentation.json) | [dir](./capabilities/live/windowShade/i18n) |
 | [Window Shade Level](./capabilities/live/windowShadeLevel/capability.json) | `live` | [json](./capabilities/live/windowShadeLevel/presentation.json) | [dir](./capabilities/live/windowShadeLevel/i18n) |
 | [Window Shade Preset](./capabilities/live/windowShadePreset/capability.json) | `live` | [json](./capabilities/live/windowShadePreset/presentation.json) | [dir](./capabilities/live/windowShadePreset/i18n) |
+| [Window Shade Tilt Level](./capabilities/live/windowShadeTiltLevel/capability.json) | `live` | [json](./capabilities/live/windowShadeTiltLevel/presentation.json) | [dir](./capabilities/live/windowShadeTiltLevel/i18n) |
+| [Wind Speed](./capabilities/live/windSpeed/capability.json) | `live` | [json](./capabilities/live/windSpeed/presentation.json) | [dir](./capabilities/live/windSpeed/i18n) |
 
 ### proposed
 
 | Capability | Status | Presentation | I18n |
 | ---- | ---- | ---- | ---- |
 | [Alarm Sensor](./capabilities/proposed/alarmSensor/capability.json) | `proposed` |  | [dir](./capabilities/proposed/alarmSensor/i18n) |
-| [Anti Snoring Pillow](./capabilities/proposed/antiSnoringPillow/capability.json) | `proposed` | [json](./capabilities/proposed/antiSnoringPillow/presentation.json) | [dir](./capabilities/proposed/antiSnoringPillow/i18n) |
-| [Appliance Utilization](./capabilities/proposed/applianceUtilization/capability.json) | `proposed` | [json](./capabilities/proposed/applianceUtilization/presentation.json) | [dir](./capabilities/proposed/applianceUtilization/i18n) |
 | [Audio Capture](./capabilities/proposed/audioCapture/capability.json) | `proposed` | [json](./capabilities/proposed/audioCapture/presentation.json) | [dir](./capabilities/proposed/audioCapture/i18n) |
-| [Audio Recording](./capabilities/proposed/audioRecording/capability.json) | `proposed` |  | [dir](./capabilities/proposed/audioRecording/i18n) |
 | [Batch Gas Consumption Report](./capabilities/proposed/batchGasConsumptionReport/capability.json) | `proposed` |  | [dir](./capabilities/proposed/batchGasConsumptionReport/i18n) |
-| [Camera Event](./capabilities/proposed/cameraEvent/capability.json) | `proposed` | [json](./capabilities/proposed/cameraEvent/presentation.json) | [dir](./capabilities/proposed/cameraEvent/i18n) |
-| [Camera Preset](./capabilities/proposed/cameraPreset/capability.json) | `proposed` | [json](./capabilities/proposed/cameraPreset/presentation.json) | [dir](./capabilities/proposed/cameraPreset/i18n) |
-| [Camera Privacy Mode](./capabilities/proposed/cameraPrivacyMode/capability.json) | `proposed` |  | [dir](./capabilities/proposed/cameraPrivacyMode/i18n) |
-| [Camera Viewport Settings](./capabilities/proposed/cameraViewportSettings/capability.json) | `proposed` |  | [dir](./capabilities/proposed/cameraViewportSettings/i18n) |
-| [Carbon Monoxide Health Concern](./capabilities/proposed/carbonMonoxideHealthConcern/capability.json) | `proposed` | [json](./capabilities/proposed/carbonMonoxideHealthConcern/presentation.json) | [dir](./capabilities/proposed/carbonMonoxideHealthConcern/i18n) |
-| [Charge Point State](./capabilities/proposed/chargePointState/capability.json) | `proposed` | [json](./capabilities/proposed/chargePointState/presentation.json) | [dir](./capabilities/proposed/chargePointState/i18n) |
-| [Charging State](./capabilities/proposed/chargingState/capability.json) | `proposed` | [json](./capabilities/proposed/chargingState/presentation.json) | [dir](./capabilities/proposed/chargingState/i18n) |
-| [Coffee Maker Operation](./capabilities/proposed/coffeeMakerOperation/capability.json) | `proposed` | [json](./capabilities/proposed/coffeeMakerOperation/presentation.json) | [dir](./capabilities/proposed/coffeeMakerOperation/i18n) |
+| [Clip Duration](./capabilities/proposed/clipDuration/capability.json) | `proposed` |  | [dir](./capabilities/proposed/clipDuration/i18n) |
 | [Color](./capabilities/proposed/color/capability.json) | `proposed` |  | [dir](./capabilities/proposed/color/i18n) |
 | [Color Mode](./capabilities/proposed/colorMode/capability.json) | `proposed` | [json](./capabilities/proposed/colorMode/presentation.json) | [dir](./capabilities/proposed/colorMode/i18n) |
-| [Consumable](./capabilities/proposed/consumable/capability.json) | `proposed` | [json](./capabilities/proposed/consumable/presentation.json) | [dir](./capabilities/proposed/consumable/i18n) |
-| [Consumable Life](./capabilities/proposed/consumableLife/capability.json) | `proposed` | [json](./capabilities/proposed/consumableLife/presentation.json) | [dir](./capabilities/proposed/consumableLife/i18n) |
-| [Container State](./capabilities/proposed/containerState/capability.json) | `proposed` | [json](./capabilities/proposed/containerState/presentation.json) | [dir](./capabilities/proposed/containerState/i18n) |
-| [Cook Time](./capabilities/proposed/cookTime/capability.json) | `proposed` | [json](./capabilities/proposed/cookTime/presentation.json) | [dir](./capabilities/proposed/cookTime/i18n) |
-| [Delivery Robot Call](./capabilities/proposed/deliveryRobotCall/capability.json) | `proposed` | [json](./capabilities/proposed/deliveryRobotCall/presentation.json) | [dir](./capabilities/proposed/deliveryRobotCall/i18n) |
-| [Dishwasher Mode](./capabilities/proposed/dishwasherMode/capability.json) | `proposed` | [json](./capabilities/proposed/dishwasherMode/presentation.json) | [dir](./capabilities/proposed/dishwasherMode/i18n) |
-| [Door State](./capabilities/proposed/doorState/capability.json) | `proposed` | [json](./capabilities/proposed/doorState/presentation.json) | [dir](./capabilities/proposed/doorState/i18n) |
-| [Driving Status](./capabilities/proposed/drivingStatus/capability.json) | `proposed` | [json](./capabilities/proposed/drivingStatus/presentation.json) | [dir](./capabilities/proposed/drivingStatus/i18n) |
-| [Dryer Mode](./capabilities/proposed/dryerMode/capability.json) | `proposed` | [json](./capabilities/proposed/dryerMode/presentation.json) | [dir](./capabilities/proposed/dryerMode/i18n) |
 | [End to End Encryption](./capabilities/proposed/endToEndEncryption/capability.json) | `proposed` |  | [dir](./capabilities/proposed/endToEndEncryption/i18n) |
 | [End to End Encryption State](./capabilities/proposed/endToEndEncryptionState/capability.json) | `proposed` |  | [dir](./capabilities/proposed/endToEndEncryptionState/i18n) |
 | [Estimated Time Of Arrival](./capabilities/proposed/estimatedTimeOfArrival/capability.json) | `proposed` | [json](./capabilities/proposed/estimatedTimeOfArrival/presentation.json) | [dir](./capabilities/proposed/estimatedTimeOfArrival/i18n) |
 | [Evse Charging Session](./capabilities/proposed/evseChargingSession/capability.json) | `proposed` | [json](./capabilities/proposed/evseChargingSession/presentation.json) | [dir](./capabilities/proposed/evseChargingSession/i18n) |
 | [Evse State](./capabilities/proposed/evseState/capability.json) | `proposed` | [json](./capabilities/proposed/evseState/presentation.json) | [dir](./capabilities/proposed/evseState/i18n) |
 | [Face Recognition](./capabilities/proposed/faceRecognition/capability.json) | `proposed` | [json](./capabilities/proposed/faceRecognition/presentation.json) | [dir](./capabilities/proposed/faceRecognition/i18n) |
-| [Fan Direction](./capabilities/proposed/fanDirection/capability.json) | `proposed` | [json](./capabilities/proposed/fanDirection/presentation.json) | [dir](./capabilities/proposed/fanDirection/i18n) |
-| [Fan Mode](./capabilities/proposed/fanMode/capability.json) | `proposed` | [json](./capabilities/proposed/fanMode/presentation.json) | [dir](./capabilities/proposed/fanMode/i18n) |
-| [Fan Speed Percent](./capabilities/proposed/fanSpeedPercent/capability.json) | `proposed` | [json](./capabilities/proposed/fanSpeedPercent/presentation.json) | [dir](./capabilities/proposed/fanSpeedPercent/i18n) |
-| [Feeder Operating State](./capabilities/proposed/feederOperatingState/capability.json) | `proposed` | [json](./capabilities/proposed/feederOperatingState/presentation.json) | [dir](./capabilities/proposed/feederOperatingState/i18n) |
-| [Feeder Portion](./capabilities/proposed/feederPortion/capability.json) | `proposed` | [json](./capabilities/proposed/feederPortion/presentation.json) | [dir](./capabilities/proposed/feederPortion/i18n) |
-| [Filter Status](./capabilities/proposed/filterStatus/capability.json) | `proposed` | [json](./capabilities/proposed/filterStatus/presentation.json) | [dir](./capabilities/proposed/filterStatus/i18n) |
-| [Flow Measurement](./capabilities/proposed/flowMeasurement/capability.json) | `proposed` | [json](./capabilities/proposed/flowMeasurement/presentation.json) | [dir](./capabilities/proposed/flowMeasurement/i18n) |
-| [Food Waste Drying Grinder](./capabilities/proposed/foodWasteDryingGrinder/capability.json) | `proposed` | [json](./capabilities/proposed/foodWasteDryingGrinder/presentation.json) | [dir](./capabilities/proposed/foodWasteDryingGrinder/i18n) |
 | [Gas Consumption Report](./capabilities/proposed/gasConsumptionReport/capability.json) | `proposed` |  | [dir](./capabilities/proposed/gasConsumptionReport/i18n) |
 | [Geofence](./capabilities/proposed/geofence/capability.json) | `proposed` |  | [dir](./capabilities/proposed/geofence/i18n) |
-| [Geolocation](./capabilities/proposed/geolocation/capability.json) | `proposed` | [json](./capabilities/proposed/geolocation/presentation.json) | [dir](./capabilities/proposed/geolocation/i18n) |
-| [Grid State](./capabilities/proposed/gridState/capability.json) | `proposed` | [json](./capabilities/proposed/gridState/presentation.json) | [dir](./capabilities/proposed/gridState/i18n) |
-| [Hdr](./capabilities/proposed/hdr/capability.json) | `proposed` |  | [dir](./capabilities/proposed/hdr/i18n) |
-| [Image Control](./capabilities/proposed/imageControl/capability.json) | `proposed` |  | [dir](./capabilities/proposed/imageControl/i18n) |
 | [Knob](./capabilities/proposed/knob/capability.json) | `proposed` |  | [dir](./capabilities/proposed/knob/i18n) |
-| [Level](./capabilities/proposed/level/capability.json) | `proposed` | [json](./capabilities/proposed/level/presentation.json) | [dir](./capabilities/proposed/level/i18n) |
-| [Light Controller Mode](./capabilities/proposed/lightControllerMode/capability.json) | `proposed` | [json](./capabilities/proposed/lightControllerMode/presentation.json) | [dir](./capabilities/proposed/lightControllerMode/i18n) |
 | [Local Media Storage](./capabilities/proposed/localMediaStorage/capability.json) | `proposed` |  | [dir](./capabilities/proposed/localMediaStorage/i18n) |
 | [Lock Alarm](./capabilities/proposed/lockAlarm/capability.json) | `proposed` | [json](./capabilities/proposed/lockAlarm/presentation.json) | [dir](./capabilities/proposed/lockAlarm/i18n) |
-| [Lock Aliro](./capabilities/proposed/lockAliro/capability.json) | `proposed` |  | [dir](./capabilities/proposed/lockAliro/i18n) |
-| [Lock Credentials](./capabilities/proposed/lockCredentials/capability.json) | `proposed` |  | [dir](./capabilities/proposed/lockCredentials/i18n) |
-| [Lock Schedules](./capabilities/proposed/lockSchedules/capability.json) | `proposed` |  | [dir](./capabilities/proposed/lockSchedules/i18n) |
-| [Lock Users](./capabilities/proposed/lockUsers/capability.json) | `proposed` |  | [dir](./capabilities/proposed/lockUsers/i18n) |
 | [Massage Intensity Change](./capabilities/proposed/massageIntensityChange/capability.json) | `proposed` | [json](./capabilities/proposed/massageIntensityChange/presentation.json) | [dir](./capabilities/proposed/massageIntensityChange/i18n) |
 | [Massage Intensity Control](./capabilities/proposed/massageIntensityControl/capability.json) | `proposed` | [json](./capabilities/proposed/massageIntensityControl/presentation.json) | [dir](./capabilities/proposed/massageIntensityControl/i18n) |
 | [Massage Operating](./capabilities/proposed/massageOperating/capability.json) | `proposed` | [json](./capabilities/proposed/massageOperating/presentation.json) | [dir](./capabilities/proposed/massageOperating/i18n) |
 | [Massage Operating State](./capabilities/proposed/massageOperatingState/capability.json) | `proposed` | [json](./capabilities/proposed/massageOperatingState/presentation.json) | [dir](./capabilities/proposed/massageOperatingState/i18n) |
 | [Massage Time Change](./capabilities/proposed/massageTimeChange/capability.json) | `proposed` | [json](./capabilities/proposed/massageTimeChange/presentation.json) | [dir](./capabilities/proposed/massageTimeChange/i18n) |
 | [Massage Time Control](./capabilities/proposed/massageTimeControl/capability.json) | `proposed` | [json](./capabilities/proposed/massageTimeControl/presentation.json) | [dir](./capabilities/proposed/massageTimeControl/i18n) |
-| [Mechanical Pan Tilt Zoom](./capabilities/proposed/mechanicalPanTiltZoom/capability.json) | `proposed` |  | [dir](./capabilities/proposed/mechanicalPanTiltZoom/i18n) |
-| [Media Group](./capabilities/proposed/mediaGroup/capability.json) | `proposed` | [json](./capabilities/proposed/mediaGroup/presentation.json) | [dir](./capabilities/proposed/mediaGroup/i18n) |
-| [Media Playback Repeat](./capabilities/proposed/mediaPlaybackRepeat/capability.json) | `proposed` | [json](./capabilities/proposed/mediaPlaybackRepeat/presentation.json) | [dir](./capabilities/proposed/mediaPlaybackRepeat/i18n) |
-| [Media Playback Shuffle](./capabilities/proposed/mediaPlaybackShuffle/capability.json) | `proposed` | [json](./capabilities/proposed/mediaPlaybackShuffle/presentation.json) | [dir](./capabilities/proposed/mediaPlaybackShuffle/i18n) |
-| [Media Presets](./capabilities/proposed/mediaPresets/capability.json) | `proposed` | [json](./capabilities/proposed/mediaPresets/presentation.json) | [dir](./capabilities/proposed/mediaPresets/i18n) |
-| [Motion Bed](./capabilities/proposed/motionBed/capability.json) | `proposed` | [json](./capabilities/proposed/motionBed/presentation.json) | [dir](./capabilities/proposed/motionBed/i18n) |
-| [Movement Sensor](./capabilities/proposed/movementSensor/capability.json) | `proposed` | [json](./capabilities/proposed/movementSensor/presentation.json) | [dir](./capabilities/proposed/movementSensor/i18n) |
-| [Multiple Zone Presence](./capabilities/proposed/multipleZonePresence/capability.json) | `proposed` | [json](./capabilities/proposed/multipleZonePresence/presentation.json) | [dir](./capabilities/proposed/multipleZonePresence/i18n) |
-| [Night Vision](./capabilities/proposed/nightVision/capability.json) | `proposed` |  | [dir](./capabilities/proposed/nightVision/i18n) |
-| [Operational State](./capabilities/proposed/operationalState/capability.json) | `proposed` | [json](./capabilities/proposed/operationalState/presentation.json) | [dir](./capabilities/proposed/operationalState/i18n) |
-| [Pet Activity](./capabilities/proposed/petActivity/capability.json) | `proposed` | [json](./capabilities/proposed/petActivity/presentation.json) | [dir](./capabilities/proposed/petActivity/i18n) |
-| [Plant Cultivation](./capabilities/proposed/plantCultivation/capability.json) | `proposed` | [json](./capabilities/proposed/plantCultivation/presentation.json) | [dir](./capabilities/proposed/plantCultivation/i18n) |
-| [Pump Control Mode](./capabilities/proposed/pumpControlMode/capability.json) | `proposed` | [json](./capabilities/proposed/pumpControlMode/presentation.json) | [dir](./capabilities/proposed/pumpControlMode/i18n) |
-| [Pump Operation Mode](./capabilities/proposed/pumpOperationMode/capability.json) | `proposed` | [json](./capabilities/proposed/pumpOperationMode/presentation.json) | [dir](./capabilities/proposed/pumpOperationMode/i18n) |
-| [Radon Health Concern](./capabilities/proposed/radonHealthConcern/capability.json) | `proposed` | [json](./capabilities/proposed/radonHealthConcern/presentation.json) | [dir](./capabilities/proposed/radonHealthConcern/i18n) |
-| [Rain Sensor](./capabilities/proposed/rainSensor/capability.json) | `proposed` | [json](./capabilities/proposed/rainSensor/presentation.json) | [dir](./capabilities/proposed/rainSensor/i18n) |
-| [Rapid Cooling](./capabilities/proposed/rapidCooling/capability.json) | `proposed` | [json](./capabilities/proposed/rapidCooling/presentation.json) | [dir](./capabilities/proposed/rapidCooling/i18n) |
-| [Refrigeration Setpoint](./capabilities/proposed/refrigerationSetpoint/capability.json) | `proposed` | [json](./capabilities/proposed/refrigerationSetpoint/presentation.json) | [dir](./capabilities/proposed/refrigerationSetpoint/i18n) |
-| [Relative Brightness](./capabilities/proposed/relativeBrightness/capability.json) | `proposed` | [json](./capabilities/proposed/relativeBrightness/presentation.json) | [dir](./capabilities/proposed/relativeBrightness/i18n) |
-| [Safety Switch](./capabilities/proposed/safetySwitch/capability.json) | `proposed` | [json](./capabilities/proposed/safetySwitch/presentation.json) | [dir](./capabilities/proposed/safetySwitch/i18n) |
-| [Safety Valve](./capabilities/proposed/safetyValve/capability.json) | `proposed` | [json](./capabilities/proposed/safetyValve/presentation.json) | [dir](./capabilities/proposed/safetyValve/i18n) |
-| [Scene Activity](./capabilities/proposed/sceneActivity/capability.json) | `proposed` | [json](./capabilities/proposed/sceneActivity/presentation.json) | [dir](./capabilities/proposed/sceneActivity/i18n) |
+| [Motion Tracking](./capabilities/proposed/motionTracking/capability.json) | `proposed` |  | [dir](./capabilities/proposed/motionTracking/i18n) |
+| [On Device Triggers](./capabilities/proposed/onDeviceTriggers/capability.json) | `proposed` |  | [dir](./capabilities/proposed/onDeviceTriggers/i18n) |
+| [Reboot](./capabilities/proposed/reboot/capability.json) | `proposed` |  | [dir](./capabilities/proposed/reboot/i18n) |
 | [Scenes](./capabilities/proposed/scenes/capability.json) | `proposed` |  | [dir](./capabilities/proposed/scenes/i18n) |
-| [Scent](./capabilities/proposed/scent/capability.json) | `proposed` | [json](./capabilities/proposed/scent/presentation.json) | [dir](./capabilities/proposed/scent/i18n) |
-| [Service Area](./capabilities/proposed/serviceArea/capability.json) | `proposed` | [json](./capabilities/proposed/serviceArea/presentation.json) | [dir](./capabilities/proposed/serviceArea/i18n) |
+| [Self Diagnosis](./capabilities/proposed/selfDiagnosis/capability.json) | `proposed` |  | [dir](./capabilities/proposed/selfDiagnosis/i18n) |
 | [Soil Moisture Measurement](./capabilities/proposed/soilMoistureMeasurement/capability.json) | `proposed` |  | [dir](./capabilities/proposed/soilMoistureMeasurement/i18n) |
 | [Sounds](./capabilities/proposed/sounds/capability.json) | `proposed` |  | [dir](./capabilities/proposed/sounds/i18n) |
 | [Speech Recognition](./capabilities/proposed/speechRecognition/capability.json) | `proposed` |  | [dir](./capabilities/proposed/speechRecognition/i18n) |
@@ -254,13 +273,10 @@
 | [Stateless Curtain Power Button](./capabilities/proposed/statelessCurtainPowerButton/capability.json) | `proposed` | [json](./capabilities/proposed/statelessCurtainPowerButton/presentation.json) | [dir](./capabilities/proposed/statelessCurtainPowerButton/i18n) |
 | [Stateless Scenes](./capabilities/proposed/statelessScenes/capability.json) | `proposed` |  | [dir](./capabilities/proposed/statelessScenes/i18n) |
 | [Stateless Switch Level Step](./capabilities/proposed/statelessSwitchLevelStep/capability.json) | `proposed` | [json](./capabilities/proposed/statelessSwitchLevelStep/presentation.json) | [dir](./capabilities/proposed/statelessSwitchLevelStep/i18n) |
+| [Stateless Window Shade Level Step](./capabilities/proposed/statelessWindowShadeLevelStep/capability.json) | `proposed` | [json](./capabilities/proposed/statelessWindowShadeLevelStep/presentation.json) | [dir](./capabilities/proposed/statelessWindowShadeLevelStep/i18n) |
 | [Switch State](./capabilities/proposed/switchState/capability.json) | `proposed` | [json](./capabilities/proposed/switchState/presentation.json) | [dir](./capabilities/proposed/switchState/i18n) |
-| [Thermostat Water Heating Setpoint](./capabilities/proposed/thermostatWaterHeatingSetpoint/capability.json) | `proposed` | [json](./capabilities/proposed/thermostatWaterHeatingSetpoint/presentation.json) | [dir](./capabilities/proposed/thermostatWaterHeatingSetpoint/i18n) |
 | [Thread Border Router](./capabilities/proposed/threadBorderRouter/capability.json) | `proposed` |  | [dir](./capabilities/proposed/threadBorderRouter/i18n) |
 | [Thread Network](./capabilities/proposed/threadNetwork/capability.json) | `proposed` |  | [dir](./capabilities/proposed/threadNetwork/i18n) |
-| [Tvoc Health Concern](./capabilities/proposed/tvocHealthConcern/capability.json) | `proposed` | [json](./capabilities/proposed/tvocHealthConcern/presentation.json) | [dir](./capabilities/proposed/tvocHealthConcern/i18n) |
-| [Vehicle Battery](./capabilities/proposed/vehicleBattery/capability.json) | `proposed` | [json](./capabilities/proposed/vehicleBattery/presentation.json) | [dir](./capabilities/proposed/vehicleBattery/i18n) |
-| [Vehicle Door State](./capabilities/proposed/vehicleDoorState/capability.json) | `proposed` | [json](./capabilities/proposed/vehicleDoorState/presentation.json) | [dir](./capabilities/proposed/vehicleDoorState/i18n) |
 | [Vehicle Engine](./capabilities/proposed/vehicleEngine/capability.json) | `proposed` | [json](./capabilities/proposed/vehicleEngine/presentation.json) | [dir](./capabilities/proposed/vehicleEngine/i18n) |
 | [Vehicle Fuel Level](./capabilities/proposed/vehicleFuelLevel/capability.json) | `proposed` | [json](./capabilities/proposed/vehicleFuelLevel/presentation.json) | [dir](./capabilities/proposed/vehicleFuelLevel/i18n) |
 | [Vehicle Hvac](./capabilities/proposed/vehicleHvac/capability.json) | `proposed` | [json](./capabilities/proposed/vehicleHvac/presentation.json) | [dir](./capabilities/proposed/vehicleHvac/i18n) |
@@ -273,15 +289,7 @@
 | [Vehicle Window State](./capabilities/proposed/vehicleWindowState/capability.json) | `proposed` | [json](./capabilities/proposed/vehicleWindowState/presentation.json) | [dir](./capabilities/proposed/vehicleWindowState/i18n) |
 | [Video Capture 2](./capabilities/proposed/videoCapture2/capability.json) | `proposed` | [json](./capabilities/proposed/videoCapture2/presentation.json) | [dir](./capabilities/proposed/videoCapture2/i18n) |
 | [Video Stream Settings](./capabilities/proposed/videoStreamSettings/capability.json) | `proposed` |  | [dir](./capabilities/proposed/videoStreamSettings/i18n) |
-| [Washer Mode](./capabilities/proposed/washerMode/capability.json) | `proposed` | [json](./capabilities/proposed/washerMode/presentation.json) | [dir](./capabilities/proposed/washerMode/i18n) |
-| [Water Flow Alarm](./capabilities/proposed/waterFlowAlarm/capability.json) | `proposed` | [json](./capabilities/proposed/waterFlowAlarm/presentation.json) | [dir](./capabilities/proposed/waterFlowAlarm/i18n) |
-| [Water Meter](./capabilities/proposed/waterMeter/capability.json) | `proposed` | [json](./capabilities/proposed/waterMeter/presentation.json) | [dir](./capabilities/proposed/waterMeter/i18n) |
-| [Water Pressure Measurement](./capabilities/proposed/waterPressureMeasurement/capability.json) | `proposed` | [json](./capabilities/proposed/waterPressureMeasurement/presentation.json) | [dir](./capabilities/proposed/waterPressureMeasurement/i18n) |
-| [Water Temperature Measurement](./capabilities/proposed/waterTemperatureMeasurement/capability.json) | `proposed` | [json](./capabilities/proposed/waterTemperatureMeasurement/presentation.json) | [dir](./capabilities/proposed/waterTemperatureMeasurement/i18n) |
-| [Water Usage Meter](./capabilities/proposed/waterUsageMeter/capability.json) | `proposed` | [json](./capabilities/proposed/waterUsageMeter/presentation.json) | [dir](./capabilities/proposed/waterUsageMeter/i18n) |
 | [Wifi Information](./capabilities/proposed/wifiInformation/capability.json) | `proposed` |  | [dir](./capabilities/proposed/wifiInformation/i18n) |
-| [Wind Speed](./capabilities/proposed/windSpeed/capability.json) | `proposed` | [json](./capabilities/proposed/windSpeed/presentation.json) | [dir](./capabilities/proposed/windSpeed/i18n) |
-| [Window Shade Tilt Level](./capabilities/proposed/windowShadeTiltLevel/capability.json) | `proposed` | [json](./capabilities/proposed/windowShadeTiltLevel/presentation.json) | [dir](./capabilities/proposed/windowShadeTiltLevel/i18n) |
 | [Wireless Operating Mode](./capabilities/proposed/wirelessOperatingMode/capability.json) | `proposed` | [json](./capabilities/proposed/wirelessOperatingMode/presentation.json) | [dir](./capabilities/proposed/wirelessOperatingMode/i18n) |
 | [Zone Management](./capabilities/proposed/zoneManagement/capability.json) | `proposed` |  | [dir](./capabilities/proposed/zoneManagement/i18n) |
 
@@ -303,7 +311,6 @@
 | [Indicator](./capabilities/deprecated/indicator/capability.json) | `deprecated` |  | [dir](./capabilities/deprecated/indicator/i18n) |
 | [Language Setting](./capabilities/deprecated/languageSetting/capability.json) | `deprecated` | [json](./capabilities/deprecated/languageSetting/presentation.json) | [dir](./capabilities/deprecated/languageSetting/i18n) |
 | [Light](./capabilities/deprecated/light/capability.json) | `deprecated` |  | [dir](./capabilities/deprecated/light/i18n) |
-| [Location Mode](./capabilities/deprecated/locationMode/capability.json) | `deprecated` |  | [dir](./capabilities/deprecated/locationMode/i18n) |
 | [Lock Only](./capabilities/deprecated/lockOnly/capability.json) | `deprecated` |  | [dir](./capabilities/deprecated/lockOnly/i18n) |
 | [Log Trigger](./capabilities/deprecated/logTrigger/capability.json) | `deprecated` |  | [dir](./capabilities/deprecated/logTrigger/i18n) |
 | [Media Controller](./capabilities/deprecated/mediaController/capability.json) | `deprecated` |  | [dir](./capabilities/deprecated/mediaController/i18n) |

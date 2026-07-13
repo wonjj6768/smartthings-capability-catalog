@@ -8,7 +8,6 @@
         "thermostatFanMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "ThermostatFanMode",
@@ -23,6 +22,7 @@
                     "data": {
                         "type": "object",
                         "additionalProperties": false,
+                        "required": [],
                         "properties": {
                             "supportedThermostatFanModes": {
                                 "type": "array",
@@ -40,6 +40,7 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -63,7 +64,6 @@
         "supportedThermostatFanModes": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -78,27 +78,25 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "fanAuto": {
-            "arguments": [],
-            "name": "fanAuto"
-        },
-        "fanCirculate": {
-            "arguments": [],
-            "name": "fanCirculate"
-        },
         "fanOn": {
+            "name": "fanOn",
             "arguments": [],
-            "name": "fanOn"
+            "sensitive": false
         },
         "setThermostatFanMode": {
+            "name": "setThermostatFanMode",
             "arguments": [
                 {
                     "name": "mode",
+                    "optional": false,
                     "schema": {
                         "title": "ThermostatFanMode",
                         "type": "string",
@@ -108,11 +106,20 @@
                             "followschedule",
                             "on"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setThermostatFanMode"
+            "sensitive": false
+        },
+        "fanAuto": {
+            "name": "fanAuto",
+            "arguments": [],
+            "sensitive": false
+        },
+        "fanCirculate": {
+            "name": "fanCirculate",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

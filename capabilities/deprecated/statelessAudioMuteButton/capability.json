@@ -8,7 +8,6 @@
         "availableAudioMuteButtons": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -19,25 +18,29 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setButton": {
+            "name": "setButton",
             "arguments": [
                 {
                     "name": "button",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
                             "muteToggle"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setButton"
+            "sensitive": false
         }
     }
 }

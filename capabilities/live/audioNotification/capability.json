@@ -6,74 +6,77 @@
     "ephemeral": false,
     "attributes": {},
     "commands": {
-        "playTrack": {
-            "arguments": [
-                {
-                    "name": "uri",
-                    "schema": {
-                        "title": "URI",
-                        "type": "string",
-                        "format": "uri"
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "level",
-                    "schema": {
-                        "type": "integer",
-                        "minimum": 0,
-                        "maximum": 100
-                    },
-                    "optional": true
-                }
-            ],
-            "name": "playTrack"
-        },
         "playTrackAndResume": {
+            "name": "playTrackAndResume",
             "arguments": [
                 {
                     "name": "uri",
+                    "optional": false,
                     "schema": {
                         "title": "URI",
                         "type": "string",
                         "format": "uri"
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "level",
+                    "optional": true,
                     "schema": {
                         "type": "integer",
                         "minimum": 0,
                         "maximum": 100
-                    },
-                    "optional": true
+                    }
                 }
             ],
-            "name": "playTrackAndResume"
+            "sensitive": false
         },
         "playTrackAndRestore": {
+            "name": "playTrackAndRestore",
             "arguments": [
                 {
                     "name": "uri",
+                    "optional": false,
                     "schema": {
                         "title": "URI",
                         "type": "string",
                         "format": "uri"
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "level",
+                    "optional": true,
                     "schema": {
                         "type": "integer",
                         "minimum": 0,
                         "maximum": 100
-                    },
-                    "optional": true
+                    }
                 }
             ],
-            "name": "playTrackAndRestore"
+            "sensitive": false
+        },
+        "playTrack": {
+            "name": "playTrack",
+            "arguments": [
+                {
+                    "name": "uri",
+                    "optional": false,
+                    "schema": {
+                        "title": "URI",
+                        "type": "string",
+                        "format": "uri"
+                    }
+                },
+                {
+                    "name": "level",
+                    "optional": true,
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    }
+                }
+            ],
+            "sensitive": false
         }
     }
 }

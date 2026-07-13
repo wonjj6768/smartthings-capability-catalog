@@ -8,7 +8,6 @@
         "lock": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "LockState",
@@ -17,12 +16,11 @@
                             "locked",
                             "unknown",
                             "unlocked",
-                            "unlocked with timeout",
-                            "not fully locked",
-                            "unlatched"
+                            "unlocked with timeout"
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -37,8 +35,9 @@
     },
     "commands": {
         "lock": {
+            "name": "lock",
             "arguments": [],
-            "name": "lock"
+            "sensitive": false
         }
     }
 }

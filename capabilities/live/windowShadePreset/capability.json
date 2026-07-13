@@ -5,11 +5,33 @@
     "name": "Window Shade Preset",
     "ephemeral": false,
     "attributes": {
+        "supportedCommands": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "WindowShadePresetCommand",
+                            "type": "string",
+                            "enum": [
+                                "presetPosition",
+                                "setPresetPosition"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
         "position": {
             "schema": {
                 "title": "IntegerPercent",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer",
@@ -24,53 +46,35 @@
                         "default": "%"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setPresetPosition"
-        },
-        "supportedCommands": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "title": "WindowShadePresetCommand",
-                            "type": "string",
-                            "enum": [
-                                "presetPosition",
-                                "setPresetPosition"
-                            ]
-                        }
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
+            "setter": "setPresetPosition",
+            "enumCommands": []
         }
     },
     "commands": {
-        "presetPosition": {
-            "arguments": [],
-            "name": "presetPosition"
-        },
         "setPresetPosition": {
+            "name": "setPresetPosition",
             "arguments": [
                 {
                     "name": "position",
+                    "optional": false,
                     "schema": {
                         "type": "integer",
                         "minimum": 0,
                         "maximum": 100
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setPresetPosition"
+            "sensitive": false
+        },
+        "presetPosition": {
+            "name": "presetPosition",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

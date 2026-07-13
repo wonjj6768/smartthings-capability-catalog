@@ -5,24 +5,40 @@
     "name": "Music Player",
     "ephemeral": false,
     "attributes": {
+        "trackDescription": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
         "level": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "setter": "setLevel"
+            "setter": "setLevel",
+            "enumCommands": []
         },
         "mute": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "MuteState",
@@ -32,7 +48,9 @@
                             "unmuted"
                         ]
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
             "enumCommands": [
                 {
@@ -45,165 +63,146 @@
                 }
             ]
         },
-        "status": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    }
-                }
-            },
-            "actedOnBy": [
-                "nextTrack",
-                "pause",
-                "play",
-                "playTrack",
-                "previousTrack",
-                "restoreTrack",
-                "resumeTrack",
-                "setTrack",
-                "stop"
-            ]
-        },
         "trackData": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "JsonObject",
                         "type": "object"
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "actedOnBy": [
-                "nextTrack",
-                "pause",
-                "play",
-                "playTrack",
-                "previousTrack",
-                "restoreTrack",
-                "resumeTrack",
-                "setTrack",
-                "stop"
-            ]
+            "enumCommands": []
         },
-        "trackDescription": {
+        "status": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "mute": {
-            "arguments": [],
-            "name": "mute"
-        },
-        "nextTrack": {
-            "arguments": [],
-            "name": "nextTrack"
-        },
-        "pause": {
-            "arguments": [],
-            "name": "pause"
-        },
         "play": {
+            "name": "play",
             "arguments": [],
-            "name": "play"
-        },
-        "playTrack": {
-            "arguments": [
-                {
-                    "name": "trackToPlay",
-                    "schema": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "playTrack"
-        },
-        "previousTrack": {
-            "arguments": [],
-            "name": "previousTrack"
+            "sensitive": false
         },
         "restoreTrack": {
+            "name": "restoreTrack",
             "arguments": [
                 {
                     "name": "trackToRestore",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "restoreTrack"
+            "sensitive": false
         },
         "resumeTrack": {
+            "name": "resumeTrack",
             "arguments": [
                 {
                     "name": "trackToResume",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "resumeTrack"
+            "sensitive": false
+        },
+        "stop": {
+            "name": "stop",
+            "arguments": [],
+            "sensitive": false
+        },
+        "previousTrack": {
+            "name": "previousTrack",
+            "arguments": [],
+            "sensitive": false
+        },
+        "nextTrack": {
+            "name": "nextTrack",
+            "arguments": [],
+            "sensitive": false
+        },
+        "mute": {
+            "name": "mute",
+            "arguments": [],
+            "sensitive": false
+        },
+        "setTrack": {
+            "name": "setTrack",
+            "arguments": [
+                {
+                    "name": "trackToSet",
+                    "optional": false,
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "unmute": {
+            "name": "unmute",
+            "arguments": [],
+            "sensitive": false
+        },
+        "playTrack": {
+            "name": "playTrack",
+            "arguments": [
+                {
+                    "name": "trackToPlay",
+                    "optional": false,
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "pause": {
+            "name": "pause",
+            "arguments": [],
+            "sensitive": false
         },
         "setLevel": {
+            "name": "setLevel",
             "arguments": [
                 {
                     "name": "level",
+                    "optional": false,
                     "schema": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setLevel"
-        },
-        "setTrack": {
-            "arguments": [
-                {
-                    "name": "trackToSet",
-                    "schema": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "setTrack"
-        },
-        "stop": {
-            "arguments": [],
-            "name": "stop"
-        },
-        "unmute": {
-            "arguments": [],
-            "name": "unmute"
+            "sensitive": false
         }
     }
 }

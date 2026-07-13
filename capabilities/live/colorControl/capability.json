@@ -5,57 +5,61 @@
     "name": "Color Control",
     "ephemeral": false,
     "attributes": {
+        "saturation": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveNumber",
+                        "type": "number",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "setter": "setSaturation",
+            "enumCommands": []
+        },
         "color": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "actedOnBy": [
-                "setHue",
-                "setSaturation"
-            ]
+            "enumCommands": []
         },
         "hue": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "PositiveNumber",
                         "type": "number",
                         "minimum": 0
                     }
-                }
-            },
-            "setter": "setHue"
-        },
-        "saturation": {
-            "schema": {
-                "type": "object",
+                },
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveNumber",
-                        "type": "number",
-                        "minimum": 0
-                    }
-                }
+                "required": []
             },
-            "setter": "setSaturation"
+            "setter": "setHue",
+            "enumCommands": []
         }
     },
     "commands": {
         "setColor": {
+            "name": "setColor",
             "arguments": [
                 {
                     "name": "color",
+                    "optional": false,
                     "schema": {
                         "title": "ColorMap",
                         "type": "object",
@@ -79,39 +83,40 @@
                                 "maxLength": 3
                             }
                         }
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setColor"
+            "sensitive": false
         },
         "setHue": {
+            "name": "setHue",
             "arguments": [
                 {
                     "name": "hue",
+                    "optional": false,
                     "schema": {
                         "title": "PositiveNumber",
                         "type": "number",
                         "minimum": 0
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setHue"
+            "sensitive": false
         },
         "setSaturation": {
+            "name": "setSaturation",
             "arguments": [
                 {
                     "name": "saturation",
+                    "optional": false,
                     "schema": {
                         "title": "PositiveNumber",
                         "type": "number",
                         "minimum": 0
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setSaturation"
+            "sensitive": false
         }
     }
 }

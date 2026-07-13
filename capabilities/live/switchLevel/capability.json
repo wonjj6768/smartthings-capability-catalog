@@ -5,35 +5,9 @@
     "name": "Switch Level",
     "ephemeral": false,
     "attributes": {
-        "level": {
-            "schema": {
-                "title": "IntegerPercent",
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "integer",
-                        "minimum": 0,
-                        "maximum": 100
-                    },
-                    "unit": {
-                        "type": "string",
-                        "enum": [
-                            "%"
-                        ],
-                        "default": "%"
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            },
-            "setter": "setLevel"
-        },
         "levelRange": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -67,33 +41,63 @@
                         ],
                         "default": "%"
                     }
-                }
-            }
-        }
-    },
-    "commands": {
-        "setLevel": {
-            "arguments": [
-                {
-                    "name": "level",
-                    "schema": {
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "level": {
+            "schema": {
+                "title": "IntegerPercent",
+                "type": "object",
+                "properties": {
+                    "value": {
                         "type": "integer",
                         "minimum": 0,
                         "maximum": 100
                     },
-                    "optional": false
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "%"
+                        ],
+                        "default": "%"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setLevel",
+            "enumCommands": []
+        }
+    },
+    "commands": {
+        "setLevel": {
+            "name": "setLevel",
+            "arguments": [
+                {
+                    "name": "level",
+                    "optional": false,
+                    "schema": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100
+                    }
                 },
                 {
                     "name": "rate",
+                    "optional": true,
                     "schema": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
-                    },
-                    "optional": true
+                    }
                 }
             ],
-            "name": "setLevel"
+            "sensitive": false
         }
     }
 }

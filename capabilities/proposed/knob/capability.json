@@ -9,7 +9,6 @@
             "schema": {
                 "title": "RelativeStep",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer",
@@ -24,39 +23,16 @@
                         "default": "%"
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "heldRotateAmount": {
-            "schema": {
-                "title": "RelativeStep",
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "integer",
-                        "minimum": -100,
-                        "maximum": 100
-                    },
-                    "unit": {
-                        "type": "string",
-                        "enum": [
-                            "%"
-                        ],
-                        "default": "%"
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "supportedAttributes": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -68,8 +44,36 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "heldRotateAmount": {
+            "schema": {
+                "title": "RelativeStep",
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": -100,
+                        "maximum": 100
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "%"
+                        ],
+                        "default": "%"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

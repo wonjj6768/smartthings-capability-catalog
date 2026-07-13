@@ -8,7 +8,6 @@
         "alarmSystemStatus": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "AlarmSystemState",
@@ -20,6 +19,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -37,13 +37,15 @@
         }
     },
     "commands": {
-        "sendEvent(alarmSystemStatus,stay)": {
-            "arguments": [],
-            "name": "sendStayEvent"
-        },
         "sendEvent(alarmSystemStatus,away)": {
+            "name": "sendAwayEvent",
             "arguments": [],
-            "name": "sendAwayEvent"
+            "sensitive": false
+        },
+        "sendEvent(alarmSystemStatus,stay)": {
+            "name": "sendStayEvent",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

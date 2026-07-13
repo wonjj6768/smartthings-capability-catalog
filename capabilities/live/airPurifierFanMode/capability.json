@@ -5,33 +5,9 @@
     "name": "Air Purifier Fan Mode",
     "ephemeral": false,
     "attributes": {
-        "airPurifierFanMode": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "AirPurifierFanMode",
-                        "type": "string",
-                        "enum": [
-                            "auto",
-                            "sleep",
-                            "low",
-                            "medium",
-                            "high",
-                            "quiet",
-                            "windFree",
-                            "off"
-                        ]
-                    }
-                }
-            },
-            "setter": "setAirPurifierFanMode"
-        },
         "supportedAirPurifierFanModes": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -50,15 +26,45 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "airPurifierFanMode": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "AirPurifierFanMode",
+                        "type": "string",
+                        "enum": [
+                            "auto",
+                            "sleep",
+                            "low",
+                            "medium",
+                            "high",
+                            "quiet",
+                            "windFree",
+                            "off"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "setter": "setAirPurifierFanMode",
+            "enumCommands": []
         }
     },
     "commands": {
         "setAirPurifierFanMode": {
+            "name": "setAirPurifierFanMode",
             "arguments": [
                 {
                     "name": "airPurifierFanMode",
+                    "optional": false,
                     "schema": {
                         "title": "AirPurifierFanMode",
                         "type": "string",
@@ -72,11 +78,10 @@
                             "windFree",
                             "off"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setAirPurifierFanMode"
+            "sensitive": false
         }
     }
 }

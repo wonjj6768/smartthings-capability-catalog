@@ -8,7 +8,6 @@
         "clip": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -72,109 +71,22 @@
                         }
                     }
                 },
+                "sensitive": true,
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "actedOnBy": [
-                "capture",
-                "stopCapture"
-            ]
+            "enumCommands": []
         }
     },
     "commands": {
-        "capture": {
-            "name": "capture",
-            "arguments": [
-                {
-                    "name": "clipId",
-                    "schema": {
-                        "title": "UUID",
-                        "type": "string",
-                        "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
-                    },
-                    "optional": true
-                },
-                {
-                    "name": "mediaUrl",
-                    "schema": {
-                        "title": "URL",
-                        "type": "string",
-                        "pattern": "^(https?):\\/\\/((?:[a-zA-Z0-9.-]|%[0-9A-F]{2}){3,})(?::(\\d+))?((?:\\/(?:[a-zA-Z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})*)*)(?:\\?((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?(?:#((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?$"
-                    },
-                    "optional": true
-                },
-                {
-                    "name": "imageUrl",
-                    "schema": {
-                        "title": "URL",
-                        "type": "string",
-                        "pattern": "^(https?):\\/\\/((?:[a-zA-Z0-9.-]|%[0-9A-F]{2}){3,})(?::(\\d+))?((?:\\/(?:[a-zA-Z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})*)*)(?:\\?((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?(?:#((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?$"
-                    },
-                    "optional": true
-                },
-                {
-                    "name": "duration",
-                    "schema": {
-                        "type": "integer"
-                    },
-                    "optional": true
-                },
-                {
-                    "name": "triggerType",
-                    "schema": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    },
-                    "optional": true
-                },
-                {
-                    "name": "triggerId",
-                    "schema": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    },
-                    "optional": true
-                },
-                {
-                    "name": "prebuffer",
-                    "schema": {
-                        "type": "integer"
-                    },
-                    "optional": true
-                },
-                {
-                    "name": "mediaUrlMtls",
-                    "schema": {
-                        "title": "URL",
-                        "type": "string",
-                        "pattern": "^(https?):\\/\\/((?:[a-zA-Z0-9.-]|%[0-9A-F]{2}){3,})(?::(\\d+))?((?:\\/(?:[a-zA-Z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})*)*)(?:\\?((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?(?:#((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?$"
-                    },
-                    "optional": true
-                }
-            ]
-        },
-        "stopCapture": {
-            "name": "stopCapture",
-            "arguments": [
-                {
-                    "name": "clipId",
-                    "schema": {
-                        "title": "UUID",
-                        "type": "string",
-                        "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
-                    },
-                    "optional": false
-                }
-            ]
-        },
         "uploadComplete": {
             "name": "uploadComplete",
             "arguments": [
                 {
                     "name": "clip",
+                    "optional": false,
                     "schema": {
                         "type": "object",
                         "additionalProperties": true,
@@ -235,29 +147,120 @@
                         }
                     }
                 }
-            ]
+            ],
+            "sensitive": false
+        },
+        "capture": {
+            "name": "capture",
+            "arguments": [
+                {
+                    "name": "clipId",
+                    "optional": true,
+                    "schema": {
+                        "title": "UUID",
+                        "type": "string",
+                        "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                    }
+                },
+                {
+                    "name": "mediaUrl",
+                    "optional": true,
+                    "schema": {
+                        "title": "URL",
+                        "type": "string",
+                        "pattern": "^(https?):\\/\\/((?:[a-zA-Z0-9.-]|%[0-9A-F]{2}){3,})(?::(\\d+))?((?:\\/(?:[a-zA-Z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})*)*)(?:\\?((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?(?:#((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?$"
+                    }
+                },
+                {
+                    "name": "imageUrl",
+                    "optional": true,
+                    "schema": {
+                        "title": "URL",
+                        "type": "string",
+                        "pattern": "^(https?):\\/\\/((?:[a-zA-Z0-9.-]|%[0-9A-F]{2}){3,})(?::(\\d+))?((?:\\/(?:[a-zA-Z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})*)*)(?:\\?((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?(?:#((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?$"
+                    }
+                },
+                {
+                    "name": "duration",
+                    "optional": true,
+                    "schema": {
+                        "type": "integer"
+                    }
+                },
+                {
+                    "name": "triggerType",
+                    "optional": true,
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                {
+                    "name": "triggerId",
+                    "optional": true,
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                {
+                    "name": "prebuffer",
+                    "optional": true,
+                    "schema": {
+                        "type": "integer"
+                    }
+                },
+                {
+                    "name": "mediaUrlMtls",
+                    "optional": true,
+                    "schema": {
+                        "title": "URL",
+                        "type": "string",
+                        "pattern": "^(https?):\\/\\/((?:[a-zA-Z0-9.-]|%[0-9A-F]{2}){3,})(?::(\\d+))?((?:\\/(?:[a-zA-Z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})*)*)(?:\\?((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?(?:#((?:[a-zA-Z0-9-._~!$&'()*+,;=:\\/?@]|%[0-9A-F]{2})*))?$"
+                    }
+                }
+            ],
+            "sensitive": false
         },
         "uploadFailed": {
             "name": "uploadFailed",
             "arguments": [
                 {
                     "name": "clipId",
+                    "optional": false,
                     "schema": {
                         "title": "UUID",
                         "type": "string",
                         "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "error",
+                    "optional": false,
                     "schema": {
                         "title": "JsonObject",
                         "type": "object"
-                    },
-                    "optional": false
+                    }
                 }
-            ]
+            ],
+            "sensitive": false
+        },
+        "stopCapture": {
+            "name": "stopCapture",
+            "arguments": [
+                {
+                    "name": "clipId",
+                    "optional": false,
+                    "schema": {
+                        "title": "UUID",
+                        "type": "string",
+                        "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                    }
+                }
+            ],
+            "sensitive": false
         }
     }
 }

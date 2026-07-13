@@ -5,81 +5,9 @@
     "name": "Security System",
     "ephemeral": false,
     "attributes": {
-        "securitySystemStatus": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "armedAway",
-                            "armedStay",
-                            "disarmed"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            },
-            "enumCommands": [
-                {
-                    "command": "armStay",
-                    "value": "armedStay"
-                },
-                {
-                    "command": "armAway",
-                    "value": "armedAway"
-                },
-                {
-                    "command": "disarm",
-                    "value": "disarmed"
-                }
-            ]
-        },
-        "supportedSecuritySystemStatuses": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string",
-                            "enum": [
-                                "armedAway",
-                                "armedStay",
-                                "disarmed"
-                            ]
-                        }
-                    }
-                }
-            }
-        },
-        "supportedSecuritySystemCommands": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string",
-                            "enum": [
-                                "armAway",
-                                "armStay",
-                                "disarm"
-                            ]
-                        }
-                    }
-                }
-            }
-        },
         "sensorStatus": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -91,6 +19,7 @@
                     "data": {
                         "type": "object",
                         "additionalProperties": false,
+                        "required": [],
                         "properties": {
                             "openSensors": {
                                 "type": "array",
@@ -122,13 +51,15 @@
                             }
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         },
         "alarm": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
@@ -136,40 +67,120 @@
                         "maxLength": 255
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "supportedSecuritySystemCommands": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "armAway",
+                                "armStay",
+                                "disarm"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "securitySystemStatus": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "armedAway",
+                            "armedStay",
+                            "disarmed"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": [
+                {
+                    "command": "armStay",
+                    "value": "armedStay"
+                },
+                {
+                    "command": "armAway",
+                    "value": "armedAway"
+                },
+                {
+                    "command": "disarm",
+                    "value": "disarmed"
+                }
+            ]
+        },
+        "supportedSecuritySystemStatuses": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "armedAway",
+                                "armedStay",
+                                "disarmed"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "armStay": {
+            "name": "armStay",
             "arguments": [
                 {
                     "name": "bypassAll",
+                    "optional": true,
                     "schema": {
                         "type": "boolean"
-                    },
-                    "optional": true
+                    }
                 }
             ],
-            "name": "armStay"
-        },
-        "armAway": {
-            "arguments": [
-                {
-                    "name": "bypassAll",
-                    "schema": {
-                        "type": "boolean"
-                    },
-                    "optional": true
-                }
-            ],
-            "name": "armAway"
+            "sensitive": false
         },
         "disarm": {
+            "name": "disarm",
             "arguments": [],
-            "name": "disarm"
+            "sensitive": false
+        },
+        "armAway": {
+            "name": "armAway",
+            "arguments": [
+                {
+                    "name": "bypassAll",
+                    "optional": true,
+                    "schema": {
+                        "type": "boolean"
+                    }
+                }
+            ],
+            "sensitive": false
         }
     }
 }

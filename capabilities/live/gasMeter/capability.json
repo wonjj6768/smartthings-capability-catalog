@@ -5,82 +5,9 @@
     "name": "Gas Meter",
     "ephemeral": false,
     "attributes": {
-        "gasMeterVolume": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "number"
-                    },
-                    "unit": {
-                        "type": "string",
-                        "enum": [
-                            "m^3",
-                            "cf",
-                            "ccf"
-                        ],
-                        "default": "m^3"
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "gasMeter": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "number"
-                    },
-                    "unit": {
-                        "type": "string",
-                        "enum": [
-                            "kWh"
-                        ],
-                        "default": "kWh"
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "gasMeterCalorific": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "number"
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "gasMeterConversion": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "number"
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
         "gasMeterPrecision": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "GasMeterPrecision",
@@ -102,15 +29,31 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "gasMeterCalorific": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "number"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         },
         "gasMeterTime": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "Iso8601Date",
@@ -118,10 +61,73 @@
                         "pattern": "^(?:[1-9]\\d{3}-?(?:(?:0[1-9]|1[0-2])-?(?:0[1-9]|1\\d|2[0-8])|(?:0[13-9]|1[0-2])-?(?:29|30)|(?:0[13578]|1[02])-?31)|(?:[1-9]\\d(?:0[48]|[2468][048]|[13579][26])|(?:[2468][048]|[13579][26])00)-?02-?29)T(?:[01]\\d|2[0-3]):?[0-5]\\d:?[0-5]\\d(?:\\.\\d{3})?(?:Z|[+-][01]\\d(?::?[0-5]\\d)?)$"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "gasMeterVolume": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "number"
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "m^3",
+                            "cf",
+                            "ccf"
+                        ],
+                        "default": "m^3"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "gasMeterConversion": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "number"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "gasMeter": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "number"
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "kWh"
+                        ],
+                        "default": "kWh"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

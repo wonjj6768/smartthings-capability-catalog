@@ -5,26 +5,9 @@
     "name": "Signal Strength",
     "ephemeral": false,
     "attributes": {
-        "lqi": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "integer",
-                        "minimum": 0,
-                        "maximum": 255
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
         "rssi": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "number",
@@ -39,10 +22,29 @@
                         "default": "dBm"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "lqi": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

@@ -8,7 +8,6 @@
         "thermostatMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "ThermostatMode",
@@ -72,6 +71,7 @@
                     "data": {
                         "type": "object",
                         "additionalProperties": false,
+                        "required": [],
                         "properties": {
                             "supportedThermostatModes": {
                                 "type": "array",
@@ -138,6 +138,7 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -169,7 +170,6 @@
         "supportedThermostatModes": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -233,35 +233,30 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "auto": {
-            "arguments": [],
-            "name": "auto"
-        },
-        "cool": {
-            "arguments": [],
-            "name": "cool"
-        },
-        "emergencyHeat": {
-            "arguments": [],
-            "name": "emergencyHeat"
-        },
         "heat": {
+            "name": "heat",
             "arguments": [],
-            "name": "heat"
+            "sensitive": false
         },
-        "off": {
+        "auto": {
+            "name": "auto",
             "arguments": [],
-            "name": "off"
+            "sensitive": false
         },
         "setThermostatMode": {
+            "name": "setThermostatMode",
             "arguments": [
                 {
                     "name": "mode",
+                    "optional": false,
                     "schema": {
                         "title": "ThermostatMode",
                         "type": "string",
@@ -320,11 +315,25 @@
                             "iterativeReservation",
                             "24hourReservation"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setThermostatMode"
+            "sensitive": false
+        },
+        "cool": {
+            "name": "cool",
+            "arguments": [],
+            "sensitive": false
+        },
+        "emergencyHeat": {
+            "name": "emergencyHeat",
+            "arguments": [],
+            "sensitive": false
+        },
+        "off": {
+            "name": "off",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

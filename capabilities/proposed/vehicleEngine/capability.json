@@ -8,7 +8,6 @@
         "engineState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -20,6 +19,7 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -38,12 +38,14 @@
     },
     "commands": {
         "startEngine": {
+            "name": "startEngine",
             "arguments": [],
-            "name": "startEngine"
+            "sensitive": false
         },
         "stopEngine": {
+            "name": "stopEngine",
             "arguments": [],
-            "name": "stopEngine"
+            "sensitive": false
         }
     }
 }

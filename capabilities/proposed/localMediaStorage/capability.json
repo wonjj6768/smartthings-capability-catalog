@@ -5,26 +5,6 @@
     "name": "Local Media Storage",
     "ephemeral": false,
     "attributes": {
-        "localVideoRecording": {
-            "schema": {
-                "type": "object",
-                "properties": {
-                    "value": {
-                        "title": "EnableState",
-                        "type": "string",
-                        "enum": [
-                            "enabled",
-                            "disabled"
-                        ]
-                    }
-                },
-                "additionalProperties": false,
-                "required": [
-                    "value"
-                ]
-            },
-            "setter": "setLocalVideoRecording"
-        },
         "localSnapshotRecording": {
             "schema": {
                 "type": "object",
@@ -43,7 +23,29 @@
                     "value"
                 ]
             },
-            "setter": "setLocalSnapshotRecording"
+            "setter": "setLocalSnapshotRecording",
+            "enumCommands": []
+        },
+        "localVideoRecording": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "EnableState",
+                        "type": "string",
+                        "enum": [
+                            "enabled",
+                            "disabled"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setLocalVideoRecording",
+            "enumCommands": []
         },
         "supportedAttributes": {
             "schema": {
@@ -64,7 +66,8 @@
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {
@@ -73,6 +76,7 @@
             "arguments": [
                 {
                     "name": "state",
+                    "optional": false,
                     "schema": {
                         "title": "EnableState",
                         "type": "string",
@@ -82,13 +86,15 @@
                         ]
                     }
                 }
-            ]
+            ],
+            "sensitive": false
         },
         "setLocalSnapshotRecording": {
             "name": "setLocalSnapshotRecording",
             "arguments": [
                 {
                     "name": "state",
+                    "optional": false,
                     "schema": {
                         "title": "EnableState",
                         "type": "string",
@@ -98,7 +104,8 @@
                         ]
                     }
                 }
-            ]
+            ],
+            "sensitive": false
         }
     }
 }

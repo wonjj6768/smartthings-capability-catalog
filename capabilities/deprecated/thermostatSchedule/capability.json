@@ -8,30 +8,33 @@
         "schedule": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "JsonObject",
                         "type": "object"
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "setter": "setSchedule"
+            "setter": "setSchedule",
+            "enumCommands": []
         }
     },
     "commands": {
         "setSchedule": {
+            "name": "setSchedule",
             "arguments": [
                 {
+                    "name": "schedule",
+                    "optional": false,
                     "schema": {
                         "title": "JsonObject",
                         "type": "object"
-                    },
-                    "name": "schedule",
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setSchedule"
+            "sensitive": false
         }
     }
 }

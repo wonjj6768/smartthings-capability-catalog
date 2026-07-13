@@ -5,109 +5,117 @@
     "name": "TV",
     "ephemeral": false,
     "attributes": {
-        "channel": {
+        "volume": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "actedOnBy": [
-                "channelDown",
-                "channelUp"
-            ]
+            "enumCommands": []
         },
         "movieMode": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
                     }
-                }
-            }
-        },
-        "picture": {
-            "schema": {
-                "type": "object",
+                },
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    }
-                }
-            }
-        },
-        "power": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    }
-                }
-            }
+                "required": []
+            },
+            "enumCommands": []
         },
         "sound": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         },
-        "volume": {
+        "channel": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "actedOnBy": [
-                "volumeDown",
-                "volumeUp"
-            ]
+            "enumCommands": []
+        },
+        "power": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "picture": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "channelDown": {
-            "arguments": [],
-            "name": "channelDown"
-        },
-        "channelUp": {
-            "arguments": [],
-            "name": "channelUp"
-        },
         "volumeDown": {
+            "name": "volumeDown",
             "arguments": [],
-            "name": "volumeDown"
+            "sensitive": false
         },
         "volumeUp": {
+            "name": "volumeUp",
             "arguments": [],
-            "name": "volumeUp"
+            "sensitive": false
+        },
+        "channelDown": {
+            "name": "channelDown",
+            "arguments": [],
+            "sensitive": false
+        },
+        "channelUp": {
+            "name": "channelUp",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

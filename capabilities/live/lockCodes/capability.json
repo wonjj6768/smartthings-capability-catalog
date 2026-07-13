@@ -5,10 +5,55 @@
     "name": "Lock Codes",
     "ephemeral": false,
     "attributes": {
+        "codeLength": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "setter": "setCodeLength",
+            "enumCommands": []
+        },
+        "maxCodes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "maxCodeLength": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
         "codeChanged": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "String",
@@ -18,122 +63,22 @@
                     "data": {
                         "type": "object",
                         "additionalProperties": false,
+                        "required": [],
                         "properties": {
                             "codeName": {
                                 "type": "string"
                             }
                         }
                     }
-                }
-            },
-            "actedOnBy": [
-                "updateCodes",
-                "deleteCode",
-                "setCode"
-            ]
-        },
-        "codeReport": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "lockCodes": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string"
-                    }
-                }
+                "required": []
             },
-            "actedOnBy": [
-                "updateCodes",
-                "deleteCode",
-                "setCode"
-            ]
-        },
-        "scanCodes": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    }
-                }
-            }
-        },
-        "codeLength": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                }
-            },
-            "setter": "setCodeLength"
-        },
-        "maxCodes": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                }
-            }
-        },
-        "maxCodeLength": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                }
-            }
-        },
-        "minCodeLength": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                }
-            }
+            "enumCommands": []
         },
         "lock": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "LockState",
@@ -150,6 +95,7 @@
                     "data": {
                         "type": "object",
                         "additionalProperties": false,
+                        "required": [],
                         "properties": {
                             "method": {
                                 "type": "string",
@@ -177,6 +123,7 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -196,6 +143,21 @@
                 }
             ]
         },
+        "minCodeLength": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
         "migrated": {
             "schema": {
                 "type": "object",
@@ -208,139 +170,196 @@
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "codeReport": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "scanCodes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "lockCodes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "updateCodes": {
-            "arguments": [
-                {
-                    "name": "codes",
-                    "schema": {
-                        "title": "JsonObject",
-                        "type": "object"
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "updateCodes"
-        },
-        "deleteCode": {
-            "arguments": [
-                {
-                    "name": "codeSlot",
-                    "schema": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "deleteCode"
-        },
-        "lock": {
-            "arguments": [],
-            "name": "lock"
-        },
-        "reloadAllCodes": {
-            "arguments": [],
-            "name": "reloadAllCodes"
-        },
-        "requestCode": {
-            "arguments": [
-                {
-                    "name": "codeSlot",
-                    "schema": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "requestCode"
-        },
-        "setCode": {
-            "arguments": [
-                {
-                    "name": "codeSlot",
-                    "schema": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "codePIN",
-                    "schema": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "codeName",
-                    "schema": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "setCode"
-        },
-        "unlock": {
-            "arguments": [],
-            "name": "unlock"
-        },
-        "unlockWithTimeout": {
-            "arguments": [],
-            "name": "unlockWithTimeout"
-        },
         "setCodeLength": {
+            "name": "setCodeLength",
             "arguments": [
                 {
                     "name": "length",
+                    "optional": false,
                     "schema": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setCodeLength"
+            "sensitive": false
         },
-        "nameSlot": {
+        "reloadAllCodes": {
+            "name": "reloadAllCodes",
+            "arguments": [],
+            "sensitive": false
+        },
+        "unlock": {
+            "name": "unlock",
+            "arguments": [],
+            "sensitive": false
+        },
+        "unlockWithTimeout": {
+            "name": "unlockWithTimeout",
+            "arguments": [],
+            "sensitive": false
+        },
+        "setCode": {
+            "name": "setCode",
             "arguments": [
                 {
                     "name": "codeSlot",
+                    "optional": false,
                     "schema": {
                         "title": "PositiveInteger",
                         "type": "integer",
                         "minimum": 0
-                    },
-                    "optional": false
+                    }
                 },
                 {
-                    "name": "codeName",
+                    "name": "codePIN",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
+                },
+                {
+                    "name": "codeName",
+                    "optional": false,
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
                 }
             ],
-            "name": "nameSlot"
+            "sensitive": false
+        },
+        "updateCodes": {
+            "name": "updateCodes",
+            "arguments": [
+                {
+                    "name": "codes",
+                    "optional": false,
+                    "schema": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "lock": {
+            "name": "lock",
+            "arguments": [],
+            "sensitive": false
+        },
+        "requestCode": {
+            "name": "requestCode",
+            "arguments": [
+                {
+                    "name": "codeSlot",
+                    "optional": false,
+                    "schema": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "deleteCode": {
+            "name": "deleteCode",
+            "arguments": [
+                {
+                    "name": "codeSlot",
+                    "optional": false,
+                    "schema": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "nameSlot": {
+            "name": "nameSlot",
+            "arguments": [
+                {
+                    "name": "codeSlot",
+                    "optional": false,
+                    "schema": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                {
+                    "name": "codeName",
+                    "optional": false,
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            ],
+            "sensitive": false
         },
         "migrate": {
+            "name": "migrate",
             "arguments": [],
-            "name": "migrate"
+            "sensitive": false
         }
     }
 }

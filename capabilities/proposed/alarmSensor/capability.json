@@ -5,30 +5,9 @@
     "name": "Alarm Sensor",
     "ephemeral": false,
     "attributes": {
-        "alarmSensorState": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "AlarmSensorState",
-                        "type": "string",
-                        "enum": [
-                            "off",
-                            "enabled",
-                            "suppressed"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            }
-        },
         "supportedAlarmSensorStates": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -42,15 +21,41 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "alarmSensorState": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "AlarmSensorState",
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "enabled",
+                            "suppressed"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setAlarmSensorState": {
+            "name": "setAlarmSensorState",
             "arguments": [
                 {
                     "name": "alarmSensorState",
+                    "optional": false,
                     "schema": {
                         "title": "AlarmSensorState",
                         "type": "string",
@@ -59,11 +64,10 @@
                             "enabled",
                             "suppressed"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setAlarmSensorState"
+            "sensitive": false
         }
     }
 }

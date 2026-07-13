@@ -8,7 +8,6 @@
         "machineState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "OperatingState",
@@ -20,16 +19,17 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setMachineState"
+            "setter": "setMachineState",
+            "enumCommands": []
         },
         "supportedMachineStates": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -44,17 +44,21 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setMachineState": {
+            "name": "setMachineState",
             "arguments": [
                 {
                     "name": "state",
+                    "optional": false,
                     "schema": {
                         "title": "OperatingState",
                         "type": "string",
@@ -63,11 +67,10 @@
                             "running",
                             "ready"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setMachineState"
+            "sensitive": false
         }
     }
 }

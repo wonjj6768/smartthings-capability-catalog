@@ -5,35 +5,9 @@
     "name": "Wind Mode",
     "ephemeral": false,
     "attributes": {
-        "windMode": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "WindMode",
-                        "type": "string",
-                        "enum": [
-                            "noWind",
-                            "sleepWind",
-                            "naturalWind"
-                        ]
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            },
-            "values": [
-                "noWind",
-                "sleepWind",
-                "naturalWind"
-            ]
-        },
         "supportedWindModes": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -46,15 +20,41 @@
                             ]
                         }
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "windMode": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "WindMode",
+                        "type": "string",
+                        "enum": [
+                            "noWind",
+                            "sleepWind",
+                            "naturalWind"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {
         "setWindMode": {
+            "name": "setWindMode",
             "arguments": [
                 {
                     "name": "windMode",
+                    "optional": false,
                     "schema": {
                         "title": "WindMode",
                         "type": "string",
@@ -63,11 +63,10 @@
                             "sleepWind",
                             "naturalWind"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setWindMode"
+            "sensitive": false
         }
     }
 }

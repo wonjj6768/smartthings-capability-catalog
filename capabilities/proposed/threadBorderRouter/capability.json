@@ -5,15 +5,31 @@
     "name": "Thread Border Router",
     "ephemeral": false,
     "attributes": {
+        "threadVersion": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9])?$"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
         "borderRouterName": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
@@ -23,7 +39,6 @@
         "threadInterfaceState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -34,22 +49,7 @@
                         "default": "disabled"
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            },
-            "enumCommands": []
-        },
-        "threadVersion": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9])?$"
-                    }
-                },
                 "required": [
                     "value"
                 ]

@@ -5,11 +5,27 @@
     "name": "Battery",
     "ephemeral": false,
     "attributes": {
+        "quantity": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "PositiveInteger",
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
         "battery": {
             "schema": {
                 "title": "IntegerPercent",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer",
@@ -24,16 +40,16 @@
                         "default": "%"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "unit": "%"
+            "enumCommands": []
         },
         "type": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "BatteryType",
@@ -188,26 +204,12 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "quantity": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "PositiveInteger",
-                        "type": "integer",
-                        "minimum": 0
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

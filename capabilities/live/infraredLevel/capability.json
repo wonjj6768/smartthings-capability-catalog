@@ -9,7 +9,6 @@
             "schema": {
                 "title": "Percent",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "number",
@@ -24,27 +23,30 @@
                         "default": "%"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setInfraredLevel"
+            "setter": "setInfraredLevel",
+            "enumCommands": []
         }
     },
     "commands": {
         "setInfraredLevel": {
+            "name": "setInfraredLevel",
             "arguments": [
                 {
                     "name": "level",
+                    "optional": false,
                     "schema": {
                         "type": "number",
                         "minimum": 0,
                         "maximum": 100
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setInfraredLevel"
+            "sensitive": false
         }
     }
 }

@@ -9,7 +9,6 @@
             "schema": {
                 "title": "IntegerPercent",
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer",
@@ -24,27 +23,30 @@
                         "default": "%"
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
             },
-            "setter": "setShadeLevel"
+            "setter": "setShadeLevel",
+            "enumCommands": []
         }
     },
     "commands": {
         "setShadeLevel": {
+            "name": "setShadeLevel",
             "arguments": [
                 {
                     "name": "shadeLevel",
+                    "optional": false,
                     "schema": {
                         "type": "integer",
                         "minimum": 0,
                         "maximum": 100
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setShadeLevel"
+            "sensitive": false
         }
     }
 }

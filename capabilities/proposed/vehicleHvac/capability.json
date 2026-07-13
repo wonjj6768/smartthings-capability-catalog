@@ -5,10 +5,57 @@
     "name": "Vehicle Hvac",
     "ephemeral": false,
     "attributes": {
-        "hvacState": {
+        "temperatureRange": {
             "schema": {
                 "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "minimum": {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            },
+                            "maximum": {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            },
+                            "step": {
+                                "title": "TemperatureValue",
+                                "type": "number",
+                                "minimum": -460,
+                                "maximum": 10000
+                            }
+                        },
+                        "required": [
+                            "minimum",
+                            "maximum"
+                        ]
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "F",
+                            "C"
+                        ]
+                    }
+                },
                 "additionalProperties": false,
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            },
+            "enumCommands": []
+        },
+        "defogState": {
+            "schema": {
+                "type": "object",
                 "properties": {
                     "value": {
                         "type": "string",
@@ -18,29 +65,16 @@
                         ]
                     }
                 },
-                "required": [
-                    "value"
-                ]
-            }
-        },
-        "hvacSpeed": {
-            "schema": {
-                "type": "object",
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "integer"
-                    }
-                },
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
         },
         "hvacSpeedRange": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -61,13 +95,15 @@
                             "maximum"
                         ]
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         },
         "temperature": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "TemperatureValue",
@@ -76,7 +112,6 @@
                         "maximum": 10000
                     },
                     "unit": {
-                        "title": "TemperatureUnit",
                         "type": "string",
                         "enum": [
                             "F",
@@ -84,64 +119,17 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value",
                     "unit"
                 ]
-            }
+            },
+            "enumCommands": []
         },
-        "temperatureRange": {
+        "hvacState": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "object",
-                        "additionalProperties": false,
-                        "properties": {
-                            "minimum": {
-                                "title": "TemperatureValue",
-                                "type": "number",
-                                "minimum": -460,
-                                "maximum": 10000
-                            },
-                            "maximum": {
-                                "title": "TemperatureValue",
-                                "type": "number",
-                                "minimum": -460,
-                                "maximum": 10000
-                            },
-                            "step": {
-                                "title": "TemperatureValue",
-                                "type": "number",
-                                "minimum": -460,
-                                "maximum": 10000
-                            }
-                        },
-                        "required": [
-                            "minimum",
-                            "maximum"
-                        ]
-                    },
-                    "unit": {
-                        "title": "TemperatureUnit",
-                        "type": "string",
-                        "enum": [
-                            "F",
-                            "C"
-                        ]
-                    }
-                },
-                "required": [
-                    "value",
-                    "unit"
-                ]
-            }
-        },
-        "defogState": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -151,10 +139,27 @@
                         ]
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "hvacSpeed": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}

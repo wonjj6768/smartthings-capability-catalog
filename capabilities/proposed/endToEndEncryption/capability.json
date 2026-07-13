@@ -5,80 +5,9 @@
     "name": "End to End Encryption",
     "ephemeral": true,
     "attributes": {
-        "encryptedKek": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "object",
-                        "schema": {
-                            "type": "object",
-                            "additionalProperties": false,
-                            "properties": {
-                                "key": {
-                                    "type": "string"
-                                },
-                                "clientId": {
-                                    "title": "String",
-                                    "type": "string",
-                                    "maxLength": 255
-                                }
-                            },
-                            "required": [
-                                "key",
-                                "clientId"
-                            ]
-                        }
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            },
-            "actedOnBy": [
-                "encryptKek"
-            ]
-        },
-        "nonce": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "object",
-                        "schema": {
-                            "type": "object",
-                            "additionalProperties": false,
-                            "properties": {
-                                "nonce": {
-                                    "type": "string"
-                                },
-                                "clientId": {
-                                    "title": "String",
-                                    "type": "string",
-                                    "maxLength": 255
-                                }
-                            },
-                            "required": [
-                                "nonce",
-                                "clientId"
-                            ]
-                        }
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            },
-            "actedOnBy": [
-                "generateNonce"
-            ]
-        },
         "error": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -106,61 +35,131 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "nonce": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "schema": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "nonce": {
+                                    "type": "string"
+                                },
+                                "clientId": {
+                                    "title": "String",
+                                    "type": "string",
+                                    "maxLength": 255
+                                }
+                            },
+                            "required": [
+                                "nonce",
+                                "clientId"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "encryptedKek": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "schema": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                                "key": {
+                                    "type": "string"
+                                },
+                                "clientId": {
+                                    "title": "String",
+                                    "type": "string",
+                                    "maxLength": 255
+                                }
+                            },
+                            "required": [
+                                "key",
+                                "clientId"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "encryptKek": {
-            "name": "encryptKek",
-            "arguments": [
-                {
-                    "name": "nonce",
-                    "schema": {
-                        "type": "string"
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "signature",
-                    "schema": {
-                        "type": "string"
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "certificate",
-                    "schema": {
-                        "type": "string"
-                    },
-                    "optional": false
-                },
-                {
-                    "name": "clientId",
-                    "schema": {
-                        "title": "String",
-                        "type": "string",
-                        "maxLength": 255
-                    },
-                    "optional": false
-                }
-            ]
-        },
         "generateNonce": {
             "name": "generateNonce",
             "arguments": [
                 {
                     "name": "clientId",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
                 }
-            ]
+            ],
+            "sensitive": false
+        },
+        "encryptKek": {
+            "name": "encryptKek",
+            "arguments": [
+                {
+                    "name": "nonce",
+                    "optional": false,
+                    "schema": {
+                        "type": "string"
+                    }
+                },
+                {
+                    "name": "signature",
+                    "optional": false,
+                    "schema": {
+                        "type": "string"
+                    }
+                },
+                {
+                    "name": "certificate",
+                    "optional": false,
+                    "schema": {
+                        "type": "string"
+                    }
+                },
+                {
+                    "name": "clientId",
+                    "optional": false,
+                    "schema": {
+                        "title": "String",
+                        "type": "string",
+                        "maxLength": 255
+                    }
+                }
+            ],
+            "sensitive": false
         }
     }
 }

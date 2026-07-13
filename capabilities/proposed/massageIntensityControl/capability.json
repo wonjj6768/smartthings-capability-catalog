@@ -5,43 +5,69 @@
     "name": "Massage Intensity Control",
     "ephemeral": false,
     "attributes": {
-        "intensityHead": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "integer"
-                    }
-                }
-            }
-        },
         "intensityFoot": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer"
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "supportedPositions": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "head",
+                                "foot",
+                                "whole"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         },
         "intensityWhole": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "integer"
                     }
-                }
-            }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
+        },
+        "intensityHead": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer"
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "enumCommands": []
         },
         "intensityRange": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -62,65 +88,52 @@
                             "maximum"
                         ]
                     }
-                }
-            }
-        },
-        "supportedPositions": {
-            "schema": {
-                "type": "object",
+                },
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "array",
-                        "items": {
-                            "type": "string",
-                            "enum": [
-                                "head",
-                                "foot",
-                                "whole"
-                            ]
-                        }
-                    }
-                }
-            }
+                "required": []
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "setIntensityHead": {
-            "arguments": [
-                {
-                    "name": "intensity",
-                    "schema": {
-                        "type": "integer"
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "setIntensityHead"
-        },
         "setIntensityFoot": {
+            "name": "setIntensityFoot",
             "arguments": [
                 {
                     "name": "intensity",
+                    "optional": false,
                     "schema": {
                         "type": "integer"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setIntensityFoot"
+            "sensitive": false
         },
         "setIntensityWhole": {
+            "name": "setIntensityWhole",
             "arguments": [
                 {
                     "name": "intensity",
+                    "optional": false,
                     "schema": {
                         "type": "integer"
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setIntensityWhole"
+            "sensitive": false
+        },
+        "setIntensityHead": {
+            "name": "setIntensityHead",
+            "arguments": [
+                {
+                    "name": "intensity",
+                    "optional": false,
+                    "schema": {
+                        "type": "integer"
+                    }
+                }
+            ],
+            "sensitive": false
         }
     }
 }

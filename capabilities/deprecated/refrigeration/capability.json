@@ -5,10 +5,9 @@
     "name": "Refrigeration",
     "ephemeral": false,
     "attributes": {
-        "rapidCooling": {
+        "defrost": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -17,14 +16,34 @@
                             "on"
                         ]
                     }
-                }
+                },
+                "additionalProperties": false,
+                "required": []
             },
-            "setter": "setRapidCooling"
+            "setter": "setDefrost",
+            "enumCommands": []
+        },
+        "rapidCooling": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": []
+            },
+            "setter": "setRapidCooling",
+            "enumCommands": []
         },
         "rapidFreezing": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "string",
@@ -33,75 +52,65 @@
                             "on"
                         ]
                     }
-                }
-            },
-            "setter": "setRapidFreezing"
-        },
-        "defrost": {
-            "schema": {
-                "type": "object",
+                },
                 "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "type": "string",
-                        "enum": [
-                            "off",
-                            "on"
-                        ]
-                    }
-                }
+                "required": []
             },
-            "setter": "setDefrost"
+            "setter": "setRapidFreezing",
+            "enumCommands": []
         }
     },
     "commands": {
-        "setRapidCooling": {
-            "arguments": [
-                {
-                    "name": "rapidCooling",
-                    "schema": {
-                        "type": "string",
-                        "enum": [
-                            "off",
-                            "on"
-                        ]
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "setRapidCooling"
-        },
-        "setRapidFreezing": {
-            "arguments": [
-                {
-                    "name": "rapidFreezing",
-                    "schema": {
-                        "type": "string",
-                        "enum": [
-                            "off",
-                            "on"
-                        ]
-                    },
-                    "optional": false
-                }
-            ],
-            "name": "setRapidFreezing"
-        },
         "setDefrost": {
+            "name": "setDefrost",
             "arguments": [
                 {
                     "name": "defrost",
+                    "optional": false,
                     "schema": {
                         "type": "string",
                         "enum": [
                             "off",
                             "on"
                         ]
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "setDefrost"
+            "sensitive": false
+        },
+        "setRapidFreezing": {
+            "name": "setRapidFreezing",
+            "arguments": [
+                {
+                    "name": "rapidFreezing",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    }
+                }
+            ],
+            "sensitive": false
+        },
+        "setRapidCooling": {
+            "name": "setRapidCooling",
+            "arguments": [
+                {
+                    "name": "rapidCooling",
+                    "optional": false,
+                    "schema": {
+                        "type": "string",
+                        "enum": [
+                            "off",
+                            "on"
+                        ]
+                    }
+                }
+            ],
+            "sensitive": false
         }
     }
 }

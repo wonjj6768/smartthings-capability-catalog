@@ -6,10 +6,17 @@
     "ephemeral": false,
     "attributes": {},
     "commands": {
+        "off": {
+            "name": "off",
+            "arguments": [],
+            "sensitive": false
+        },
         "on": {
+            "name": "on",
             "arguments": [
                 {
                     "name": "hvacRemote",
+                    "optional": false,
                     "schema": {
                         "title": "HvacRemoteMap",
                         "type": "object",
@@ -53,15 +60,10 @@
                                 ]
                             }
                         }
-                    },
-                    "optional": false
+                    }
                 }
             ],
-            "name": "on"
-        },
-        "off": {
-            "arguments": [],
-            "name": "off"
+            "sensitive": false
         }
     }
 }

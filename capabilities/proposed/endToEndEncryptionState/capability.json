@@ -23,7 +23,8 @@
                     "value"
                 ]
             },
-            "setter": "setEnabled"
+            "setter": "setEnabled",
+            "enumCommands": []
         }
     },
     "commands": {
@@ -32,6 +33,7 @@
             "arguments": [
                 {
                     "name": "state",
+                    "optional": false,
                     "schema": {
                         "title": "EnableState",
                         "type": "string",
@@ -39,19 +41,19 @@
                             "enabled",
                             "disabled"
                         ]
-                    },
-                    "optional": false
+                    }
                 },
                 {
                     "name": "clientId",
+                    "optional": false,
                     "schema": {
                         "title": "String",
                         "type": "string",
                         "maxLength": 255
-                    },
-                    "optional": false
+                    }
                 }
-            ]
+            ],
+            "sensitive": false
         }
     }
 }

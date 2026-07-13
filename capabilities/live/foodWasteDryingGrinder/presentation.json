@@ -1,0 +1,421 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{state.value}}",
+                "alternatives": [
+                    {
+                        "key": "waiting",
+                        "value": "{{i18n.attributes.state.i18n.value.waiting.label}}",
+                        "type": "inactive"
+                    },
+                    {
+                        "key": "running",
+                        "value": "{{i18n.attributes.state.i18n.value.running.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "drying",
+                        "value": "{{i18n.attributes.state.i18n.value.drying.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "grinding",
+                        "value": "{{i18n.attributes.state.i18n.value.grinding.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "cooling",
+                        "value": "{{i18n.attributes.state.i18n.value.cooling.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "cleaning",
+                        "value": "{{i18n.attributes.state.i18n.value.cleaning.label}}",
+                        "type": "active"
+                    },
+                    {
+                        "key": "error",
+                        "value": "{{i18n.attributes.state.i18n.value.error.label}}",
+                        "type": "active"
+                    }
+                ]
+            }
+        ],
+        "actions": [
+            {
+                "displayType": "playStop",
+                "playStop": {
+                    "command": {
+                        "play": "start",
+                        "stop": "stop"
+                    },
+                    "state": {
+                        "value": "state.value",
+                        "play": "running",
+                        "stop": "waiting",
+                        "alternatives": [
+                            {
+                                "key": "waiting",
+                                "value": "{{i18n.attributes.state.i18n.value.waiting.label}}",
+                                "type": "inactive"
+                            },
+                            {
+                                "key": "running",
+                                "value": "{{i18n.attributes.state.i18n.value.running.label}}",
+                                "type": "active"
+                            },
+                            {
+                                "key": "drying",
+                                "value": "{{i18n.attributes.state.i18n.value.drying.label}}",
+                                "type": "active"
+                            },
+                            {
+                                "key": "grinding",
+                                "value": "{{i18n.attributes.state.i18n.value.grinding.label}}",
+                                "type": "active"
+                            },
+                            {
+                                "key": "cooling",
+                                "value": "{{i18n.attributes.state.i18n.value.cooling.label}}",
+                                "type": "active"
+                            },
+                            {
+                                "key": "cleaning",
+                                "value": "{{i18n.attributes.state.i18n.value.cleaning.label}}",
+                                "type": "active"
+                            },
+                            {
+                                "key": "error",
+                                "value": "{{i18n.attributes.state.i18n.value.error.label}}",
+                                "type": "active"
+                            }
+                        ],
+                        "valueType": "string"
+                    }
+                }
+            }
+        ],
+        "panelItems": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.attributes.state.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "alternatives": [
+                        {
+                            "key": "start",
+                            "value": "{{i18n.commands.start.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "stop",
+                            "value": "{{i18n.commands.stop.label}}",
+                            "type": "inactive"
+                        }
+                    ]
+                },
+                "state": {
+                    "value": "state.value",
+                    "valueType": "string",
+                    "alternatives": [
+                        {
+                            "key": "waiting",
+                            "value": "{{i18n.attributes.state.i18n.value.waiting.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "running",
+                            "value": "{{i18n.attributes.state.i18n.value.running.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "drying",
+                            "value": "{{i18n.attributes.state.i18n.value.drying.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "grinding",
+                            "value": "{{i18n.attributes.state.i18n.value.grinding.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cooling",
+                            "value": "{{i18n.attributes.state.i18n.value.cooling.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cleaning",
+                            "value": "{{i18n.attributes.state.i18n.value.cleaning.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "error",
+                            "value": "{{i18n.attributes.state.i18n.value.error.label}}",
+                            "type": "active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "label": "{{i18n.attributes.mode.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "name": "setMode",
+                    "alternatives": [
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "standard",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.standard.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "clean",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.clean.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "power",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.power.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "eco",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.eco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "storage",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.storage.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "argumentType": "string",
+                    "supportedValues": "supportedModes.value"
+                },
+                "state": {
+                    "value": "mode.value",
+                    "valueType": "string",
+                    "alternatives": [
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.attributes.mode.i18n.value.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "standard",
+                            "value": "{{i18n.attributes.mode.i18n.value.standard.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "clean",
+                            "value": "{{i18n.attributes.mode.i18n.value.clean.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "power",
+                            "value": "{{i18n.attributes.mode.i18n.value.power.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "eco",
+                            "value": "{{i18n.attributes.mode.i18n.value.eco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "storage",
+                            "value": "{{i18n.attributes.mode.i18n.value.storage.label}}",
+                            "type": "active"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.attributes.state.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "waiting",
+                            "value": "{{i18n.attributes.state.i18n.value.waiting.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "running",
+                            "value": "{{i18n.attributes.state.i18n.value.running.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "drying",
+                            "value": "{{i18n.attributes.state.i18n.value.drying.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "grinding",
+                            "value": "{{i18n.attributes.state.i18n.value.grinding.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cooling",
+                            "value": "{{i18n.attributes.state.i18n.value.cooling.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cleaning",
+                            "value": "{{i18n.attributes.state.i18n.value.cleaning.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "error",
+                            "value": "{{i18n.attributes.state.i18n.value.error.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedStates.value",
+                    "value": "state.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            },
+            {
+                "label": "{{i18n.attributes.mode.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.attributes.mode.i18n.value.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "standard",
+                            "value": "{{i18n.attributes.mode.i18n.value.standard.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "clean",
+                            "value": "{{i18n.attributes.mode.i18n.value.clean.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "power",
+                            "value": "{{i18n.attributes.mode.i18n.value.power.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "eco",
+                            "value": "{{i18n.attributes.mode.i18n.value.eco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "storage",
+                            "value": "{{i18n.attributes.mode.i18n.value.storage.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedModes.value",
+                    "value": "mode.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            },
+            {
+                "label": "{{i18n.attributes.event.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "operationComplete",
+                            "value": "{{i18n.attributes.event.i18n.value.operationComplete.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "cleaningComplete",
+                            "value": "{{i18n.attributes.event.i18n.value.cleaningComplete.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedEvents.value",
+                    "value": "event.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "start",
+                            "value": "{{i18n.commands.start.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "stop",
+                            "value": "{{i18n.commands.stop.label}}",
+                            "type": "active"
+                        }
+                    ]
+                }
+            },
+            {
+                "label": "{{i18n.commands.setMode.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "auto",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.auto.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "standard",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.standard.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "clean",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.clean.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "power",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.power.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "eco",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.eco.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "storage",
+                            "value": "{{i18n.commands.setMode.arguments.mode.i18n.storage.label}}",
+                            "type": "active"
+                        }
+                    ],
+                    "supportedValues": "supportedModes.value",
+                    "command": "setMode",
+                    "argumentType": "string"
+                }
+            }
+        ]
+    },
+    "id": "foodWasteDryingGrinder",
+    "version": 1
+}

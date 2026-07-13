@@ -5,29 +5,9 @@
     "name": "Video Stream",
     "ephemeral": false,
     "attributes": {
-        "stream": {
-            "schema": {
-                "type": "object",
-                "additionalProperties": false,
-                "properties": {
-                    "value": {
-                        "title": "JsonObject",
-                        "type": "object"
-                    }
-                },
-                "required": [
-                    "value"
-                ]
-            },
-            "actedOnBy": [
-                "startStream",
-                "stopStream"
-            ]
-        },
         "supportedFeatures": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "object",
@@ -55,20 +35,41 @@
                         }
                     }
                 },
+                "additionalProperties": false,
                 "required": [
                     "value"
                 ]
-            }
+            },
+            "enumCommands": []
+        },
+        "stream": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "JsonObject",
+                        "type": "object"
+                    }
+                },
+                "sensitive": true,
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {
-        "startStream": {
-            "arguments": [],
-            "name": "startStream"
-        },
         "stopStream": {
+            "name": "stopStream",
             "arguments": [],
-            "name": "stopStream"
+            "sensitive": false
+        },
+        "startStream": {
+            "name": "startStream",
+            "arguments": [],
+            "sensitive": false
         }
     }
 }

@@ -8,7 +8,6 @@
         "userList": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "type": "array",
@@ -31,16 +30,17 @@
                         }
                     }
                 },
+                "sensitive": true,
+                "additionalProperties": false,
                 "required": [
                     "value"
-                ],
-                "sensitive": true
-            }
+                ]
+            },
+            "enumCommands": []
         },
         "faceRecognizedEvent": {
             "schema": {
                 "type": "object",
-                "additionalProperties": false,
                 "properties": {
                     "value": {
                         "title": "FaceRecognitionUser",
@@ -60,11 +60,13 @@
                         ]
                     }
                 },
+                "sensitive": true,
+                "additionalProperties": false,
                 "required": [
                     "value"
-                ],
-                "sensitive": true
-            }
+                ]
+            },
+            "enumCommands": []
         }
     },
     "commands": {}
